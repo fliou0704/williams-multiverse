@@ -1,0 +1,2247 @@
+{
+  "schemaVersion": 1,
+  "historical": {
+    "9": {
+      "teamAId": 9,
+      "teamBId": 10,
+      "summary": {
+        "wins": 2,
+        "losses": 4,
+        "ties": 0,
+        "total": 6
+      },
+      "rows": [
+        {
+          "season": 2026,
+          "week": 12,
+          "teamAId": 9,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 9,
+            "name": "Winding Way Up",
+            "logo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 113.9,
+          "teamBScore": 123.44,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
+        {
+          "season": 2026,
+          "week": 1,
+          "teamAId": 9,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 9,
+            "name": "Winding Way Up",
+            "logo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 150.9,
+          "teamBScore": 145.1,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
+        {
+          "season": 2025,
+          "week": 12,
+          "teamAId": 9,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 9,
+            "name": "Winding Way Up",
+            "logo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 56.38,
+          "teamBScore": 130.38,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
+        {
+          "season": 2025,
+          "week": 1,
+          "teamAId": 9,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 9,
+            "name": "Winding Way Up",
+            "logo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 96.02,
+          "teamBScore": 109.02,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
+        {
+          "season": 2024,
+          "week": 13,
+          "teamAId": 9,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 9,
+            "name": "Winding Way Up",
+            "logo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 105.24,
+          "teamBScore": 121.4,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
+        {
+          "season": 2024,
+          "week": 4,
+          "teamAId": 9,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 9,
+            "name": "Winding Way Up",
+            "logo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 125.9,
+          "teamBScore": 118.98,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        }
+      ],
+      "seasons": [
+        2026,
+        2025,
+        2024
+      ],
+      "seasonSummaries": {
+        "2026": {
+          "wins": 1,
+          "losses": 1,
+          "ties": 0,
+          "total": 2
+        },
+        "2025": {
+          "wins": 0,
+          "losses": 2,
+          "ties": 0,
+          "total": 2
+        },
+        "2024": {
+          "wins": 1,
+          "losses": 1,
+          "ties": 0,
+          "total": 2
+        }
+      },
+      "regularSummary": {
+        "wins": 2,
+        "losses": 4,
+        "ties": 0,
+        "total": 6
+      },
+      "playoffSummary": {
+        "wins": 0,
+        "losses": 0,
+        "ties": 0,
+        "total": 0
+      }
+    },
+    "10": {
+      "teamAId": 10,
+      "teamBId": 9,
+      "summary": {
+        "wins": 4,
+        "losses": 2,
+        "ties": 0,
+        "total": 6
+      },
+      "rows": [
+        {
+          "season": 2026,
+          "week": 12,
+          "teamAId": 10,
+          "teamBId": 9,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 9,
+            "name": "Winding Way Up",
+            "logo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg"
+          },
+          "teamAScore": 123.44,
+          "teamBScore": 113.9,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
+        {
+          "season": 2026,
+          "week": 1,
+          "teamAId": 10,
+          "teamBId": 9,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 9,
+            "name": "Winding Way Up",
+            "logo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg"
+          },
+          "teamAScore": 145.1,
+          "teamBScore": 150.9,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
+        {
+          "season": 2025,
+          "week": 12,
+          "teamAId": 10,
+          "teamBId": 9,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 9,
+            "name": "Winding Way Up",
+            "logo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg"
+          },
+          "teamAScore": 130.38,
+          "teamBScore": 56.38,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
+        {
+          "season": 2025,
+          "week": 1,
+          "teamAId": 10,
+          "teamBId": 9,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 9,
+            "name": "Winding Way Up",
+            "logo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg"
+          },
+          "teamAScore": 109.02,
+          "teamBScore": 96.02,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
+        {
+          "season": 2024,
+          "week": 13,
+          "teamAId": 10,
+          "teamBId": 9,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 9,
+            "name": "Winding Way Up",
+            "logo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg"
+          },
+          "teamAScore": 121.4,
+          "teamBScore": 105.24,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
+        {
+          "season": 2024,
+          "week": 4,
+          "teamAId": 10,
+          "teamBId": 9,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 9,
+            "name": "Winding Way Up",
+            "logo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg"
+          },
+          "teamAScore": 118.98,
+          "teamBScore": 125.9,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        }
+      ],
+      "seasons": [
+        2026,
+        2025,
+        2024
+      ],
+      "seasonSummaries": {
+        "2026": {
+          "wins": 1,
+          "losses": 1,
+          "ties": 0,
+          "total": 2
+        },
+        "2025": {
+          "wins": 2,
+          "losses": 0,
+          "ties": 0,
+          "total": 2
+        },
+        "2024": {
+          "wins": 1,
+          "losses": 1,
+          "ties": 0,
+          "total": 2
+        }
+      },
+      "regularSummary": {
+        "wins": 4,
+        "losses": 2,
+        "ties": 0,
+        "total": 6
+      },
+      "playoffSummary": {
+        "wins": 0,
+        "losses": 0,
+        "ties": 0,
+        "total": 0
+      }
+    }
+  },
+  "theoretical": {
+    "9": {
+      "teamAId": 9,
+      "teamBId": 10,
+      "summary": {
+        "wins": 15,
+        "losses": 26,
+        "ties": 0,
+        "total": 41
+      },
+      "rows": [
+        {
+          "season": 2026,
+          "week": 13,
+          "teamAId": 9,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 9,
+            "name": "Winding Way Up",
+            "logo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 146.82,
+          "teamBScore": 101.02,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 12,
+          "teamAId": 9,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 9,
+            "name": "Winding Way Up",
+            "logo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 113.9,
+          "teamBScore": 123.44,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
+        {
+          "season": 2026,
+          "week": 11,
+          "teamAId": 9,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 9,
+            "name": "Winding Way Up",
+            "logo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 113.8,
+          "teamBScore": 123.46,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 10,
+          "teamAId": 9,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 9,
+            "name": "Winding Way Up",
+            "logo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 103.36,
+          "teamBScore": 99.54,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 9,
+          "teamAId": 9,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 9,
+            "name": "Winding Way Up",
+            "logo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 143.58,
+          "teamBScore": 137.76,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 8,
+          "teamAId": 9,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 9,
+            "name": "Winding Way Up",
+            "logo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 100.6,
+          "teamBScore": 129.98,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 7,
+          "teamAId": 9,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 9,
+            "name": "Winding Way Up",
+            "logo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 90.02,
+          "teamBScore": 133.52,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 6,
+          "teamAId": 9,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 9,
+            "name": "Winding Way Up",
+            "logo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 102.76,
+          "teamBScore": 111.38,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 5,
+          "teamAId": 9,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 9,
+            "name": "Winding Way Up",
+            "logo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 116.46,
+          "teamBScore": 130.14,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 4,
+          "teamAId": 9,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 9,
+            "name": "Winding Way Up",
+            "logo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 151.62,
+          "teamBScore": 87.74,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 3,
+          "teamAId": 9,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 9,
+            "name": "Winding Way Up",
+            "logo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 124.28,
+          "teamBScore": 115.48,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 2,
+          "teamAId": 9,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 9,
+            "name": "Winding Way Up",
+            "logo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 126.68,
+          "teamBScore": 119.5,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 1,
+          "teamAId": 9,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 9,
+            "name": "Winding Way Up",
+            "logo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 150.9,
+          "teamBScore": 145.1,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
+        {
+          "season": 2025,
+          "week": 14,
+          "teamAId": 9,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 9,
+            "name": "Winding Way Up",
+            "logo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 68.3,
+          "teamBScore": 42.3,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 13,
+          "teamAId": 9,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 9,
+            "name": "Winding Way Up",
+            "logo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 85.96,
+          "teamBScore": 88.84,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 12,
+          "teamAId": 9,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 9,
+            "name": "Winding Way Up",
+            "logo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 56.38,
+          "teamBScore": 130.38,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
+        {
+          "season": 2025,
+          "week": 11,
+          "teamAId": 9,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 9,
+            "name": "Winding Way Up",
+            "logo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 94.4,
+          "teamBScore": 111.74,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 10,
+          "teamAId": 9,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 9,
+            "name": "Winding Way Up",
+            "logo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 85.12,
+          "teamBScore": 84.5,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 9,
+          "teamAId": 9,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 9,
+            "name": "Winding Way Up",
+            "logo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 101.52,
+          "teamBScore": 143.18,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 8,
+          "teamAId": 9,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 9,
+            "name": "Winding Way Up",
+            "logo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 118.46,
+          "teamBScore": 97.06,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 7,
+          "teamAId": 9,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 9,
+            "name": "Winding Way Up",
+            "logo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 149.64,
+          "teamBScore": 94.74,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 6,
+          "teamAId": 9,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 9,
+            "name": "Winding Way Up",
+            "logo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 81.34,
+          "teamBScore": 106.78,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 5,
+          "teamAId": 9,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 9,
+            "name": "Winding Way Up",
+            "logo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 126.54,
+          "teamBScore": 100.74,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 4,
+          "teamAId": 9,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 9,
+            "name": "Winding Way Up",
+            "logo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 119.88,
+          "teamBScore": 138.4,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 3,
+          "teamAId": 9,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 9,
+            "name": "Winding Way Up",
+            "logo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 53.7,
+          "teamBScore": 109.66,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 2,
+          "teamAId": 9,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 9,
+            "name": "Winding Way Up",
+            "logo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 141.4,
+          "teamBScore": 96.88,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 1,
+          "teamAId": 9,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 9,
+            "name": "Winding Way Up",
+            "logo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 96.02,
+          "teamBScore": 109.02,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
+        {
+          "season": 2024,
+          "week": 14,
+          "teamAId": 9,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 9,
+            "name": "Winding Way Up",
+            "logo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 72.4,
+          "teamBScore": 148.88,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2024,
+          "week": 13,
+          "teamAId": 9,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 9,
+            "name": "Winding Way Up",
+            "logo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 105.24,
+          "teamBScore": 121.4,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
+        {
+          "season": 2024,
+          "week": 12,
+          "teamAId": 9,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 9,
+            "name": "Winding Way Up",
+            "logo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 75.36,
+          "teamBScore": 140.4,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2024,
+          "week": 11,
+          "teamAId": 9,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 9,
+            "name": "Winding Way Up",
+            "logo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 91.34,
+          "teamBScore": 120.64,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2024,
+          "week": 10,
+          "teamAId": 9,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 9,
+            "name": "Winding Way Up",
+            "logo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 99.44,
+          "teamBScore": 97.64,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2024,
+          "week": 9,
+          "teamAId": 9,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 9,
+            "name": "Winding Way Up",
+            "logo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 91.14,
+          "teamBScore": 136.24,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2024,
+          "week": 8,
+          "teamAId": 9,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 9,
+            "name": "Winding Way Up",
+            "logo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 99.88,
+          "teamBScore": 144.88,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2024,
+          "week": 7,
+          "teamAId": 9,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 9,
+            "name": "Winding Way Up",
+            "logo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 63.96,
+          "teamBScore": 118.3,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2024,
+          "week": 6,
+          "teamAId": 9,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 9,
+            "name": "Winding Way Up",
+            "logo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 79.9,
+          "teamBScore": 118.16,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2024,
+          "week": 5,
+          "teamAId": 9,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 9,
+            "name": "Winding Way Up",
+            "logo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 103.44,
+          "teamBScore": 136.0,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2024,
+          "week": 4,
+          "teamAId": 9,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 9,
+            "name": "Winding Way Up",
+            "logo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 125.9,
+          "teamBScore": 118.98,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
+        {
+          "season": 2024,
+          "week": 3,
+          "teamAId": 9,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 9,
+            "name": "Winding Way Up",
+            "logo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 77.38,
+          "teamBScore": 120.08,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2024,
+          "week": 2,
+          "teamAId": 9,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 9,
+            "name": "Winding Way Up",
+            "logo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 119.94,
+          "teamBScore": 164.64,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2024,
+          "week": 1,
+          "teamAId": 9,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 9,
+            "name": "Winding Way Up",
+            "logo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 83.74,
+          "teamBScore": 107.28,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        }
+      ],
+      "seasons": [
+        2026,
+        2025,
+        2024
+      ],
+      "seasonSummaries": {
+        "2026": {
+          "wins": 7,
+          "losses": 6,
+          "ties": 0,
+          "total": 13
+        },
+        "2025": {
+          "wins": 6,
+          "losses": 8,
+          "ties": 0,
+          "total": 14
+        },
+        "2024": {
+          "wins": 2,
+          "losses": 12,
+          "ties": 0,
+          "total": 14
+        }
+      }
+    },
+    "10": {
+      "teamAId": 10,
+      "teamBId": 9,
+      "summary": {
+        "wins": 26,
+        "losses": 15,
+        "ties": 0,
+        "total": 41
+      },
+      "rows": [
+        {
+          "season": 2026,
+          "week": 13,
+          "teamAId": 10,
+          "teamBId": 9,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 9,
+            "name": "Winding Way Up",
+            "logo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg"
+          },
+          "teamAScore": 101.02,
+          "teamBScore": 146.82,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 12,
+          "teamAId": 10,
+          "teamBId": 9,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 9,
+            "name": "Winding Way Up",
+            "logo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg"
+          },
+          "teamAScore": 123.44,
+          "teamBScore": 113.9,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
+        {
+          "season": 2026,
+          "week": 11,
+          "teamAId": 10,
+          "teamBId": 9,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 9,
+            "name": "Winding Way Up",
+            "logo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg"
+          },
+          "teamAScore": 123.46,
+          "teamBScore": 113.8,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 10,
+          "teamAId": 10,
+          "teamBId": 9,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 9,
+            "name": "Winding Way Up",
+            "logo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg"
+          },
+          "teamAScore": 99.54,
+          "teamBScore": 103.36,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 9,
+          "teamAId": 10,
+          "teamBId": 9,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 9,
+            "name": "Winding Way Up",
+            "logo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg"
+          },
+          "teamAScore": 137.76,
+          "teamBScore": 143.58,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 8,
+          "teamAId": 10,
+          "teamBId": 9,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 9,
+            "name": "Winding Way Up",
+            "logo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg"
+          },
+          "teamAScore": 129.98,
+          "teamBScore": 100.6,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 7,
+          "teamAId": 10,
+          "teamBId": 9,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 9,
+            "name": "Winding Way Up",
+            "logo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg"
+          },
+          "teamAScore": 133.52,
+          "teamBScore": 90.02,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 6,
+          "teamAId": 10,
+          "teamBId": 9,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 9,
+            "name": "Winding Way Up",
+            "logo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg"
+          },
+          "teamAScore": 111.38,
+          "teamBScore": 102.76,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 5,
+          "teamAId": 10,
+          "teamBId": 9,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 9,
+            "name": "Winding Way Up",
+            "logo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg"
+          },
+          "teamAScore": 130.14,
+          "teamBScore": 116.46,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 4,
+          "teamAId": 10,
+          "teamBId": 9,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 9,
+            "name": "Winding Way Up",
+            "logo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg"
+          },
+          "teamAScore": 87.74,
+          "teamBScore": 151.62,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 3,
+          "teamAId": 10,
+          "teamBId": 9,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 9,
+            "name": "Winding Way Up",
+            "logo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg"
+          },
+          "teamAScore": 115.48,
+          "teamBScore": 124.28,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 2,
+          "teamAId": 10,
+          "teamBId": 9,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 9,
+            "name": "Winding Way Up",
+            "logo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg"
+          },
+          "teamAScore": 119.5,
+          "teamBScore": 126.68,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 1,
+          "teamAId": 10,
+          "teamBId": 9,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 9,
+            "name": "Winding Way Up",
+            "logo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg"
+          },
+          "teamAScore": 145.1,
+          "teamBScore": 150.9,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
+        {
+          "season": 2025,
+          "week": 14,
+          "teamAId": 10,
+          "teamBId": 9,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 9,
+            "name": "Winding Way Up",
+            "logo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg"
+          },
+          "teamAScore": 42.3,
+          "teamBScore": 68.3,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 13,
+          "teamAId": 10,
+          "teamBId": 9,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 9,
+            "name": "Winding Way Up",
+            "logo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg"
+          },
+          "teamAScore": 88.84,
+          "teamBScore": 85.96,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 12,
+          "teamAId": 10,
+          "teamBId": 9,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 9,
+            "name": "Winding Way Up",
+            "logo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg"
+          },
+          "teamAScore": 130.38,
+          "teamBScore": 56.38,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
+        {
+          "season": 2025,
+          "week": 11,
+          "teamAId": 10,
+          "teamBId": 9,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 9,
+            "name": "Winding Way Up",
+            "logo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg"
+          },
+          "teamAScore": 111.74,
+          "teamBScore": 94.4,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 10,
+          "teamAId": 10,
+          "teamBId": 9,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 9,
+            "name": "Winding Way Up",
+            "logo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg"
+          },
+          "teamAScore": 84.5,
+          "teamBScore": 85.12,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 9,
+          "teamAId": 10,
+          "teamBId": 9,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 9,
+            "name": "Winding Way Up",
+            "logo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg"
+          },
+          "teamAScore": 143.18,
+          "teamBScore": 101.52,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 8,
+          "teamAId": 10,
+          "teamBId": 9,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 9,
+            "name": "Winding Way Up",
+            "logo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg"
+          },
+          "teamAScore": 97.06,
+          "teamBScore": 118.46,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 7,
+          "teamAId": 10,
+          "teamBId": 9,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 9,
+            "name": "Winding Way Up",
+            "logo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg"
+          },
+          "teamAScore": 94.74,
+          "teamBScore": 149.64,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 6,
+          "teamAId": 10,
+          "teamBId": 9,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 9,
+            "name": "Winding Way Up",
+            "logo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg"
+          },
+          "teamAScore": 106.78,
+          "teamBScore": 81.34,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 5,
+          "teamAId": 10,
+          "teamBId": 9,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 9,
+            "name": "Winding Way Up",
+            "logo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg"
+          },
+          "teamAScore": 100.74,
+          "teamBScore": 126.54,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 4,
+          "teamAId": 10,
+          "teamBId": 9,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 9,
+            "name": "Winding Way Up",
+            "logo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg"
+          },
+          "teamAScore": 138.4,
+          "teamBScore": 119.88,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 3,
+          "teamAId": 10,
+          "teamBId": 9,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 9,
+            "name": "Winding Way Up",
+            "logo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg"
+          },
+          "teamAScore": 109.66,
+          "teamBScore": 53.7,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 2,
+          "teamAId": 10,
+          "teamBId": 9,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 9,
+            "name": "Winding Way Up",
+            "logo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg"
+          },
+          "teamAScore": 96.88,
+          "teamBScore": 141.4,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 1,
+          "teamAId": 10,
+          "teamBId": 9,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 9,
+            "name": "Winding Way Up",
+            "logo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg"
+          },
+          "teamAScore": 109.02,
+          "teamBScore": 96.02,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
+        {
+          "season": 2024,
+          "week": 14,
+          "teamAId": 10,
+          "teamBId": 9,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 9,
+            "name": "Winding Way Up",
+            "logo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg"
+          },
+          "teamAScore": 148.88,
+          "teamBScore": 72.4,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2024,
+          "week": 13,
+          "teamAId": 10,
+          "teamBId": 9,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 9,
+            "name": "Winding Way Up",
+            "logo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg"
+          },
+          "teamAScore": 121.4,
+          "teamBScore": 105.24,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
+        {
+          "season": 2024,
+          "week": 12,
+          "teamAId": 10,
+          "teamBId": 9,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 9,
+            "name": "Winding Way Up",
+            "logo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg"
+          },
+          "teamAScore": 140.4,
+          "teamBScore": 75.36,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2024,
+          "week": 11,
+          "teamAId": 10,
+          "teamBId": 9,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 9,
+            "name": "Winding Way Up",
+            "logo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg"
+          },
+          "teamAScore": 120.64,
+          "teamBScore": 91.34,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2024,
+          "week": 10,
+          "teamAId": 10,
+          "teamBId": 9,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 9,
+            "name": "Winding Way Up",
+            "logo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg"
+          },
+          "teamAScore": 97.64,
+          "teamBScore": 99.44,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2024,
+          "week": 9,
+          "teamAId": 10,
+          "teamBId": 9,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 9,
+            "name": "Winding Way Up",
+            "logo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg"
+          },
+          "teamAScore": 136.24,
+          "teamBScore": 91.14,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2024,
+          "week": 8,
+          "teamAId": 10,
+          "teamBId": 9,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 9,
+            "name": "Winding Way Up",
+            "logo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg"
+          },
+          "teamAScore": 144.88,
+          "teamBScore": 99.88,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2024,
+          "week": 7,
+          "teamAId": 10,
+          "teamBId": 9,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 9,
+            "name": "Winding Way Up",
+            "logo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg"
+          },
+          "teamAScore": 118.3,
+          "teamBScore": 63.96,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2024,
+          "week": 6,
+          "teamAId": 10,
+          "teamBId": 9,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 9,
+            "name": "Winding Way Up",
+            "logo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg"
+          },
+          "teamAScore": 118.16,
+          "teamBScore": 79.9,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2024,
+          "week": 5,
+          "teamAId": 10,
+          "teamBId": 9,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 9,
+            "name": "Winding Way Up",
+            "logo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg"
+          },
+          "teamAScore": 136.0,
+          "teamBScore": 103.44,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2024,
+          "week": 4,
+          "teamAId": 10,
+          "teamBId": 9,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 9,
+            "name": "Winding Way Up",
+            "logo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg"
+          },
+          "teamAScore": 118.98,
+          "teamBScore": 125.9,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
+        {
+          "season": 2024,
+          "week": 3,
+          "teamAId": 10,
+          "teamBId": 9,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 9,
+            "name": "Winding Way Up",
+            "logo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg"
+          },
+          "teamAScore": 120.08,
+          "teamBScore": 77.38,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2024,
+          "week": 2,
+          "teamAId": 10,
+          "teamBId": 9,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 9,
+            "name": "Winding Way Up",
+            "logo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg"
+          },
+          "teamAScore": 164.64,
+          "teamBScore": 119.94,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2024,
+          "week": 1,
+          "teamAId": 10,
+          "teamBId": 9,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 9,
+            "name": "Winding Way Up",
+            "logo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg"
+          },
+          "teamAScore": 107.28,
+          "teamBScore": 83.74,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        }
+      ],
+      "seasons": [
+        2026,
+        2025,
+        2024
+      ],
+      "seasonSummaries": {
+        "2026": {
+          "wins": 6,
+          "losses": 7,
+          "ties": 0,
+          "total": 13
+        },
+        "2025": {
+          "wins": 8,
+          "losses": 6,
+          "ties": 0,
+          "total": 14
+        },
+        "2024": {
+          "wins": 12,
+          "losses": 2,
+          "ties": 0,
+          "total": 14
+        }
+      }
+    }
+  }
+}

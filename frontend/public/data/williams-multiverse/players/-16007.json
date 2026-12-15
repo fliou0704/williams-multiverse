@@ -1,0 +1,2432 @@
+{
+  "schemaVersion": 1,
+  "profile": {
+    "espnId": -16007,
+    "entityType": "team_defense",
+    "name": "Broncos D/ST",
+    "position": "D/ST",
+    "nflTeam": "DEN",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/den.png"
+  },
+  "metadataGeneratedAt": "2026-12-15T01:54:31.086257+00:00",
+  "currentSeason": 2026,
+  "statColumns": [
+    {
+      "key": "sacks",
+      "label": "Sacks"
+    },
+    {
+      "key": "defInterceptions",
+      "label": "INT"
+    },
+    {
+      "key": "fumbleRecoveries",
+      "label": "FR"
+    },
+    {
+      "key": "defTD",
+      "label": "TD"
+    },
+    {
+      "key": "pointsAllowed",
+      "label": "PA"
+    }
+  ],
+  "seasons": [
+    {
+      "season": 2026,
+      "complete": false,
+      "summary": {
+        "weeks": 13,
+        "points": 89.0,
+        "average": 6.85,
+        "high": {
+          "season": 2026,
+          "week": 5,
+          "points": 14.0
+        },
+        "starts": 11,
+        "starterPoints": 79.0
+      },
+      "seasonStats": {
+        "gp": 10,
+        "points": 76.0,
+        "fppg": 7.6,
+        "nflStats": {
+          "sacks": 37.0,
+          "defInterceptions": 9.0,
+          "fumbleRecoveries": 5.0,
+          "defTD": 2.0,
+          "pointsAllowed": 257.0
+        },
+        "participationComplete": true,
+        "scope": "Fantasy totals: completed active-slot starts; NFL stats: full regular season"
+      },
+      "weeks": [
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 2.0,
+            "defInterceptions": 1.0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 31.0
+          },
+          "season": 2026,
+          "week": 1,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 2.0,
+          "nflTeam": "DEN",
+          "nflOpponent": "KC",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 10,
+                "name": "But What If They Did",
+                "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+              },
+              "slot": "D/ST",
+              "points": 2.0,
+              "nflTeam": "DEN",
+              "nflOpponent": "KC"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 2.0,
+            "defInterceptions": 1.0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 13.0
+          },
+          "season": 2026,
+          "week": 2,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 9.0,
+          "nflTeam": "DEN",
+          "nflOpponent": "JAX",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 10,
+                "name": "But What If They Did",
+                "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+              },
+              "slot": "D/ST",
+              "points": 9.0,
+              "nflTeam": "DEN",
+              "nflOpponent": "JAX"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 4.0,
+            "defInterceptions": 2.0,
+            "fumbleRecoveries": 0,
+            "defTD": 1.0,
+            "pointsAllowed": 26.0
+          },
+          "season": 2026,
+          "week": 3,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 9.0,
+          "nflTeam": "DEN",
+          "nflOpponent": "LAR",
+          "rosters": []
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 24.0
+          },
+          "season": 2026,
+          "week": 4,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 1.0,
+          "nflTeam": "DEN",
+          "nflOpponent": "SF",
+          "rosters": []
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 5.0,
+            "defInterceptions": 1.0,
+            "fumbleRecoveries": 2.0,
+            "defTD": 0,
+            "pointsAllowed": 17.0
+          },
+          "season": 2026,
+          "week": 5,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 14.0,
+          "nflTeam": "DEN",
+          "nflOpponent": "LAC",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 3,
+                "name": "Cmon, gimme achane",
+                "logo": "data/williams-multiverse/team-logos/7068d904106956c621f784a8a48f75baff5b84f2805d3870e29d16afe53d543f.webp"
+              },
+              "slot": "D/ST",
+              "points": 14.0,
+              "nflTeam": "DEN",
+              "nflOpponent": "LAC"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 5.0,
+            "defInterceptions": 2.0,
+            "fumbleRecoveries": 1.0,
+            "defTD": 0,
+            "pointsAllowed": 14.0
+          },
+          "season": 2026,
+          "week": 6,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 11.0,
+          "nflTeam": "DEN",
+          "nflOpponent": "SEA",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 3,
+                "name": "Cmon, gimme achane",
+                "logo": "data/williams-multiverse/team-logos/7068d904106956c621f784a8a48f75baff5b84f2805d3870e29d16afe53d543f.webp"
+              },
+              "slot": "D/ST",
+              "points": 11.0,
+              "nflTeam": "DEN",
+              "nflOpponent": "SEA"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 3.0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 16.0
+          },
+          "season": 2026,
+          "week": 7,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 3.0,
+          "nflTeam": "DEN",
+          "nflOpponent": "ARI",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 3,
+                "name": "Cmon, gimme achane",
+                "logo": "data/williams-multiverse/team-logos/7068d904106956c621f784a8a48f75baff5b84f2805d3870e29d16afe53d543f.webp"
+              },
+              "slot": "D/ST",
+              "points": 3.0,
+              "nflTeam": "DEN",
+              "nflOpponent": "ARI"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 2.0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 24.0
+          },
+          "season": 2026,
+          "week": 8,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 1.0,
+          "nflTeam": "DEN",
+          "nflOpponent": "KC",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 3,
+                "name": "Cmon, gimme achane",
+                "logo": "data/williams-multiverse/team-logos/7068d904106956c621f784a8a48f75baff5b84f2805d3870e29d16afe53d543f.webp"
+              },
+              "slot": "D/ST",
+              "points": 1.0,
+              "nflTeam": "DEN",
+              "nflOpponent": "KC"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 3.0,
+            "defInterceptions": 1.0,
+            "fumbleRecoveries": 1.0,
+            "defTD": 0,
+            "pointsAllowed": 21.0
+          },
+          "season": 2026,
+          "week": 9,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 6.0,
+          "nflTeam": "DEN",
+          "nflOpponent": "CAR",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 3,
+                "name": "Cmon, gimme achane",
+                "logo": "data/williams-multiverse/team-logos/7068d904106956c621f784a8a48f75baff5b84f2805d3870e29d16afe53d543f.webp"
+              },
+              "slot": "D/ST",
+              "points": 6.0,
+              "nflTeam": "DEN",
+              "nflOpponent": "CAR"
+            }
+          ]
+        },
+        {
+          "gameState": "bye",
+          "nflStats": {},
+          "season": 2026,
+          "week": 10,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": null,
+          "nflTeam": "DEN",
+          "nflOpponent": null,
+          "rosters": [
+            {
+              "team": {
+                "teamId": 3,
+                "name": "Cmon, gimme achane",
+                "logo": "data/williams-multiverse/team-logos/7068d904106956c621f784a8a48f75baff5b84f2805d3870e29d16afe53d543f.webp"
+              },
+              "slot": "BE",
+              "points": null,
+              "nflTeam": "DEN",
+              "nflOpponent": null
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 5.0,
+            "defInterceptions": 1.0,
+            "fumbleRecoveries": 0,
+            "defTD": 1.0,
+            "pointsAllowed": 24.0
+          },
+          "season": 2026,
+          "week": 11,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 12.0,
+          "nflTeam": "DEN",
+          "nflOpponent": "LV",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 3,
+                "name": "Cmon, gimme achane",
+                "logo": "data/williams-multiverse/team-logos/7068d904106956c621f784a8a48f75baff5b84f2805d3870e29d16afe53d543f.webp"
+              },
+              "slot": "D/ST",
+              "points": 12.0,
+              "nflTeam": "DEN",
+              "nflOpponent": "LV"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 1.0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 1.0,
+            "defTD": 0,
+            "pointsAllowed": 15.0
+          },
+          "season": 2026,
+          "week": 12,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 8.0,
+          "nflTeam": "DEN",
+          "nflOpponent": "PIT",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 3,
+                "name": "Cmon, gimme achane",
+                "logo": "data/williams-multiverse/team-logos/7068d904106956c621f784a8a48f75baff5b84f2805d3870e29d16afe53d543f.webp"
+              },
+              "slot": "D/ST",
+              "points": 8.0,
+              "nflTeam": "DEN",
+              "nflOpponent": "PIT"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 4.0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 10.0
+          },
+          "season": 2026,
+          "week": 13,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 10.0,
+          "nflTeam": "DEN",
+          "nflOpponent": "MIA",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 3,
+                "name": "Cmon, gimme achane",
+                "logo": "data/williams-multiverse/team-logos/7068d904106956c621f784a8a48f75baff5b84f2805d3870e29d16afe53d543f.webp"
+              },
+              "slot": "D/ST",
+              "points": 10.0,
+              "nflTeam": "DEN",
+              "nflOpponent": "MIA"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 1.0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 22.0
+          },
+          "season": 2026,
+          "week": 14,
+          "fantasyStatus": "live",
+          "status": "final",
+          "points": 3.0,
+          "nflTeam": "DEN",
+          "nflOpponent": "NYJ",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 3,
+                "name": "Cmon, gimme achane",
+                "logo": "data/williams-multiverse/team-logos/7068d904106956c621f784a8a48f75baff5b84f2805d3870e29d16afe53d543f.webp"
+              },
+              "slot": "D/ST",
+              "points": 3.0,
+              "nflTeam": "DEN",
+              "nflOpponent": "NYJ"
+            }
+          ]
+        },
+        {
+          "gameState": "upcoming",
+          "nflStats": {},
+          "season": 2026,
+          "week": 15,
+          "fantasyStatus": "upcoming",
+          "status": "upcoming",
+          "points": null,
+          "nflTeam": "DEN",
+          "nflOpponent": "LV",
+          "rosters": []
+        },
+        {
+          "gameState": "upcoming",
+          "nflStats": {},
+          "season": 2026,
+          "week": 16,
+          "fantasyStatus": "upcoming",
+          "status": "upcoming",
+          "points": null,
+          "nflTeam": "DEN",
+          "nflOpponent": "BUF",
+          "rosters": []
+        },
+        {
+          "gameState": "upcoming",
+          "nflStats": {},
+          "season": 2026,
+          "week": 17,
+          "fantasyStatus": "upcoming",
+          "status": "upcoming",
+          "points": null,
+          "nflTeam": "DEN",
+          "nflOpponent": "NE",
+          "rosters": []
+        },
+        {
+          "gameState": "upcoming",
+          "nflStats": {},
+          "season": 2026,
+          "week": 18,
+          "fantasyStatus": "upcoming",
+          "status": "upcoming",
+          "points": null,
+          "nflTeam": "DEN",
+          "nflOpponent": "LAC",
+          "rosters": []
+        }
+      ],
+      "ownership": [
+        {
+          "team": {
+            "teamId": 3,
+            "name": "Cmon, gimme achane",
+            "logo": "data/williams-multiverse/team-logos/7068d904106956c621f784a8a48f75baff5b84f2805d3870e29d16afe53d543f.webp"
+          },
+          "weeks": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14
+          ],
+          "evidence": [
+            "current_roster",
+            "transaction",
+            "weekly_roster"
+          ]
+        },
+        {
+          "team": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "weeks": [
+            1,
+            2
+          ],
+          "evidence": [
+            "draft",
+            "transaction",
+            "weekly_roster"
+          ]
+        }
+      ],
+      "rosterSnapshot": [
+        {
+          "teamId": 3,
+          "name": "Cmon, gimme achane",
+          "logo": "data/williams-multiverse/team-logos/7068d904106956c621f784a8a48f75baff5b84f2805d3870e29d16afe53d543f.webp"
+        }
+      ],
+      "rosterSnapshotLabel": "Current roster",
+      "draft": [
+        {
+          "timestamp": "2026-09-03T00:20:49.523000+00:00",
+          "team": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "round": 11,
+          "pickInRound": 8,
+          "overallPick": 128,
+          "keeper": false
+        }
+      ],
+      "transactions": [
+        {
+          "type": "free_agent_add",
+          "timestamp": "2026-10-07T17:17:23.067000+00:00",
+          "timestampKind": "proposed",
+          "week": 5,
+          "fromTeams": [],
+          "toTeams": [
+            {
+              "teamId": 3,
+              "name": "Cmon, gimme achane",
+              "logo": "data/williams-multiverse/team-logos/7068d904106956c621f784a8a48f75baff5b84f2805d3870e29d16afe53d543f.webp"
+            }
+          ]
+        },
+        {
+          "type": "drop",
+          "timestamp": "2026-09-23T14:07:05.786000+00:00",
+          "timestampKind": "proposed",
+          "week": 3,
+          "fromTeams": [
+            {
+              "teamId": 10,
+              "name": "But What If They Did",
+              "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+            }
+          ],
+          "toTeams": []
+        }
+      ],
+      "activityCoverage": {
+        "status": "likely_complete",
+        "limitation": "Counts verify quantities, not every historical detail. Historical acquisition counters differ for some boundary-period moves; discrepancies remain explicit. No failed claims, private member IDs, or inferred historical waiver priority are published."
+      }
+    },
+    {
+      "season": 2025,
+      "complete": true,
+      "summary": {
+        "weeks": 17,
+        "points": 144.0,
+        "average": 8.47,
+        "high": {
+          "season": 2025,
+          "week": 18,
+          "points": 20.0
+        },
+        "starts": 15,
+        "starterPoints": 131.0
+      },
+      "seasonStats": {
+        "gp": 15,
+        "points": 131.0,
+        "fppg": 8.73,
+        "nflStats": {
+          "sacks": 68.0,
+          "defInterceptions": 10.0,
+          "fumbleRecoveries": 4.0,
+          "defTD": 2.0,
+          "pointsAllowed": 309.0
+        },
+        "participationComplete": true,
+        "scope": "Fantasy totals: completed active-slot starts; NFL stats: full regular season"
+      },
+      "weeks": [
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 6.0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 2.0,
+            "defTD": 0,
+            "pointsAllowed": 12.0
+          },
+          "season": 2025,
+          "week": 1,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 16.0,
+          "nflTeam": "DEN",
+          "nflOpponent": "TEN",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 12,
+                "name": "Texas!!",
+                "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+              },
+              "slot": "D/ST",
+              "points": 16.0,
+              "nflTeam": "DEN",
+              "nflOpponent": "TEN"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 1.0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 29.0
+          },
+          "season": 2025,
+          "week": 2,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": -5.0,
+          "nflTeam": "DEN",
+          "nflOpponent": "IND",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 12,
+                "name": "Texas!!",
+                "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+              },
+              "slot": "D/ST",
+              "points": -5.0,
+              "nflTeam": "DEN",
+              "nflOpponent": "IND"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 5.0,
+            "defInterceptions": 1.0,
+            "fumbleRecoveries": 1.0,
+            "defTD": 0,
+            "pointsAllowed": 23.0
+          },
+          "season": 2025,
+          "week": 3,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 8.0,
+          "nflTeam": "DEN",
+          "nflOpponent": "LAC",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 12,
+                "name": "Texas!!",
+                "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+              },
+              "slot": "D/ST",
+              "points": 8.0,
+              "nflTeam": "DEN",
+              "nflOpponent": "LAC"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 3.0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 3.0
+          },
+          "season": 2025,
+          "week": 4,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 10.0,
+          "nflTeam": "DEN",
+          "nflOpponent": "CIN",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 12,
+                "name": "Texas!!",
+                "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+              },
+              "slot": "D/ST",
+              "points": 10.0,
+              "nflTeam": "DEN",
+              "nflOpponent": "CIN"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 6.0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 17.0
+          },
+          "season": 2025,
+          "week": 5,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 7.0,
+          "nflTeam": "DEN",
+          "nflOpponent": "PHI",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 12,
+                "name": "Texas!!",
+                "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+              },
+              "slot": "D/ST",
+              "points": 7.0,
+              "nflTeam": "DEN",
+              "nflOpponent": "PHI"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 9.0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 9.0
+          },
+          "season": 2025,
+          "week": 6,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 17.0,
+          "nflTeam": "DEN",
+          "nflOpponent": "NYJ",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 12,
+                "name": "Texas!!",
+                "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+              },
+              "slot": "D/ST",
+              "points": 17.0,
+              "nflTeam": "DEN",
+              "nflOpponent": "NYJ"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 4.0,
+            "defInterceptions": 1.0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 32.0
+          },
+          "season": 2025,
+          "week": 7,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 4.0,
+          "nflTeam": "DEN",
+          "nflOpponent": "NYG",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 12,
+                "name": "Texas!!",
+                "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+              },
+              "slot": "D/ST",
+              "points": 4.0,
+              "nflTeam": "DEN",
+              "nflOpponent": "NYG"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 2.0,
+            "defInterceptions": 2.0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 24.0
+          },
+          "season": 2025,
+          "week": 8,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 6.0,
+          "nflTeam": "DEN",
+          "nflOpponent": "DAL",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 12,
+                "name": "Texas!!",
+                "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+              },
+              "slot": "BE",
+              "points": 6.0,
+              "nflTeam": "DEN",
+              "nflOpponent": "DAL"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 4.0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 15.0
+          },
+          "season": 2025,
+          "week": 9,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 7.0,
+          "nflTeam": "DEN",
+          "nflOpponent": "HOU",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 12,
+                "name": "Texas!!",
+                "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+              },
+              "slot": "BE",
+              "points": 7.0,
+              "nflTeam": "DEN",
+              "nflOpponent": "HOU"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 6.0,
+            "defInterceptions": 1.0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 7.0
+          },
+          "season": 2025,
+          "week": 10,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 16.0,
+          "nflTeam": "DEN",
+          "nflOpponent": "LV",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 12,
+                "name": "Texas!!",
+                "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+              },
+              "slot": "D/ST",
+              "points": 16.0,
+              "nflTeam": "DEN",
+              "nflOpponent": "LV"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 3.0,
+            "defInterceptions": 1.0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 19.0
+          },
+          "season": 2025,
+          "week": 11,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 7.0,
+          "nflTeam": "DEN",
+          "nflOpponent": "KC",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 12,
+                "name": "Texas!!",
+                "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+              },
+              "slot": "D/ST",
+              "points": 7.0,
+              "nflTeam": "DEN",
+              "nflOpponent": "KC"
+            }
+          ]
+        },
+        {
+          "gameState": "bye",
+          "nflStats": {},
+          "season": 2025,
+          "week": 12,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": null,
+          "nflTeam": "DEN",
+          "nflOpponent": null,
+          "rosters": [
+            {
+              "team": {
+                "teamId": 12,
+                "name": "Texas!!",
+                "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+              },
+              "slot": "BE",
+              "points": null,
+              "nflTeam": "DEN",
+              "nflOpponent": null
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 2.0,
+            "defInterceptions": 1.0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 26.0
+          },
+          "season": 2025,
+          "week": 13,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 1.0,
+          "nflTeam": "DEN",
+          "nflOpponent": "WSH",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 12,
+                "name": "Texas!!",
+                "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+              },
+              "slot": "D/ST",
+              "points": 1.0,
+              "nflTeam": "DEN",
+              "nflOpponent": "WSH"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 4.0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 1.0,
+            "pointsAllowed": 17.0
+          },
+          "season": 2025,
+          "week": 14,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 13.0,
+          "nflTeam": "DEN",
+          "nflOpponent": "LV",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 12,
+                "name": "Texas!!",
+                "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+              },
+              "slot": "D/ST",
+              "points": 13.0,
+              "nflTeam": "DEN",
+              "nflOpponent": "LV"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 3.0,
+            "defInterceptions": 2.0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 26.0
+          },
+          "season": 2025,
+          "week": 15,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 6.0,
+          "nflTeam": "DEN",
+          "nflOpponent": "GB",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 12,
+                "name": "Texas!!",
+                "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+              },
+              "slot": "D/ST",
+              "points": 6.0,
+              "nflTeam": "DEN",
+              "nflOpponent": "GB"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 5.0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 34.0
+          },
+          "season": 2025,
+          "week": 16,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 4.0,
+          "nflTeam": "DEN",
+          "nflOpponent": "JAX",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 12,
+                "name": "Texas!!",
+                "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+              },
+              "slot": "D/ST",
+              "points": 4.0,
+              "nflTeam": "DEN",
+              "nflOpponent": "JAX"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 1.0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 13.0
+          },
+          "season": 2025,
+          "week": 17,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 7.0,
+          "nflTeam": "DEN",
+          "nflOpponent": "KC",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 12,
+                "name": "Texas!!",
+                "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+              },
+              "slot": "D/ST",
+              "points": 7.0,
+              "nflTeam": "DEN",
+              "nflOpponent": "KC"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 4.0,
+            "defInterceptions": 1.0,
+            "fumbleRecoveries": 1.0,
+            "defTD": 1.0,
+            "pointsAllowed": 3.0
+          },
+          "season": 2025,
+          "week": 18,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 20.0,
+          "nflTeam": "DEN",
+          "nflOpponent": "LAC",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 12,
+                "name": "Texas!!",
+                "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+              },
+              "slot": "D/ST",
+              "points": 20.0,
+              "nflTeam": "DEN",
+              "nflOpponent": "LAC"
+            }
+          ]
+        }
+      ],
+      "ownership": [
+        {
+          "team": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "weeks": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18
+          ],
+          "evidence": [
+            "draft",
+            "final_roster",
+            "weekly_roster"
+          ]
+        }
+      ],
+      "rosterSnapshot": [
+        {
+          "teamId": 12,
+          "name": "Texas!!",
+          "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+        }
+      ],
+      "rosterSnapshotLabel": "Final roster",
+      "draft": [
+        {
+          "timestamp": "2025-08-26T00:41:43.924000+00:00",
+          "team": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "round": 12,
+          "pickInRound": 5,
+          "overallPick": 137,
+          "keeper": false
+        }
+      ],
+      "transactions": [],
+      "activityCoverage": {
+        "status": "likely_complete",
+        "limitation": "Counts verify quantities, not every historical detail. Historical acquisition counters differ for some boundary-period moves; discrepancies remain explicit. No failed claims, private member IDs, or inferred historical waiver priority are published."
+      }
+    },
+    {
+      "season": 2024,
+      "complete": true,
+      "summary": {
+        "weeks": 17,
+        "points": 166.0,
+        "average": 9.76,
+        "high": {
+          "season": 2024,
+          "week": 7,
+          "points": 21.0
+        },
+        "starts": 10,
+        "starterPoints": 98.0
+      },
+      "seasonStats": {
+        "gp": 10,
+        "points": 98.0,
+        "fppg": 9.8,
+        "nflStats": {
+          "sacks": 63.0,
+          "defInterceptions": 15.0,
+          "fumbleRecoveries": 9.0,
+          "defTD": 5.0,
+          "pointsAllowed": 311.0
+        },
+        "participationComplete": true,
+        "scope": "Fantasy totals: completed active-slot starts; NFL stats: full regular season"
+      },
+      "weeks": [
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 2.0,
+            "defInterceptions": 1.0,
+            "fumbleRecoveries": 1.0,
+            "defTD": 0,
+            "pointsAllowed": 26.0
+          },
+          "season": 2024,
+          "week": 1,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 10.0,
+          "nflTeam": "DEN",
+          "nflOpponent": "SEA",
+          "rosters": []
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 2.0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 13.0
+          },
+          "season": 2024,
+          "week": 2,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 7.0,
+          "nflTeam": "DEN",
+          "nflOpponent": "PIT",
+          "rosters": []
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 7.0,
+            "defInterceptions": 1.0,
+            "fumbleRecoveries": 1.0,
+            "defTD": 0,
+            "pointsAllowed": 7.0
+          },
+          "season": 2024,
+          "week": 3,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 16.0,
+          "nflTeam": "DEN",
+          "nflOpponent": "TB",
+          "rosters": []
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 5.0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 1.0,
+            "defTD": 0,
+            "pointsAllowed": 9.0
+          },
+          "season": 2024,
+          "week": 4,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 12.0,
+          "nflTeam": "DEN",
+          "nflOpponent": "NYJ",
+          "rosters": []
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 3.0,
+            "defInterceptions": 3.0,
+            "fumbleRecoveries": 0,
+            "defTD": 1.0,
+            "pointsAllowed": 18.0
+          },
+          "season": 2024,
+          "week": 5,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 15.0,
+          "nflTeam": "DEN",
+          "nflOpponent": "LV",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 4,
+                "name": "I Thought You Said Futbol",
+                "logo": "data/williams-multiverse/team-logos/253539a8ad2fcc4652eae32877045432c29b691f888d313ee152ccb50beb0802.webp"
+              },
+              "slot": "D/ST",
+              "points": 15.0,
+              "nflTeam": "DEN",
+              "nflOpponent": "LV"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 3.0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 23.0
+          },
+          "season": 2024,
+          "week": 6,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 2.0,
+          "nflTeam": "DEN",
+          "nflOpponent": "LAC",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 4,
+                "name": "I Thought You Said Futbol",
+                "logo": "data/williams-multiverse/team-logos/253539a8ad2fcc4652eae32877045432c29b691f888d313ee152ccb50beb0802.webp"
+              },
+              "slot": "D/ST",
+              "points": 2.0,
+              "nflTeam": "DEN",
+              "nflOpponent": "LAC"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 6.0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 2.0,
+            "defTD": 1.0,
+            "pointsAllowed": 10.0
+          },
+          "season": 2024,
+          "week": 7,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 21.0,
+          "nflTeam": "DEN",
+          "nflOpponent": "NO",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 4,
+                "name": "I Thought You Said Futbol",
+                "logo": "data/williams-multiverse/team-logos/253539a8ad2fcc4652eae32877045432c29b691f888d313ee152ccb50beb0802.webp"
+              },
+              "slot": "D/ST",
+              "points": 21.0,
+              "nflTeam": "DEN",
+              "nflOpponent": "NO"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 2.0,
+            "defInterceptions": 2.0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 14.0
+          },
+          "season": 2024,
+          "week": 8,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 9.0,
+          "nflTeam": "DEN",
+          "nflOpponent": "CAR",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 4,
+                "name": "I Thought You Said Futbol",
+                "logo": "data/williams-multiverse/team-logos/253539a8ad2fcc4652eae32877045432c29b691f888d313ee152ccb50beb0802.webp"
+              },
+              "slot": "D/ST",
+              "points": 9.0,
+              "nflTeam": "DEN",
+              "nflOpponent": "CAR"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 1.0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 41.0
+          },
+          "season": 2024,
+          "week": 9,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": -3.0,
+          "nflTeam": "DEN",
+          "nflOpponent": "BAL",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 4,
+                "name": "I Thought You Said Futbol",
+                "logo": "data/williams-multiverse/team-logos/253539a8ad2fcc4652eae32877045432c29b691f888d313ee152ccb50beb0802.webp"
+              },
+              "slot": "D/ST",
+              "points": -3.0,
+              "nflTeam": "DEN",
+              "nflOpponent": "BAL"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 4.0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 16.0
+          },
+          "season": 2024,
+          "week": 10,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 5.0,
+          "nflTeam": "DEN",
+          "nflOpponent": "KC",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 4,
+                "name": "I Thought You Said Futbol",
+                "logo": "data/williams-multiverse/team-logos/253539a8ad2fcc4652eae32877045432c29b691f888d313ee152ccb50beb0802.webp"
+              },
+              "slot": "BE",
+              "points": 5.0,
+              "nflTeam": "DEN",
+              "nflOpponent": "KC"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 4.0,
+            "defInterceptions": 1.0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 6.0
+          },
+          "season": 2024,
+          "week": 11,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 12.0,
+          "nflTeam": "DEN",
+          "nflOpponent": "ATL",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 4,
+                "name": "I Thought You Said Futbol",
+                "logo": "data/williams-multiverse/team-logos/253539a8ad2fcc4652eae32877045432c29b691f888d313ee152ccb50beb0802.webp"
+              },
+              "slot": "D/ST",
+              "points": 12.0,
+              "nflTeam": "DEN",
+              "nflOpponent": "ATL"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 5.0,
+            "defInterceptions": 1.0,
+            "fumbleRecoveries": 1.0,
+            "defTD": 0,
+            "pointsAllowed": 19.0
+          },
+          "season": 2024,
+          "week": 12,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 8.0,
+          "nflTeam": "DEN",
+          "nflOpponent": "LV",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 4,
+                "name": "I Thought You Said Futbol",
+                "logo": "data/williams-multiverse/team-logos/253539a8ad2fcc4652eae32877045432c29b691f888d313ee152ccb50beb0802.webp"
+              },
+              "slot": "D/ST",
+              "points": 8.0,
+              "nflTeam": "DEN",
+              "nflOpponent": "LV"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 3.0,
+            "defInterceptions": 3.0,
+            "fumbleRecoveries": 0,
+            "defTD": 2.0,
+            "pointsAllowed": 32.0
+          },
+          "season": 2024,
+          "week": 13,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 13.0,
+          "nflTeam": "DEN",
+          "nflOpponent": "CLE",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 4,
+                "name": "I Thought You Said Futbol",
+                "logo": "data/williams-multiverse/team-logos/253539a8ad2fcc4652eae32877045432c29b691f888d313ee152ccb50beb0802.webp"
+              },
+              "slot": "D/ST",
+              "points": 13.0,
+              "nflTeam": "DEN",
+              "nflOpponent": "CLE"
+            }
+          ]
+        },
+        {
+          "gameState": "bye",
+          "nflStats": {},
+          "season": 2024,
+          "week": 14,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": null,
+          "nflTeam": "DEN",
+          "nflOpponent": null,
+          "rosters": [
+            {
+              "team": {
+                "teamId": 4,
+                "name": "I Thought You Said Futbol",
+                "logo": "data/williams-multiverse/team-logos/253539a8ad2fcc4652eae32877045432c29b691f888d313ee152ccb50beb0802.webp"
+              },
+              "slot": "BE",
+              "points": null,
+              "nflTeam": "DEN",
+              "nflOpponent": null
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 2.0,
+            "defInterceptions": 2.0,
+            "fumbleRecoveries": 2.0,
+            "defTD": 1.0,
+            "pointsAllowed": 13.0
+          },
+          "season": 2024,
+          "week": 15,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 19.0,
+          "nflTeam": "DEN",
+          "nflOpponent": "IND",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 4,
+                "name": "I Thought You Said Futbol",
+                "logo": "data/williams-multiverse/team-logos/253539a8ad2fcc4652eae32877045432c29b691f888d313ee152ccb50beb0802.webp"
+              },
+              "slot": "D/ST",
+              "points": 19.0,
+              "nflTeam": "DEN",
+              "nflOpponent": "IND"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 2.0,
+            "defInterceptions": 1.0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 34.0
+          },
+          "season": 2024,
+          "week": 16,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 2.0,
+          "nflTeam": "DEN",
+          "nflOpponent": "LAC",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 4,
+                "name": "I Thought You Said Futbol",
+                "logo": "data/williams-multiverse/team-logos/253539a8ad2fcc4652eae32877045432c29b691f888d313ee152ccb50beb0802.webp"
+              },
+              "slot": "D/ST",
+              "points": 2.0,
+              "nflTeam": "DEN",
+              "nflOpponent": "LAC"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 7.0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 1.0,
+            "defTD": 0,
+            "pointsAllowed": 30.0
+          },
+          "season": 2024,
+          "week": 17,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 3.0,
+          "nflTeam": "DEN",
+          "nflOpponent": "CIN",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 4,
+                "name": "I Thought You Said Futbol",
+                "logo": "data/williams-multiverse/team-logos/253539a8ad2fcc4652eae32877045432c29b691f888d313ee152ccb50beb0802.webp"
+              },
+              "slot": "BE",
+              "points": 3.0,
+              "nflTeam": "DEN",
+              "nflOpponent": "CIN"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 5.0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0.0
+          },
+          "season": 2024,
+          "week": 18,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 15.0,
+          "nflTeam": "DEN",
+          "nflOpponent": "KC",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 4,
+                "name": "I Thought You Said Futbol",
+                "logo": "data/williams-multiverse/team-logos/253539a8ad2fcc4652eae32877045432c29b691f888d313ee152ccb50beb0802.webp"
+              },
+              "slot": "BE",
+              "points": 15.0,
+              "nflTeam": "DEN",
+              "nflOpponent": "KC"
+            }
+          ]
+        }
+      ],
+      "ownership": [
+        {
+          "team": {
+            "teamId": 4,
+            "name": "I Thought You Said Futbol",
+            "logo": "data/williams-multiverse/team-logos/253539a8ad2fcc4652eae32877045432c29b691f888d313ee152ccb50beb0802.webp"
+          },
+          "weeks": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18
+          ],
+          "evidence": [
+            "final_roster",
+            "transaction",
+            "weekly_roster"
+          ]
+        }
+      ],
+      "rosterSnapshot": [
+        {
+          "teamId": 4,
+          "name": "I Thought You Said Futbol",
+          "logo": "data/williams-multiverse/team-logos/253539a8ad2fcc4652eae32877045432c29b691f888d313ee152ccb50beb0802.webp"
+        }
+      ],
+      "rosterSnapshotLabel": "Final roster",
+      "draft": [],
+      "transactions": [
+        {
+          "type": "free_agent_add",
+          "timestamp": "2024-10-02T11:14:45.661000+00:00",
+          "timestampKind": "proposed",
+          "week": 5,
+          "fromTeams": [],
+          "toTeams": [
+            {
+              "teamId": 4,
+              "name": "I Thought You Said Futbol",
+              "logo": "data/williams-multiverse/team-logos/253539a8ad2fcc4652eae32877045432c29b691f888d313ee152ccb50beb0802.webp"
+            }
+          ]
+        }
+      ],
+      "activityCoverage": {
+        "status": "independently_verified_counts",
+        "limitation": "Counts verify quantities, not every historical detail. Historical acquisition counters differ for some boundary-period moves; discrepancies remain explicit. No failed claims, private member IDs, or inferred historical waiver priority are published."
+      }
+    }
+  ],
+  "career": {
+    "weeks": 47,
+    "points": 399.0,
+    "average": 8.49,
+    "high": {
+      "season": 2024,
+      "week": 7,
+      "points": 21.0
+    },
+    "starts": 36,
+    "starterPoints": 308.0
+  }
+}

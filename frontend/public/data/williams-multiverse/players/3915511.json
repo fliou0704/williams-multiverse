@@ -1,0 +1,2479 @@
+{
+  "schemaVersion": 1,
+  "profile": {
+    "espnId": 3915511,
+    "entityType": "player",
+    "name": "Joe Burrow",
+    "position": "QB",
+    "positionGroup": "QB",
+    "nflTeam": "CIN",
+    "jerseyNumber": "9",
+    "heightInches": 76,
+    "weightPounds": 215,
+    "birthDate": "1996-12-10",
+    "college": "LSU; Ohio State",
+    "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/gnnvcgui1cijybukk2w7",
+    "rookieSeason": 2020,
+    "lastSeason": 2026,
+    "nflDraft": {
+      "year": 2020,
+      "round": 1,
+      "overallPick": 1,
+      "team": "CIN"
+    }
+  },
+  "metadataGeneratedAt": "2026-12-15T01:54:31.086257+00:00",
+  "currentSeason": 2026,
+  "statColumns": [
+    {
+      "key": "passYards",
+      "label": "Pass Yds"
+    },
+    {
+      "key": "passTD",
+      "label": "Pass TD"
+    },
+    {
+      "key": "interceptions",
+      "label": "INT"
+    },
+    {
+      "key": "rushYards",
+      "label": "Rush Yds"
+    },
+    {
+      "key": "rushTD",
+      "label": "Rush TD"
+    }
+  ],
+  "seasons": [
+    {
+      "season": 2026,
+      "complete": false,
+      "summary": {
+        "weeks": 13,
+        "points": 296.26,
+        "average": 22.79,
+        "high": {
+          "season": 2026,
+          "week": 8,
+          "points": 39.48
+        },
+        "starts": 13,
+        "starterPoints": 296.26
+      },
+      "seasonStats": {
+        "gp": 12,
+        "points": 281.58,
+        "fppg": 23.46,
+        "nflStats": {
+          "passYards": 3759.0,
+          "passTD": 30.0,
+          "interceptions": 7.0,
+          "rushYards": 139.0,
+          "rushTD": 5.0
+        },
+        "participationComplete": true,
+        "scope": "Fantasy totals: completed active-slot starts; NFL stats: full regular season"
+      },
+      "weeks": [
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 35.0,
+            "passYards": 254.0,
+            "passTD": 1.0,
+            "interceptions": 1.0,
+            "rushAttempts": 5.0,
+            "rushYards": 20.0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2026,
+          "week": 1,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 14.16,
+          "nflTeam": "CIN",
+          "nflOpponent": "TB",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 8,
+                "name": "It's a Loaf Story",
+                "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+              },
+              "slot": "QB",
+              "points": 14.16,
+              "nflTeam": "CIN",
+              "nflOpponent": "TB"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 31.0,
+            "passYards": 207.0,
+            "passTD": 2.0,
+            "interceptions": 0,
+            "rushAttempts": 1.0,
+            "rushYards": -1.0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2026,
+          "week": 2,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 16.18,
+          "nflTeam": "CIN",
+          "nflOpponent": "HOU",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 8,
+                "name": "It's a Loaf Story",
+                "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+              },
+              "slot": "QB",
+              "points": 16.18,
+              "nflTeam": "CIN",
+              "nflOpponent": "HOU"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 37.0,
+            "passYards": 282.0,
+            "passTD": 3.0,
+            "interceptions": 0,
+            "rushAttempts": 2.0,
+            "rushYards": 13.0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2026,
+          "week": 3,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 22.58,
+          "nflTeam": "CIN",
+          "nflOpponent": "PIT",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 8,
+                "name": "It's a Loaf Story",
+                "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+              },
+              "slot": "QB",
+              "points": 22.58,
+              "nflTeam": "CIN",
+              "nflOpponent": "PIT"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 54.0,
+            "passYards": 428.0,
+            "passTD": 1.0,
+            "interceptions": 2.0,
+            "rushAttempts": 3.0,
+            "rushYards": 6.0,
+            "rushTD": 1.0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2026,
+          "week": 4,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 23.72,
+          "nflTeam": "CIN",
+          "nflOpponent": "JAX",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 8,
+                "name": "It's a Loaf Story",
+                "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+              },
+              "slot": "QB",
+              "points": 23.72,
+              "nflTeam": "CIN",
+              "nflOpponent": "JAX"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 32.0,
+            "passYards": 190.0,
+            "passTD": 4.0,
+            "interceptions": 0,
+            "rushAttempts": 4.0,
+            "rushYards": 10.0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2026,
+          "week": 5,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 24.6,
+          "nflTeam": "CIN",
+          "nflOpponent": "MIA",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 8,
+                "name": "It's a Loaf Story",
+                "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+              },
+              "slot": "QB",
+              "points": 24.6,
+              "nflTeam": "CIN",
+              "nflOpponent": "MIA"
+            }
+          ]
+        },
+        {
+          "gameState": "bye",
+          "nflStats": {},
+          "season": 2026,
+          "week": 6,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": null,
+          "nflTeam": "CIN",
+          "nflOpponent": null,
+          "rosters": [
+            {
+              "team": {
+                "teamId": 8,
+                "name": "It's a Loaf Story",
+                "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+              },
+              "slot": "BE",
+              "points": null,
+              "nflTeam": "CIN",
+              "nflOpponent": null
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 30.0,
+            "passYards": 292.0,
+            "passTD": 4.0,
+            "interceptions": 0,
+            "rushAttempts": 2.0,
+            "rushYards": 12.0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2026,
+          "week": 7,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 28.88,
+          "nflTeam": "CIN",
+          "nflOpponent": "BAL",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 8,
+                "name": "It's a Loaf Story",
+                "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+              },
+              "slot": "QB",
+              "points": 28.88,
+              "nflTeam": "CIN",
+              "nflOpponent": "BAL"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 48.0,
+            "passYards": 462.0,
+            "passTD": 5.0,
+            "interceptions": 3.0,
+            "rushAttempts": 3.0,
+            "rushYards": 10.0,
+            "rushTD": 1.0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2026,
+          "week": 8,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 39.48,
+          "nflTeam": "CIN",
+          "nflOpponent": "TEN",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 8,
+                "name": "It's a Loaf Story",
+                "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+              },
+              "slot": "QB",
+              "points": 39.48,
+              "nflTeam": "CIN",
+              "nflOpponent": "TEN"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 29.0,
+            "passYards": 271.0,
+            "passTD": 3.0,
+            "interceptions": 0,
+            "rushAttempts": 3.0,
+            "rushYards": 7.0,
+            "rushTD": 1.0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2026,
+          "week": 9,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 29.54,
+          "nflTeam": "CIN",
+          "nflOpponent": "ATL",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 8,
+                "name": "It's a Loaf Story",
+                "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+              },
+              "slot": "QB",
+              "points": 29.54,
+              "nflTeam": "CIN",
+              "nflOpponent": "ATL"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 44.0,
+            "passYards": 409.0,
+            "passTD": 4.0,
+            "interceptions": 0,
+            "rushAttempts": 1.0,
+            "rushYards": 8.0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2026,
+          "week": 10,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 33.16,
+          "nflTeam": "CIN",
+          "nflOpponent": "PIT",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 8,
+                "name": "It's a Loaf Story",
+                "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+              },
+              "slot": "QB",
+              "points": 33.16,
+              "nflTeam": "CIN",
+              "nflOpponent": "PIT"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 40.0,
+            "passYards": 300.0,
+            "passTD": 2.0,
+            "interceptions": 0,
+            "rushAttempts": 2.0,
+            "rushYards": -1.0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2026,
+          "week": 11,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 19.9,
+          "nflTeam": "CIN",
+          "nflOpponent": "WSH",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 8,
+                "name": "It's a Loaf Story",
+                "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+              },
+              "slot": "QB",
+              "points": 19.9,
+              "nflTeam": "CIN",
+              "nflOpponent": "WSH"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 19.0,
+            "passYards": 141.0,
+            "passTD": 1.0,
+            "interceptions": 0,
+            "rushAttempts": 8.0,
+            "rushYards": 35.0,
+            "rushTD": 1.0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2026,
+          "week": 12,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 19.14,
+          "nflTeam": "CIN",
+          "nflOpponent": "NO",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 8,
+                "name": "It's a Loaf Story",
+                "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+              },
+              "slot": "QB",
+              "points": 19.14,
+              "nflTeam": "CIN",
+              "nflOpponent": "NO"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 46.0,
+            "passYards": 306.0,
+            "passTD": 0,
+            "interceptions": 1.0,
+            "rushAttempts": 1.0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2026,
+          "week": 13,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 10.24,
+          "nflTeam": "CIN",
+          "nflOpponent": "CLE",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 8,
+                "name": "It's a Loaf Story",
+                "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+              },
+              "slot": "QB",
+              "points": 10.24,
+              "nflTeam": "CIN",
+              "nflOpponent": "CLE"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 31.0,
+            "passYards": 217.0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 6.0,
+            "rushYards": 20.0,
+            "rushTD": 1.0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2026,
+          "week": 14,
+          "fantasyStatus": "live",
+          "status": "final",
+          "points": 14.68,
+          "nflTeam": "CIN",
+          "nflOpponent": "KC",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 8,
+                "name": "It's a Loaf Story",
+                "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+              },
+              "slot": "QB",
+              "points": 14.68,
+              "nflTeam": "CIN",
+              "nflOpponent": "KC"
+            }
+          ]
+        },
+        {
+          "gameState": "upcoming",
+          "nflStats": {},
+          "season": 2026,
+          "week": 15,
+          "fantasyStatus": "upcoming",
+          "status": "upcoming",
+          "points": null,
+          "nflTeam": "CIN",
+          "nflOpponent": "CAR",
+          "rosters": []
+        },
+        {
+          "gameState": "upcoming",
+          "nflStats": {},
+          "season": 2026,
+          "week": 16,
+          "fantasyStatus": "upcoming",
+          "status": "upcoming",
+          "points": null,
+          "nflTeam": "CIN",
+          "nflOpponent": "IND",
+          "rosters": []
+        },
+        {
+          "gameState": "upcoming",
+          "nflStats": {},
+          "season": 2026,
+          "week": 17,
+          "fantasyStatus": "upcoming",
+          "status": "upcoming",
+          "points": null,
+          "nflTeam": "CIN",
+          "nflOpponent": "BAL",
+          "rosters": []
+        },
+        {
+          "gameState": "upcoming",
+          "nflStats": {},
+          "season": 2026,
+          "week": 18,
+          "fantasyStatus": "upcoming",
+          "status": "upcoming",
+          "points": null,
+          "nflTeam": "CIN",
+          "nflOpponent": "CLE",
+          "rosters": []
+        }
+      ],
+      "ownership": [
+        {
+          "team": {
+            "teamId": 8,
+            "name": "It's a Loaf Story",
+            "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+          },
+          "weeks": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14
+          ],
+          "evidence": [
+            "current_roster",
+            "draft",
+            "weekly_roster"
+          ]
+        }
+      ],
+      "rosterSnapshot": [
+        {
+          "teamId": 8,
+          "name": "It's a Loaf Story",
+          "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+        }
+      ],
+      "rosterSnapshotLabel": "Current roster",
+      "draft": [
+        {
+          "timestamp": "2026-09-03T00:20:49.523000+00:00",
+          "team": {
+            "teamId": 8,
+            "name": "It's a Loaf Story",
+            "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+          },
+          "round": 4,
+          "pickInRound": 10,
+          "overallPick": 46,
+          "keeper": false
+        }
+      ],
+      "transactions": [],
+      "activityCoverage": {
+        "status": "likely_complete",
+        "limitation": "Counts verify quantities, not every historical detail. Historical acquisition counters differ for some boundary-period moves; discrepancies remain explicit. No failed claims, private member IDs, or inferred historical waiver priority are published."
+      }
+    },
+    {
+      "season": 2025,
+      "complete": true,
+      "summary": {
+        "weeks": 17,
+        "points": 134.46,
+        "average": 7.91,
+        "high": {
+          "season": 2025,
+          "week": 16,
+          "points": 28.96
+        },
+        "starts": 7,
+        "starterPoints": 115.22
+      },
+      "seasonStats": {
+        "gp": 7,
+        "points": 115.22,
+        "fppg": 16.46,
+        "nflStats": {
+          "passYards": 1809.0,
+          "passTD": 17.0,
+          "interceptions": 5.0,
+          "rushYards": 41.0,
+          "rushTD": 0
+        },
+        "participationComplete": true,
+        "scope": "Fantasy totals: completed active-slot starts; NFL stats: full regular season"
+      },
+      "weeks": [
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 23.0,
+            "passYards": 113.0,
+            "passTD": 1.0,
+            "interceptions": 0,
+            "rushAttempts": 2.0,
+            "rushYards": 3.0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2025,
+          "week": 1,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 8.82,
+          "nflTeam": "CIN",
+          "nflOpponent": "CLE",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 8,
+                "name": "It's a Loaf Story",
+                "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+              },
+              "slot": "QB",
+              "points": 8.82,
+              "nflTeam": "CIN",
+              "nflOpponent": "CLE"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 13.0,
+            "passYards": 76.0,
+            "passTD": 1.0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2025,
+          "week": 2,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 7.04,
+          "nflTeam": "CIN",
+          "nflOpponent": "JAX",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 8,
+                "name": "It's a Loaf Story",
+                "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+              },
+              "slot": "QB",
+              "points": 7.04,
+              "nflTeam": "CIN",
+              "nflOpponent": "JAX"
+            }
+          ]
+        },
+        {
+          "gameState": "did_not_play",
+          "nflStats": {
+            "passAttempts": null,
+            "passYards": null,
+            "passTD": null,
+            "interceptions": null,
+            "rushAttempts": null,
+            "rushYards": null,
+            "rushTD": null,
+            "receptions": null,
+            "recYards": null,
+            "recTD": null,
+            "fgMade": null,
+            "fgAttempts": null,
+            "extraPoints": null,
+            "sacks": null,
+            "defInterceptions": null,
+            "fumbleRecoveries": null,
+            "defTD": null,
+            "pointsAllowed": null
+          },
+          "season": 2025,
+          "week": 3,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 0.0,
+          "nflTeam": "CIN",
+          "nflOpponent": "MIN",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 8,
+                "name": "It's a Loaf Story",
+                "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+              },
+              "slot": "IR",
+              "points": 0.0,
+              "nflTeam": "CIN",
+              "nflOpponent": "MIN"
+            }
+          ]
+        },
+        {
+          "gameState": "did_not_play",
+          "nflStats": {
+            "passAttempts": null,
+            "passYards": null,
+            "passTD": null,
+            "interceptions": null,
+            "rushAttempts": null,
+            "rushYards": null,
+            "rushTD": null,
+            "receptions": null,
+            "recYards": null,
+            "recTD": null,
+            "fgMade": null,
+            "fgAttempts": null,
+            "extraPoints": null,
+            "sacks": null,
+            "defInterceptions": null,
+            "fumbleRecoveries": null,
+            "defTD": null,
+            "pointsAllowed": null
+          },
+          "season": 2025,
+          "week": 4,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 0.0,
+          "nflTeam": "CIN",
+          "nflOpponent": "DEN",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 8,
+                "name": "It's a Loaf Story",
+                "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+              },
+              "slot": "IR",
+              "points": 0.0,
+              "nflTeam": "CIN",
+              "nflOpponent": "DEN"
+            }
+          ]
+        },
+        {
+          "gameState": "did_not_play",
+          "nflStats": {
+            "passAttempts": null,
+            "passYards": null,
+            "passTD": null,
+            "interceptions": null,
+            "rushAttempts": null,
+            "rushYards": null,
+            "rushTD": null,
+            "receptions": null,
+            "recYards": null,
+            "recTD": null,
+            "fgMade": null,
+            "fgAttempts": null,
+            "extraPoints": null,
+            "sacks": null,
+            "defInterceptions": null,
+            "fumbleRecoveries": null,
+            "defTD": null,
+            "pointsAllowed": null
+          },
+          "season": 2025,
+          "week": 5,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 0.0,
+          "nflTeam": "CIN",
+          "nflOpponent": "DET",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 8,
+                "name": "It's a Loaf Story",
+                "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+              },
+              "slot": "IR",
+              "points": 0.0,
+              "nflTeam": "CIN",
+              "nflOpponent": "DET"
+            }
+          ]
+        },
+        {
+          "gameState": "did_not_play",
+          "nflStats": {
+            "passAttempts": null,
+            "passYards": null,
+            "passTD": null,
+            "interceptions": null,
+            "rushAttempts": null,
+            "rushYards": null,
+            "rushTD": null,
+            "receptions": null,
+            "recYards": null,
+            "recTD": null,
+            "fgMade": null,
+            "fgAttempts": null,
+            "extraPoints": null,
+            "sacks": null,
+            "defInterceptions": null,
+            "fumbleRecoveries": null,
+            "defTD": null,
+            "pointsAllowed": null
+          },
+          "season": 2025,
+          "week": 6,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 0.0,
+          "nflTeam": "CIN",
+          "nflOpponent": "GB",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 8,
+                "name": "It's a Loaf Story",
+                "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+              },
+              "slot": "IR",
+              "points": 0.0,
+              "nflTeam": "CIN",
+              "nflOpponent": "GB"
+            }
+          ]
+        },
+        {
+          "gameState": "did_not_play",
+          "nflStats": {
+            "passAttempts": null,
+            "passYards": null,
+            "passTD": null,
+            "interceptions": null,
+            "rushAttempts": null,
+            "rushYards": null,
+            "rushTD": null,
+            "receptions": null,
+            "recYards": null,
+            "recTD": null,
+            "fgMade": null,
+            "fgAttempts": null,
+            "extraPoints": null,
+            "sacks": null,
+            "defInterceptions": null,
+            "fumbleRecoveries": null,
+            "defTD": null,
+            "pointsAllowed": null
+          },
+          "season": 2025,
+          "week": 7,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 0.0,
+          "nflTeam": "CIN",
+          "nflOpponent": "PIT",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 8,
+                "name": "It's a Loaf Story",
+                "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+              },
+              "slot": "IR",
+              "points": 0.0,
+              "nflTeam": "CIN",
+              "nflOpponent": "PIT"
+            }
+          ]
+        },
+        {
+          "gameState": "did_not_play",
+          "nflStats": {
+            "passAttempts": null,
+            "passYards": null,
+            "passTD": null,
+            "interceptions": null,
+            "rushAttempts": null,
+            "rushYards": null,
+            "rushTD": null,
+            "receptions": null,
+            "recYards": null,
+            "recTD": null,
+            "fgMade": null,
+            "fgAttempts": null,
+            "extraPoints": null,
+            "sacks": null,
+            "defInterceptions": null,
+            "fumbleRecoveries": null,
+            "defTD": null,
+            "pointsAllowed": null
+          },
+          "season": 2025,
+          "week": 8,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 0.0,
+          "nflTeam": "CIN",
+          "nflOpponent": "NYJ",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 8,
+                "name": "It's a Loaf Story",
+                "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+              },
+              "slot": "IR",
+              "points": 0.0,
+              "nflTeam": "CIN",
+              "nflOpponent": "NYJ"
+            }
+          ]
+        },
+        {
+          "gameState": "did_not_play",
+          "nflStats": {
+            "passAttempts": null,
+            "passYards": null,
+            "passTD": null,
+            "interceptions": null,
+            "rushAttempts": null,
+            "rushYards": null,
+            "rushTD": null,
+            "receptions": null,
+            "recYards": null,
+            "recTD": null,
+            "fgMade": null,
+            "fgAttempts": null,
+            "extraPoints": null,
+            "sacks": null,
+            "defInterceptions": null,
+            "fumbleRecoveries": null,
+            "defTD": null,
+            "pointsAllowed": null
+          },
+          "season": 2025,
+          "week": 9,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 0.0,
+          "nflTeam": "CIN",
+          "nflOpponent": "CHI",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 8,
+                "name": "It's a Loaf Story",
+                "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+              },
+              "slot": "IR",
+              "points": 0.0,
+              "nflTeam": "CIN",
+              "nflOpponent": "CHI"
+            }
+          ]
+        },
+        {
+          "gameState": "bye",
+          "nflStats": {},
+          "season": 2025,
+          "week": 10,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": null,
+          "nflTeam": "CIN",
+          "nflOpponent": null,
+          "rosters": [
+            {
+              "team": {
+                "teamId": 8,
+                "name": "It's a Loaf Story",
+                "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+              },
+              "slot": "IR",
+              "points": null,
+              "nflTeam": "CIN",
+              "nflOpponent": null
+            }
+          ]
+        },
+        {
+          "gameState": "did_not_play",
+          "nflStats": {
+            "passAttempts": null,
+            "passYards": null,
+            "passTD": null,
+            "interceptions": null,
+            "rushAttempts": null,
+            "rushYards": null,
+            "rushTD": null,
+            "receptions": null,
+            "recYards": null,
+            "recTD": null,
+            "fgMade": null,
+            "fgAttempts": null,
+            "extraPoints": null,
+            "sacks": null,
+            "defInterceptions": null,
+            "fumbleRecoveries": null,
+            "defTD": null,
+            "pointsAllowed": null
+          },
+          "season": 2025,
+          "week": 11,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 0.0,
+          "nflTeam": "CIN",
+          "nflOpponent": "PIT",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 8,
+                "name": "It's a Loaf Story",
+                "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+              },
+              "slot": "IR",
+              "points": 0.0,
+              "nflTeam": "CIN",
+              "nflOpponent": "PIT"
+            }
+          ]
+        },
+        {
+          "gameState": "did_not_play",
+          "nflStats": {
+            "passAttempts": null,
+            "passYards": null,
+            "passTD": null,
+            "interceptions": null,
+            "rushAttempts": null,
+            "rushYards": null,
+            "rushTD": null,
+            "receptions": null,
+            "recYards": null,
+            "recTD": null,
+            "fgMade": null,
+            "fgAttempts": null,
+            "extraPoints": null,
+            "sacks": null,
+            "defInterceptions": null,
+            "fumbleRecoveries": null,
+            "defTD": null,
+            "pointsAllowed": null
+          },
+          "season": 2025,
+          "week": 12,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 0.0,
+          "nflTeam": "CIN",
+          "nflOpponent": "NE",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 8,
+                "name": "It's a Loaf Story",
+                "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+              },
+              "slot": "IR",
+              "points": 0.0,
+              "nflTeam": "CIN",
+              "nflOpponent": "NE"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 46.0,
+            "passYards": 261.0,
+            "passTD": 2.0,
+            "interceptions": 0,
+            "rushAttempts": 3.0,
+            "rushYards": 8.0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2025,
+          "week": 13,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 19.24,
+          "nflTeam": "CIN",
+          "nflOpponent": "BAL",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 8,
+                "name": "It's a Loaf Story",
+                "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+              },
+              "slot": "IR",
+              "points": 19.24,
+              "nflTeam": "CIN",
+              "nflOpponent": "BAL"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 36.0,
+            "passYards": 284.0,
+            "passTD": 4.0,
+            "interceptions": 2.0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2025,
+          "week": 14,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 23.36,
+          "nflTeam": "CIN",
+          "nflOpponent": "BUF",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 8,
+                "name": "It's a Loaf Story",
+                "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+              },
+              "slot": "QB",
+              "points": 23.36,
+              "nflTeam": "CIN",
+              "nflOpponent": "BUF"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 39.0,
+            "passYards": 225.0,
+            "passTD": 0,
+            "interceptions": 2.0,
+            "rushAttempts": 2.0,
+            "rushYards": 5.0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2025,
+          "week": 15,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 5.5,
+          "nflTeam": "CIN",
+          "nflOpponent": "BAL",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 8,
+                "name": "It's a Loaf Story",
+                "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+              },
+              "slot": "QB",
+              "points": 5.5,
+              "nflTeam": "CIN",
+              "nflOpponent": "BAL"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 32.0,
+            "passYards": 309.0,
+            "passTD": 4.0,
+            "interceptions": 0,
+            "rushAttempts": 2.0,
+            "rushYards": 6.0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2025,
+          "week": 16,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 28.96,
+          "nflTeam": "CIN",
+          "nflOpponent": "MIA",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 8,
+                "name": "It's a Loaf Story",
+                "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+              },
+              "slot": "QB",
+              "points": 28.96,
+              "nflTeam": "CIN",
+              "nflOpponent": "MIA"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 31.0,
+            "passYards": 305.0,
+            "passTD": 2.0,
+            "interceptions": 0,
+            "rushAttempts": 3.0,
+            "rushYards": 2.0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2025,
+          "week": 17,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 20.4,
+          "nflTeam": "CIN",
+          "nflOpponent": "ARI",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 8,
+                "name": "It's a Loaf Story",
+                "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+              },
+              "slot": "QB",
+              "points": 20.4,
+              "nflTeam": "CIN",
+              "nflOpponent": "ARI"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 39.0,
+            "passYards": 236.0,
+            "passTD": 3.0,
+            "interceptions": 1.0,
+            "rushAttempts": 2.0,
+            "rushYards": 17.0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2025,
+          "week": 18,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 21.14,
+          "nflTeam": "CIN",
+          "nflOpponent": "CLE",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 8,
+                "name": "It's a Loaf Story",
+                "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+              },
+              "slot": "QB",
+              "points": 21.14,
+              "nflTeam": "CIN",
+              "nflOpponent": "CLE"
+            }
+          ]
+        }
+      ],
+      "ownership": [
+        {
+          "team": {
+            "teamId": 8,
+            "name": "It's a Loaf Story",
+            "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+          },
+          "weeks": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18
+          ],
+          "evidence": [
+            "draft",
+            "final_roster",
+            "weekly_roster"
+          ]
+        }
+      ],
+      "rosterSnapshot": [
+        {
+          "teamId": 8,
+          "name": "It's a Loaf Story",
+          "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+        }
+      ],
+      "rosterSnapshotLabel": "Final roster",
+      "draft": [
+        {
+          "timestamp": "2025-08-26T00:41:43.924000+00:00",
+          "team": {
+            "teamId": 8,
+            "name": "It's a Loaf Story",
+            "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+          },
+          "round": 3,
+          "pickInRound": 5,
+          "overallPick": 29,
+          "keeper": false
+        }
+      ],
+      "transactions": [],
+      "activityCoverage": {
+        "status": "likely_complete",
+        "limitation": "Counts verify quantities, not every historical detail. Historical acquisition counters differ for some boundary-period moves; discrepancies remain explicit. No failed claims, private member IDs, or inferred historical waiver priority are published."
+      }
+    },
+    {
+      "season": 2024,
+      "complete": true,
+      "summary": {
+        "weeks": 17,
+        "points": 372.82,
+        "average": 21.93,
+        "high": {
+          "season": 2024,
+          "week": 17,
+          "points": 36.98
+        },
+        "starts": 17,
+        "starterPoints": 372.82
+      },
+      "seasonStats": {
+        "gp": 17,
+        "points": 372.82,
+        "fppg": 21.93,
+        "nflStats": {
+          "passYards": 4918.0,
+          "passTD": 43.0,
+          "interceptions": 9.0,
+          "rushYards": 201.0,
+          "rushTD": 2.0
+        },
+        "participationComplete": true,
+        "scope": "Fantasy totals: completed active-slot starts; NFL stats: full regular season"
+      },
+      "weeks": [
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 29.0,
+            "passYards": 164.0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 4.0,
+            "rushYards": 15.0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2024,
+          "week": 1,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 8.06,
+          "nflTeam": "CIN",
+          "nflOpponent": "NE",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 8,
+                "name": "QB 1, 2, 3, LGB",
+                "logo": "data/williams-multiverse/team-logos/14f5e7b7003462fc3548fb8750d2dc1b088eebd6718d01e12a0ce9477597628c.svg"
+              },
+              "slot": "QB",
+              "points": 8.06,
+              "nflTeam": "CIN",
+              "nflOpponent": "NE"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 36.0,
+            "passYards": 258.0,
+            "passTD": 2.0,
+            "interceptions": 0,
+            "rushAttempts": 6.0,
+            "rushYards": 9.0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2024,
+          "week": 2,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 17.22,
+          "nflTeam": "CIN",
+          "nflOpponent": "KC",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 8,
+                "name": "QB 1, 2, 3, LGB",
+                "logo": "data/williams-multiverse/team-logos/14f5e7b7003462fc3548fb8750d2dc1b088eebd6718d01e12a0ce9477597628c.svg"
+              },
+              "slot": "QB",
+              "points": 17.22,
+              "nflTeam": "CIN",
+              "nflOpponent": "KC"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 38.0,
+            "passYards": 324.0,
+            "passTD": 3.0,
+            "interceptions": 0,
+            "rushAttempts": 1.0,
+            "rushYards": 4.0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2024,
+          "week": 3,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 25.36,
+          "nflTeam": "CIN",
+          "nflOpponent": "WSH",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 8,
+                "name": "QB 1, 2, 3, LGB",
+                "logo": "data/williams-multiverse/team-logos/14f5e7b7003462fc3548fb8750d2dc1b088eebd6718d01e12a0ce9477597628c.svg"
+              },
+              "slot": "QB",
+              "points": 25.36,
+              "nflTeam": "CIN",
+              "nflOpponent": "WSH"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 31.0,
+            "passYards": 232.0,
+            "passTD": 2.0,
+            "interceptions": 1.0,
+            "rushAttempts": 1.0,
+            "rushYards": 10.0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2024,
+          "week": 4,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 16.28,
+          "nflTeam": "CIN",
+          "nflOpponent": "CAR",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 8,
+                "name": "QB 1, 2, 3, LGB",
+                "logo": "data/williams-multiverse/team-logos/14f5e7b7003462fc3548fb8750d2dc1b088eebd6718d01e12a0ce9477597628c.svg"
+              },
+              "slot": "QB",
+              "points": 16.28,
+              "nflTeam": "CIN",
+              "nflOpponent": "CAR"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 39.0,
+            "passYards": 392.0,
+            "passTD": 5.0,
+            "interceptions": 1.0,
+            "rushAttempts": 2.0,
+            "rushYards": 1.0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2024,
+          "week": 5,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 33.78,
+          "nflTeam": "CIN",
+          "nflOpponent": "BAL",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 8,
+                "name": "QB 1, 2, 3, LGB",
+                "logo": "data/williams-multiverse/team-logos/14f5e7b7003462fc3548fb8750d2dc1b088eebd6718d01e12a0ce9477597628c.svg"
+              },
+              "slot": "QB",
+              "points": 33.78,
+              "nflTeam": "CIN",
+              "nflOpponent": "BAL"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 28.0,
+            "passYards": 208.0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 4.0,
+            "rushYards": 55.0,
+            "rushTD": 1.0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2024,
+          "week": 6,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 19.82,
+          "nflTeam": "CIN",
+          "nflOpponent": "NYG",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 8,
+                "name": "QB 1, 2, 3, LGB",
+                "logo": "data/williams-multiverse/team-logos/14f5e7b7003462fc3548fb8750d2dc1b088eebd6718d01e12a0ce9477597628c.svg"
+              },
+              "slot": "QB",
+              "points": 19.82,
+              "nflTeam": "CIN",
+              "nflOpponent": "NYG"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 25.0,
+            "passYards": 181.0,
+            "passTD": 2.0,
+            "interceptions": 0,
+            "rushAttempts": 3.0,
+            "rushYards": -3.0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2024,
+          "week": 7,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 14.94,
+          "nflTeam": "CIN",
+          "nflOpponent": "CLE",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 8,
+                "name": "QB 1, 2, 3, LGB",
+                "logo": "data/williams-multiverse/team-logos/14f5e7b7003462fc3548fb8750d2dc1b088eebd6718d01e12a0ce9477597628c.svg"
+              },
+              "slot": "QB",
+              "points": 14.94,
+              "nflTeam": "CIN",
+              "nflOpponent": "CLE"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 37.0,
+            "passYards": 234.0,
+            "passTD": 1.0,
+            "interceptions": 1.0,
+            "rushAttempts": 3.0,
+            "rushYards": 15.0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2024,
+          "week": 8,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 12.86,
+          "nflTeam": "CIN",
+          "nflOpponent": "PHI",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 8,
+                "name": "QB 1, 2, 3, LGB",
+                "logo": "data/williams-multiverse/team-logos/14f5e7b7003462fc3548fb8750d2dc1b088eebd6718d01e12a0ce9477597628c.svg"
+              },
+              "slot": "QB",
+              "points": 12.86,
+              "nflTeam": "CIN",
+              "nflOpponent": "PHI"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 39.0,
+            "passYards": 251.0,
+            "passTD": 5.0,
+            "interceptions": 1.0,
+            "rushAttempts": 3.0,
+            "rushYards": 11.0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2024,
+          "week": 9,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 29.14,
+          "nflTeam": "CIN",
+          "nflOpponent": "LV",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 8,
+                "name": "QB 1, 2, 3, LGB",
+                "logo": "data/williams-multiverse/team-logos/14f5e7b7003462fc3548fb8750d2dc1b088eebd6718d01e12a0ce9477597628c.svg"
+              },
+              "slot": "QB",
+              "points": 29.14,
+              "nflTeam": "CIN",
+              "nflOpponent": "LV"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 56.0,
+            "passYards": 428.0,
+            "passTD": 4.0,
+            "interceptions": 0,
+            "rushAttempts": 2.0,
+            "rushYards": 6.0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2024,
+          "week": 10,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 33.72,
+          "nflTeam": "CIN",
+          "nflOpponent": "BAL",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 8,
+                "name": "QB 1, 2, 3, LGB",
+                "logo": "data/williams-multiverse/team-logos/14f5e7b7003462fc3548fb8750d2dc1b088eebd6718d01e12a0ce9477597628c.svg"
+              },
+              "slot": "QB",
+              "points": 33.72,
+              "nflTeam": "CIN",
+              "nflOpponent": "BAL"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 50.0,
+            "passYards": 356.0,
+            "passTD": 3.0,
+            "interceptions": 0,
+            "rushAttempts": 2.0,
+            "rushYards": 28.0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2024,
+          "week": 11,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 29.04,
+          "nflTeam": "CIN",
+          "nflOpponent": "LAC",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 8,
+                "name": "QB 1, 2, 3, LGB",
+                "logo": "data/williams-multiverse/team-logos/14f5e7b7003462fc3548fb8750d2dc1b088eebd6718d01e12a0ce9477597628c.svg"
+              },
+              "slot": "QB",
+              "points": 29.04,
+              "nflTeam": "CIN",
+              "nflOpponent": "LAC"
+            }
+          ]
+        },
+        {
+          "gameState": "bye",
+          "nflStats": {},
+          "season": 2024,
+          "week": 12,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": null,
+          "nflTeam": "CIN",
+          "nflOpponent": null,
+          "rosters": [
+            {
+              "team": {
+                "teamId": 8,
+                "name": "QB 1, 2, 3, LGB",
+                "logo": "data/williams-multiverse/team-logos/14f5e7b7003462fc3548fb8750d2dc1b088eebd6718d01e12a0ce9477597628c.svg"
+              },
+              "slot": "BE",
+              "points": null,
+              "nflTeam": "CIN",
+              "nflOpponent": null
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 38.0,
+            "passYards": 309.0,
+            "passTD": 3.0,
+            "interceptions": 1.0,
+            "rushAttempts": 2.0,
+            "rushYards": 9.0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2024,
+          "week": 13,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 19.26,
+          "nflTeam": "CIN",
+          "nflOpponent": "PIT",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 8,
+                "name": "QB 1, 2, 3, LGB",
+                "logo": "data/williams-multiverse/team-logos/14f5e7b7003462fc3548fb8750d2dc1b088eebd6718d01e12a0ce9477597628c.svg"
+              },
+              "slot": "QB",
+              "points": 19.26,
+              "nflTeam": "CIN",
+              "nflOpponent": "PIT"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 44.0,
+            "passYards": 369.0,
+            "passTD": 3.0,
+            "interceptions": 1.0,
+            "rushAttempts": 2.0,
+            "rushYards": -2.0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2024,
+          "week": 14,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 24.56,
+          "nflTeam": "CIN",
+          "nflOpponent": "DAL",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 8,
+                "name": "QB 1, 2, 3, LGB",
+                "logo": "data/williams-multiverse/team-logos/14f5e7b7003462fc3548fb8750d2dc1b088eebd6718d01e12a0ce9477597628c.svg"
+              },
+              "slot": "QB",
+              "points": 24.56,
+              "nflTeam": "CIN",
+              "nflOpponent": "DAL"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 37.0,
+            "passYards": 271.0,
+            "passTD": 3.0,
+            "interceptions": 2.0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2024,
+          "week": 15,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 16.84,
+          "nflTeam": "CIN",
+          "nflOpponent": "TEN",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 8,
+                "name": "QB 1, 2, 3, LGB",
+                "logo": "data/williams-multiverse/team-logos/14f5e7b7003462fc3548fb8750d2dc1b088eebd6718d01e12a0ce9477597628c.svg"
+              },
+              "slot": "QB",
+              "points": 16.84,
+              "nflTeam": "CIN",
+              "nflOpponent": "TEN"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 30.0,
+            "passYards": 252.0,
+            "passTD": 3.0,
+            "interceptions": 0,
+            "rushAttempts": 2.0,
+            "rushYards": 19.0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2024,
+          "week": 16,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 21.98,
+          "nflTeam": "CIN",
+          "nflOpponent": "CLE",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 8,
+                "name": "QB 1, 2, 3, LGB",
+                "logo": "data/williams-multiverse/team-logos/14f5e7b7003462fc3548fb8750d2dc1b088eebd6718d01e12a0ce9477597628c.svg"
+              },
+              "slot": "QB",
+              "points": 21.98,
+              "nflTeam": "CIN",
+              "nflOpponent": "CLE"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 49.0,
+            "passYards": 412.0,
+            "passTD": 3.0,
+            "interceptions": 0,
+            "rushAttempts": 4.0,
+            "rushYards": 25.0,
+            "rushTD": 1.0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2024,
+          "week": 17,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 36.98,
+          "nflTeam": "CIN",
+          "nflOpponent": "DEN",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 8,
+                "name": "QB 1, 2, 3, LGB",
+                "logo": "data/williams-multiverse/team-logos/14f5e7b7003462fc3548fb8750d2dc1b088eebd6718d01e12a0ce9477597628c.svg"
+              },
+              "slot": "QB",
+              "points": 36.98,
+              "nflTeam": "CIN",
+              "nflOpponent": "DEN"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 46.0,
+            "passYards": 277.0,
+            "passTD": 1.0,
+            "interceptions": 1.0,
+            "rushAttempts": 1.0,
+            "rushYards": -1.0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2024,
+          "week": 18,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 12.98,
+          "nflTeam": "CIN",
+          "nflOpponent": "PIT",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 8,
+                "name": "QB 1, 2, 3, LGB",
+                "logo": "data/williams-multiverse/team-logos/14f5e7b7003462fc3548fb8750d2dc1b088eebd6718d01e12a0ce9477597628c.svg"
+              },
+              "slot": "QB",
+              "points": 12.98,
+              "nflTeam": "CIN",
+              "nflOpponent": "PIT"
+            }
+          ]
+        }
+      ],
+      "ownership": [
+        {
+          "team": {
+            "teamId": 8,
+            "name": "QB 1, 2, 3, LGB",
+            "logo": "data/williams-multiverse/team-logos/14f5e7b7003462fc3548fb8750d2dc1b088eebd6718d01e12a0ce9477597628c.svg"
+          },
+          "weeks": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18
+          ],
+          "evidence": [
+            "draft",
+            "final_roster",
+            "weekly_roster"
+          ]
+        }
+      ],
+      "rosterSnapshot": [
+        {
+          "teamId": 8,
+          "name": "QB 1, 2, 3, LGB",
+          "logo": "data/williams-multiverse/team-logos/14f5e7b7003462fc3548fb8750d2dc1b088eebd6718d01e12a0ce9477597628c.svg"
+        }
+      ],
+      "rosterSnapshotLabel": "Final roster",
+      "draft": [
+        {
+          "timestamp": "2024-09-06T23:32:38.180000+00:00",
+          "team": {
+            "teamId": 8,
+            "name": "QB 1, 2, 3, LGB",
+            "logo": "data/williams-multiverse/team-logos/14f5e7b7003462fc3548fb8750d2dc1b088eebd6718d01e12a0ce9477597628c.svg"
+          },
+          "round": 5,
+          "pickInRound": 3,
+          "overallPick": 43,
+          "keeper": false
+        }
+      ],
+      "transactions": [],
+      "activityCoverage": {
+        "status": "independently_verified_counts",
+        "limitation": "Counts verify quantities, not every historical detail. Historical acquisition counters differ for some boundary-period moves; discrepancies remain explicit. No failed claims, private member IDs, or inferred historical waiver priority are published."
+      }
+    }
+  ],
+  "career": {
+    "weeks": 47,
+    "points": 803.54,
+    "average": 17.1,
+    "high": {
+      "season": 2026,
+      "week": 8,
+      "points": 39.48
+    },
+    "starts": 37,
+    "starterPoints": 784.3
+  }
+}

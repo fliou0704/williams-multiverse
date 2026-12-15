@@ -1,0 +1,2465 @@
+{
+  "schemaVersion": 1,
+  "profile": {
+    "espnId": 15847,
+    "entityType": "player",
+    "name": "Travis Kelce",
+    "position": "TE",
+    "positionGroup": "TE",
+    "nflTeam": "KC",
+    "jerseyNumber": "87",
+    "heightInches": 77,
+    "weightPounds": 250,
+    "birthDate": "1989-10-05",
+    "college": "Cincinnati",
+    "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/dpxovcfku6ud2aohgf6a",
+    "rookieSeason": 2013,
+    "lastSeason": 2026,
+    "nflDraft": {
+      "year": 2013,
+      "round": 3,
+      "overallPick": 63,
+      "team": "KC"
+    }
+  },
+  "metadataGeneratedAt": "2026-12-15T01:54:31.086257+00:00",
+  "currentSeason": 2026,
+  "statColumns": [
+    {
+      "key": "receptions",
+      "label": "Rec"
+    },
+    {
+      "key": "recYards",
+      "label": "Rec Yds"
+    },
+    {
+      "key": "recTD",
+      "label": "Rec TD"
+    }
+  ],
+  "seasons": [
+    {
+      "season": 2026,
+      "complete": false,
+      "summary": {
+        "weeks": 13,
+        "points": 170.2,
+        "average": 13.09,
+        "high": {
+          "season": 2026,
+          "week": 11,
+          "points": 25.4
+        },
+        "starts": 13,
+        "starterPoints": 170.2
+      },
+      "seasonStats": {
+        "gp": 12,
+        "points": 147.2,
+        "fppg": 12.27,
+        "nflStats": {
+          "receptions": 55.0,
+          "recYards": 771.0,
+          "recTD": 5.0
+        },
+        "participationComplete": true,
+        "scope": "Fantasy totals: completed active-slot starts; NFL stats: full regular season"
+      },
+      "weeks": [
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 3.0,
+            "recYards": 71.0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2026,
+          "week": 1,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 10.1,
+          "nflTeam": "KC",
+          "nflOpponent": "DEN",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 11,
+                "name": "Noodles",
+                "logo": "data/williams-multiverse/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+              },
+              "slot": "TE",
+              "points": 10.1,
+              "nflTeam": "KC",
+              "nflOpponent": "DEN"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 9.0,
+            "recYards": 101.0,
+            "recTD": 1.0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2026,
+          "week": 2,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 25.1,
+          "nflTeam": "KC",
+          "nflOpponent": "IND",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 11,
+                "name": "Noodles",
+                "logo": "data/williams-multiverse/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+              },
+              "slot": "TE",
+              "points": 25.1,
+              "nflTeam": "KC",
+              "nflOpponent": "IND"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 2.0,
+            "recYards": 59.0,
+            "recTD": 1.0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2026,
+          "week": 3,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 13.9,
+          "nflTeam": "KC",
+          "nflOpponent": "MIA",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 11,
+                "name": "Noodles",
+                "logo": "data/williams-multiverse/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+              },
+              "slot": "TE",
+              "points": 13.9,
+              "nflTeam": "KC",
+              "nflOpponent": "MIA"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 2.0,
+            "recYards": 15.0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2026,
+          "week": 4,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 3.5,
+          "nflTeam": "KC",
+          "nflOpponent": "LV",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 11,
+                "name": "Noodles",
+                "logo": "data/williams-multiverse/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+              },
+              "slot": "TE",
+              "points": 3.5,
+              "nflTeam": "KC",
+              "nflOpponent": "LV"
+            }
+          ]
+        },
+        {
+          "gameState": "bye",
+          "nflStats": {},
+          "season": 2026,
+          "week": 5,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": null,
+          "nflTeam": "KC",
+          "nflOpponent": null,
+          "rosters": [
+            {
+              "team": {
+                "teamId": 11,
+                "name": "Noodles",
+                "logo": "data/williams-multiverse/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+              },
+              "slot": "BE",
+              "points": null,
+              "nflTeam": "KC",
+              "nflOpponent": null
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 4.0,
+            "recYards": 53.0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2026,
+          "week": 6,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 9.3,
+          "nflTeam": "KC",
+          "nflOpponent": "LAC",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 11,
+                "name": "Noodles",
+                "logo": "data/williams-multiverse/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+              },
+              "slot": "TE",
+              "points": 9.3,
+              "nflTeam": "KC",
+              "nflOpponent": "LAC"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 4.0,
+            "recYards": 44.0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2026,
+          "week": 7,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 8.4,
+          "nflTeam": "KC",
+          "nflOpponent": "SEA",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 11,
+                "name": "Noodles",
+                "logo": "data/williams-multiverse/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+              },
+              "slot": "TE",
+              "points": 8.4,
+              "nflTeam": "KC",
+              "nflOpponent": "SEA"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 5.0,
+            "recYards": 67.0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2026,
+          "week": 8,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 11.7,
+          "nflTeam": "KC",
+          "nflOpponent": "DEN",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 11,
+                "name": "Noodles",
+                "logo": "data/williams-multiverse/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+              },
+              "slot": "TE",
+              "points": 11.7,
+              "nflTeam": "KC",
+              "nflOpponent": "DEN"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 1.0,
+            "rushYards": 1.0,
+            "rushTD": 1.0,
+            "receptions": 4.0,
+            "recYards": 72.0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2026,
+          "week": 9,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 17.3,
+          "nflTeam": "KC",
+          "nflOpponent": "NYJ",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 11,
+                "name": "Noodles",
+                "logo": "data/williams-multiverse/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+              },
+              "slot": "TE",
+              "points": 17.3,
+              "nflTeam": "KC",
+              "nflOpponent": "NYJ"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 2.0,
+            "recYards": 30.0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2026,
+          "week": 10,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 5.0,
+          "nflTeam": "KC",
+          "nflOpponent": "ATL",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 11,
+                "name": "Noodles",
+                "logo": "data/williams-multiverse/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+              },
+              "slot": "TE",
+              "points": 5.0,
+              "nflTeam": "KC",
+              "nflOpponent": "ATL"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 6.0,
+            "recYards": 74.0,
+            "recTD": 2.0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2026,
+          "week": 11,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 25.4,
+          "nflTeam": "KC",
+          "nflOpponent": "ARI",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 11,
+                "name": "Noodles",
+                "logo": "data/williams-multiverse/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+              },
+              "slot": "TE",
+              "points": 25.4,
+              "nflTeam": "KC",
+              "nflOpponent": "ARI"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 4.0,
+            "recYards": 71.0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2026,
+          "week": 12,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 11.1,
+          "nflTeam": "KC",
+          "nflOpponent": "BUF",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 11,
+                "name": "Noodles",
+                "logo": "data/williams-multiverse/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+              },
+              "slot": "TE",
+              "points": 11.1,
+              "nflTeam": "KC",
+              "nflOpponent": "BUF"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 3.0,
+            "recYards": 14.0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2026,
+          "week": 13,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 6.4,
+          "nflTeam": "KC",
+          "nflOpponent": "LAR",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 11,
+                "name": "Noodles",
+                "logo": "data/williams-multiverse/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+              },
+              "slot": "TE",
+              "points": 6.4,
+              "nflTeam": "KC",
+              "nflOpponent": "LAR"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 7.0,
+            "recYards": 100.0,
+            "recTD": 1.0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2026,
+          "week": 14,
+          "fantasyStatus": "live",
+          "status": "final",
+          "points": 23.0,
+          "nflTeam": "KC",
+          "nflOpponent": "CIN",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 11,
+                "name": "Noodles",
+                "logo": "data/williams-multiverse/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+              },
+              "slot": "TE",
+              "points": 23.0,
+              "nflTeam": "KC",
+              "nflOpponent": "CIN"
+            }
+          ]
+        },
+        {
+          "gameState": "upcoming",
+          "nflStats": {},
+          "season": 2026,
+          "week": 15,
+          "fantasyStatus": "upcoming",
+          "status": "upcoming",
+          "points": null,
+          "nflTeam": "KC",
+          "nflOpponent": "NE",
+          "rosters": []
+        },
+        {
+          "gameState": "upcoming",
+          "nflStats": {},
+          "season": 2026,
+          "week": 16,
+          "fantasyStatus": "upcoming",
+          "status": "upcoming",
+          "points": null,
+          "nflTeam": "KC",
+          "nflOpponent": "SF",
+          "rosters": []
+        },
+        {
+          "gameState": "upcoming",
+          "nflStats": {},
+          "season": 2026,
+          "week": 17,
+          "fantasyStatus": "upcoming",
+          "status": "upcoming",
+          "points": null,
+          "nflTeam": "KC",
+          "nflOpponent": "LAC",
+          "rosters": []
+        },
+        {
+          "gameState": "upcoming",
+          "nflStats": {},
+          "season": 2026,
+          "week": 18,
+          "fantasyStatus": "upcoming",
+          "status": "upcoming",
+          "points": null,
+          "nflTeam": "KC",
+          "nflOpponent": "LV",
+          "rosters": []
+        }
+      ],
+      "ownership": [
+        {
+          "team": {
+            "teamId": 11,
+            "name": "Noodles",
+            "logo": "data/williams-multiverse/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+          },
+          "weeks": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14
+          ],
+          "evidence": [
+            "current_roster",
+            "draft",
+            "weekly_roster"
+          ]
+        }
+      ],
+      "rosterSnapshot": [
+        {
+          "teamId": 11,
+          "name": "Noodles",
+          "logo": "data/williams-multiverse/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+        }
+      ],
+      "rosterSnapshotLabel": "Current roster",
+      "draft": [
+        {
+          "timestamp": "2026-09-03T00:20:49.523000+00:00",
+          "team": {
+            "teamId": 11,
+            "name": "Noodles",
+            "logo": "data/williams-multiverse/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+          },
+          "round": 8,
+          "pickInRound": 11,
+          "overallPick": 95,
+          "keeper": false
+        }
+      ],
+      "transactions": [],
+      "activityCoverage": {
+        "status": "likely_complete",
+        "limitation": "Counts verify quantities, not every historical detail. Historical acquisition counters differ for some boundary-period moves; discrepancies remain explicit. No failed claims, private member IDs, or inferred historical waiver priority are published."
+      }
+    },
+    {
+      "season": 2025,
+      "complete": true,
+      "summary": {
+        "weeks": 17,
+        "points": 193.2,
+        "average": 11.36,
+        "high": {
+          "season": 2025,
+          "week": 11,
+          "points": 24.1
+        },
+        "starts": 15,
+        "starterPoints": 169.4
+      },
+      "seasonStats": {
+        "gp": 15,
+        "points": 169.4,
+        "fppg": 11.29,
+        "nflStats": {
+          "receptions": 76.0,
+          "recYards": 851.0,
+          "recTD": 5.0
+        },
+        "participationComplete": true,
+        "scope": "Fantasy totals: completed active-slot starts; NFL stats: full regular season"
+      },
+      "weeks": [
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 2.0,
+            "recYards": 47.0,
+            "recTD": 1.0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2025,
+          "week": 1,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 12.7,
+          "nflTeam": "KC",
+          "nflOpponent": "LAC",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 8,
+                "name": "It's a Loaf Story",
+                "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+              },
+              "slot": "TE",
+              "points": 12.7,
+              "nflTeam": "KC",
+              "nflOpponent": "LAC"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 4.0,
+            "recYards": 61.0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2025,
+          "week": 2,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 10.1,
+          "nflTeam": "KC",
+          "nflOpponent": "PHI",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 8,
+                "name": "It's a Loaf Story",
+                "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+              },
+              "slot": "TE",
+              "points": 10.1,
+              "nflTeam": "KC",
+              "nflOpponent": "PHI"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 4.0,
+            "recYards": 26.0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2025,
+          "week": 3,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 6.6,
+          "nflTeam": "KC",
+          "nflOpponent": "NYG",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 8,
+                "name": "It's a Loaf Story",
+                "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+              },
+              "slot": "TE",
+              "points": 6.6,
+              "nflTeam": "KC",
+              "nflOpponent": "NYG"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 5.0,
+            "recYards": 48.0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2025,
+          "week": 4,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 9.8,
+          "nflTeam": "KC",
+          "nflOpponent": "BAL",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 8,
+                "name": "It's a Loaf Story",
+                "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+              },
+              "slot": "BE",
+              "points": 9.8,
+              "nflTeam": "KC",
+              "nflOpponent": "BAL"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 7.0,
+            "recYards": 61.0,
+            "recTD": 1.0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2025,
+          "week": 5,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 19.1,
+          "nflTeam": "KC",
+          "nflOpponent": "JAX",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 8,
+                "name": "It's a Loaf Story",
+                "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+              },
+              "slot": "TE",
+              "points": 19.1,
+              "nflTeam": "KC",
+              "nflOpponent": "JAX"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 6.0,
+            "recYards": 78.0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2025,
+          "week": 6,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 13.8,
+          "nflTeam": "KC",
+          "nflOpponent": "DET",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 8,
+                "name": "It's a Loaf Story",
+                "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+              },
+              "slot": "TE",
+              "points": 13.8,
+              "nflTeam": "KC",
+              "nflOpponent": "DET"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 3.0,
+            "recYards": 54.0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2025,
+          "week": 7,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 8.4,
+          "nflTeam": "KC",
+          "nflOpponent": "LV",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 8,
+                "name": "It's a Loaf Story",
+                "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+              },
+              "slot": "TE",
+              "points": 8.4,
+              "nflTeam": "KC",
+              "nflOpponent": "LV"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 6.0,
+            "recYards": 99.0,
+            "recTD": 1.0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2025,
+          "week": 8,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 21.9,
+          "nflTeam": "KC",
+          "nflOpponent": "WSH",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 8,
+                "name": "It's a Loaf Story",
+                "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+              },
+              "slot": "TE",
+              "points": 21.9,
+              "nflTeam": "KC",
+              "nflOpponent": "WSH"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 4.0,
+            "recYards": 66.0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2025,
+          "week": 9,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 12.6,
+          "nflTeam": "KC",
+          "nflOpponent": "BUF",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 8,
+                "name": "It's a Loaf Story",
+                "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+              },
+              "slot": "TE",
+              "points": 12.6,
+              "nflTeam": "KC",
+              "nflOpponent": "BUF"
+            }
+          ]
+        },
+        {
+          "gameState": "bye",
+          "nflStats": {},
+          "season": 2025,
+          "week": 10,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": null,
+          "nflTeam": "KC",
+          "nflOpponent": null,
+          "rosters": [
+            {
+              "team": {
+                "teamId": 8,
+                "name": "It's a Loaf Story",
+                "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+              },
+              "slot": "BE",
+              "points": null,
+              "nflTeam": "KC",
+              "nflOpponent": null
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 9.0,
+            "recYards": 91.0,
+            "recTD": 1.0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2025,
+          "week": 11,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 24.1,
+          "nflTeam": "KC",
+          "nflOpponent": "DEN",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 8,
+                "name": "It's a Loaf Story",
+                "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+              },
+              "slot": "TE",
+              "points": 24.1,
+              "nflTeam": "KC",
+              "nflOpponent": "DEN"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 1.0,
+            "rushYards": 1.0,
+            "rushTD": 0,
+            "receptions": 4.0,
+            "recYards": 43.0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2025,
+          "week": 12,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 8.4,
+          "nflTeam": "KC",
+          "nflOpponent": "IND",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 8,
+                "name": "It's a Loaf Story",
+                "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+              },
+              "slot": "TE",
+              "points": 8.4,
+              "nflTeam": "KC",
+              "nflOpponent": "IND"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 5.0,
+            "recYards": 45.0,
+            "recTD": 1.0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2025,
+          "week": 13,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 15.5,
+          "nflTeam": "KC",
+          "nflOpponent": "DAL",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 8,
+                "name": "It's a Loaf Story",
+                "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+              },
+              "slot": "TE",
+              "points": 15.5,
+              "nflTeam": "KC",
+              "nflOpponent": "DAL"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 1.0,
+            "recYards": 8.0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2025,
+          "week": 14,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 1.8,
+          "nflTeam": "KC",
+          "nflOpponent": "HOU",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 8,
+                "name": "It's a Loaf Story",
+                "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+              },
+              "slot": "TE",
+              "points": 1.8,
+              "nflTeam": "KC",
+              "nflOpponent": "HOU"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 7.0,
+            "recYards": 70.0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2025,
+          "week": 15,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 14.0,
+          "nflTeam": "KC",
+          "nflOpponent": "LAC",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 8,
+                "name": "It's a Loaf Story",
+                "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+              },
+              "slot": "BE",
+              "points": 14.0,
+              "nflTeam": "KC",
+              "nflOpponent": "LAC"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 1.0,
+            "recYards": 6.0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2025,
+          "week": 16,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 1.6,
+          "nflTeam": "KC",
+          "nflOpponent": "TEN",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 8,
+                "name": "It's a Loaf Story",
+                "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+              },
+              "slot": "TE",
+              "points": 1.6,
+              "nflTeam": "KC",
+              "nflOpponent": "TEN"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 5.0,
+            "recYards": 36.0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2025,
+          "week": 17,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 8.6,
+          "nflTeam": "KC",
+          "nflOpponent": "DEN",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 8,
+                "name": "It's a Loaf Story",
+                "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+              },
+              "slot": "TE",
+              "points": 8.6,
+              "nflTeam": "KC",
+              "nflOpponent": "DEN"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 3.0,
+            "recYards": 12.0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2025,
+          "week": 18,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 4.2,
+          "nflTeam": "KC",
+          "nflOpponent": "LV",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 8,
+                "name": "It's a Loaf Story",
+                "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+              },
+              "slot": "TE",
+              "points": 4.2,
+              "nflTeam": "KC",
+              "nflOpponent": "LV"
+            }
+          ]
+        }
+      ],
+      "ownership": [
+        {
+          "team": {
+            "teamId": 8,
+            "name": "It's a Loaf Story",
+            "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+          },
+          "weeks": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18
+          ],
+          "evidence": [
+            "draft",
+            "final_roster",
+            "weekly_roster"
+          ]
+        }
+      ],
+      "rosterSnapshot": [
+        {
+          "teamId": 8,
+          "name": "It's a Loaf Story",
+          "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+        }
+      ],
+      "rosterSnapshotLabel": "Final roster",
+      "draft": [
+        {
+          "timestamp": "2025-08-26T00:41:43.924000+00:00",
+          "team": {
+            "teamId": 8,
+            "name": "It's a Loaf Story",
+            "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+          },
+          "round": 4,
+          "pickInRound": 8,
+          "overallPick": 44,
+          "keeper": false
+        }
+      ],
+      "transactions": [],
+      "activityCoverage": {
+        "status": "likely_complete",
+        "limitation": "Counts verify quantities, not every historical detail. Historical acquisition counters differ for some boundary-period moves; discrepancies remain explicit. No failed claims, private member IDs, or inferred historical waiver priority are published."
+      }
+    },
+    {
+      "season": 2024,
+      "complete": true,
+      "summary": {
+        "weeks": 17,
+        "points": 195.4,
+        "average": 11.49,
+        "high": {
+          "season": 2024,
+          "week": 8,
+          "points": 25.0
+        },
+        "starts": 11,
+        "starterPoints": 127.3
+      },
+      "seasonStats": {
+        "gp": 11,
+        "points": 127.3,
+        "fppg": 11.57,
+        "nflStats": {
+          "receptions": 97.0,
+          "recYards": 823.0,
+          "recTD": 3.0
+        },
+        "participationComplete": true,
+        "scope": "Fantasy totals: completed active-slot starts; NFL stats: full regular season"
+      },
+      "weeks": [
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 3.0,
+            "recYards": 34.0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2024,
+          "week": 1,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 6.4,
+          "nflTeam": "KC",
+          "nflOpponent": "BAL",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 4,
+                "name": "I Thought You Said Futbol",
+                "logo": "data/williams-multiverse/team-logos/253539a8ad2fcc4652eae32877045432c29b691f888d313ee152ccb50beb0802.webp"
+              },
+              "slot": "TE",
+              "points": 6.4,
+              "nflTeam": "KC",
+              "nflOpponent": "BAL"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 1.0,
+            "rushYards": 1.0,
+            "rushTD": 0,
+            "receptions": 1.0,
+            "recYards": 5.0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2024,
+          "week": 2,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 1.6,
+          "nflTeam": "KC",
+          "nflOpponent": "CIN",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 4,
+                "name": "I Thought You Said Futbol",
+                "logo": "data/williams-multiverse/team-logos/253539a8ad2fcc4652eae32877045432c29b691f888d313ee152ccb50beb0802.webp"
+              },
+              "slot": "TE",
+              "points": 1.6,
+              "nflTeam": "KC",
+              "nflOpponent": "CIN"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 4.0,
+            "recYards": 30.0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2024,
+          "week": 3,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 7.0,
+          "nflTeam": "KC",
+          "nflOpponent": "ATL",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 4,
+                "name": "I Thought You Said Futbol",
+                "logo": "data/williams-multiverse/team-logos/253539a8ad2fcc4652eae32877045432c29b691f888d313ee152ccb50beb0802.webp"
+              },
+              "slot": "BE",
+              "points": 7.0,
+              "nflTeam": "KC",
+              "nflOpponent": "ATL"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 7.0,
+            "recYards": 89.0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2024,
+          "week": 4,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 15.9,
+          "nflTeam": "KC",
+          "nflOpponent": "LAC",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 4,
+                "name": "I Thought You Said Futbol",
+                "logo": "data/williams-multiverse/team-logos/253539a8ad2fcc4652eae32877045432c29b691f888d313ee152ccb50beb0802.webp"
+              },
+              "slot": "TE",
+              "points": 15.9,
+              "nflTeam": "KC",
+              "nflOpponent": "LAC"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 9.0,
+            "recYards": 70.0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2024,
+          "week": 5,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 16.0,
+          "nflTeam": "KC",
+          "nflOpponent": "NO",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 4,
+                "name": "I Thought You Said Futbol",
+                "logo": "data/williams-multiverse/team-logos/253539a8ad2fcc4652eae32877045432c29b691f888d313ee152ccb50beb0802.webp"
+              },
+              "slot": "TE",
+              "points": 16.0,
+              "nflTeam": "KC",
+              "nflOpponent": "NO"
+            }
+          ]
+        },
+        {
+          "gameState": "bye",
+          "nflStats": {},
+          "season": 2024,
+          "week": 6,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": null,
+          "nflTeam": "KC",
+          "nflOpponent": null,
+          "rosters": [
+            {
+              "team": {
+                "teamId": 4,
+                "name": "I Thought You Said Futbol",
+                "logo": "data/williams-multiverse/team-logos/253539a8ad2fcc4652eae32877045432c29b691f888d313ee152ccb50beb0802.webp"
+              },
+              "slot": "BE",
+              "points": null,
+              "nflTeam": "KC",
+              "nflOpponent": null
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 4.0,
+            "recYards": 17.0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2024,
+          "week": 7,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 5.7,
+          "nflTeam": "KC",
+          "nflOpponent": "SF",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 4,
+                "name": "I Thought You Said Futbol",
+                "logo": "data/williams-multiverse/team-logos/253539a8ad2fcc4652eae32877045432c29b691f888d313ee152ccb50beb0802.webp"
+              },
+              "slot": "BE",
+              "points": 5.7,
+              "nflTeam": "KC",
+              "nflOpponent": "SF"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 10.0,
+            "recYards": 90.0,
+            "recTD": 1.0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2024,
+          "week": 8,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 25.0,
+          "nflTeam": "KC",
+          "nflOpponent": "LV",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 4,
+                "name": "I Thought You Said Futbol",
+                "logo": "data/williams-multiverse/team-logos/253539a8ad2fcc4652eae32877045432c29b691f888d313ee152ccb50beb0802.webp"
+              },
+              "slot": "BE",
+              "points": 25.0,
+              "nflTeam": "KC",
+              "nflOpponent": "LV"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 14.0,
+            "recYards": 100.0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2024,
+          "week": 9,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 22.0,
+          "nflTeam": "KC",
+          "nflOpponent": "TB",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 4,
+                "name": "I Thought You Said Futbol",
+                "logo": "data/williams-multiverse/team-logos/253539a8ad2fcc4652eae32877045432c29b691f888d313ee152ccb50beb0802.webp"
+              },
+              "slot": "TE",
+              "points": 22.0,
+              "nflTeam": "KC",
+              "nflOpponent": "TB"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 8.0,
+            "recYards": 64.0,
+            "recTD": 1.0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2024,
+          "week": 10,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 20.4,
+          "nflTeam": "KC",
+          "nflOpponent": "DEN",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 4,
+                "name": "I Thought You Said Futbol",
+                "logo": "data/williams-multiverse/team-logos/253539a8ad2fcc4652eae32877045432c29b691f888d313ee152ccb50beb0802.webp"
+              },
+              "slot": "TE",
+              "points": 20.4,
+              "nflTeam": "KC",
+              "nflOpponent": "DEN"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 2.0,
+            "recYards": 8.0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2024,
+          "week": 11,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 2.8,
+          "nflTeam": "KC",
+          "nflOpponent": "BUF",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 4,
+                "name": "I Thought You Said Futbol",
+                "logo": "data/williams-multiverse/team-logos/253539a8ad2fcc4652eae32877045432c29b691f888d313ee152ccb50beb0802.webp"
+              },
+              "slot": "TE",
+              "points": 2.8,
+              "nflTeam": "KC",
+              "nflOpponent": "BUF"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 6.0,
+            "recYards": 62.0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2024,
+          "week": 12,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 12.2,
+          "nflTeam": "KC",
+          "nflOpponent": "CAR",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 4,
+                "name": "I Thought You Said Futbol",
+                "logo": "data/williams-multiverse/team-logos/253539a8ad2fcc4652eae32877045432c29b691f888d313ee152ccb50beb0802.webp"
+              },
+              "slot": "TE",
+              "points": 12.2,
+              "nflTeam": "KC",
+              "nflOpponent": "CAR"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 7.0,
+            "recYards": 68.0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2024,
+          "week": 13,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 13.8,
+          "nflTeam": "KC",
+          "nflOpponent": "LV",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 4,
+                "name": "I Thought You Said Futbol",
+                "logo": "data/williams-multiverse/team-logos/253539a8ad2fcc4652eae32877045432c29b691f888d313ee152ccb50beb0802.webp"
+              },
+              "slot": "TE",
+              "points": 13.8,
+              "nflTeam": "KC",
+              "nflOpponent": "LV"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 5.0,
+            "recYards": 45.0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2024,
+          "week": 14,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 9.5,
+          "nflTeam": "KC",
+          "nflOpponent": "LAC",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 4,
+                "name": "I Thought You Said Futbol",
+                "logo": "data/williams-multiverse/team-logos/253539a8ad2fcc4652eae32877045432c29b691f888d313ee152ccb50beb0802.webp"
+              },
+              "slot": "TE",
+              "points": 9.5,
+              "nflTeam": "KC",
+              "nflOpponent": "LAC"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 4.0,
+            "recYards": 27.0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2024,
+          "week": 15,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 6.7,
+          "nflTeam": "KC",
+          "nflOpponent": "CLE",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 4,
+                "name": "I Thought You Said Futbol",
+                "logo": "data/williams-multiverse/team-logos/253539a8ad2fcc4652eae32877045432c29b691f888d313ee152ccb50beb0802.webp"
+              },
+              "slot": "TE",
+              "points": 6.7,
+              "nflTeam": "KC",
+              "nflOpponent": "CLE"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 5.0,
+            "recYards": 30.0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2024,
+          "week": 16,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 8.0,
+          "nflTeam": "KC",
+          "nflOpponent": "HOU",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 4,
+                "name": "I Thought You Said Futbol",
+                "logo": "data/williams-multiverse/team-logos/253539a8ad2fcc4652eae32877045432c29b691f888d313ee152ccb50beb0802.webp"
+              },
+              "slot": "BE",
+              "points": 8.0,
+              "nflTeam": "KC",
+              "nflOpponent": "HOU"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 8.0,
+            "recYards": 84.0,
+            "recTD": 1.0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2024,
+          "week": 17,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 22.4,
+          "nflTeam": "KC",
+          "nflOpponent": "PIT",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 4,
+                "name": "I Thought You Said Futbol",
+                "logo": "data/williams-multiverse/team-logos/253539a8ad2fcc4652eae32877045432c29b691f888d313ee152ccb50beb0802.webp"
+              },
+              "slot": "BE",
+              "points": 22.4,
+              "nflTeam": "KC",
+              "nflOpponent": "PIT"
+            }
+          ]
+        },
+        {
+          "gameState": "did_not_play",
+          "nflStats": {
+            "passAttempts": null,
+            "passYards": null,
+            "passTD": null,
+            "interceptions": null,
+            "rushAttempts": null,
+            "rushYards": null,
+            "rushTD": null,
+            "receptions": null,
+            "recYards": null,
+            "recTD": null,
+            "fgMade": null,
+            "fgAttempts": null,
+            "extraPoints": null,
+            "sacks": null,
+            "defInterceptions": null,
+            "fumbleRecoveries": null,
+            "defTD": null,
+            "pointsAllowed": null
+          },
+          "season": 2024,
+          "week": 18,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 0.0,
+          "nflTeam": "KC",
+          "nflOpponent": "DEN",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 4,
+                "name": "I Thought You Said Futbol",
+                "logo": "data/williams-multiverse/team-logos/253539a8ad2fcc4652eae32877045432c29b691f888d313ee152ccb50beb0802.webp"
+              },
+              "slot": "BE",
+              "points": 0.0,
+              "nflTeam": "KC",
+              "nflOpponent": "DEN"
+            }
+          ]
+        }
+      ],
+      "ownership": [
+        {
+          "team": {
+            "teamId": 4,
+            "name": "I Thought You Said Futbol",
+            "logo": "data/williams-multiverse/team-logos/253539a8ad2fcc4652eae32877045432c29b691f888d313ee152ccb50beb0802.webp"
+          },
+          "weeks": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18
+          ],
+          "evidence": [
+            "draft",
+            "final_roster",
+            "weekly_roster"
+          ]
+        }
+      ],
+      "rosterSnapshot": [
+        {
+          "teamId": 4,
+          "name": "I Thought You Said Futbol",
+          "logo": "data/williams-multiverse/team-logos/253539a8ad2fcc4652eae32877045432c29b691f888d313ee152ccb50beb0802.webp"
+        }
+      ],
+      "rosterSnapshotLabel": "Final roster",
+      "draft": [
+        {
+          "timestamp": "2024-09-06T23:32:38.180000+00:00",
+          "team": {
+            "teamId": 4,
+            "name": "I Thought You Said Futbol",
+            "logo": "data/williams-multiverse/team-logos/253539a8ad2fcc4652eae32877045432c29b691f888d313ee152ccb50beb0802.webp"
+          },
+          "round": 3,
+          "pickInRound": 8,
+          "overallPick": 28,
+          "keeper": false
+        }
+      ],
+      "transactions": [],
+      "activityCoverage": {
+        "status": "independently_verified_counts",
+        "limitation": "Counts verify quantities, not every historical detail. Historical acquisition counters differ for some boundary-period moves; discrepancies remain explicit. No failed claims, private member IDs, or inferred historical waiver priority are published."
+      }
+    }
+  ],
+  "career": {
+    "weeks": 47,
+    "points": 558.8,
+    "average": 11.89,
+    "high": {
+      "season": 2026,
+      "week": 11,
+      "points": 25.4
+    },
+    "starts": 39,
+    "starterPoints": 466.9
+  }
+}

@@ -1,0 +1,1427 @@
+{
+  "schemaVersion": 1,
+  "historical": {
+    "4": {
+      "teamAId": 4,
+      "teamBId": 12,
+      "summary": {
+        "wins": 0,
+        "losses": 2,
+        "ties": 0,
+        "total": 2
+      },
+      "rows": [
+        {
+          "season": 2026,
+          "week": 8,
+          "teamAId": 4,
+          "teamBId": 12,
+          "teamA": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamB": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamAScore": 98.9,
+          "teamBScore": 102.02,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
+        {
+          "season": 2025,
+          "week": 8,
+          "teamAId": 4,
+          "teamBId": 12,
+          "teamA": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamB": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamAScore": 94.42,
+          "teamBScore": 122.0,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        }
+      ],
+      "seasons": [
+        2026,
+        2025
+      ],
+      "seasonSummaries": {
+        "2026": {
+          "wins": 0,
+          "losses": 1,
+          "ties": 0,
+          "total": 1
+        },
+        "2025": {
+          "wins": 0,
+          "losses": 1,
+          "ties": 0,
+          "total": 1
+        }
+      },
+      "regularSummary": {
+        "wins": 0,
+        "losses": 2,
+        "ties": 0,
+        "total": 2
+      },
+      "playoffSummary": {
+        "wins": 0,
+        "losses": 0,
+        "ties": 0,
+        "total": 0
+      }
+    },
+    "12": {
+      "teamAId": 12,
+      "teamBId": 4,
+      "summary": {
+        "wins": 2,
+        "losses": 0,
+        "ties": 0,
+        "total": 2
+      },
+      "rows": [
+        {
+          "season": 2026,
+          "week": 8,
+          "teamAId": 12,
+          "teamBId": 4,
+          "teamA": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamB": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamAScore": 102.02,
+          "teamBScore": 98.9,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
+        {
+          "season": 2025,
+          "week": 8,
+          "teamAId": 12,
+          "teamBId": 4,
+          "teamA": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamB": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamAScore": 122.0,
+          "teamBScore": 94.42,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        }
+      ],
+      "seasons": [
+        2026,
+        2025
+      ],
+      "seasonSummaries": {
+        "2026": {
+          "wins": 1,
+          "losses": 0,
+          "ties": 0,
+          "total": 1
+        },
+        "2025": {
+          "wins": 1,
+          "losses": 0,
+          "ties": 0,
+          "total": 1
+        }
+      },
+      "regularSummary": {
+        "wins": 2,
+        "losses": 0,
+        "ties": 0,
+        "total": 2
+      },
+      "playoffSummary": {
+        "wins": 0,
+        "losses": 0,
+        "ties": 0,
+        "total": 0
+      }
+    }
+  },
+  "theoretical": {
+    "4": {
+      "teamAId": 4,
+      "teamBId": 12,
+      "summary": {
+        "wins": 16,
+        "losses": 11,
+        "ties": 0,
+        "total": 27
+      },
+      "rows": [
+        {
+          "season": 2026,
+          "week": 13,
+          "teamAId": 4,
+          "teamBId": 12,
+          "teamA": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamB": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamAScore": 174.6,
+          "teamBScore": 123.76,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 12,
+          "teamAId": 4,
+          "teamBId": 12,
+          "teamA": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamB": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamAScore": 125.12,
+          "teamBScore": 116.02,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 11,
+          "teamAId": 4,
+          "teamBId": 12,
+          "teamA": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamB": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamAScore": 124.72,
+          "teamBScore": 112.48,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 10,
+          "teamAId": 4,
+          "teamBId": 12,
+          "teamA": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamB": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamAScore": 141.92,
+          "teamBScore": 172.4,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 9,
+          "teamAId": 4,
+          "teamBId": 12,
+          "teamA": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamB": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamAScore": 102.76,
+          "teamBScore": 103.58,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 8,
+          "teamAId": 4,
+          "teamBId": 12,
+          "teamA": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamB": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamAScore": 98.9,
+          "teamBScore": 102.02,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
+        {
+          "season": 2026,
+          "week": 7,
+          "teamAId": 4,
+          "teamBId": 12,
+          "teamA": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamB": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamAScore": 74.08,
+          "teamBScore": 104.26,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 6,
+          "teamAId": 4,
+          "teamBId": 12,
+          "teamA": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamB": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamAScore": 88.18,
+          "teamBScore": 148.74,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 5,
+          "teamAId": 4,
+          "teamBId": 12,
+          "teamA": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamB": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamAScore": 138.72,
+          "teamBScore": 110.2,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 4,
+          "teamAId": 4,
+          "teamBId": 12,
+          "teamA": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamB": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamAScore": 123.28,
+          "teamBScore": 97.92,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 3,
+          "teamAId": 4,
+          "teamBId": 12,
+          "teamA": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamB": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamAScore": 103.84,
+          "teamBScore": 114.72,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 2,
+          "teamAId": 4,
+          "teamBId": 12,
+          "teamA": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamB": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamAScore": 97.4,
+          "teamBScore": 122.16,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 1,
+          "teamAId": 4,
+          "teamBId": 12,
+          "teamA": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamB": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamAScore": 146.56,
+          "teamBScore": 85.92,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 14,
+          "teamAId": 4,
+          "teamBId": 12,
+          "teamA": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamB": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamAScore": 150.44,
+          "teamBScore": 109.66,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 13,
+          "teamAId": 4,
+          "teamBId": 12,
+          "teamA": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamB": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamAScore": 112.82,
+          "teamBScore": 77.24,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 12,
+          "teamAId": 4,
+          "teamBId": 12,
+          "teamA": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamB": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamAScore": 165.62,
+          "teamBScore": 79.82,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 11,
+          "teamAId": 4,
+          "teamBId": 12,
+          "teamA": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamB": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamAScore": 133.28,
+          "teamBScore": 72.32,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 10,
+          "teamAId": 4,
+          "teamBId": 12,
+          "teamA": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamB": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamAScore": 139.44,
+          "teamBScore": 105.64,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 9,
+          "teamAId": 4,
+          "teamBId": 12,
+          "teamA": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamB": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamAScore": 133.32,
+          "teamBScore": 101.66,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 8,
+          "teamAId": 4,
+          "teamBId": 12,
+          "teamA": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamB": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamAScore": 94.42,
+          "teamBScore": 122.0,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
+        {
+          "season": 2025,
+          "week": 7,
+          "teamAId": 4,
+          "teamBId": 12,
+          "teamA": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamB": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamAScore": 125.14,
+          "teamBScore": 79.38,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 6,
+          "teamAId": 4,
+          "teamBId": 12,
+          "teamA": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamB": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamAScore": 107.8,
+          "teamBScore": 87.98,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 5,
+          "teamAId": 4,
+          "teamBId": 12,
+          "teamA": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamB": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamAScore": 137.52,
+          "teamBScore": 101.46,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 4,
+          "teamAId": 4,
+          "teamBId": 12,
+          "teamA": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamB": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamAScore": 116.86,
+          "teamBScore": 120.78,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 3,
+          "teamAId": 4,
+          "teamBId": 12,
+          "teamA": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamB": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamAScore": 120.12,
+          "teamBScore": 135.72,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 2,
+          "teamAId": 4,
+          "teamBId": 12,
+          "teamA": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamB": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamAScore": 116.32,
+          "teamBScore": 112.9,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 1,
+          "teamAId": 4,
+          "teamBId": 12,
+          "teamA": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamB": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamAScore": 120.16,
+          "teamBScore": 127.46,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        }
+      ],
+      "seasons": [
+        2026,
+        2025
+      ],
+      "seasonSummaries": {
+        "2026": {
+          "wins": 6,
+          "losses": 7,
+          "ties": 0,
+          "total": 13
+        },
+        "2025": {
+          "wins": 10,
+          "losses": 4,
+          "ties": 0,
+          "total": 14
+        }
+      }
+    },
+    "12": {
+      "teamAId": 12,
+      "teamBId": 4,
+      "summary": {
+        "wins": 11,
+        "losses": 16,
+        "ties": 0,
+        "total": 27
+      },
+      "rows": [
+        {
+          "season": 2026,
+          "week": 13,
+          "teamAId": 12,
+          "teamBId": 4,
+          "teamA": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamB": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamAScore": 123.76,
+          "teamBScore": 174.6,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 12,
+          "teamAId": 12,
+          "teamBId": 4,
+          "teamA": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamB": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamAScore": 116.02,
+          "teamBScore": 125.12,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 11,
+          "teamAId": 12,
+          "teamBId": 4,
+          "teamA": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamB": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamAScore": 112.48,
+          "teamBScore": 124.72,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 10,
+          "teamAId": 12,
+          "teamBId": 4,
+          "teamA": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamB": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamAScore": 172.4,
+          "teamBScore": 141.92,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 9,
+          "teamAId": 12,
+          "teamBId": 4,
+          "teamA": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamB": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamAScore": 103.58,
+          "teamBScore": 102.76,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 8,
+          "teamAId": 12,
+          "teamBId": 4,
+          "teamA": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamB": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamAScore": 102.02,
+          "teamBScore": 98.9,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
+        {
+          "season": 2026,
+          "week": 7,
+          "teamAId": 12,
+          "teamBId": 4,
+          "teamA": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamB": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamAScore": 104.26,
+          "teamBScore": 74.08,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 6,
+          "teamAId": 12,
+          "teamBId": 4,
+          "teamA": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamB": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamAScore": 148.74,
+          "teamBScore": 88.18,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 5,
+          "teamAId": 12,
+          "teamBId": 4,
+          "teamA": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamB": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamAScore": 110.2,
+          "teamBScore": 138.72,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 4,
+          "teamAId": 12,
+          "teamBId": 4,
+          "teamA": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamB": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamAScore": 97.92,
+          "teamBScore": 123.28,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 3,
+          "teamAId": 12,
+          "teamBId": 4,
+          "teamA": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamB": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamAScore": 114.72,
+          "teamBScore": 103.84,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 2,
+          "teamAId": 12,
+          "teamBId": 4,
+          "teamA": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamB": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamAScore": 122.16,
+          "teamBScore": 97.4,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 1,
+          "teamAId": 12,
+          "teamBId": 4,
+          "teamA": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamB": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamAScore": 85.92,
+          "teamBScore": 146.56,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 14,
+          "teamAId": 12,
+          "teamBId": 4,
+          "teamA": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamB": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamAScore": 109.66,
+          "teamBScore": 150.44,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 13,
+          "teamAId": 12,
+          "teamBId": 4,
+          "teamA": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamB": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamAScore": 77.24,
+          "teamBScore": 112.82,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 12,
+          "teamAId": 12,
+          "teamBId": 4,
+          "teamA": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamB": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamAScore": 79.82,
+          "teamBScore": 165.62,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 11,
+          "teamAId": 12,
+          "teamBId": 4,
+          "teamA": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamB": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamAScore": 72.32,
+          "teamBScore": 133.28,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 10,
+          "teamAId": 12,
+          "teamBId": 4,
+          "teamA": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamB": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamAScore": 105.64,
+          "teamBScore": 139.44,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 9,
+          "teamAId": 12,
+          "teamBId": 4,
+          "teamA": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamB": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamAScore": 101.66,
+          "teamBScore": 133.32,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 8,
+          "teamAId": 12,
+          "teamBId": 4,
+          "teamA": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamB": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamAScore": 122.0,
+          "teamBScore": 94.42,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
+        {
+          "season": 2025,
+          "week": 7,
+          "teamAId": 12,
+          "teamBId": 4,
+          "teamA": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamB": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamAScore": 79.38,
+          "teamBScore": 125.14,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 6,
+          "teamAId": 12,
+          "teamBId": 4,
+          "teamA": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamB": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamAScore": 87.98,
+          "teamBScore": 107.8,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 5,
+          "teamAId": 12,
+          "teamBId": 4,
+          "teamA": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamB": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamAScore": 101.46,
+          "teamBScore": 137.52,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 4,
+          "teamAId": 12,
+          "teamBId": 4,
+          "teamA": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamB": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamAScore": 120.78,
+          "teamBScore": 116.86,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 3,
+          "teamAId": 12,
+          "teamBId": 4,
+          "teamA": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamB": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamAScore": 135.72,
+          "teamBScore": 120.12,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 2,
+          "teamAId": 12,
+          "teamBId": 4,
+          "teamA": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamB": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamAScore": 112.9,
+          "teamBScore": 116.32,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 1,
+          "teamAId": 12,
+          "teamBId": 4,
+          "teamA": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamB": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamAScore": 127.46,
+          "teamBScore": 120.16,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        }
+      ],
+      "seasons": [
+        2026,
+        2025
+      ],
+      "seasonSummaries": {
+        "2026": {
+          "wins": 7,
+          "losses": 6,
+          "ties": 0,
+          "total": 13
+        },
+        "2025": {
+          "wins": 4,
+          "losses": 10,
+          "ties": 0,
+          "total": 14
+        }
+      }
+    }
+  }
+}

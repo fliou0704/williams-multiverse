@@ -1,0 +1,1631 @@
+{
+  "schemaVersion": 1,
+  "profile": {
+    "espnId": 12483,
+    "entityType": "player",
+    "name": "Matthew Stafford",
+    "position": "QB",
+    "positionGroup": "QB",
+    "nflTeam": "LA",
+    "jerseyNumber": "9",
+    "heightInches": 75,
+    "weightPounds": 214,
+    "birthDate": "1988-02-07",
+    "college": "Georgia",
+    "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/jwpkjfrkzufdyh8u1mg7",
+    "rookieSeason": 2009,
+    "lastSeason": 2026,
+    "nflDraft": {
+      "year": 2009,
+      "round": 1,
+      "overallPick": 1,
+      "team": "DET"
+    }
+  },
+  "metadataGeneratedAt": "2026-12-15T01:54:31.086257+00:00",
+  "currentSeason": 2026,
+  "statColumns": [
+    {
+      "key": "passYards",
+      "label": "Pass Yds"
+    },
+    {
+      "key": "passTD",
+      "label": "Pass TD"
+    },
+    {
+      "key": "interceptions",
+      "label": "INT"
+    },
+    {
+      "key": "rushYards",
+      "label": "Rush Yds"
+    },
+    {
+      "key": "rushTD",
+      "label": "Rush TD"
+    }
+  ],
+  "seasons": [
+    {
+      "season": 2026,
+      "complete": false,
+      "summary": {
+        "weeks": 13,
+        "points": 181.5,
+        "average": 13.96,
+        "high": {
+          "season": 2026,
+          "week": 5,
+          "points": 27.32
+        },
+        "starts": 12,
+        "starterPoints": 176.46
+      },
+      "seasonStats": {
+        "gp": 12,
+        "points": 176.46,
+        "fppg": 14.71,
+        "nflStats": {
+          "passYards": 3125.0,
+          "passTD": 20.0,
+          "interceptions": 13.0,
+          "rushYards": 25.0,
+          "rushTD": 0
+        },
+        "participationComplete": true,
+        "scope": "Fantasy totals: completed active-slot starts; NFL stats: full regular season"
+      },
+      "weeks": [
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 25.0,
+            "passYards": 155.0,
+            "passTD": 0,
+            "interceptions": 1.0,
+            "rushAttempts": 2.0,
+            "rushYards": -1.0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2026,
+          "week": 1,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 4.1,
+          "nflTeam": "LAR",
+          "nflOpponent": "SF",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 3,
+                "name": "Cmon, gimme achane",
+                "logo": "data/williams-multiverse/team-logos/7068d904106956c621f784a8a48f75baff5b84f2805d3870e29d16afe53d543f.webp"
+              },
+              "slot": "QB",
+              "points": 4.1,
+              "nflTeam": "LAR",
+              "nflOpponent": "SF"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 31.0,
+            "passYards": 327.0,
+            "passTD": 4.0,
+            "interceptions": 1.0,
+            "rushAttempts": 4.0,
+            "rushYards": -1.0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2026,
+          "week": 2,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 26.98,
+          "nflTeam": "LAR",
+          "nflOpponent": "NYG",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 3,
+                "name": "Cmon, gimme achane",
+                "logo": "data/williams-multiverse/team-logos/7068d904106956c621f784a8a48f75baff5b84f2805d3870e29d16afe53d543f.webp"
+              },
+              "slot": "QB",
+              "points": 26.98,
+              "nflTeam": "LAR",
+              "nflOpponent": "NYG"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 55.0,
+            "passYards": 390.0,
+            "passTD": 2.0,
+            "interceptions": 2.0,
+            "rushAttempts": 2.0,
+            "rushYards": 13.0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2026,
+          "week": 3,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 20.9,
+          "nflTeam": "LAR",
+          "nflOpponent": "DEN",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 3,
+                "name": "Cmon, gimme achane",
+                "logo": "data/williams-multiverse/team-logos/7068d904106956c621f784a8a48f75baff5b84f2805d3870e29d16afe53d543f.webp"
+              },
+              "slot": "QB",
+              "points": 20.9,
+              "nflTeam": "LAR",
+              "nflOpponent": "DEN"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 51.0,
+            "passYards": 317.0,
+            "passTD": 0,
+            "interceptions": 2.0,
+            "rushAttempts": 3.0,
+            "rushYards": 10.0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2026,
+          "week": 4,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 9.68,
+          "nflTeam": "LAR",
+          "nflOpponent": "PHI",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 3,
+                "name": "Cmon, gimme achane",
+                "logo": "data/williams-multiverse/team-logos/7068d904106956c621f784a8a48f75baff5b84f2805d3870e29d16afe53d543f.webp"
+              },
+              "slot": "QB",
+              "points": 9.68,
+              "nflTeam": "LAR",
+              "nflOpponent": "PHI"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 54.0,
+            "passYards": 383.0,
+            "passTD": 3.0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2026,
+          "week": 5,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 27.32,
+          "nflTeam": "LAR",
+          "nflOpponent": "BUF",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 3,
+                "name": "Cmon, gimme achane",
+                "logo": "data/williams-multiverse/team-logos/7068d904106956c621f784a8a48f75baff5b84f2805d3870e29d16afe53d543f.webp"
+              },
+              "slot": "QB",
+              "points": 27.32,
+              "nflTeam": "LAR",
+              "nflOpponent": "BUF"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 33.0,
+            "passYards": 222.0,
+            "passTD": 2.0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2026,
+          "week": 6,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 16.88,
+          "nflTeam": "LAR",
+          "nflOpponent": "ARI",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 3,
+                "name": "Cmon, gimme achane",
+                "logo": "data/williams-multiverse/team-logos/7068d904106956c621f784a8a48f75baff5b84f2805d3870e29d16afe53d543f.webp"
+              },
+              "slot": "QB",
+              "points": 16.88,
+              "nflTeam": "LAR",
+              "nflOpponent": "ARI"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 29.0,
+            "passYards": 195.0,
+            "passTD": 3.0,
+            "interceptions": 1.0,
+            "rushAttempts": 3.0,
+            "rushYards": -3.0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2026,
+          "week": 7,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 17.5,
+          "nflTeam": "LAR",
+          "nflOpponent": "LV",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 3,
+                "name": "Cmon, gimme achane",
+                "logo": "data/williams-multiverse/team-logos/7068d904106956c621f784a8a48f75baff5b84f2805d3870e29d16afe53d543f.webp"
+              },
+              "slot": "QB",
+              "points": 17.5,
+              "nflTeam": "LAR",
+              "nflOpponent": "LV"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 25.0,
+            "passYards": 157.0,
+            "passTD": 1.0,
+            "interceptions": 1.0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2026,
+          "week": 8,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 8.28,
+          "nflTeam": "LAR",
+          "nflOpponent": "LAC",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 3,
+                "name": "Cmon, gimme achane",
+                "logo": "data/williams-multiverse/team-logos/7068d904106956c621f784a8a48f75baff5b84f2805d3870e29d16afe53d543f.webp"
+              },
+              "slot": "QB",
+              "points": 8.28,
+              "nflTeam": "LAR",
+              "nflOpponent": "LAC"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 43.0,
+            "passYards": 228.0,
+            "passTD": 1.0,
+            "interceptions": 1.0,
+            "rushAttempts": 1.0,
+            "rushYards": 1.0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2026,
+          "week": 9,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 11.22,
+          "nflTeam": "LAR",
+          "nflOpponent": "WSH",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 3,
+                "name": "Cmon, gimme achane",
+                "logo": "data/williams-multiverse/team-logos/7068d904106956c621f784a8a48f75baff5b84f2805d3870e29d16afe53d543f.webp"
+              },
+              "slot": "QB",
+              "points": 11.22,
+              "nflTeam": "LAR",
+              "nflOpponent": "WSH"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 26.0,
+            "passYards": 249.0,
+            "passTD": 3.0,
+            "interceptions": 1.0,
+            "rushAttempts": 2.0,
+            "rushYards": -2.0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2026,
+          "week": 10,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 19.76,
+          "nflTeam": "LAR",
+          "nflOpponent": "ARI",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 3,
+                "name": "Cmon, gimme achane",
+                "logo": "data/williams-multiverse/team-logos/7068d904106956c621f784a8a48f75baff5b84f2805d3870e29d16afe53d543f.webp"
+              },
+              "slot": "QB",
+              "points": 19.76,
+              "nflTeam": "LAR",
+              "nflOpponent": "ARI"
+            }
+          ]
+        },
+        {
+          "gameState": "bye",
+          "nflStats": {},
+          "season": 2026,
+          "week": 11,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": null,
+          "nflTeam": "LAR",
+          "nflOpponent": null,
+          "rosters": [
+            {
+              "team": {
+                "teamId": 3,
+                "name": "Cmon, gimme achane",
+                "logo": "data/williams-multiverse/team-logos/7068d904106956c621f784a8a48f75baff5b84f2805d3870e29d16afe53d543f.webp"
+              },
+              "slot": "BE",
+              "points": null,
+              "nflTeam": "LAR",
+              "nflOpponent": null
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 23.0,
+            "passYards": 140.0,
+            "passTD": 0,
+            "interceptions": 1.0,
+            "rushAttempts": 1.0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2026,
+          "week": 12,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 3.6,
+          "nflTeam": "LAR",
+          "nflOpponent": "GB",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 3,
+                "name": "Cmon, gimme achane",
+                "logo": "data/williams-multiverse/team-logos/7068d904106956c621f784a8a48f75baff5b84f2805d3870e29d16afe53d543f.webp"
+              },
+              "slot": "QB",
+              "points": 3.6,
+              "nflTeam": "LAR",
+              "nflOpponent": "GB"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 22.0,
+            "passYards": 126.0,
+            "passTD": 1.0,
+            "interceptions": 0,
+            "rushAttempts": 3.0,
+            "rushYards": 12.0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2026,
+          "week": 13,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 10.24,
+          "nflTeam": "LAR",
+          "nflOpponent": "KC",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 3,
+                "name": "Cmon, gimme achane",
+                "logo": "data/williams-multiverse/team-logos/7068d904106956c621f784a8a48f75baff5b84f2805d3870e29d16afe53d543f.webp"
+              },
+              "slot": "QB",
+              "points": 10.24,
+              "nflTeam": "LAR",
+              "nflOpponent": "KC"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 34.0,
+            "passYards": 236.0,
+            "passTD": 0,
+            "interceptions": 2.0,
+            "rushAttempts": 1.0,
+            "rushYards": -4.0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2026,
+          "week": 14,
+          "fantasyStatus": "live",
+          "status": "final",
+          "points": 5.04,
+          "nflTeam": "LAR",
+          "nflOpponent": "SF",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 3,
+                "name": "Cmon, gimme achane",
+                "logo": "data/williams-multiverse/team-logos/7068d904106956c621f784a8a48f75baff5b84f2805d3870e29d16afe53d543f.webp"
+              },
+              "slot": "BE",
+              "points": 5.04,
+              "nflTeam": "LAR",
+              "nflOpponent": "SF"
+            }
+          ]
+        },
+        {
+          "gameState": "upcoming",
+          "nflStats": {},
+          "season": 2026,
+          "week": 15,
+          "fantasyStatus": "upcoming",
+          "status": "upcoming",
+          "points": null,
+          "nflTeam": "LAR",
+          "nflOpponent": "DAL",
+          "rosters": []
+        },
+        {
+          "gameState": "upcoming",
+          "nflStats": {},
+          "season": 2026,
+          "week": 16,
+          "fantasyStatus": "upcoming",
+          "status": "upcoming",
+          "points": null,
+          "nflTeam": "LAR",
+          "nflOpponent": "SEA",
+          "rosters": []
+        },
+        {
+          "gameState": "upcoming",
+          "nflStats": {},
+          "season": 2026,
+          "week": 17,
+          "fantasyStatus": "upcoming",
+          "status": "upcoming",
+          "points": null,
+          "nflTeam": "LAR",
+          "nflOpponent": "TB",
+          "rosters": []
+        },
+        {
+          "gameState": "upcoming",
+          "nflStats": {},
+          "season": 2026,
+          "week": 18,
+          "fantasyStatus": "upcoming",
+          "status": "upcoming",
+          "points": null,
+          "nflTeam": "LAR",
+          "nflOpponent": "SEA",
+          "rosters": []
+        }
+      ],
+      "ownership": [
+        {
+          "team": {
+            "teamId": 3,
+            "name": "Cmon, gimme achane",
+            "logo": "data/williams-multiverse/team-logos/7068d904106956c621f784a8a48f75baff5b84f2805d3870e29d16afe53d543f.webp"
+          },
+          "weeks": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14
+          ],
+          "evidence": [
+            "current_roster",
+            "draft",
+            "weekly_roster"
+          ]
+        }
+      ],
+      "rosterSnapshot": [
+        {
+          "teamId": 3,
+          "name": "Cmon, gimme achane",
+          "logo": "data/williams-multiverse/team-logos/7068d904106956c621f784a8a48f75baff5b84f2805d3870e29d16afe53d543f.webp"
+        }
+      ],
+      "rosterSnapshotLabel": "Current roster",
+      "draft": [
+        {
+          "timestamp": "2026-09-03T00:20:49.523000+00:00",
+          "team": {
+            "teamId": 3,
+            "name": "Cmon, gimme achane",
+            "logo": "data/williams-multiverse/team-logos/7068d904106956c621f784a8a48f75baff5b84f2805d3870e29d16afe53d543f.webp"
+          },
+          "round": 9,
+          "pickInRound": 10,
+          "overallPick": 106,
+          "keeper": false
+        }
+      ],
+      "transactions": [],
+      "activityCoverage": {
+        "status": "likely_complete",
+        "limitation": "Counts verify quantities, not every historical detail. Historical acquisition counters differ for some boundary-period moves; discrepancies remain explicit. No failed claims, private member IDs, or inferred historical waiver priority are published."
+      }
+    },
+    {
+      "season": 2025,
+      "complete": true,
+      "summary": {
+        "weeks": 17,
+        "points": 350.38,
+        "average": 20.61,
+        "high": {
+          "season": 2025,
+          "week": 16,
+          "points": 30.88
+        },
+        "starts": 3,
+        "starterPoints": 62.96
+      },
+      "seasonStats": {
+        "gp": 3,
+        "points": 62.96,
+        "fppg": 20.99,
+        "nflStats": {
+          "passYards": 4707.0,
+          "passTD": 46.0,
+          "interceptions": 8.0,
+          "rushYards": 1.0,
+          "rushTD": 0
+        },
+        "participationComplete": true,
+        "scope": "Fantasy totals: completed active-slot starts; NFL stats: full regular season"
+      },
+      "weeks": [
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 29.0,
+            "passYards": 245.0,
+            "passTD": 1.0,
+            "interceptions": 0,
+            "rushAttempts": 4.0,
+            "rushYards": -2.0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2025,
+          "week": 1,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 13.6,
+          "nflTeam": "LAR",
+          "nflOpponent": "HOU",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 2,
+                "name": "Big Reputation ",
+                "logo": "data/williams-multiverse/team-logos/ff5bc13f2cd80a1a738fe3c4be4b9611967a0f556300460c1f44ffa34a7fc6bb.svg"
+              },
+              "slot": "BE",
+              "points": 13.6,
+              "nflTeam": "LAR",
+              "nflOpponent": "HOU"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 33.0,
+            "passYards": 298.0,
+            "passTD": 2.0,
+            "interceptions": 1.0,
+            "rushAttempts": 2.0,
+            "rushYards": -6.0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2025,
+          "week": 2,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 17.32,
+          "nflTeam": "LAR",
+          "nflOpponent": "TEN",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 2,
+                "name": "Big Reputation ",
+                "logo": "data/williams-multiverse/team-logos/ff5bc13f2cd80a1a738fe3c4be4b9611967a0f556300460c1f44ffa34a7fc6bb.svg"
+              },
+              "slot": "BE",
+              "points": 17.32,
+              "nflTeam": "LAR",
+              "nflOpponent": "TEN"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 33.0,
+            "passYards": 196.0,
+            "passTD": 2.0,
+            "interceptions": 1.0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2025,
+          "week": 3,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 13.84,
+          "nflTeam": "LAR",
+          "nflOpponent": "PHI",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 2,
+                "name": "Big Reputation ",
+                "logo": "data/williams-multiverse/team-logos/ff5bc13f2cd80a1a738fe3c4be4b9611967a0f556300460c1f44ffa34a7fc6bb.svg"
+              },
+              "slot": "BE",
+              "points": 13.84,
+              "nflTeam": "LAR",
+              "nflOpponent": "PHI"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 41.0,
+            "passYards": 375.0,
+            "passTD": 3.0,
+            "interceptions": 0,
+            "rushAttempts": 4.0,
+            "rushYards": 4.0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2025,
+          "week": 4,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 27.4,
+          "nflTeam": "LAR",
+          "nflOpponent": "IND",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 2,
+                "name": "Big Reputation ",
+                "logo": "data/williams-multiverse/team-logos/ff5bc13f2cd80a1a738fe3c4be4b9611967a0f556300460c1f44ffa34a7fc6bb.svg"
+              },
+              "slot": "BE",
+              "points": 27.4,
+              "nflTeam": "LAR",
+              "nflOpponent": "IND"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 47.0,
+            "passYards": 389.0,
+            "passTD": 3.0,
+            "interceptions": 0,
+            "rushAttempts": 1.0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2025,
+          "week": 5,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 25.56,
+          "nflTeam": "LAR",
+          "nflOpponent": "SF",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 2,
+                "name": "Big Reputation ",
+                "logo": "data/williams-multiverse/team-logos/ff5bc13f2cd80a1a738fe3c4be4b9611967a0f556300460c1f44ffa34a7fc6bb.svg"
+              },
+              "slot": "BE",
+              "points": 25.56,
+              "nflTeam": "LAR",
+              "nflOpponent": "SF"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 26.0,
+            "passYards": 181.0,
+            "passTD": 1.0,
+            "interceptions": 0,
+            "rushAttempts": 4.0,
+            "rushYards": 1.0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2025,
+          "week": 6,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 9.34,
+          "nflTeam": "LAR",
+          "nflOpponent": "BAL",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 2,
+                "name": "Big Reputation ",
+                "logo": "data/williams-multiverse/team-logos/ff5bc13f2cd80a1a738fe3c4be4b9611967a0f556300460c1f44ffa34a7fc6bb.svg"
+              },
+              "slot": "BE",
+              "points": 9.34,
+              "nflTeam": "LAR",
+              "nflOpponent": "BAL"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 33.0,
+            "passYards": 182.0,
+            "passTD": 5.0,
+            "interceptions": 0,
+            "rushAttempts": 2.0,
+            "rushYards": 1.0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2025,
+          "week": 7,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 27.38,
+          "nflTeam": "LAR",
+          "nflOpponent": "JAX",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 2,
+                "name": "Big Reputation ",
+                "logo": "data/williams-multiverse/team-logos/ff5bc13f2cd80a1a738fe3c4be4b9611967a0f556300460c1f44ffa34a7fc6bb.svg"
+              },
+              "slot": "BE",
+              "points": 27.38,
+              "nflTeam": "LAR",
+              "nflOpponent": "JAX"
+            }
+          ]
+        },
+        {
+          "gameState": "bye",
+          "nflStats": {},
+          "season": 2025,
+          "week": 8,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": null,
+          "nflTeam": "LAR",
+          "nflOpponent": null,
+          "rosters": [
+            {
+              "team": {
+                "teamId": 2,
+                "name": "Big Reputation ",
+                "logo": "data/williams-multiverse/team-logos/ff5bc13f2cd80a1a738fe3c4be4b9611967a0f556300460c1f44ffa34a7fc6bb.svg"
+              },
+              "slot": "BE",
+              "points": null,
+              "nflTeam": "LAR",
+              "nflOpponent": null
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 32.0,
+            "passYards": 281.0,
+            "passTD": 4.0,
+            "interceptions": 0,
+            "rushAttempts": 4.0,
+            "rushYards": -4.0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2025,
+          "week": 9,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 26.84,
+          "nflTeam": "LAR",
+          "nflOpponent": "NO",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 2,
+                "name": "Big Reputation ",
+                "logo": "data/williams-multiverse/team-logos/ff5bc13f2cd80a1a738fe3c4be4b9611967a0f556300460c1f44ffa34a7fc6bb.svg"
+              },
+              "slot": "QB",
+              "points": 26.84,
+              "nflTeam": "LAR",
+              "nflOpponent": "NO"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 36.0,
+            "passYards": 280.0,
+            "passTD": 4.0,
+            "interceptions": 0,
+            "rushAttempts": 3.0,
+            "rushYards": -3.0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2025,
+          "week": 10,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 26.9,
+          "nflTeam": "LAR",
+          "nflOpponent": "SF",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 2,
+                "name": "Big Reputation ",
+                "logo": "data/williams-multiverse/team-logos/ff5bc13f2cd80a1a738fe3c4be4b9611967a0f556300460c1f44ffa34a7fc6bb.svg"
+              },
+              "slot": "BE",
+              "points": 26.9,
+              "nflTeam": "LAR",
+              "nflOpponent": "SF"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 28.0,
+            "passYards": 130.0,
+            "passTD": 2.0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2025,
+          "week": 11,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 13.2,
+          "nflTeam": "LAR",
+          "nflOpponent": "SEA",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 2,
+                "name": "Big Reputation ",
+                "logo": "data/williams-multiverse/team-logos/ff5bc13f2cd80a1a738fe3c4be4b9611967a0f556300460c1f44ffa34a7fc6bb.svg"
+              },
+              "slot": "QB",
+              "points": 13.2,
+              "nflTeam": "LAR",
+              "nflOpponent": "SEA"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 35.0,
+            "passYards": 273.0,
+            "passTD": 3.0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2025,
+          "week": 12,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 22.92,
+          "nflTeam": "LAR",
+          "nflOpponent": "TB",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 2,
+                "name": "Big Reputation ",
+                "logo": "data/williams-multiverse/team-logos/ff5bc13f2cd80a1a738fe3c4be4b9611967a0f556300460c1f44ffa34a7fc6bb.svg"
+              },
+              "slot": "QB",
+              "points": 22.92,
+              "nflTeam": "LAR",
+              "nflOpponent": "TB"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 28.0,
+            "passYards": 243.0,
+            "passTD": 2.0,
+            "interceptions": 2.0,
+            "rushAttempts": 1.0,
+            "rushYards": -1.0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2025,
+          "week": 13,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 11.62,
+          "nflTeam": "LAR",
+          "nflOpponent": "CAR",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 2,
+                "name": "Big Reputation ",
+                "logo": "data/williams-multiverse/team-logos/ff5bc13f2cd80a1a738fe3c4be4b9611967a0f556300460c1f44ffa34a7fc6bb.svg"
+              },
+              "slot": "BE",
+              "points": 11.62,
+              "nflTeam": "LAR",
+              "nflOpponent": "CAR"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 31.0,
+            "passYards": 281.0,
+            "passTD": 3.0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2025,
+          "week": 14,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 23.24,
+          "nflTeam": "LAR",
+          "nflOpponent": "ARI",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 2,
+                "name": "Big Reputation ",
+                "logo": "data/williams-multiverse/team-logos/ff5bc13f2cd80a1a738fe3c4be4b9611967a0f556300460c1f44ffa34a7fc6bb.svg"
+              },
+              "slot": "BE",
+              "points": 23.24,
+              "nflTeam": "LAR",
+              "nflOpponent": "ARI"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 38.0,
+            "passYards": 368.0,
+            "passTD": 2.0,
+            "interceptions": 1.0,
+            "rushAttempts": 1.0,
+            "rushYards": 2.0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2025,
+          "week": 15,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 20.92,
+          "nflTeam": "LAR",
+          "nflOpponent": "DET",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 2,
+                "name": "Big Reputation ",
+                "logo": "data/williams-multiverse/team-logos/ff5bc13f2cd80a1a738fe3c4be4b9611967a0f556300460c1f44ffa34a7fc6bb.svg"
+              },
+              "slot": "BE",
+              "points": 20.92,
+              "nflTeam": "LAR",
+              "nflOpponent": "DET"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 49.0,
+            "passYards": 457.0,
+            "passTD": 3.0,
+            "interceptions": 0,
+            "rushAttempts": 2.0,
+            "rushYards": 6.0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2025,
+          "week": 16,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 30.88,
+          "nflTeam": "LAR",
+          "nflOpponent": "SEA",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 2,
+                "name": "Big Reputation ",
+                "logo": "data/williams-multiverse/team-logos/ff5bc13f2cd80a1a738fe3c4be4b9611967a0f556300460c1f44ffa34a7fc6bb.svg"
+              },
+              "slot": "BE",
+              "points": 30.88,
+              "nflTeam": "LAR",
+              "nflOpponent": "SEA"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 38.0,
+            "passYards": 269.0,
+            "passTD": 2.0,
+            "interceptions": 3.0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2025,
+          "week": 17,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 12.76,
+          "nflTeam": "LAR",
+          "nflOpponent": "ATL",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 2,
+                "name": "Big Reputation ",
+                "logo": "data/williams-multiverse/team-logos/ff5bc13f2cd80a1a738fe3c4be4b9611967a0f556300460c1f44ffa34a7fc6bb.svg"
+              },
+              "slot": "BE",
+              "points": 12.76,
+              "nflTeam": "LAR",
+              "nflOpponent": "ATL"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 40.0,
+            "passYards": 259.0,
+            "passTD": 4.0,
+            "interceptions": 0,
+            "rushAttempts": 1.0,
+            "rushYards": 3.0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2025,
+          "week": 18,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 26.66,
+          "nflTeam": "LAR",
+          "nflOpponent": "ARI",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 2,
+                "name": "Big Reputation ",
+                "logo": "data/williams-multiverse/team-logos/ff5bc13f2cd80a1a738fe3c4be4b9611967a0f556300460c1f44ffa34a7fc6bb.svg"
+              },
+              "slot": "BE",
+              "points": 26.66,
+              "nflTeam": "LAR",
+              "nflOpponent": "ARI"
+            }
+          ]
+        }
+      ],
+      "ownership": [
+        {
+          "team": {
+            "teamId": 2,
+            "name": "Big Reputation ",
+            "logo": "data/williams-multiverse/team-logos/ff5bc13f2cd80a1a738fe3c4be4b9611967a0f556300460c1f44ffa34a7fc6bb.svg"
+          },
+          "weeks": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18
+          ],
+          "evidence": [
+            "draft",
+            "final_roster",
+            "weekly_roster"
+          ]
+        }
+      ],
+      "rosterSnapshot": [
+        {
+          "teamId": 2,
+          "name": "Big Reputation ",
+          "logo": "data/williams-multiverse/team-logos/ff5bc13f2cd80a1a738fe3c4be4b9611967a0f556300460c1f44ffa34a7fc6bb.svg"
+        }
+      ],
+      "rosterSnapshotLabel": "Final roster",
+      "draft": [
+        {
+          "timestamp": "2025-08-26T00:41:43.924000+00:00",
+          "team": {
+            "teamId": 2,
+            "name": "Big Reputation ",
+            "logo": "data/williams-multiverse/team-logos/ff5bc13f2cd80a1a738fe3c4be4b9611967a0f556300460c1f44ffa34a7fc6bb.svg"
+          },
+          "round": 14,
+          "pickInRound": 6,
+          "overallPick": 162,
+          "keeper": false
+        }
+      ],
+      "transactions": [],
+      "activityCoverage": {
+        "status": "likely_complete",
+        "limitation": "Counts verify quantities, not every historical detail. Historical acquisition counters differ for some boundary-period moves; discrepancies remain explicit. No failed claims, private member IDs, or inferred historical waiver priority are published."
+      }
+    }
+  ],
+  "career": {
+    "weeks": 30,
+    "points": 531.88,
+    "average": 17.73,
+    "high": {
+      "season": 2025,
+      "week": 16,
+      "points": 30.88
+    },
+    "starts": 15,
+    "starterPoints": 239.42
+  }
+}

@@ -1,0 +1,1471 @@
+{
+  "schemaVersion": 1,
+  "historical": {
+    "6": {
+      "teamAId": 6,
+      "teamBId": 11,
+      "summary": {
+        "wins": 1,
+        "losses": 2,
+        "ties": 0,
+        "total": 3
+      },
+      "rows": [
+        {
+          "season": 2026,
+          "week": 3,
+          "teamAId": 6,
+          "teamBId": 11,
+          "teamA": {
+            "teamId": 6,
+            "name": "Chicago Crew",
+            "logo": "data/williams-multiverse/team-logos/372fb2c8406c3a4d2aab0263b58f6290fbe2aa569fc754db92526fd7d5a5ba01.webp"
+          },
+          "teamB": {
+            "teamId": 11,
+            "name": "Noodles",
+            "logo": "data/williams-multiverse/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+          },
+          "teamAScore": 111.24,
+          "teamBScore": 152.24,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
+        {
+          "season": 2025,
+          "week": 14,
+          "teamAId": 6,
+          "teamBId": 11,
+          "teamA": {
+            "teamId": 6,
+            "name": "Chicago Crew",
+            "logo": "data/williams-multiverse/team-logos/372fb2c8406c3a4d2aab0263b58f6290fbe2aa569fc754db92526fd7d5a5ba01.webp"
+          },
+          "teamB": {
+            "teamId": 11,
+            "name": "Noodles",
+            "logo": "data/williams-multiverse/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+          },
+          "teamAScore": 97.54,
+          "teamBScore": 75.06,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
+        {
+          "season": 2025,
+          "week": 3,
+          "teamAId": 6,
+          "teamBId": 11,
+          "teamA": {
+            "teamId": 6,
+            "name": "Chicago Crew",
+            "logo": "data/williams-multiverse/team-logos/372fb2c8406c3a4d2aab0263b58f6290fbe2aa569fc754db92526fd7d5a5ba01.webp"
+          },
+          "teamB": {
+            "teamId": 11,
+            "name": "Noodles",
+            "logo": "data/williams-multiverse/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+          },
+          "teamAScore": 83.34,
+          "teamBScore": 98.28,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        }
+      ],
+      "seasons": [
+        2026,
+        2025
+      ],
+      "seasonSummaries": {
+        "2026": {
+          "wins": 0,
+          "losses": 1,
+          "ties": 0,
+          "total": 1
+        },
+        "2025": {
+          "wins": 1,
+          "losses": 1,
+          "ties": 0,
+          "total": 2
+        }
+      },
+      "regularSummary": {
+        "wins": 1,
+        "losses": 2,
+        "ties": 0,
+        "total": 3
+      },
+      "playoffSummary": {
+        "wins": 0,
+        "losses": 0,
+        "ties": 0,
+        "total": 0
+      }
+    },
+    "11": {
+      "teamAId": 11,
+      "teamBId": 6,
+      "summary": {
+        "wins": 2,
+        "losses": 1,
+        "ties": 0,
+        "total": 3
+      },
+      "rows": [
+        {
+          "season": 2026,
+          "week": 3,
+          "teamAId": 11,
+          "teamBId": 6,
+          "teamA": {
+            "teamId": 11,
+            "name": "Noodles",
+            "logo": "data/williams-multiverse/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+          },
+          "teamB": {
+            "teamId": 6,
+            "name": "Chicago Crew",
+            "logo": "data/williams-multiverse/team-logos/372fb2c8406c3a4d2aab0263b58f6290fbe2aa569fc754db92526fd7d5a5ba01.webp"
+          },
+          "teamAScore": 152.24,
+          "teamBScore": 111.24,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
+        {
+          "season": 2025,
+          "week": 14,
+          "teamAId": 11,
+          "teamBId": 6,
+          "teamA": {
+            "teamId": 11,
+            "name": "Noodles",
+            "logo": "data/williams-multiverse/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+          },
+          "teamB": {
+            "teamId": 6,
+            "name": "Chicago Crew",
+            "logo": "data/williams-multiverse/team-logos/372fb2c8406c3a4d2aab0263b58f6290fbe2aa569fc754db92526fd7d5a5ba01.webp"
+          },
+          "teamAScore": 75.06,
+          "teamBScore": 97.54,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
+        {
+          "season": 2025,
+          "week": 3,
+          "teamAId": 11,
+          "teamBId": 6,
+          "teamA": {
+            "teamId": 11,
+            "name": "Noodles",
+            "logo": "data/williams-multiverse/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+          },
+          "teamB": {
+            "teamId": 6,
+            "name": "Chicago Crew",
+            "logo": "data/williams-multiverse/team-logos/372fb2c8406c3a4d2aab0263b58f6290fbe2aa569fc754db92526fd7d5a5ba01.webp"
+          },
+          "teamAScore": 98.28,
+          "teamBScore": 83.34,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        }
+      ],
+      "seasons": [
+        2026,
+        2025
+      ],
+      "seasonSummaries": {
+        "2026": {
+          "wins": 1,
+          "losses": 0,
+          "ties": 0,
+          "total": 1
+        },
+        "2025": {
+          "wins": 1,
+          "losses": 1,
+          "ties": 0,
+          "total": 2
+        }
+      },
+      "regularSummary": {
+        "wins": 2,
+        "losses": 1,
+        "ties": 0,
+        "total": 3
+      },
+      "playoffSummary": {
+        "wins": 0,
+        "losses": 0,
+        "ties": 0,
+        "total": 0
+      }
+    }
+  },
+  "theoretical": {
+    "6": {
+      "teamAId": 6,
+      "teamBId": 11,
+      "summary": {
+        "wins": 13,
+        "losses": 14,
+        "ties": 0,
+        "total": 27
+      },
+      "rows": [
+        {
+          "season": 2026,
+          "week": 13,
+          "teamAId": 6,
+          "teamBId": 11,
+          "teamA": {
+            "teamId": 6,
+            "name": "Chicago Crew",
+            "logo": "data/williams-multiverse/team-logos/372fb2c8406c3a4d2aab0263b58f6290fbe2aa569fc754db92526fd7d5a5ba01.webp"
+          },
+          "teamB": {
+            "teamId": 11,
+            "name": "Noodles",
+            "logo": "data/williams-multiverse/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+          },
+          "teamAScore": 115.5,
+          "teamBScore": 53.12,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 12,
+          "teamAId": 6,
+          "teamBId": 11,
+          "teamA": {
+            "teamId": 6,
+            "name": "Chicago Crew",
+            "logo": "data/williams-multiverse/team-logos/372fb2c8406c3a4d2aab0263b58f6290fbe2aa569fc754db92526fd7d5a5ba01.webp"
+          },
+          "teamB": {
+            "teamId": 11,
+            "name": "Noodles",
+            "logo": "data/williams-multiverse/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+          },
+          "teamAScore": 98.0,
+          "teamBScore": 113.44,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 11,
+          "teamAId": 6,
+          "teamBId": 11,
+          "teamA": {
+            "teamId": 6,
+            "name": "Chicago Crew",
+            "logo": "data/williams-multiverse/team-logos/372fb2c8406c3a4d2aab0263b58f6290fbe2aa569fc754db92526fd7d5a5ba01.webp"
+          },
+          "teamB": {
+            "teamId": 11,
+            "name": "Noodles",
+            "logo": "data/williams-multiverse/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+          },
+          "teamAScore": 86.16,
+          "teamBScore": 129.1,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 10,
+          "teamAId": 6,
+          "teamBId": 11,
+          "teamA": {
+            "teamId": 6,
+            "name": "Chicago Crew",
+            "logo": "data/williams-multiverse/team-logos/372fb2c8406c3a4d2aab0263b58f6290fbe2aa569fc754db92526fd7d5a5ba01.webp"
+          },
+          "teamB": {
+            "teamId": 11,
+            "name": "Noodles",
+            "logo": "data/williams-multiverse/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+          },
+          "teamAScore": 106.3,
+          "teamBScore": 79.12,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 9,
+          "teamAId": 6,
+          "teamBId": 11,
+          "teamA": {
+            "teamId": 6,
+            "name": "Chicago Crew",
+            "logo": "data/williams-multiverse/team-logos/372fb2c8406c3a4d2aab0263b58f6290fbe2aa569fc754db92526fd7d5a5ba01.webp"
+          },
+          "teamB": {
+            "teamId": 11,
+            "name": "Noodles",
+            "logo": "data/williams-multiverse/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+          },
+          "teamAScore": 79.0,
+          "teamBScore": 112.4,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 8,
+          "teamAId": 6,
+          "teamBId": 11,
+          "teamA": {
+            "teamId": 6,
+            "name": "Chicago Crew",
+            "logo": "data/williams-multiverse/team-logos/372fb2c8406c3a4d2aab0263b58f6290fbe2aa569fc754db92526fd7d5a5ba01.webp"
+          },
+          "teamB": {
+            "teamId": 11,
+            "name": "Noodles",
+            "logo": "data/williams-multiverse/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+          },
+          "teamAScore": 115.1,
+          "teamBScore": 80.3,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 7,
+          "teamAId": 6,
+          "teamBId": 11,
+          "teamA": {
+            "teamId": 6,
+            "name": "Chicago Crew",
+            "logo": "data/williams-multiverse/team-logos/372fb2c8406c3a4d2aab0263b58f6290fbe2aa569fc754db92526fd7d5a5ba01.webp"
+          },
+          "teamB": {
+            "teamId": 11,
+            "name": "Noodles",
+            "logo": "data/williams-multiverse/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+          },
+          "teamAScore": 109.8,
+          "teamBScore": 87.08,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 6,
+          "teamAId": 6,
+          "teamBId": 11,
+          "teamA": {
+            "teamId": 6,
+            "name": "Chicago Crew",
+            "logo": "data/williams-multiverse/team-logos/372fb2c8406c3a4d2aab0263b58f6290fbe2aa569fc754db92526fd7d5a5ba01.webp"
+          },
+          "teamB": {
+            "teamId": 11,
+            "name": "Noodles",
+            "logo": "data/williams-multiverse/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+          },
+          "teamAScore": 105.8,
+          "teamBScore": 85.42,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 5,
+          "teamAId": 6,
+          "teamBId": 11,
+          "teamA": {
+            "teamId": 6,
+            "name": "Chicago Crew",
+            "logo": "data/williams-multiverse/team-logos/372fb2c8406c3a4d2aab0263b58f6290fbe2aa569fc754db92526fd7d5a5ba01.webp"
+          },
+          "teamB": {
+            "teamId": 11,
+            "name": "Noodles",
+            "logo": "data/williams-multiverse/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+          },
+          "teamAScore": 73.5,
+          "teamBScore": 78.74,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 4,
+          "teamAId": 6,
+          "teamBId": 11,
+          "teamA": {
+            "teamId": 6,
+            "name": "Chicago Crew",
+            "logo": "data/williams-multiverse/team-logos/372fb2c8406c3a4d2aab0263b58f6290fbe2aa569fc754db92526fd7d5a5ba01.webp"
+          },
+          "teamB": {
+            "teamId": 11,
+            "name": "Noodles",
+            "logo": "data/williams-multiverse/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+          },
+          "teamAScore": 80.68,
+          "teamBScore": 100.5,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 3,
+          "teamAId": 6,
+          "teamBId": 11,
+          "teamA": {
+            "teamId": 6,
+            "name": "Chicago Crew",
+            "logo": "data/williams-multiverse/team-logos/372fb2c8406c3a4d2aab0263b58f6290fbe2aa569fc754db92526fd7d5a5ba01.webp"
+          },
+          "teamB": {
+            "teamId": 11,
+            "name": "Noodles",
+            "logo": "data/williams-multiverse/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+          },
+          "teamAScore": 111.24,
+          "teamBScore": 152.24,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
+        {
+          "season": 2026,
+          "week": 2,
+          "teamAId": 6,
+          "teamBId": 11,
+          "teamA": {
+            "teamId": 6,
+            "name": "Chicago Crew",
+            "logo": "data/williams-multiverse/team-logos/372fb2c8406c3a4d2aab0263b58f6290fbe2aa569fc754db92526fd7d5a5ba01.webp"
+          },
+          "teamB": {
+            "teamId": 11,
+            "name": "Noodles",
+            "logo": "data/williams-multiverse/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+          },
+          "teamAScore": 89.34,
+          "teamBScore": 116.86,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 1,
+          "teamAId": 6,
+          "teamBId": 11,
+          "teamA": {
+            "teamId": 6,
+            "name": "Chicago Crew",
+            "logo": "data/williams-multiverse/team-logos/372fb2c8406c3a4d2aab0263b58f6290fbe2aa569fc754db92526fd7d5a5ba01.webp"
+          },
+          "teamB": {
+            "teamId": 11,
+            "name": "Noodles",
+            "logo": "data/williams-multiverse/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+          },
+          "teamAScore": 66.16,
+          "teamBScore": 148.4,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 14,
+          "teamAId": 6,
+          "teamBId": 11,
+          "teamA": {
+            "teamId": 6,
+            "name": "Chicago Crew",
+            "logo": "data/williams-multiverse/team-logos/372fb2c8406c3a4d2aab0263b58f6290fbe2aa569fc754db92526fd7d5a5ba01.webp"
+          },
+          "teamB": {
+            "teamId": 11,
+            "name": "Noodles",
+            "logo": "data/williams-multiverse/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+          },
+          "teamAScore": 97.54,
+          "teamBScore": 75.06,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
+        {
+          "season": 2025,
+          "week": 13,
+          "teamAId": 6,
+          "teamBId": 11,
+          "teamA": {
+            "teamId": 6,
+            "name": "Chicago Crew",
+            "logo": "data/williams-multiverse/team-logos/372fb2c8406c3a4d2aab0263b58f6290fbe2aa569fc754db92526fd7d5a5ba01.webp"
+          },
+          "teamB": {
+            "teamId": 11,
+            "name": "Noodles",
+            "logo": "data/williams-multiverse/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+          },
+          "teamAScore": 93.7,
+          "teamBScore": 117.54,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 12,
+          "teamAId": 6,
+          "teamBId": 11,
+          "teamA": {
+            "teamId": 6,
+            "name": "Chicago Crew",
+            "logo": "data/williams-multiverse/team-logos/372fb2c8406c3a4d2aab0263b58f6290fbe2aa569fc754db92526fd7d5a5ba01.webp"
+          },
+          "teamB": {
+            "teamId": 11,
+            "name": "Noodles",
+            "logo": "data/williams-multiverse/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+          },
+          "teamAScore": 115.76,
+          "teamBScore": 100.66,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 11,
+          "teamAId": 6,
+          "teamBId": 11,
+          "teamA": {
+            "teamId": 6,
+            "name": "Chicago Crew",
+            "logo": "data/williams-multiverse/team-logos/372fb2c8406c3a4d2aab0263b58f6290fbe2aa569fc754db92526fd7d5a5ba01.webp"
+          },
+          "teamB": {
+            "teamId": 11,
+            "name": "Noodles",
+            "logo": "data/williams-multiverse/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+          },
+          "teamAScore": 107.36,
+          "teamBScore": 116.54,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 10,
+          "teamAId": 6,
+          "teamBId": 11,
+          "teamA": {
+            "teamId": 6,
+            "name": "Chicago Crew",
+            "logo": "data/williams-multiverse/team-logos/372fb2c8406c3a4d2aab0263b58f6290fbe2aa569fc754db92526fd7d5a5ba01.webp"
+          },
+          "teamB": {
+            "teamId": 11,
+            "name": "Noodles",
+            "logo": "data/williams-multiverse/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+          },
+          "teamAScore": 104.02,
+          "teamBScore": 113.4,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 9,
+          "teamAId": 6,
+          "teamBId": 11,
+          "teamA": {
+            "teamId": 6,
+            "name": "Chicago Crew",
+            "logo": "data/williams-multiverse/team-logos/372fb2c8406c3a4d2aab0263b58f6290fbe2aa569fc754db92526fd7d5a5ba01.webp"
+          },
+          "teamB": {
+            "teamId": 11,
+            "name": "Noodles",
+            "logo": "data/williams-multiverse/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+          },
+          "teamAScore": 114.2,
+          "teamBScore": 99.56,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 8,
+          "teamAId": 6,
+          "teamBId": 11,
+          "teamA": {
+            "teamId": 6,
+            "name": "Chicago Crew",
+            "logo": "data/williams-multiverse/team-logos/372fb2c8406c3a4d2aab0263b58f6290fbe2aa569fc754db92526fd7d5a5ba01.webp"
+          },
+          "teamB": {
+            "teamId": 11,
+            "name": "Noodles",
+            "logo": "data/williams-multiverse/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+          },
+          "teamAScore": 71.12,
+          "teamBScore": 101.36,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 7,
+          "teamAId": 6,
+          "teamBId": 11,
+          "teamA": {
+            "teamId": 6,
+            "name": "Chicago Crew",
+            "logo": "data/williams-multiverse/team-logos/372fb2c8406c3a4d2aab0263b58f6290fbe2aa569fc754db92526fd7d5a5ba01.webp"
+          },
+          "teamB": {
+            "teamId": 11,
+            "name": "Noodles",
+            "logo": "data/williams-multiverse/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+          },
+          "teamAScore": 91.46,
+          "teamBScore": 69.44,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 6,
+          "teamAId": 6,
+          "teamBId": 11,
+          "teamA": {
+            "teamId": 6,
+            "name": "Chicago Crew",
+            "logo": "data/williams-multiverse/team-logos/372fb2c8406c3a4d2aab0263b58f6290fbe2aa569fc754db92526fd7d5a5ba01.webp"
+          },
+          "teamB": {
+            "teamId": 11,
+            "name": "Noodles",
+            "logo": "data/williams-multiverse/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+          },
+          "teamAScore": 109.44,
+          "teamBScore": 96.02,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 5,
+          "teamAId": 6,
+          "teamBId": 11,
+          "teamA": {
+            "teamId": 6,
+            "name": "Chicago Crew",
+            "logo": "data/williams-multiverse/team-logos/372fb2c8406c3a4d2aab0263b58f6290fbe2aa569fc754db92526fd7d5a5ba01.webp"
+          },
+          "teamB": {
+            "teamId": 11,
+            "name": "Noodles",
+            "logo": "data/williams-multiverse/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+          },
+          "teamAScore": 93.98,
+          "teamBScore": 92.52,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 4,
+          "teamAId": 6,
+          "teamBId": 11,
+          "teamA": {
+            "teamId": 6,
+            "name": "Chicago Crew",
+            "logo": "data/williams-multiverse/team-logos/372fb2c8406c3a4d2aab0263b58f6290fbe2aa569fc754db92526fd7d5a5ba01.webp"
+          },
+          "teamB": {
+            "teamId": 11,
+            "name": "Noodles",
+            "logo": "data/williams-multiverse/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+          },
+          "teamAScore": 141.16,
+          "teamBScore": 68.22,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 3,
+          "teamAId": 6,
+          "teamBId": 11,
+          "teamA": {
+            "teamId": 6,
+            "name": "Chicago Crew",
+            "logo": "data/williams-multiverse/team-logos/372fb2c8406c3a4d2aab0263b58f6290fbe2aa569fc754db92526fd7d5a5ba01.webp"
+          },
+          "teamB": {
+            "teamId": 11,
+            "name": "Noodles",
+            "logo": "data/williams-multiverse/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+          },
+          "teamAScore": 83.34,
+          "teamBScore": 98.28,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
+        {
+          "season": 2025,
+          "week": 2,
+          "teamAId": 6,
+          "teamBId": 11,
+          "teamA": {
+            "teamId": 6,
+            "name": "Chicago Crew",
+            "logo": "data/williams-multiverse/team-logos/372fb2c8406c3a4d2aab0263b58f6290fbe2aa569fc754db92526fd7d5a5ba01.webp"
+          },
+          "teamB": {
+            "teamId": 11,
+            "name": "Noodles",
+            "logo": "data/williams-multiverse/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+          },
+          "teamAScore": 105.04,
+          "teamBScore": 151.86,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 1,
+          "teamAId": 6,
+          "teamBId": 11,
+          "teamA": {
+            "teamId": 6,
+            "name": "Chicago Crew",
+            "logo": "data/williams-multiverse/team-logos/372fb2c8406c3a4d2aab0263b58f6290fbe2aa569fc754db92526fd7d5a5ba01.webp"
+          },
+          "teamB": {
+            "teamId": 11,
+            "name": "Noodles",
+            "logo": "data/williams-multiverse/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+          },
+          "teamAScore": 103.32,
+          "teamBScore": 99.5,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        }
+      ],
+      "seasons": [
+        2026,
+        2025
+      ],
+      "seasonSummaries": {
+        "2026": {
+          "wins": 5,
+          "losses": 8,
+          "ties": 0,
+          "total": 13
+        },
+        "2025": {
+          "wins": 8,
+          "losses": 6,
+          "ties": 0,
+          "total": 14
+        }
+      }
+    },
+    "11": {
+      "teamAId": 11,
+      "teamBId": 6,
+      "summary": {
+        "wins": 14,
+        "losses": 13,
+        "ties": 0,
+        "total": 27
+      },
+      "rows": [
+        {
+          "season": 2026,
+          "week": 13,
+          "teamAId": 11,
+          "teamBId": 6,
+          "teamA": {
+            "teamId": 11,
+            "name": "Noodles",
+            "logo": "data/williams-multiverse/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+          },
+          "teamB": {
+            "teamId": 6,
+            "name": "Chicago Crew",
+            "logo": "data/williams-multiverse/team-logos/372fb2c8406c3a4d2aab0263b58f6290fbe2aa569fc754db92526fd7d5a5ba01.webp"
+          },
+          "teamAScore": 53.12,
+          "teamBScore": 115.5,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 12,
+          "teamAId": 11,
+          "teamBId": 6,
+          "teamA": {
+            "teamId": 11,
+            "name": "Noodles",
+            "logo": "data/williams-multiverse/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+          },
+          "teamB": {
+            "teamId": 6,
+            "name": "Chicago Crew",
+            "logo": "data/williams-multiverse/team-logos/372fb2c8406c3a4d2aab0263b58f6290fbe2aa569fc754db92526fd7d5a5ba01.webp"
+          },
+          "teamAScore": 113.44,
+          "teamBScore": 98.0,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 11,
+          "teamAId": 11,
+          "teamBId": 6,
+          "teamA": {
+            "teamId": 11,
+            "name": "Noodles",
+            "logo": "data/williams-multiverse/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+          },
+          "teamB": {
+            "teamId": 6,
+            "name": "Chicago Crew",
+            "logo": "data/williams-multiverse/team-logos/372fb2c8406c3a4d2aab0263b58f6290fbe2aa569fc754db92526fd7d5a5ba01.webp"
+          },
+          "teamAScore": 129.1,
+          "teamBScore": 86.16,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 10,
+          "teamAId": 11,
+          "teamBId": 6,
+          "teamA": {
+            "teamId": 11,
+            "name": "Noodles",
+            "logo": "data/williams-multiverse/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+          },
+          "teamB": {
+            "teamId": 6,
+            "name": "Chicago Crew",
+            "logo": "data/williams-multiverse/team-logos/372fb2c8406c3a4d2aab0263b58f6290fbe2aa569fc754db92526fd7d5a5ba01.webp"
+          },
+          "teamAScore": 79.12,
+          "teamBScore": 106.3,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 9,
+          "teamAId": 11,
+          "teamBId": 6,
+          "teamA": {
+            "teamId": 11,
+            "name": "Noodles",
+            "logo": "data/williams-multiverse/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+          },
+          "teamB": {
+            "teamId": 6,
+            "name": "Chicago Crew",
+            "logo": "data/williams-multiverse/team-logos/372fb2c8406c3a4d2aab0263b58f6290fbe2aa569fc754db92526fd7d5a5ba01.webp"
+          },
+          "teamAScore": 112.4,
+          "teamBScore": 79.0,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 8,
+          "teamAId": 11,
+          "teamBId": 6,
+          "teamA": {
+            "teamId": 11,
+            "name": "Noodles",
+            "logo": "data/williams-multiverse/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+          },
+          "teamB": {
+            "teamId": 6,
+            "name": "Chicago Crew",
+            "logo": "data/williams-multiverse/team-logos/372fb2c8406c3a4d2aab0263b58f6290fbe2aa569fc754db92526fd7d5a5ba01.webp"
+          },
+          "teamAScore": 80.3,
+          "teamBScore": 115.1,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 7,
+          "teamAId": 11,
+          "teamBId": 6,
+          "teamA": {
+            "teamId": 11,
+            "name": "Noodles",
+            "logo": "data/williams-multiverse/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+          },
+          "teamB": {
+            "teamId": 6,
+            "name": "Chicago Crew",
+            "logo": "data/williams-multiverse/team-logos/372fb2c8406c3a4d2aab0263b58f6290fbe2aa569fc754db92526fd7d5a5ba01.webp"
+          },
+          "teamAScore": 87.08,
+          "teamBScore": 109.8,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 6,
+          "teamAId": 11,
+          "teamBId": 6,
+          "teamA": {
+            "teamId": 11,
+            "name": "Noodles",
+            "logo": "data/williams-multiverse/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+          },
+          "teamB": {
+            "teamId": 6,
+            "name": "Chicago Crew",
+            "logo": "data/williams-multiverse/team-logos/372fb2c8406c3a4d2aab0263b58f6290fbe2aa569fc754db92526fd7d5a5ba01.webp"
+          },
+          "teamAScore": 85.42,
+          "teamBScore": 105.8,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 5,
+          "teamAId": 11,
+          "teamBId": 6,
+          "teamA": {
+            "teamId": 11,
+            "name": "Noodles",
+            "logo": "data/williams-multiverse/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+          },
+          "teamB": {
+            "teamId": 6,
+            "name": "Chicago Crew",
+            "logo": "data/williams-multiverse/team-logos/372fb2c8406c3a4d2aab0263b58f6290fbe2aa569fc754db92526fd7d5a5ba01.webp"
+          },
+          "teamAScore": 78.74,
+          "teamBScore": 73.5,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 4,
+          "teamAId": 11,
+          "teamBId": 6,
+          "teamA": {
+            "teamId": 11,
+            "name": "Noodles",
+            "logo": "data/williams-multiverse/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+          },
+          "teamB": {
+            "teamId": 6,
+            "name": "Chicago Crew",
+            "logo": "data/williams-multiverse/team-logos/372fb2c8406c3a4d2aab0263b58f6290fbe2aa569fc754db92526fd7d5a5ba01.webp"
+          },
+          "teamAScore": 100.5,
+          "teamBScore": 80.68,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 3,
+          "teamAId": 11,
+          "teamBId": 6,
+          "teamA": {
+            "teamId": 11,
+            "name": "Noodles",
+            "logo": "data/williams-multiverse/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+          },
+          "teamB": {
+            "teamId": 6,
+            "name": "Chicago Crew",
+            "logo": "data/williams-multiverse/team-logos/372fb2c8406c3a4d2aab0263b58f6290fbe2aa569fc754db92526fd7d5a5ba01.webp"
+          },
+          "teamAScore": 152.24,
+          "teamBScore": 111.24,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
+        {
+          "season": 2026,
+          "week": 2,
+          "teamAId": 11,
+          "teamBId": 6,
+          "teamA": {
+            "teamId": 11,
+            "name": "Noodles",
+            "logo": "data/williams-multiverse/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+          },
+          "teamB": {
+            "teamId": 6,
+            "name": "Chicago Crew",
+            "logo": "data/williams-multiverse/team-logos/372fb2c8406c3a4d2aab0263b58f6290fbe2aa569fc754db92526fd7d5a5ba01.webp"
+          },
+          "teamAScore": 116.86,
+          "teamBScore": 89.34,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 1,
+          "teamAId": 11,
+          "teamBId": 6,
+          "teamA": {
+            "teamId": 11,
+            "name": "Noodles",
+            "logo": "data/williams-multiverse/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+          },
+          "teamB": {
+            "teamId": 6,
+            "name": "Chicago Crew",
+            "logo": "data/williams-multiverse/team-logos/372fb2c8406c3a4d2aab0263b58f6290fbe2aa569fc754db92526fd7d5a5ba01.webp"
+          },
+          "teamAScore": 148.4,
+          "teamBScore": 66.16,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 14,
+          "teamAId": 11,
+          "teamBId": 6,
+          "teamA": {
+            "teamId": 11,
+            "name": "Noodles",
+            "logo": "data/williams-multiverse/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+          },
+          "teamB": {
+            "teamId": 6,
+            "name": "Chicago Crew",
+            "logo": "data/williams-multiverse/team-logos/372fb2c8406c3a4d2aab0263b58f6290fbe2aa569fc754db92526fd7d5a5ba01.webp"
+          },
+          "teamAScore": 75.06,
+          "teamBScore": 97.54,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
+        {
+          "season": 2025,
+          "week": 13,
+          "teamAId": 11,
+          "teamBId": 6,
+          "teamA": {
+            "teamId": 11,
+            "name": "Noodles",
+            "logo": "data/williams-multiverse/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+          },
+          "teamB": {
+            "teamId": 6,
+            "name": "Chicago Crew",
+            "logo": "data/williams-multiverse/team-logos/372fb2c8406c3a4d2aab0263b58f6290fbe2aa569fc754db92526fd7d5a5ba01.webp"
+          },
+          "teamAScore": 117.54,
+          "teamBScore": 93.7,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 12,
+          "teamAId": 11,
+          "teamBId": 6,
+          "teamA": {
+            "teamId": 11,
+            "name": "Noodles",
+            "logo": "data/williams-multiverse/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+          },
+          "teamB": {
+            "teamId": 6,
+            "name": "Chicago Crew",
+            "logo": "data/williams-multiverse/team-logos/372fb2c8406c3a4d2aab0263b58f6290fbe2aa569fc754db92526fd7d5a5ba01.webp"
+          },
+          "teamAScore": 100.66,
+          "teamBScore": 115.76,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 11,
+          "teamAId": 11,
+          "teamBId": 6,
+          "teamA": {
+            "teamId": 11,
+            "name": "Noodles",
+            "logo": "data/williams-multiverse/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+          },
+          "teamB": {
+            "teamId": 6,
+            "name": "Chicago Crew",
+            "logo": "data/williams-multiverse/team-logos/372fb2c8406c3a4d2aab0263b58f6290fbe2aa569fc754db92526fd7d5a5ba01.webp"
+          },
+          "teamAScore": 116.54,
+          "teamBScore": 107.36,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 10,
+          "teamAId": 11,
+          "teamBId": 6,
+          "teamA": {
+            "teamId": 11,
+            "name": "Noodles",
+            "logo": "data/williams-multiverse/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+          },
+          "teamB": {
+            "teamId": 6,
+            "name": "Chicago Crew",
+            "logo": "data/williams-multiverse/team-logos/372fb2c8406c3a4d2aab0263b58f6290fbe2aa569fc754db92526fd7d5a5ba01.webp"
+          },
+          "teamAScore": 113.4,
+          "teamBScore": 104.02,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 9,
+          "teamAId": 11,
+          "teamBId": 6,
+          "teamA": {
+            "teamId": 11,
+            "name": "Noodles",
+            "logo": "data/williams-multiverse/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+          },
+          "teamB": {
+            "teamId": 6,
+            "name": "Chicago Crew",
+            "logo": "data/williams-multiverse/team-logos/372fb2c8406c3a4d2aab0263b58f6290fbe2aa569fc754db92526fd7d5a5ba01.webp"
+          },
+          "teamAScore": 99.56,
+          "teamBScore": 114.2,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 8,
+          "teamAId": 11,
+          "teamBId": 6,
+          "teamA": {
+            "teamId": 11,
+            "name": "Noodles",
+            "logo": "data/williams-multiverse/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+          },
+          "teamB": {
+            "teamId": 6,
+            "name": "Chicago Crew",
+            "logo": "data/williams-multiverse/team-logos/372fb2c8406c3a4d2aab0263b58f6290fbe2aa569fc754db92526fd7d5a5ba01.webp"
+          },
+          "teamAScore": 101.36,
+          "teamBScore": 71.12,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 7,
+          "teamAId": 11,
+          "teamBId": 6,
+          "teamA": {
+            "teamId": 11,
+            "name": "Noodles",
+            "logo": "data/williams-multiverse/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+          },
+          "teamB": {
+            "teamId": 6,
+            "name": "Chicago Crew",
+            "logo": "data/williams-multiverse/team-logos/372fb2c8406c3a4d2aab0263b58f6290fbe2aa569fc754db92526fd7d5a5ba01.webp"
+          },
+          "teamAScore": 69.44,
+          "teamBScore": 91.46,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 6,
+          "teamAId": 11,
+          "teamBId": 6,
+          "teamA": {
+            "teamId": 11,
+            "name": "Noodles",
+            "logo": "data/williams-multiverse/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+          },
+          "teamB": {
+            "teamId": 6,
+            "name": "Chicago Crew",
+            "logo": "data/williams-multiverse/team-logos/372fb2c8406c3a4d2aab0263b58f6290fbe2aa569fc754db92526fd7d5a5ba01.webp"
+          },
+          "teamAScore": 96.02,
+          "teamBScore": 109.44,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 5,
+          "teamAId": 11,
+          "teamBId": 6,
+          "teamA": {
+            "teamId": 11,
+            "name": "Noodles",
+            "logo": "data/williams-multiverse/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+          },
+          "teamB": {
+            "teamId": 6,
+            "name": "Chicago Crew",
+            "logo": "data/williams-multiverse/team-logos/372fb2c8406c3a4d2aab0263b58f6290fbe2aa569fc754db92526fd7d5a5ba01.webp"
+          },
+          "teamAScore": 92.52,
+          "teamBScore": 93.98,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 4,
+          "teamAId": 11,
+          "teamBId": 6,
+          "teamA": {
+            "teamId": 11,
+            "name": "Noodles",
+            "logo": "data/williams-multiverse/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+          },
+          "teamB": {
+            "teamId": 6,
+            "name": "Chicago Crew",
+            "logo": "data/williams-multiverse/team-logos/372fb2c8406c3a4d2aab0263b58f6290fbe2aa569fc754db92526fd7d5a5ba01.webp"
+          },
+          "teamAScore": 68.22,
+          "teamBScore": 141.16,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 3,
+          "teamAId": 11,
+          "teamBId": 6,
+          "teamA": {
+            "teamId": 11,
+            "name": "Noodles",
+            "logo": "data/williams-multiverse/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+          },
+          "teamB": {
+            "teamId": 6,
+            "name": "Chicago Crew",
+            "logo": "data/williams-multiverse/team-logos/372fb2c8406c3a4d2aab0263b58f6290fbe2aa569fc754db92526fd7d5a5ba01.webp"
+          },
+          "teamAScore": 98.28,
+          "teamBScore": 83.34,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
+        {
+          "season": 2025,
+          "week": 2,
+          "teamAId": 11,
+          "teamBId": 6,
+          "teamA": {
+            "teamId": 11,
+            "name": "Noodles",
+            "logo": "data/williams-multiverse/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+          },
+          "teamB": {
+            "teamId": 6,
+            "name": "Chicago Crew",
+            "logo": "data/williams-multiverse/team-logos/372fb2c8406c3a4d2aab0263b58f6290fbe2aa569fc754db92526fd7d5a5ba01.webp"
+          },
+          "teamAScore": 151.86,
+          "teamBScore": 105.04,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 1,
+          "teamAId": 11,
+          "teamBId": 6,
+          "teamA": {
+            "teamId": 11,
+            "name": "Noodles",
+            "logo": "data/williams-multiverse/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+          },
+          "teamB": {
+            "teamId": 6,
+            "name": "Chicago Crew",
+            "logo": "data/williams-multiverse/team-logos/372fb2c8406c3a4d2aab0263b58f6290fbe2aa569fc754db92526fd7d5a5ba01.webp"
+          },
+          "teamAScore": 99.5,
+          "teamBScore": 103.32,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        }
+      ],
+      "seasons": [
+        2026,
+        2025
+      ],
+      "seasonSummaries": {
+        "2026": {
+          "wins": 8,
+          "losses": 5,
+          "ties": 0,
+          "total": 13
+        },
+        "2025": {
+          "wins": 6,
+          "losses": 8,
+          "ties": 0,
+          "total": 14
+        }
+      }
+    }
+  }
+}

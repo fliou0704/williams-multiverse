@@ -1,0 +1,643 @@
+{
+  "schemaVersion": 1,
+  "profile": {
+    "espnId": 3123052,
+    "entityType": "player",
+    "name": "Michael Badgley",
+    "position": "K",
+    "positionGroup": "SPEC",
+    "nflTeam": "BUF",
+    "jerseyNumber": "32",
+    "heightInches": 70,
+    "weightPounds": 188,
+    "birthDate": "1995-07-28",
+    "college": "Miami",
+    "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/vws2nawkkxxb8s82ny1s",
+    "rookieSeason": 2018,
+    "lastSeason": 2025,
+    "nflDraft": {
+      "year": null,
+      "round": null,
+      "overallPick": null,
+      "team": null
+    }
+  },
+  "metadataGeneratedAt": "2026-12-15T01:54:31.086257+00:00",
+  "currentSeason": 2026,
+  "statColumns": [
+    {
+      "key": "fgMade",
+      "label": "FGM"
+    },
+    {
+      "key": "fgAttempts",
+      "label": "FGA"
+    },
+    {
+      "key": "extraPoints",
+      "label": "XP"
+    }
+  ],
+  "seasons": [
+    {
+      "season": 2025,
+      "complete": true,
+      "summary": {
+        "weeks": 9,
+        "points": 61.0,
+        "average": 6.78,
+        "high": {
+          "season": 2025,
+          "week": 9,
+          "points": 12.0
+        },
+        "starts": 6,
+        "starterPoints": 47.0
+      },
+      "seasonStats": {
+        "gp": 6,
+        "points": 47.0,
+        "fppg": 7.83,
+        "nflStats": {
+          "fgMade": 11.0,
+          "fgAttempts": 12.0,
+          "extraPoints": 20.0
+        },
+        "participationComplete": true,
+        "scope": "Fantasy totals: completed active-slot starts; NFL stats: full regular season"
+      },
+      "weeks": [
+        {
+          "gameState": "did_not_play",
+          "nflStats": {},
+          "season": 2025,
+          "week": 1,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": null,
+          "nflTeam": null,
+          "nflOpponent": null,
+          "rosters": []
+        },
+        {
+          "gameState": "did_not_play",
+          "nflStats": {},
+          "season": 2025,
+          "week": 2,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": null,
+          "nflTeam": null,
+          "nflOpponent": null,
+          "rosters": []
+        },
+        {
+          "gameState": "did_not_play",
+          "nflStats": {},
+          "season": 2025,
+          "week": 3,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": null,
+          "nflTeam": null,
+          "nflOpponent": null,
+          "rosters": []
+        },
+        {
+          "gameState": "did_not_play",
+          "nflStats": {},
+          "season": 2025,
+          "week": 4,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": null,
+          "nflTeam": null,
+          "nflOpponent": null,
+          "rosters": []
+        },
+        {
+          "gameState": "did_not_play",
+          "nflStats": {},
+          "season": 2025,
+          "week": 5,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": null,
+          "nflTeam": null,
+          "nflOpponent": null,
+          "rosters": []
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 1.0,
+            "fgAttempts": 1.0,
+            "extraPoints": 4.0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2025,
+          "week": 6,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 8.0,
+          "nflTeam": "IND",
+          "nflOpponent": "ARI",
+          "rosters": []
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 1.0,
+            "fgAttempts": 1.0,
+            "extraPoints": 3.0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2025,
+          "week": 7,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 6.0,
+          "nflTeam": "IND",
+          "nflOpponent": "LAC",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 11,
+                "name": "Noodles",
+                "logo": "data/williams-multiverse/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+              },
+              "slot": "K",
+              "points": 6.0,
+              "nflTeam": "IND",
+              "nflOpponent": "LAC"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 1.0,
+            "fgAttempts": 1.0,
+            "extraPoints": 5.0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2025,
+          "week": 8,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 9.0,
+          "nflTeam": "IND",
+          "nflOpponent": "TEN",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 11,
+                "name": "Noodles",
+                "logo": "data/williams-multiverse/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+              },
+              "slot": "K",
+              "points": 9.0,
+              "nflTeam": "IND",
+              "nflOpponent": "TEN"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 2.0,
+            "fgAttempts": 2.0,
+            "extraPoints": 2.0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2025,
+          "week": 9,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 12.0,
+          "nflTeam": "IND",
+          "nflOpponent": "PIT",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 11,
+                "name": "Noodles",
+                "logo": "data/williams-multiverse/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+              },
+              "slot": "K",
+              "points": 12.0,
+              "nflTeam": "IND",
+              "nflOpponent": "PIT"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 2.0,
+            "fgAttempts": 3.0,
+            "extraPoints": 1.0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2025,
+          "week": 10,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 7.0,
+          "nflTeam": "IND",
+          "nflOpponent": "ATL",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 11,
+                "name": "Noodles",
+                "logo": "data/williams-multiverse/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+              },
+              "slot": "K",
+              "points": 7.0,
+              "nflTeam": "IND",
+              "nflOpponent": "ATL"
+            }
+          ]
+        },
+        {
+          "gameState": "bye",
+          "nflStats": {},
+          "season": 2025,
+          "week": 11,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": null,
+          "nflTeam": "IND",
+          "nflOpponent": null,
+          "rosters": []
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 2.0,
+            "fgAttempts": 2.0,
+            "extraPoints": 2.0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2025,
+          "week": 12,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 8.0,
+          "nflTeam": "IND",
+          "nflOpponent": "KC",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 7,
+                "name": "Danny Dime Bags",
+                "logo": "data/williams-multiverse/team-logos/61db5face7900d10a3ba4caffee75eb090ae36309720142fe58329ceab68599d.svg"
+              },
+              "slot": "K",
+              "points": 8.0,
+              "nflTeam": "IND",
+              "nflOpponent": "KC"
+            }
+          ]
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 1.0,
+            "fgAttempts": 1.0,
+            "extraPoints": 1.0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2025,
+          "week": 13,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 5.0,
+          "nflTeam": "IND",
+          "nflOpponent": "HOU",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 7,
+                "name": "Danny Dime Bags",
+                "logo": "data/williams-multiverse/team-logos/61db5face7900d10a3ba4caffee75eb090ae36309720142fe58329ceab68599d.svg"
+              },
+              "slot": "K",
+              "points": 5.0,
+              "nflTeam": "IND",
+              "nflOpponent": "HOU"
+            }
+          ]
+        },
+        {
+          "gameState": "did_not_play",
+          "nflStats": {},
+          "season": 2025,
+          "week": 14,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": null,
+          "nflTeam": "IND",
+          "nflOpponent": "JAX",
+          "rosters": []
+        },
+        {
+          "gameState": "did_not_play",
+          "nflStats": {},
+          "season": 2025,
+          "week": 15,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": null,
+          "nflTeam": "IND",
+          "nflOpponent": "SEA",
+          "rosters": []
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 1.0,
+            "fgAttempts": 1.0,
+            "extraPoints": 2.0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2025,
+          "week": 16,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 6.0,
+          "nflTeam": "BUF",
+          "nflOpponent": "CLE",
+          "rosters": []
+        },
+        {
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
+          "season": 2025,
+          "week": 17,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 0.0,
+          "nflTeam": "BUF",
+          "nflOpponent": "PHI",
+          "rosters": []
+        },
+        {
+          "gameState": "did_not_play",
+          "nflStats": {},
+          "season": 2025,
+          "week": 18,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": null,
+          "nflTeam": "BUF",
+          "nflOpponent": "NYJ",
+          "rosters": []
+        }
+      ],
+      "ownership": [
+        {
+          "team": {
+            "teamId": 7,
+            "name": "Danny Dime Bags",
+            "logo": "data/williams-multiverse/team-logos/61db5face7900d10a3ba4caffee75eb090ae36309720142fe58329ceab68599d.svg"
+          },
+          "weeks": [
+            12,
+            13
+          ],
+          "evidence": [
+            "transaction",
+            "weekly_roster"
+          ]
+        },
+        {
+          "team": {
+            "teamId": 11,
+            "name": "Noodles",
+            "logo": "data/williams-multiverse/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+          },
+          "weeks": [
+            7,
+            8,
+            9,
+            10
+          ],
+          "evidence": [
+            "transaction",
+            "weekly_roster"
+          ]
+        }
+      ],
+      "rosterSnapshot": [],
+      "rosterSnapshotLabel": "Final roster",
+      "draft": [],
+      "transactions": [
+        {
+          "type": "drop",
+          "timestamp": "2025-12-03T09:27:45.291000+00:00",
+          "timestampKind": "processed",
+          "week": 14,
+          "fromTeams": [
+            {
+              "teamId": 7,
+              "name": "Danny Dime Bags",
+              "logo": "data/williams-multiverse/team-logos/61db5face7900d10a3ba4caffee75eb090ae36309720142fe58329ceab68599d.svg"
+            }
+          ],
+          "toTeams": []
+        },
+        {
+          "type": "free_agent_add",
+          "timestamp": "2025-11-19T15:04:46.415000+00:00",
+          "timestampKind": "proposed",
+          "week": 12,
+          "fromTeams": [],
+          "toTeams": [
+            {
+              "teamId": 7,
+              "name": "Danny Dime Bags",
+              "logo": "data/williams-multiverse/team-logos/61db5face7900d10a3ba4caffee75eb090ae36309720142fe58329ceab68599d.svg"
+            }
+          ]
+        },
+        {
+          "type": "drop",
+          "timestamp": "2025-11-14T01:41:22.897000+00:00",
+          "timestampKind": "proposed",
+          "week": 11,
+          "fromTeams": [
+            {
+              "teamId": 11,
+              "name": "Noodles",
+              "logo": "data/williams-multiverse/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+            }
+          ],
+          "toTeams": []
+        },
+        {
+          "type": "free_agent_add",
+          "timestamp": "2025-10-16T01:49:29.800000+00:00",
+          "timestampKind": "proposed",
+          "week": 7,
+          "fromTeams": [],
+          "toTeams": [
+            {
+              "teamId": 11,
+              "name": "Noodles",
+              "logo": "data/williams-multiverse/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+            }
+          ]
+        }
+      ],
+      "activityCoverage": {
+        "status": "likely_complete",
+        "limitation": "Counts verify quantities, not every historical detail. Historical acquisition counters differ for some boundary-period moves; discrepancies remain explicit. No failed claims, private member IDs, or inferred historical waiver priority are published."
+      }
+    }
+  ],
+  "career": {
+    "weeks": 9,
+    "points": 61.0,
+    "average": 6.78,
+    "high": {
+      "season": 2025,
+      "week": 9,
+      "points": 12.0
+    },
+    "starts": 6,
+    "starterPoints": 47.0
+  }
+}

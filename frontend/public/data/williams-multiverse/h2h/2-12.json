@@ -1,0 +1,1515 @@
+{
+  "schemaVersion": 1,
+  "historical": {
+    "2": {
+      "teamAId": 2,
+      "teamBId": 12,
+      "summary": {
+        "wins": 1,
+        "losses": 3,
+        "ties": 0,
+        "total": 4
+      },
+      "rows": [
+        {
+          "season": 2026,
+          "week": 13,
+          "teamAId": 2,
+          "teamBId": 12,
+          "teamA": {
+            "teamId": 2,
+            "name": "Big Reputation ",
+            "logo": "data/williams-multiverse/team-logos/ff5bc13f2cd80a1a738fe3c4be4b9611967a0f556300460c1f44ffa34a7fc6bb.svg"
+          },
+          "teamB": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamAScore": 82.78,
+          "teamBScore": 123.76,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
+        {
+          "season": 2026,
+          "week": 2,
+          "teamAId": 2,
+          "teamBId": 12,
+          "teamA": {
+            "teamId": 2,
+            "name": "Big Reputation ",
+            "logo": "data/williams-multiverse/team-logos/ff5bc13f2cd80a1a738fe3c4be4b9611967a0f556300460c1f44ffa34a7fc6bb.svg"
+          },
+          "teamB": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamAScore": 105.72,
+          "teamBScore": 122.16,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
+        {
+          "season": 2025,
+          "week": 13,
+          "teamAId": 2,
+          "teamBId": 12,
+          "teamA": {
+            "teamId": 2,
+            "name": "Big Reputation ",
+            "logo": "data/williams-multiverse/team-logos/ff5bc13f2cd80a1a738fe3c4be4b9611967a0f556300460c1f44ffa34a7fc6bb.svg"
+          },
+          "teamB": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamAScore": 91.74,
+          "teamBScore": 77.24,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
+        {
+          "season": 2025,
+          "week": 2,
+          "teamAId": 2,
+          "teamBId": 12,
+          "teamA": {
+            "teamId": 2,
+            "name": "Big Reputation ",
+            "logo": "data/williams-multiverse/team-logos/ff5bc13f2cd80a1a738fe3c4be4b9611967a0f556300460c1f44ffa34a7fc6bb.svg"
+          },
+          "teamB": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamAScore": 95.38,
+          "teamBScore": 112.9,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        }
+      ],
+      "seasons": [
+        2026,
+        2025
+      ],
+      "seasonSummaries": {
+        "2026": {
+          "wins": 0,
+          "losses": 2,
+          "ties": 0,
+          "total": 2
+        },
+        "2025": {
+          "wins": 1,
+          "losses": 1,
+          "ties": 0,
+          "total": 2
+        }
+      },
+      "regularSummary": {
+        "wins": 1,
+        "losses": 3,
+        "ties": 0,
+        "total": 4
+      },
+      "playoffSummary": {
+        "wins": 0,
+        "losses": 0,
+        "ties": 0,
+        "total": 0
+      }
+    },
+    "12": {
+      "teamAId": 12,
+      "teamBId": 2,
+      "summary": {
+        "wins": 3,
+        "losses": 1,
+        "ties": 0,
+        "total": 4
+      },
+      "rows": [
+        {
+          "season": 2026,
+          "week": 13,
+          "teamAId": 12,
+          "teamBId": 2,
+          "teamA": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamB": {
+            "teamId": 2,
+            "name": "Big Reputation ",
+            "logo": "data/williams-multiverse/team-logos/ff5bc13f2cd80a1a738fe3c4be4b9611967a0f556300460c1f44ffa34a7fc6bb.svg"
+          },
+          "teamAScore": 123.76,
+          "teamBScore": 82.78,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
+        {
+          "season": 2026,
+          "week": 2,
+          "teamAId": 12,
+          "teamBId": 2,
+          "teamA": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamB": {
+            "teamId": 2,
+            "name": "Big Reputation ",
+            "logo": "data/williams-multiverse/team-logos/ff5bc13f2cd80a1a738fe3c4be4b9611967a0f556300460c1f44ffa34a7fc6bb.svg"
+          },
+          "teamAScore": 122.16,
+          "teamBScore": 105.72,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
+        {
+          "season": 2025,
+          "week": 13,
+          "teamAId": 12,
+          "teamBId": 2,
+          "teamA": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamB": {
+            "teamId": 2,
+            "name": "Big Reputation ",
+            "logo": "data/williams-multiverse/team-logos/ff5bc13f2cd80a1a738fe3c4be4b9611967a0f556300460c1f44ffa34a7fc6bb.svg"
+          },
+          "teamAScore": 77.24,
+          "teamBScore": 91.74,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
+        {
+          "season": 2025,
+          "week": 2,
+          "teamAId": 12,
+          "teamBId": 2,
+          "teamA": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamB": {
+            "teamId": 2,
+            "name": "Big Reputation ",
+            "logo": "data/williams-multiverse/team-logos/ff5bc13f2cd80a1a738fe3c4be4b9611967a0f556300460c1f44ffa34a7fc6bb.svg"
+          },
+          "teamAScore": 112.9,
+          "teamBScore": 95.38,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        }
+      ],
+      "seasons": [
+        2026,
+        2025
+      ],
+      "seasonSummaries": {
+        "2026": {
+          "wins": 2,
+          "losses": 0,
+          "ties": 0,
+          "total": 2
+        },
+        "2025": {
+          "wins": 1,
+          "losses": 1,
+          "ties": 0,
+          "total": 2
+        }
+      },
+      "regularSummary": {
+        "wins": 3,
+        "losses": 1,
+        "ties": 0,
+        "total": 4
+      },
+      "playoffSummary": {
+        "wins": 0,
+        "losses": 0,
+        "ties": 0,
+        "total": 0
+      }
+    }
+  },
+  "theoretical": {
+    "2": {
+      "teamAId": 2,
+      "teamBId": 12,
+      "summary": {
+        "wins": 15,
+        "losses": 12,
+        "ties": 0,
+        "total": 27
+      },
+      "rows": [
+        {
+          "season": 2026,
+          "week": 13,
+          "teamAId": 2,
+          "teamBId": 12,
+          "teamA": {
+            "teamId": 2,
+            "name": "Big Reputation ",
+            "logo": "data/williams-multiverse/team-logos/ff5bc13f2cd80a1a738fe3c4be4b9611967a0f556300460c1f44ffa34a7fc6bb.svg"
+          },
+          "teamB": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamAScore": 82.78,
+          "teamBScore": 123.76,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
+        {
+          "season": 2026,
+          "week": 12,
+          "teamAId": 2,
+          "teamBId": 12,
+          "teamA": {
+            "teamId": 2,
+            "name": "Big Reputation ",
+            "logo": "data/williams-multiverse/team-logos/ff5bc13f2cd80a1a738fe3c4be4b9611967a0f556300460c1f44ffa34a7fc6bb.svg"
+          },
+          "teamB": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamAScore": 95.74,
+          "teamBScore": 116.02,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 11,
+          "teamAId": 2,
+          "teamBId": 12,
+          "teamA": {
+            "teamId": 2,
+            "name": "Big Reputation ",
+            "logo": "data/williams-multiverse/team-logos/ff5bc13f2cd80a1a738fe3c4be4b9611967a0f556300460c1f44ffa34a7fc6bb.svg"
+          },
+          "teamB": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamAScore": 113.06,
+          "teamBScore": 112.48,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 10,
+          "teamAId": 2,
+          "teamBId": 12,
+          "teamA": {
+            "teamId": 2,
+            "name": "Big Reputation ",
+            "logo": "data/williams-multiverse/team-logos/ff5bc13f2cd80a1a738fe3c4be4b9611967a0f556300460c1f44ffa34a7fc6bb.svg"
+          },
+          "teamB": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamAScore": 128.94,
+          "teamBScore": 172.4,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 9,
+          "teamAId": 2,
+          "teamBId": 12,
+          "teamA": {
+            "teamId": 2,
+            "name": "Big Reputation ",
+            "logo": "data/williams-multiverse/team-logos/ff5bc13f2cd80a1a738fe3c4be4b9611967a0f556300460c1f44ffa34a7fc6bb.svg"
+          },
+          "teamB": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamAScore": 83.26,
+          "teamBScore": 103.58,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 8,
+          "teamAId": 2,
+          "teamBId": 12,
+          "teamA": {
+            "teamId": 2,
+            "name": "Big Reputation ",
+            "logo": "data/williams-multiverse/team-logos/ff5bc13f2cd80a1a738fe3c4be4b9611967a0f556300460c1f44ffa34a7fc6bb.svg"
+          },
+          "teamB": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamAScore": 151.06,
+          "teamBScore": 102.02,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 7,
+          "teamAId": 2,
+          "teamBId": 12,
+          "teamA": {
+            "teamId": 2,
+            "name": "Big Reputation ",
+            "logo": "data/williams-multiverse/team-logos/ff5bc13f2cd80a1a738fe3c4be4b9611967a0f556300460c1f44ffa34a7fc6bb.svg"
+          },
+          "teamB": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamAScore": 102.92,
+          "teamBScore": 104.26,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 6,
+          "teamAId": 2,
+          "teamBId": 12,
+          "teamA": {
+            "teamId": 2,
+            "name": "Big Reputation ",
+            "logo": "data/williams-multiverse/team-logos/ff5bc13f2cd80a1a738fe3c4be4b9611967a0f556300460c1f44ffa34a7fc6bb.svg"
+          },
+          "teamB": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamAScore": 76.9,
+          "teamBScore": 148.74,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 5,
+          "teamAId": 2,
+          "teamBId": 12,
+          "teamA": {
+            "teamId": 2,
+            "name": "Big Reputation ",
+            "logo": "data/williams-multiverse/team-logos/ff5bc13f2cd80a1a738fe3c4be4b9611967a0f556300460c1f44ffa34a7fc6bb.svg"
+          },
+          "teamB": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamAScore": 154.0,
+          "teamBScore": 110.2,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 4,
+          "teamAId": 2,
+          "teamBId": 12,
+          "teamA": {
+            "teamId": 2,
+            "name": "Big Reputation ",
+            "logo": "data/williams-multiverse/team-logos/ff5bc13f2cd80a1a738fe3c4be4b9611967a0f556300460c1f44ffa34a7fc6bb.svg"
+          },
+          "teamB": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamAScore": 123.92,
+          "teamBScore": 97.92,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 3,
+          "teamAId": 2,
+          "teamBId": 12,
+          "teamA": {
+            "teamId": 2,
+            "name": "Big Reputation ",
+            "logo": "data/williams-multiverse/team-logos/ff5bc13f2cd80a1a738fe3c4be4b9611967a0f556300460c1f44ffa34a7fc6bb.svg"
+          },
+          "teamB": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamAScore": 135.96,
+          "teamBScore": 114.72,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 2,
+          "teamAId": 2,
+          "teamBId": 12,
+          "teamA": {
+            "teamId": 2,
+            "name": "Big Reputation ",
+            "logo": "data/williams-multiverse/team-logos/ff5bc13f2cd80a1a738fe3c4be4b9611967a0f556300460c1f44ffa34a7fc6bb.svg"
+          },
+          "teamB": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamAScore": 105.72,
+          "teamBScore": 122.16,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
+        {
+          "season": 2026,
+          "week": 1,
+          "teamAId": 2,
+          "teamBId": 12,
+          "teamA": {
+            "teamId": 2,
+            "name": "Big Reputation ",
+            "logo": "data/williams-multiverse/team-logos/ff5bc13f2cd80a1a738fe3c4be4b9611967a0f556300460c1f44ffa34a7fc6bb.svg"
+          },
+          "teamB": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamAScore": 127.36,
+          "teamBScore": 85.92,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 14,
+          "teamAId": 2,
+          "teamBId": 12,
+          "teamA": {
+            "teamId": 2,
+            "name": "Big Reputation ",
+            "logo": "data/williams-multiverse/team-logos/ff5bc13f2cd80a1a738fe3c4be4b9611967a0f556300460c1f44ffa34a7fc6bb.svg"
+          },
+          "teamB": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamAScore": 135.28,
+          "teamBScore": 109.66,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 13,
+          "teamAId": 2,
+          "teamBId": 12,
+          "teamA": {
+            "teamId": 2,
+            "name": "Big Reputation ",
+            "logo": "data/williams-multiverse/team-logos/ff5bc13f2cd80a1a738fe3c4be4b9611967a0f556300460c1f44ffa34a7fc6bb.svg"
+          },
+          "teamB": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamAScore": 91.74,
+          "teamBScore": 77.24,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
+        {
+          "season": 2025,
+          "week": 12,
+          "teamAId": 2,
+          "teamBId": 12,
+          "teamA": {
+            "teamId": 2,
+            "name": "Big Reputation ",
+            "logo": "data/williams-multiverse/team-logos/ff5bc13f2cd80a1a738fe3c4be4b9611967a0f556300460c1f44ffa34a7fc6bb.svg"
+          },
+          "teamB": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamAScore": 121.52,
+          "teamBScore": 79.82,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 11,
+          "teamAId": 2,
+          "teamBId": 12,
+          "teamA": {
+            "teamId": 2,
+            "name": "Big Reputation ",
+            "logo": "data/williams-multiverse/team-logos/ff5bc13f2cd80a1a738fe3c4be4b9611967a0f556300460c1f44ffa34a7fc6bb.svg"
+          },
+          "teamB": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamAScore": 124.0,
+          "teamBScore": 72.32,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 10,
+          "teamAId": 2,
+          "teamBId": 12,
+          "teamA": {
+            "teamId": 2,
+            "name": "Big Reputation ",
+            "logo": "data/williams-multiverse/team-logos/ff5bc13f2cd80a1a738fe3c4be4b9611967a0f556300460c1f44ffa34a7fc6bb.svg"
+          },
+          "teamB": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamAScore": 106.0,
+          "teamBScore": 105.64,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 9,
+          "teamAId": 2,
+          "teamBId": 12,
+          "teamA": {
+            "teamId": 2,
+            "name": "Big Reputation ",
+            "logo": "data/williams-multiverse/team-logos/ff5bc13f2cd80a1a738fe3c4be4b9611967a0f556300460c1f44ffa34a7fc6bb.svg"
+          },
+          "teamB": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamAScore": 138.44,
+          "teamBScore": 101.66,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 8,
+          "teamAId": 2,
+          "teamBId": 12,
+          "teamA": {
+            "teamId": 2,
+            "name": "Big Reputation ",
+            "logo": "data/williams-multiverse/team-logos/ff5bc13f2cd80a1a738fe3c4be4b9611967a0f556300460c1f44ffa34a7fc6bb.svg"
+          },
+          "teamB": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamAScore": 112.48,
+          "teamBScore": 122.0,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 7,
+          "teamAId": 2,
+          "teamBId": 12,
+          "teamA": {
+            "teamId": 2,
+            "name": "Big Reputation ",
+            "logo": "data/williams-multiverse/team-logos/ff5bc13f2cd80a1a738fe3c4be4b9611967a0f556300460c1f44ffa34a7fc6bb.svg"
+          },
+          "teamB": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamAScore": 103.66,
+          "teamBScore": 79.38,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 6,
+          "teamAId": 2,
+          "teamBId": 12,
+          "teamA": {
+            "teamId": 2,
+            "name": "Big Reputation ",
+            "logo": "data/williams-multiverse/team-logos/ff5bc13f2cd80a1a738fe3c4be4b9611967a0f556300460c1f44ffa34a7fc6bb.svg"
+          },
+          "teamB": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamAScore": 63.26,
+          "teamBScore": 87.98,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 5,
+          "teamAId": 2,
+          "teamBId": 12,
+          "teamA": {
+            "teamId": 2,
+            "name": "Big Reputation ",
+            "logo": "data/williams-multiverse/team-logos/ff5bc13f2cd80a1a738fe3c4be4b9611967a0f556300460c1f44ffa34a7fc6bb.svg"
+          },
+          "teamB": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamAScore": 136.72,
+          "teamBScore": 101.46,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 4,
+          "teamAId": 2,
+          "teamBId": 12,
+          "teamA": {
+            "teamId": 2,
+            "name": "Big Reputation ",
+            "logo": "data/williams-multiverse/team-logos/ff5bc13f2cd80a1a738fe3c4be4b9611967a0f556300460c1f44ffa34a7fc6bb.svg"
+          },
+          "teamB": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamAScore": 129.24,
+          "teamBScore": 120.78,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 3,
+          "teamAId": 2,
+          "teamBId": 12,
+          "teamA": {
+            "teamId": 2,
+            "name": "Big Reputation ",
+            "logo": "data/williams-multiverse/team-logos/ff5bc13f2cd80a1a738fe3c4be4b9611967a0f556300460c1f44ffa34a7fc6bb.svg"
+          },
+          "teamB": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamAScore": 124.42,
+          "teamBScore": 135.72,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 2,
+          "teamAId": 2,
+          "teamBId": 12,
+          "teamA": {
+            "teamId": 2,
+            "name": "Big Reputation ",
+            "logo": "data/williams-multiverse/team-logos/ff5bc13f2cd80a1a738fe3c4be4b9611967a0f556300460c1f44ffa34a7fc6bb.svg"
+          },
+          "teamB": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamAScore": 95.38,
+          "teamBScore": 112.9,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
+        {
+          "season": 2025,
+          "week": 1,
+          "teamAId": 2,
+          "teamBId": 12,
+          "teamA": {
+            "teamId": 2,
+            "name": "Big Reputation ",
+            "logo": "data/williams-multiverse/team-logos/ff5bc13f2cd80a1a738fe3c4be4b9611967a0f556300460c1f44ffa34a7fc6bb.svg"
+          },
+          "teamB": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamAScore": 87.64,
+          "teamBScore": 127.46,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        }
+      ],
+      "seasons": [
+        2026,
+        2025
+      ],
+      "seasonSummaries": {
+        "2026": {
+          "wins": 6,
+          "losses": 7,
+          "ties": 0,
+          "total": 13
+        },
+        "2025": {
+          "wins": 9,
+          "losses": 5,
+          "ties": 0,
+          "total": 14
+        }
+      }
+    },
+    "12": {
+      "teamAId": 12,
+      "teamBId": 2,
+      "summary": {
+        "wins": 12,
+        "losses": 15,
+        "ties": 0,
+        "total": 27
+      },
+      "rows": [
+        {
+          "season": 2026,
+          "week": 13,
+          "teamAId": 12,
+          "teamBId": 2,
+          "teamA": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamB": {
+            "teamId": 2,
+            "name": "Big Reputation ",
+            "logo": "data/williams-multiverse/team-logos/ff5bc13f2cd80a1a738fe3c4be4b9611967a0f556300460c1f44ffa34a7fc6bb.svg"
+          },
+          "teamAScore": 123.76,
+          "teamBScore": 82.78,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
+        {
+          "season": 2026,
+          "week": 12,
+          "teamAId": 12,
+          "teamBId": 2,
+          "teamA": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamB": {
+            "teamId": 2,
+            "name": "Big Reputation ",
+            "logo": "data/williams-multiverse/team-logos/ff5bc13f2cd80a1a738fe3c4be4b9611967a0f556300460c1f44ffa34a7fc6bb.svg"
+          },
+          "teamAScore": 116.02,
+          "teamBScore": 95.74,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 11,
+          "teamAId": 12,
+          "teamBId": 2,
+          "teamA": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamB": {
+            "teamId": 2,
+            "name": "Big Reputation ",
+            "logo": "data/williams-multiverse/team-logos/ff5bc13f2cd80a1a738fe3c4be4b9611967a0f556300460c1f44ffa34a7fc6bb.svg"
+          },
+          "teamAScore": 112.48,
+          "teamBScore": 113.06,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 10,
+          "teamAId": 12,
+          "teamBId": 2,
+          "teamA": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamB": {
+            "teamId": 2,
+            "name": "Big Reputation ",
+            "logo": "data/williams-multiverse/team-logos/ff5bc13f2cd80a1a738fe3c4be4b9611967a0f556300460c1f44ffa34a7fc6bb.svg"
+          },
+          "teamAScore": 172.4,
+          "teamBScore": 128.94,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 9,
+          "teamAId": 12,
+          "teamBId": 2,
+          "teamA": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamB": {
+            "teamId": 2,
+            "name": "Big Reputation ",
+            "logo": "data/williams-multiverse/team-logos/ff5bc13f2cd80a1a738fe3c4be4b9611967a0f556300460c1f44ffa34a7fc6bb.svg"
+          },
+          "teamAScore": 103.58,
+          "teamBScore": 83.26,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 8,
+          "teamAId": 12,
+          "teamBId": 2,
+          "teamA": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamB": {
+            "teamId": 2,
+            "name": "Big Reputation ",
+            "logo": "data/williams-multiverse/team-logos/ff5bc13f2cd80a1a738fe3c4be4b9611967a0f556300460c1f44ffa34a7fc6bb.svg"
+          },
+          "teamAScore": 102.02,
+          "teamBScore": 151.06,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 7,
+          "teamAId": 12,
+          "teamBId": 2,
+          "teamA": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamB": {
+            "teamId": 2,
+            "name": "Big Reputation ",
+            "logo": "data/williams-multiverse/team-logos/ff5bc13f2cd80a1a738fe3c4be4b9611967a0f556300460c1f44ffa34a7fc6bb.svg"
+          },
+          "teamAScore": 104.26,
+          "teamBScore": 102.92,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 6,
+          "teamAId": 12,
+          "teamBId": 2,
+          "teamA": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamB": {
+            "teamId": 2,
+            "name": "Big Reputation ",
+            "logo": "data/williams-multiverse/team-logos/ff5bc13f2cd80a1a738fe3c4be4b9611967a0f556300460c1f44ffa34a7fc6bb.svg"
+          },
+          "teamAScore": 148.74,
+          "teamBScore": 76.9,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 5,
+          "teamAId": 12,
+          "teamBId": 2,
+          "teamA": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamB": {
+            "teamId": 2,
+            "name": "Big Reputation ",
+            "logo": "data/williams-multiverse/team-logos/ff5bc13f2cd80a1a738fe3c4be4b9611967a0f556300460c1f44ffa34a7fc6bb.svg"
+          },
+          "teamAScore": 110.2,
+          "teamBScore": 154.0,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 4,
+          "teamAId": 12,
+          "teamBId": 2,
+          "teamA": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamB": {
+            "teamId": 2,
+            "name": "Big Reputation ",
+            "logo": "data/williams-multiverse/team-logos/ff5bc13f2cd80a1a738fe3c4be4b9611967a0f556300460c1f44ffa34a7fc6bb.svg"
+          },
+          "teamAScore": 97.92,
+          "teamBScore": 123.92,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 3,
+          "teamAId": 12,
+          "teamBId": 2,
+          "teamA": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamB": {
+            "teamId": 2,
+            "name": "Big Reputation ",
+            "logo": "data/williams-multiverse/team-logos/ff5bc13f2cd80a1a738fe3c4be4b9611967a0f556300460c1f44ffa34a7fc6bb.svg"
+          },
+          "teamAScore": 114.72,
+          "teamBScore": 135.96,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 2,
+          "teamAId": 12,
+          "teamBId": 2,
+          "teamA": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamB": {
+            "teamId": 2,
+            "name": "Big Reputation ",
+            "logo": "data/williams-multiverse/team-logos/ff5bc13f2cd80a1a738fe3c4be4b9611967a0f556300460c1f44ffa34a7fc6bb.svg"
+          },
+          "teamAScore": 122.16,
+          "teamBScore": 105.72,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
+        {
+          "season": 2026,
+          "week": 1,
+          "teamAId": 12,
+          "teamBId": 2,
+          "teamA": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamB": {
+            "teamId": 2,
+            "name": "Big Reputation ",
+            "logo": "data/williams-multiverse/team-logos/ff5bc13f2cd80a1a738fe3c4be4b9611967a0f556300460c1f44ffa34a7fc6bb.svg"
+          },
+          "teamAScore": 85.92,
+          "teamBScore": 127.36,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 14,
+          "teamAId": 12,
+          "teamBId": 2,
+          "teamA": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamB": {
+            "teamId": 2,
+            "name": "Big Reputation ",
+            "logo": "data/williams-multiverse/team-logos/ff5bc13f2cd80a1a738fe3c4be4b9611967a0f556300460c1f44ffa34a7fc6bb.svg"
+          },
+          "teamAScore": 109.66,
+          "teamBScore": 135.28,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 13,
+          "teamAId": 12,
+          "teamBId": 2,
+          "teamA": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamB": {
+            "teamId": 2,
+            "name": "Big Reputation ",
+            "logo": "data/williams-multiverse/team-logos/ff5bc13f2cd80a1a738fe3c4be4b9611967a0f556300460c1f44ffa34a7fc6bb.svg"
+          },
+          "teamAScore": 77.24,
+          "teamBScore": 91.74,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
+        {
+          "season": 2025,
+          "week": 12,
+          "teamAId": 12,
+          "teamBId": 2,
+          "teamA": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamB": {
+            "teamId": 2,
+            "name": "Big Reputation ",
+            "logo": "data/williams-multiverse/team-logos/ff5bc13f2cd80a1a738fe3c4be4b9611967a0f556300460c1f44ffa34a7fc6bb.svg"
+          },
+          "teamAScore": 79.82,
+          "teamBScore": 121.52,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 11,
+          "teamAId": 12,
+          "teamBId": 2,
+          "teamA": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamB": {
+            "teamId": 2,
+            "name": "Big Reputation ",
+            "logo": "data/williams-multiverse/team-logos/ff5bc13f2cd80a1a738fe3c4be4b9611967a0f556300460c1f44ffa34a7fc6bb.svg"
+          },
+          "teamAScore": 72.32,
+          "teamBScore": 124.0,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 10,
+          "teamAId": 12,
+          "teamBId": 2,
+          "teamA": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamB": {
+            "teamId": 2,
+            "name": "Big Reputation ",
+            "logo": "data/williams-multiverse/team-logos/ff5bc13f2cd80a1a738fe3c4be4b9611967a0f556300460c1f44ffa34a7fc6bb.svg"
+          },
+          "teamAScore": 105.64,
+          "teamBScore": 106.0,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 9,
+          "teamAId": 12,
+          "teamBId": 2,
+          "teamA": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamB": {
+            "teamId": 2,
+            "name": "Big Reputation ",
+            "logo": "data/williams-multiverse/team-logos/ff5bc13f2cd80a1a738fe3c4be4b9611967a0f556300460c1f44ffa34a7fc6bb.svg"
+          },
+          "teamAScore": 101.66,
+          "teamBScore": 138.44,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 8,
+          "teamAId": 12,
+          "teamBId": 2,
+          "teamA": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamB": {
+            "teamId": 2,
+            "name": "Big Reputation ",
+            "logo": "data/williams-multiverse/team-logos/ff5bc13f2cd80a1a738fe3c4be4b9611967a0f556300460c1f44ffa34a7fc6bb.svg"
+          },
+          "teamAScore": 122.0,
+          "teamBScore": 112.48,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 7,
+          "teamAId": 12,
+          "teamBId": 2,
+          "teamA": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamB": {
+            "teamId": 2,
+            "name": "Big Reputation ",
+            "logo": "data/williams-multiverse/team-logos/ff5bc13f2cd80a1a738fe3c4be4b9611967a0f556300460c1f44ffa34a7fc6bb.svg"
+          },
+          "teamAScore": 79.38,
+          "teamBScore": 103.66,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 6,
+          "teamAId": 12,
+          "teamBId": 2,
+          "teamA": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamB": {
+            "teamId": 2,
+            "name": "Big Reputation ",
+            "logo": "data/williams-multiverse/team-logos/ff5bc13f2cd80a1a738fe3c4be4b9611967a0f556300460c1f44ffa34a7fc6bb.svg"
+          },
+          "teamAScore": 87.98,
+          "teamBScore": 63.26,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 5,
+          "teamAId": 12,
+          "teamBId": 2,
+          "teamA": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamB": {
+            "teamId": 2,
+            "name": "Big Reputation ",
+            "logo": "data/williams-multiverse/team-logos/ff5bc13f2cd80a1a738fe3c4be4b9611967a0f556300460c1f44ffa34a7fc6bb.svg"
+          },
+          "teamAScore": 101.46,
+          "teamBScore": 136.72,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 4,
+          "teamAId": 12,
+          "teamBId": 2,
+          "teamA": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamB": {
+            "teamId": 2,
+            "name": "Big Reputation ",
+            "logo": "data/williams-multiverse/team-logos/ff5bc13f2cd80a1a738fe3c4be4b9611967a0f556300460c1f44ffa34a7fc6bb.svg"
+          },
+          "teamAScore": 120.78,
+          "teamBScore": 129.24,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 3,
+          "teamAId": 12,
+          "teamBId": 2,
+          "teamA": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamB": {
+            "teamId": 2,
+            "name": "Big Reputation ",
+            "logo": "data/williams-multiverse/team-logos/ff5bc13f2cd80a1a738fe3c4be4b9611967a0f556300460c1f44ffa34a7fc6bb.svg"
+          },
+          "teamAScore": 135.72,
+          "teamBScore": 124.42,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 2,
+          "teamAId": 12,
+          "teamBId": 2,
+          "teamA": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamB": {
+            "teamId": 2,
+            "name": "Big Reputation ",
+            "logo": "data/williams-multiverse/team-logos/ff5bc13f2cd80a1a738fe3c4be4b9611967a0f556300460c1f44ffa34a7fc6bb.svg"
+          },
+          "teamAScore": 112.9,
+          "teamBScore": 95.38,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
+        {
+          "season": 2025,
+          "week": 1,
+          "teamAId": 12,
+          "teamBId": 2,
+          "teamA": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamB": {
+            "teamId": 2,
+            "name": "Big Reputation ",
+            "logo": "data/williams-multiverse/team-logos/ff5bc13f2cd80a1a738fe3c4be4b9611967a0f556300460c1f44ffa34a7fc6bb.svg"
+          },
+          "teamAScore": 127.46,
+          "teamBScore": 87.64,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        }
+      ],
+      "seasons": [
+        2026,
+        2025
+      ],
+      "seasonSummaries": {
+        "2026": {
+          "wins": 7,
+          "losses": 6,
+          "ties": 0,
+          "total": 13
+        },
+        "2025": {
+          "wins": 5,
+          "losses": 9,
+          "ties": 0,
+          "total": 14
+        }
+      }
+    }
+  }
+}

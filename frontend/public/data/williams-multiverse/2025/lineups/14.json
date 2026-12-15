@@ -1,0 +1,1792 @@
+{
+  "schemaVersion": 1,
+  "season": 2025,
+  "week": 14,
+  "teams": {
+    "11": [
+      {
+        "playerId": 4047646,
+        "name": "A.J. Brown",
+        "slot": "WR",
+        "nflTeam": "PHI",
+        "position": "WR",
+        "points": 16.0,
+        "nflOpponent": "LAC"
+      },
+      {
+        "playerId": 3040151,
+        "name": "George Kittle",
+        "slot": "TE",
+        "nflTeam": "SF",
+        "position": "TE",
+        "points": null
+      },
+      {
+        "playerId": 4241416,
+        "name": "Chuba Hubbard",
+        "slot": "BE",
+        "nflTeam": "CAR",
+        "position": "RB",
+        "points": null
+      },
+      {
+        "playerId": 4426388,
+        "name": "Jameson Williams",
+        "slot": "FLEX",
+        "nflTeam": "DET",
+        "position": "WR",
+        "points": 17.3,
+        "nflOpponent": "DAL"
+      },
+      {
+        "playerId": 3042519,
+        "name": "Aaron Jones Sr.",
+        "slot": "RB",
+        "nflTeam": "MIN",
+        "position": "RB",
+        "points": 7.6,
+        "nflOpponent": "WSH"
+      },
+      {
+        "playerId": 2977187,
+        "name": "Cooper Kupp",
+        "slot": "BE",
+        "nflTeam": "SEA",
+        "position": "WR",
+        "points": 11.5,
+        "nflOpponent": "ATL"
+      },
+      {
+        "playerId": 2976212,
+        "name": "Stefon Diggs",
+        "slot": "WR",
+        "nflTeam": "NE",
+        "position": "WR",
+        "points": null
+      },
+      {
+        "playerId": 3046779,
+        "name": "Jared Goff",
+        "slot": "QB",
+        "nflTeam": "DET",
+        "position": "QB",
+        "points": 16.16,
+        "nflOpponent": "DAL"
+      },
+      {
+        "playerId": 4877706,
+        "name": "Jayden Higgins",
+        "slot": "BE",
+        "nflTeam": "HOU",
+        "position": "WR",
+        "points": 6.4,
+        "nflOpponent": "KC"
+      },
+      {
+        "playerId": 4688813,
+        "name": "Josh Downs",
+        "slot": "BE",
+        "nflTeam": "IND",
+        "position": "WR",
+        "points": 6.3,
+        "nflOpponent": "JAX"
+      },
+      {
+        "playerId": 4369863,
+        "name": "Cedric Tillman",
+        "slot": "IR",
+        "nflTeam": "CLE",
+        "position": "WR",
+        "points": 3.3,
+        "nflOpponent": "TEN"
+      },
+      {
+        "playerId": 3059915,
+        "name": "Kareem Hunt",
+        "slot": "RB",
+        "nflTeam": "KC",
+        "position": "RB",
+        "points": 9.0,
+        "nflOpponent": "HOU"
+      },
+      {
+        "playerId": 4240657,
+        "name": "Michael Carter",
+        "slot": "BE",
+        "nflTeam": "ARI",
+        "position": "RB",
+        "points": 5.1,
+        "nflOpponent": "LAR"
+      },
+      {
+        "playerId": -16019,
+        "name": "Giants D/ST",
+        "slot": "D/ST",
+        "nflTeam": "NYG",
+        "position": "D/ST",
+        "points": null
+      },
+      {
+        "playerId": 4259147,
+        "name": "Jake Tonges",
+        "slot": "BE",
+        "nflTeam": "SF",
+        "position": "TE",
+        "points": null
+      },
+      {
+        "playerId": 8439,
+        "name": "Aaron Rodgers",
+        "slot": "BE",
+        "nflTeam": "PIT",
+        "position": "QB",
+        "points": 21.46,
+        "nflOpponent": "BAL"
+      },
+      {
+        "playerId": 4574716,
+        "name": "Harrison Mevis",
+        "slot": "K",
+        "nflTeam": "LAR",
+        "position": "K",
+        "points": 9.0,
+        "nflOpponent": "ARI"
+      }
+    ],
+    "6": [
+      {
+        "playerId": 3929630,
+        "name": "Saquon Barkley",
+        "slot": "RB",
+        "nflTeam": "PHI",
+        "position": "RB",
+        "points": 18.2,
+        "nflOpponent": "LAC"
+      },
+      {
+        "playerId": 4432773,
+        "name": "Brian Thomas Jr.",
+        "slot": "WR",
+        "nflTeam": "JAX",
+        "position": "WR",
+        "points": 11.7,
+        "nflOpponent": "IND"
+      },
+      {
+        "playerId": 4361307,
+        "name": "Trey McBride",
+        "slot": "TE",
+        "nflTeam": "ARI",
+        "position": "TE",
+        "points": 10.8,
+        "nflOpponent": "LAR"
+      },
+      {
+        "playerId": 4432710,
+        "name": "TreVeyon Henderson",
+        "slot": "BE",
+        "nflTeam": "NE",
+        "position": "RB",
+        "points": null
+      },
+      {
+        "playerId": 4429615,
+        "name": "Zay Flowers",
+        "slot": "WR",
+        "nflTeam": "BAL",
+        "position": "WR",
+        "points": 20.6,
+        "nflOpponent": "PIT"
+      },
+      {
+        "playerId": 2577417,
+        "name": "Dak Prescott",
+        "slot": "QB",
+        "nflTeam": "DAL",
+        "position": "QB",
+        "points": 18.44,
+        "nflOpponent": "DET"
+      },
+      {
+        "playerId": 4361529,
+        "name": "Isiah Pacheco",
+        "slot": "RB",
+        "nflTeam": "KC",
+        "position": "RB",
+        "points": 3.0,
+        "nflOpponent": "HOU"
+      },
+      {
+        "playerId": 4701936,
+        "name": "Matthew Golden",
+        "slot": "BE",
+        "nflTeam": "GB",
+        "position": "WR",
+        "points": 0.0,
+        "nflOpponent": "CHI"
+      },
+      {
+        "playerId": 3116385,
+        "name": "Joe Mixon",
+        "slot": "IR",
+        "nflTeam": "HOU",
+        "position": "RB",
+        "points": 0.0,
+        "nflOpponent": "KC"
+      },
+      {
+        "playerId": 4685279,
+        "name": "Jaydon Blue",
+        "slot": "BE",
+        "nflTeam": "DAL",
+        "position": "RB",
+        "points": 0.0,
+        "nflOpponent": "DET"
+      },
+      {
+        "playerId": 2576925,
+        "name": "Darren Waller",
+        "slot": "BE",
+        "nflTeam": "MIA",
+        "position": "TE",
+        "points": 2.7,
+        "nflOpponent": "NYJ"
+      },
+      {
+        "playerId": 4882093,
+        "name": "Bhayshul Tuten",
+        "slot": "BE",
+        "nflTeam": "JAX",
+        "position": "RB",
+        "points": -1.5,
+        "nflOpponent": "IND"
+      },
+      {
+        "playerId": 4429025,
+        "name": "Quentin Johnston",
+        "slot": "FLEX",
+        "nflTeam": "LAC",
+        "position": "WR",
+        "points": 2.8,
+        "nflOpponent": "PHI"
+      },
+      {
+        "playerId": 17427,
+        "name": "Cairo Santos",
+        "slot": "K",
+        "nflTeam": "CHI",
+        "position": "K",
+        "points": 8.0,
+        "nflOpponent": "GB"
+      },
+      {
+        "playerId": 3912547,
+        "name": "Sam Darnold",
+        "slot": "BE",
+        "nflTeam": "SEA",
+        "position": "QB",
+        "points": 22.26,
+        "nflOpponent": "ATL"
+      },
+      {
+        "playerId": 4431268,
+        "name": "Chimere Dike",
+        "slot": "BE",
+        "nflTeam": "TEN",
+        "position": "WR",
+        "points": 13.4,
+        "nflOpponent": "CLE"
+      },
+      {
+        "playerId": -16010,
+        "name": "Titans D/ST",
+        "slot": "D/ST",
+        "nflTeam": "TEN",
+        "position": "D/ST",
+        "points": 4.0,
+        "nflOpponent": "CLE"
+      }
+    ],
+    "7": [
+      {
+        "playerId": 3043078,
+        "name": "Derrick Henry",
+        "slot": "RB",
+        "nflTeam": "BAL",
+        "position": "RB",
+        "points": 11.2,
+        "nflOpponent": "PIT"
+      },
+      {
+        "playerId": 4047365,
+        "name": "Josh Jacobs",
+        "slot": "RB",
+        "nflTeam": "GB",
+        "position": "RB",
+        "points": 17.2,
+        "nflOpponent": "CHI"
+      },
+      {
+        "playerId": 4612826,
+        "name": "Ladd McConkey",
+        "slot": "BE",
+        "nflTeam": "LAC",
+        "position": "WR",
+        "points": 2.2,
+        "nflOpponent": "PHI"
+      },
+      {
+        "playerId": 4040715,
+        "name": "Jalen Hurts",
+        "slot": "QB",
+        "nflTeam": "PHI",
+        "position": "QB",
+        "points": 0.4,
+        "nflOpponent": "LAC"
+      },
+      {
+        "playerId": 3128429,
+        "name": "Courtland Sutton",
+        "slot": "WR",
+        "nflTeam": "DEN",
+        "position": "WR",
+        "points": 12.2,
+        "nflOpponent": "LV"
+      },
+      {
+        "playerId": 4428331,
+        "name": "Rashee Rice",
+        "slot": "WR",
+        "nflTeam": "KC",
+        "position": "WR",
+        "points": 7.4,
+        "nflOpponent": "HOU"
+      },
+      {
+        "playerId": 4569987,
+        "name": "Jaylen Warren",
+        "slot": "BE",
+        "nflTeam": "PIT",
+        "position": "RB",
+        "points": 15.2,
+        "nflOpponent": "BAL"
+      },
+      {
+        "playerId": 3886598,
+        "name": "Jauan Jennings",
+        "slot": "BE",
+        "nflTeam": "SF",
+        "position": "WR",
+        "points": null
+      },
+      {
+        "playerId": 4036378,
+        "name": "Jordan Love",
+        "slot": "BE",
+        "nflTeam": "GB",
+        "position": "QB",
+        "points": 19.26,
+        "nflOpponent": "CHI"
+      },
+      {
+        "playerId": 4569587,
+        "name": "Wan'Dale Robinson",
+        "slot": "BE",
+        "nflTeam": "NYG",
+        "position": "WR",
+        "points": null
+      },
+      {
+        "playerId": 15835,
+        "name": "Zach Ertz",
+        "slot": "TE",
+        "nflTeam": "WSH",
+        "position": "TE",
+        "points": 2.1,
+        "nflOpponent": "MIN"
+      },
+      {
+        "playerId": 3121422,
+        "name": "Terry McLaurin",
+        "slot": "FLEX",
+        "nflTeam": "WSH",
+        "position": "WR",
+        "points": 7.1,
+        "nflOpponent": "MIN"
+      },
+      {
+        "playerId": 4430968,
+        "name": "Kimani Vidal",
+        "slot": "BE",
+        "nflTeam": "LAC",
+        "position": "RB",
+        "points": 11.4,
+        "nflOpponent": "PHI"
+      },
+      {
+        "playerId": -16014,
+        "name": "Rams D/ST",
+        "slot": "D/ST",
+        "nflTeam": "LAR",
+        "position": "D/ST",
+        "points": 6.0,
+        "nflOpponent": "ARI"
+      },
+      {
+        "playerId": -16005,
+        "name": "Browns D/ST",
+        "slot": "BE",
+        "nflTeam": "CLE",
+        "position": "D/ST",
+        "points": 4.0,
+        "nflOpponent": "TEN"
+      },
+      {
+        "playerId": 2971573,
+        "name": "Ka'imi Fairbairn",
+        "slot": "K",
+        "nflTeam": "HOU",
+        "position": "K",
+        "points": 8.0,
+        "nflOpponent": "KC"
+      }
+    ],
+    "10": [
+      {
+        "playerId": 3117251,
+        "name": "Christian McCaffrey",
+        "slot": "BE",
+        "nflTeam": "SF",
+        "position": "RB",
+        "points": null
+      },
+      {
+        "playerId": 4890973,
+        "name": "Ashton Jeanty",
+        "slot": "RB",
+        "nflTeam": "LV",
+        "position": "RB",
+        "points": 5.8,
+        "nflOpponent": "DEN"
+      },
+      {
+        "playerId": 3915416,
+        "name": "DJ Moore",
+        "slot": "WR",
+        "nflTeam": "CHI",
+        "position": "WR",
+        "points": 0.6,
+        "nflOpponent": "GB"
+      },
+      {
+        "playerId": 3139477,
+        "name": "Patrick Mahomes",
+        "slot": "QB",
+        "nflTeam": "KC",
+        "position": "QB",
+        "points": 6.3,
+        "nflOpponent": "HOU"
+      },
+      {
+        "playerId": 3116365,
+        "name": "Mark Andrews",
+        "slot": "TE",
+        "nflTeam": "BAL",
+        "position": "TE",
+        "points": 1.9,
+        "nflOpponent": "PIT"
+      },
+      {
+        "playerId": 4569173,
+        "name": "Rhamondre Stevenson",
+        "slot": "BE",
+        "nflTeam": "NE",
+        "position": "RB",
+        "points": null
+      },
+      {
+        "playerId": 4038941,
+        "name": "Justin Herbert",
+        "slot": "BE",
+        "nflTeam": "LAC",
+        "position": "QB",
+        "points": 12.16,
+        "nflOpponent": "PHI"
+      },
+      {
+        "playerId": 3055899,
+        "name": "Harrison Butker",
+        "slot": "K",
+        "nflTeam": "KC",
+        "position": "K",
+        "points": 3.0,
+        "nflOpponent": "HOU"
+      },
+      {
+        "playerId": 4428718,
+        "name": "Tre Tucker",
+        "slot": "WR",
+        "nflTeam": "LV",
+        "position": "WR",
+        "points": 4.4,
+        "nflOpponent": "DEN"
+      },
+      {
+        "playerId": 4371733,
+        "name": "Kenneth Gainwell",
+        "slot": "RB",
+        "nflTeam": "PIT",
+        "position": "RB",
+        "points": 16.2,
+        "nflOpponent": "BAL"
+      },
+      {
+        "playerId": 4431280,
+        "name": "Troy Franklin",
+        "slot": "FLEX",
+        "nflTeam": "DEN",
+        "position": "WR",
+        "points": 4.1,
+        "nflOpponent": "LV"
+      },
+      {
+        "playerId": 4429086,
+        "name": "Michael Mayer",
+        "slot": "BE",
+        "nflTeam": "LV",
+        "position": "TE",
+        "points": 0.0,
+        "nflOpponent": "DEN"
+      },
+      {
+        "playerId": 4243389,
+        "name": "Calvin Austin III",
+        "slot": "BE",
+        "nflTeam": "PIT",
+        "position": "WR",
+        "points": 4.1,
+        "nflOpponent": "BAL"
+      },
+      {
+        "playerId": -16033,
+        "name": "Ravens D/ST",
+        "slot": "D/ST",
+        "nflTeam": "BAL",
+        "position": "D/ST",
+        "points": 0.0,
+        "nflOpponent": "PIT"
+      },
+      {
+        "playerId": 16339,
+        "name": "Brandon McManus",
+        "slot": "BE",
+        "nflTeam": "GB",
+        "position": "K",
+        "points": 4.0,
+        "nflOpponent": "CHI"
+      }
+    ],
+    "1": [
+      {
+        "playerId": 4430807,
+        "name": "Bijan Robinson",
+        "slot": "RB",
+        "nflTeam": "ATL",
+        "position": "RB",
+        "points": 9.4,
+        "nflOpponent": "SEA"
+      },
+      {
+        "playerId": 4426502,
+        "name": "Drake London",
+        "slot": "BE",
+        "nflTeam": "ATL",
+        "position": "WR",
+        "points": 0.0,
+        "nflOpponent": "SEA"
+      },
+      {
+        "playerId": 4430737,
+        "name": "Kyren Williams",
+        "slot": "RB",
+        "nflTeam": "LAR",
+        "position": "RB",
+        "points": 17.7,
+        "nflOpponent": "ARI"
+      },
+      {
+        "playerId": 4685382,
+        "name": "Omarion Hampton",
+        "slot": "FLEX",
+        "nflTeam": "LAC",
+        "position": "RB",
+        "points": 14.7,
+        "nflOpponent": "PHI"
+      },
+      {
+        "playerId": 4426354,
+        "name": "George Pickens",
+        "slot": "WR",
+        "nflTeam": "DAL",
+        "position": "WR",
+        "points": 8.7,
+        "nflOpponent": "DET"
+      },
+      {
+        "playerId": 3916433,
+        "name": "Jakobi Meyers",
+        "slot": "BE",
+        "nflTeam": "JAX",
+        "position": "WR",
+        "points": 14.8,
+        "nflOpponent": "IND"
+      },
+      {
+        "playerId": 4429205,
+        "name": "Jordan Addison",
+        "slot": "WR",
+        "nflTeam": "MIN",
+        "position": "WR",
+        "points": 10.2,
+        "nflOpponent": "WSH"
+      },
+      {
+        "playerId": 4373626,
+        "name": "Tyler Allgeier",
+        "slot": "BE",
+        "nflTeam": "ATL",
+        "position": "RB",
+        "points": 8.7,
+        "nflOpponent": "SEA"
+      },
+      {
+        "playerId": 4431459,
+        "name": "Tyler Warren",
+        "slot": "TE",
+        "nflTeam": "IND",
+        "position": "TE",
+        "points": 3.7,
+        "nflOpponent": "JAX"
+      },
+      {
+        "playerId": 4431452,
+        "name": "Drake Maye",
+        "slot": "BE",
+        "nflTeam": "NE",
+        "position": "QB",
+        "points": null
+      },
+      {
+        "playerId": 4360438,
+        "name": "Brandon Aiyuk",
+        "slot": "IR",
+        "nflTeam": "SF",
+        "position": "WR",
+        "points": null
+      },
+      {
+        "playerId": 4429096,
+        "name": "Blake Corum",
+        "slot": "BE",
+        "nflTeam": "LAR",
+        "position": "RB",
+        "points": 26.1,
+        "nflOpponent": "ARI"
+      },
+      {
+        "playerId": 4428557,
+        "name": "Tyjae Spears",
+        "slot": "BE",
+        "nflTeam": "TEN",
+        "position": "RB",
+        "points": 6.7,
+        "nflOpponent": "CLE"
+      },
+      {
+        "playerId": 4360516,
+        "name": "Tyrone Tracy Jr.",
+        "slot": "BE",
+        "nflTeam": "NYG",
+        "position": "RB",
+        "points": null
+      },
+      {
+        "playerId": 2473037,
+        "name": "Jason Myers",
+        "slot": "K",
+        "nflTeam": "SEA",
+        "position": "K",
+        "points": 14.0,
+        "nflOpponent": "ATL"
+      },
+      {
+        "playerId": 14163,
+        "name": "Tyrod Taylor",
+        "slot": "QB",
+        "nflTeam": "NYJ",
+        "position": "QB",
+        "points": -1.76,
+        "nflOpponent": "MIA"
+      },
+      {
+        "playerId": -16027,
+        "name": "Buccaneers D/ST",
+        "slot": "D/ST",
+        "nflTeam": "TB",
+        "position": "D/ST",
+        "points": 7.0,
+        "nflOpponent": "NO"
+      }
+    ],
+    "5": [
+      {
+        "playerId": 4429795,
+        "name": "Jahmyr Gibbs",
+        "slot": "RB",
+        "nflTeam": "DET",
+        "position": "RB",
+        "points": 37.0,
+        "nflOpponent": "DAL"
+      },
+      {
+        "playerId": 4432665,
+        "name": "Brock Bowers",
+        "slot": "TE",
+        "nflTeam": "LV",
+        "position": "TE",
+        "points": 14.6,
+        "nflOpponent": "DEN"
+      },
+      {
+        "playerId": 4596448,
+        "name": "Bucky Irving",
+        "slot": "RB",
+        "nflTeam": "TB",
+        "position": "RB",
+        "points": 16.1,
+        "nflOpponent": "NO"
+      },
+      {
+        "playerId": 4569618,
+        "name": "Garrett Wilson",
+        "slot": "IR",
+        "nflTeam": "NYJ",
+        "position": "WR",
+        "points": 0.0,
+        "nflOpponent": "MIA"
+      },
+      {
+        "playerId": 4047650,
+        "name": "DK Metcalf",
+        "slot": "WR",
+        "nflTeam": "PIT",
+        "position": "WR",
+        "points": 21.8,
+        "nflOpponent": "BAL"
+      },
+      {
+        "playerId": 3052587,
+        "name": "Baker Mayfield",
+        "slot": "QB",
+        "nflTeam": "TB",
+        "position": "QB",
+        "points": 11.08,
+        "nflOpponent": "NO"
+      },
+      {
+        "playerId": 4685472,
+        "name": "Tetairoa McMillan",
+        "slot": "BE",
+        "nflTeam": "CAR",
+        "position": "WR",
+        "points": null
+      },
+      {
+        "playerId": 4697815,
+        "name": "Rachaad White",
+        "slot": "BE",
+        "nflTeam": "TB",
+        "position": "RB",
+        "points": 6.5,
+        "nflOpponent": "NO"
+      },
+      {
+        "playerId": 4689114,
+        "name": "Jaxson Dart",
+        "slot": "BE",
+        "nflTeam": "NYG",
+        "position": "QB",
+        "points": null
+      },
+      {
+        "playerId": 4429148,
+        "name": "Theo Johnson",
+        "slot": "BE",
+        "nflTeam": "NYG",
+        "position": "TE",
+        "points": null
+      },
+      {
+        "playerId": -16026,
+        "name": "Seahawks D/ST",
+        "slot": "D/ST",
+        "nflTeam": "SEA",
+        "position": "D/ST",
+        "points": 20.0,
+        "nflOpponent": "ATL"
+      },
+      {
+        "playerId": 17372,
+        "name": "Chris Boswell",
+        "slot": "K",
+        "nflTeam": "PIT",
+        "position": "K",
+        "points": 9.0,
+        "nflOpponent": "BAL"
+      },
+      {
+        "playerId": 4239993,
+        "name": "Tee Higgins",
+        "slot": "WR",
+        "nflTeam": "CIN",
+        "position": "WR",
+        "points": 27.2,
+        "nflOpponent": "BUF"
+      },
+      {
+        "playerId": 4427728,
+        "name": "Bam Knight",
+        "slot": "BE",
+        "nflTeam": "ARI",
+        "position": "RB",
+        "points": 6.4,
+        "nflOpponent": "LAR"
+      },
+      {
+        "playerId": 4608686,
+        "name": "Kyle Monangai",
+        "slot": "FLEX",
+        "nflTeam": "CHI",
+        "position": "RB",
+        "points": 8.7,
+        "nflOpponent": "GB"
+      },
+      {
+        "playerId": 4432620,
+        "name": "Parker Washington",
+        "slot": "BE",
+        "nflTeam": "JAX",
+        "position": "WR",
+        "points": 0.0,
+        "nflOpponent": "IND"
+      },
+      {
+        "playerId": 2578570,
+        "name": "Jacoby Brissett",
+        "slot": "BE",
+        "nflTeam": "ARI",
+        "position": "QB",
+        "points": 19.04,
+        "nflOpponent": "LAR"
+      }
+    ],
+    "2": [
+      {
+        "playerId": 4426515,
+        "name": "Puka Nacua",
+        "slot": "WR",
+        "nflTeam": "LAR",
+        "position": "WR",
+        "points": 35.7,
+        "nflOpponent": "ARI"
+      },
+      {
+        "playerId": 4258173,
+        "name": "Nico Collins",
+        "slot": "WR",
+        "nflTeam": "HOU",
+        "position": "WR",
+        "points": 16.1,
+        "nflOpponent": "KC"
+      },
+      {
+        "playerId": 4362238,
+        "name": "Chase Brown",
+        "slot": "RB",
+        "nflTeam": "CIN",
+        "position": "RB",
+        "points": 18.5,
+        "nflOpponent": "BUF"
+      },
+      {
+        "playerId": 4683062,
+        "name": "Xavier Worthy",
+        "slot": "BE",
+        "nflTeam": "KC",
+        "position": "WR",
+        "points": 8.5,
+        "nflOpponent": "HOU"
+      },
+      {
+        "playerId": 4036133,
+        "name": "T.J. Hockenson",
+        "slot": "BE",
+        "nflTeam": "MIN",
+        "position": "TE",
+        "points": 9.2,
+        "nflOpponent": "WSH"
+      },
+      {
+        "playerId": 4035687,
+        "name": "Michael Pittman Jr.",
+        "slot": "FLEX",
+        "nflTeam": "IND",
+        "position": "WR",
+        "points": 16.9,
+        "nflOpponent": "JAX"
+      },
+      {
+        "playerId": 4426338,
+        "name": "Bo Nix",
+        "slot": "QB",
+        "nflTeam": "DEN",
+        "position": "QB",
+        "points": 15.98,
+        "nflOpponent": "LV"
+      },
+      {
+        "playerId": 4635008,
+        "name": "Keon Coleman",
+        "slot": "BE",
+        "nflTeam": "BUF",
+        "position": "WR",
+        "points": 3.6,
+        "nflOpponent": "CIN"
+      },
+      {
+        "playerId": 4239996,
+        "name": "Travis Etienne Jr.",
+        "slot": "RB",
+        "nflTeam": "JAX",
+        "position": "RB",
+        "points": 21.2,
+        "nflOpponent": "IND"
+      },
+      {
+        "playerId": 12483,
+        "name": "Matthew Stafford",
+        "slot": "BE",
+        "nflTeam": "LAR",
+        "position": "QB",
+        "points": 23.24,
+        "nflOpponent": "ARI"
+      },
+      {
+        "playerId": -16009,
+        "name": "Packers D/ST",
+        "slot": "BE",
+        "nflTeam": "GB",
+        "position": "D/ST",
+        "points": 3.0,
+        "nflOpponent": "CHI"
+      },
+      {
+        "playerId": 4429275,
+        "name": "Trey Benson",
+        "slot": "IR",
+        "nflTeam": "ARI",
+        "position": "RB",
+        "points": 0.0,
+        "nflOpponent": "LAR"
+      },
+      {
+        "playerId": -16011,
+        "name": "Colts D/ST",
+        "slot": "D/ST",
+        "nflTeam": "IND",
+        "position": "D/ST",
+        "points": 0.0,
+        "nflOpponent": "JAX"
+      },
+      {
+        "playerId": 4243331,
+        "name": "Cade Otton",
+        "slot": "TE",
+        "nflTeam": "TB",
+        "position": "TE",
+        "points": 4.9,
+        "nflOpponent": "NO"
+      },
+      {
+        "playerId": 2985659,
+        "name": "Wil Lutz",
+        "slot": "K",
+        "nflTeam": "DEN",
+        "position": "K",
+        "points": 6.0,
+        "nflOpponent": "LV"
+      },
+      {
+        "playerId": 4596602,
+        "name": "Brashard Smith",
+        "slot": "BE",
+        "nflTeam": "KC",
+        "position": "RB",
+        "points": 0.7,
+        "nflOpponent": "HOU"
+      },
+      {
+        "playerId": 4362478,
+        "name": "Emari Demercado",
+        "slot": "BE",
+        "nflTeam": "ARI",
+        "position": "RB",
+        "points": 0.0,
+        "nflOpponent": "LAR"
+      }
+    ],
+    "9": [
+      {
+        "playerId": 4262921,
+        "name": "Justin Jefferson",
+        "slot": "WR",
+        "nflTeam": "MIN",
+        "position": "WR",
+        "points": 3.1,
+        "nflOpponent": "WSH"
+      },
+      {
+        "playerId": 4426348,
+        "name": "Jayden Daniels",
+        "slot": "BE",
+        "nflTeam": "WSH",
+        "position": "QB",
+        "points": 2.72,
+        "nflOpponent": "MIN"
+      },
+      {
+        "playerId": 4241478,
+        "name": "DeVonta Smith",
+        "slot": "FLEX",
+        "nflTeam": "PHI",
+        "position": "WR",
+        "points": 7.7,
+        "nflOpponent": "LAC"
+      },
+      {
+        "playerId": 4568490,
+        "name": "RJ Harvey",
+        "slot": "RB",
+        "nflTeam": "DEN",
+        "position": "RB",
+        "points": 22.0,
+        "nflOpponent": "LV"
+      },
+      {
+        "playerId": 4361579,
+        "name": "Javonte Williams",
+        "slot": "RB",
+        "nflTeam": "DAL",
+        "position": "RB",
+        "points": 14.7,
+        "nflOpponent": "DET"
+      },
+      {
+        "playerId": 3126486,
+        "name": "Deebo Samuel",
+        "slot": "WR",
+        "nflTeam": "WSH",
+        "position": "WR",
+        "points": 6.7,
+        "nflOpponent": "MIN"
+      },
+      {
+        "playerId": 4360248,
+        "name": "Kyle Pitts Sr.",
+        "slot": "BE",
+        "nflTeam": "ATL",
+        "position": "TE",
+        "points": 15.0,
+        "nflOpponent": "SEA"
+      },
+      {
+        "playerId": 3050478,
+        "name": "Jake Elliott",
+        "slot": "BE",
+        "nflTeam": "PHI",
+        "position": "K",
+        "points": 16.0,
+        "nflOpponent": "LAC"
+      },
+      {
+        "playerId": -16008,
+        "name": "Lions D/ST",
+        "slot": "BE",
+        "nflTeam": "DET",
+        "position": "D/ST",
+        "points": 7.0,
+        "nflOpponent": "DAL"
+      },
+      {
+        "playerId": 4429059,
+        "name": "Woody Marks",
+        "slot": "BE",
+        "nflTeam": "HOU",
+        "position": "RB",
+        "points": 15.6,
+        "nflOpponent": "KC"
+      },
+      {
+        "playerId": 3117256,
+        "name": "Dalton Schultz",
+        "slot": "TE",
+        "nflTeam": "HOU",
+        "position": "TE",
+        "points": 5.2,
+        "nflOpponent": "KC"
+      },
+      {
+        "playerId": 4038815,
+        "name": "Rico Dowdle",
+        "slot": "BE",
+        "nflTeam": "CAR",
+        "position": "RB",
+        "points": null
+      },
+      {
+        "playerId": 4697745,
+        "name": "Tyler Loop",
+        "slot": "K",
+        "nflTeam": "BAL",
+        "position": "K",
+        "points": 10.0,
+        "nflOpponent": "PIT"
+      },
+      {
+        "playerId": -16023,
+        "name": "Steelers D/ST",
+        "slot": "D/ST",
+        "nflTeam": "PIT",
+        "position": "D/ST",
+        "points": 1.0,
+        "nflOpponent": "BAL"
+      },
+      {
+        "playerId": 4430871,
+        "name": "Sean Tucker",
+        "slot": "BE",
+        "nflTeam": "TB",
+        "position": "RB",
+        "points": 8.9,
+        "nflOpponent": "NO"
+      },
+      {
+        "playerId": 2576980,
+        "name": "Marcus Mariota",
+        "slot": "QB",
+        "nflTeam": "WSH",
+        "position": "QB",
+        "points": -2.1,
+        "nflOpponent": "MIN"
+      }
+    ],
+    "4": [
+      {
+        "playerId": 4429160,
+        "name": "De'Von Achane",
+        "slot": "RB",
+        "nflTeam": "MIA",
+        "position": "RB",
+        "points": 17.5,
+        "nflOpponent": "NYJ"
+      },
+      {
+        "playerId": 3918298,
+        "name": "Josh Allen",
+        "slot": "QB",
+        "nflTeam": "BUF",
+        "position": "QB",
+        "points": 37.84,
+        "nflOpponent": "CIN"
+      },
+      {
+        "playerId": 16800,
+        "name": "Davante Adams",
+        "slot": "WR",
+        "nflTeam": "LAR",
+        "position": "WR",
+        "points": 6.9,
+        "nflOpponent": "ARI"
+      },
+      {
+        "playerId": 4567048,
+        "name": "Kenneth Walker III",
+        "slot": "RB",
+        "nflTeam": "SEA",
+        "position": "RB",
+        "points": 3.8,
+        "nflOpponent": "ATL"
+      },
+      {
+        "playerId": 4241463,
+        "name": "Jerry Jeudy",
+        "slot": "BE",
+        "nflTeam": "CLE",
+        "position": "WR",
+        "points": 16.6,
+        "nflOpponent": "TEN"
+      },
+      {
+        "playerId": 4430027,
+        "name": "Sam LaPorta",
+        "slot": "IR",
+        "nflTeam": "DET",
+        "position": "TE",
+        "points": 0.0,
+        "nflOpponent": "DAL"
+      },
+      {
+        "playerId": 3916148,
+        "name": "Tony Pollard",
+        "slot": "BE",
+        "nflTeam": "TEN",
+        "position": "RB",
+        "points": 28.1,
+        "nflOpponent": "CLE"
+      },
+      {
+        "playerId": 4361741,
+        "name": "Brock Purdy",
+        "slot": "BE",
+        "nflTeam": "SF",
+        "position": "QB",
+        "points": null
+      },
+      {
+        "playerId": 4032473,
+        "name": "Rashid Shaheed",
+        "slot": "BE",
+        "nflTeam": "SEA",
+        "position": "WR",
+        "points": 16.7,
+        "nflOpponent": "ATL"
+      },
+      {
+        "playerId": 4362081,
+        "name": "Cameron Dicker",
+        "slot": "K",
+        "nflTeam": "LAC",
+        "position": "K",
+        "points": 20.0,
+        "nflOpponent": "PHI"
+      },
+      {
+        "playerId": 4242355,
+        "name": "Jake Ferguson",
+        "slot": "TE",
+        "nflTeam": "DAL",
+        "position": "TE",
+        "points": 10.8,
+        "nflOpponent": "DET"
+      },
+      {
+        "playerId": -16034,
+        "name": "Texans D/ST",
+        "slot": "D/ST",
+        "nflTeam": "HOU",
+        "position": "D/ST",
+        "points": 13.0,
+        "nflOpponent": "KC"
+      },
+      {
+        "playerId": 3046439,
+        "name": "Hunter Henry",
+        "slot": "BE",
+        "nflTeam": "NE",
+        "position": "TE",
+        "points": null
+      },
+      {
+        "playerId": 4360761,
+        "name": "Michael Wilson",
+        "slot": "WR",
+        "nflTeam": "ARI",
+        "position": "WR",
+        "points": 37.2,
+        "nflOpponent": "LAR"
+      },
+      {
+        "playerId": 4569923,
+        "name": "Andy Borregales",
+        "slot": "BE",
+        "nflTeam": "NE",
+        "position": "K",
+        "points": null
+      },
+      {
+        "playerId": 4040655,
+        "name": "Darnell Mooney",
+        "slot": "BE",
+        "nflTeam": "ATL",
+        "position": "WR",
+        "points": 1.6,
+        "nflOpponent": "SEA"
+      },
+      {
+        "playerId": 4597500,
+        "name": "Adonai Mitchell",
+        "slot": "FLEX",
+        "nflTeam": "NYJ",
+        "position": "WR",
+        "points": 3.4,
+        "nflOpponent": "MIA"
+      }
+    ],
+    "8": [
+      {
+        "playerId": 4374302,
+        "name": "Amon-Ra St. Brown",
+        "slot": "BE",
+        "nflTeam": "DET",
+        "position": "WR",
+        "points": 15.2,
+        "nflOpponent": "DAL"
+      },
+      {
+        "playerId": 4242335,
+        "name": "Jonathan Taylor",
+        "slot": "RB",
+        "nflTeam": "IND",
+        "position": "RB",
+        "points": 11.4,
+        "nflOpponent": "JAX"
+      },
+      {
+        "playerId": 3915511,
+        "name": "Joe Burrow",
+        "slot": "QB",
+        "nflTeam": "CIN",
+        "position": "QB",
+        "points": 23.36,
+        "nflOpponent": "BUF"
+      },
+      {
+        "playerId": 15847,
+        "name": "Travis Kelce",
+        "slot": "TE",
+        "nflTeam": "KC",
+        "position": "TE",
+        "points": 1.8,
+        "nflOpponent": "HOU"
+      },
+      {
+        "playerId": 4259545,
+        "name": "D'Andre Swift",
+        "slot": "RB",
+        "nflTeam": "CHI",
+        "position": "RB",
+        "points": 11.2,
+        "nflOpponent": "GB"
+      },
+      {
+        "playerId": 4372016,
+        "name": "Jaylen Waddle",
+        "slot": "WR",
+        "nflTeam": "MIA",
+        "position": "WR",
+        "points": 18.1,
+        "nflOpponent": "NYJ"
+      },
+      {
+        "playerId": 4567750,
+        "name": "Emeka Egbuka",
+        "slot": "WR",
+        "nflTeam": "TB",
+        "position": "WR",
+        "points": 3.5,
+        "nflOpponent": "NO"
+      },
+      {
+        "playerId": 4385690,
+        "name": "Dalton Kincaid",
+        "slot": "BE",
+        "nflTeam": "BUF",
+        "position": "TE",
+        "points": 14.1,
+        "nflOpponent": "CIN"
+      },
+      {
+        "playerId": 15818,
+        "name": "Keenan Allen",
+        "slot": "BE",
+        "nflTeam": "LAC",
+        "position": "WR",
+        "points": 5.2,
+        "nflOpponent": "PHI"
+      },
+      {
+        "playerId": 4426385,
+        "name": "Zach Charbonnet",
+        "slot": "BE",
+        "nflTeam": "SEA",
+        "position": "RB",
+        "points": 8.6,
+        "nflOpponent": "ATL"
+      },
+      {
+        "playerId": 3150744,
+        "name": "Chase McLaughlin",
+        "slot": "BE",
+        "nflTeam": "TB",
+        "position": "K",
+        "points": 9.0,
+        "nflOpponent": "NO"
+      },
+      {
+        "playerId": 4360939,
+        "name": "Rashod Bateman",
+        "slot": "BE",
+        "nflTeam": "BAL",
+        "position": "WR",
+        "points": 4.3,
+        "nflOpponent": "PIT"
+      },
+      {
+        "playerId": 3917792,
+        "name": "Daniel Jones",
+        "slot": "BE",
+        "nflTeam": "IND",
+        "position": "QB",
+        "points": 0.8,
+        "nflOpponent": "JAX"
+      },
+      {
+        "playerId": 4360234,
+        "name": "Evan McPherson",
+        "slot": "K",
+        "nflTeam": "CIN",
+        "position": "K",
+        "points": 4.0,
+        "nflOpponent": "BUF"
+      },
+      {
+        "playerId": 4248528,
+        "name": "Christian Watson",
+        "slot": "FLEX",
+        "nflTeam": "GB",
+        "position": "WR",
+        "points": 24.9,
+        "nflOpponent": "CHI"
+      },
+      {
+        "playerId": -16028,
+        "name": "Commanders D/ST",
+        "slot": "D/ST",
+        "nflTeam": "WSH",
+        "position": "D/ST",
+        "points": 3.0,
+        "nflOpponent": "MIN"
+      }
+    ],
+    "3": [
+      {
+        "playerId": 4362628,
+        "name": "Ja'Marr Chase",
+        "slot": "FLEX",
+        "nflTeam": "CIN",
+        "position": "WR",
+        "points": 10.2,
+        "nflOpponent": "BUF"
+      },
+      {
+        "playerId": 4430878,
+        "name": "Jaxon Smith-Njigba",
+        "slot": "WR",
+        "nflTeam": "SEA",
+        "position": "WR",
+        "points": 28.1,
+        "nflOpponent": "ATL"
+      },
+      {
+        "playerId": 3054850,
+        "name": "Alvin Kamara",
+        "slot": "BE",
+        "nflTeam": "NO",
+        "position": "RB",
+        "points": 0.0,
+        "nflOpponent": "TB"
+      },
+      {
+        "playerId": 4432708,
+        "name": "Marvin Harrison Jr.",
+        "slot": "BE",
+        "nflTeam": "ARI",
+        "position": "WR",
+        "points": 0.0,
+        "nflOpponent": "LAR"
+      },
+      {
+        "playerId": 4427366,
+        "name": "Breece Hall",
+        "slot": "RB",
+        "nflTeam": "NYJ",
+        "position": "RB",
+        "points": 4.3,
+        "nflOpponent": "MIA"
+      },
+      {
+        "playerId": 4361370,
+        "name": "Chris Olave",
+        "slot": "WR",
+        "nflTeam": "NO",
+        "position": "WR",
+        "points": 6.0,
+        "nflOpponent": "TB"
+      },
+      {
+        "playerId": 4241985,
+        "name": "J.K. Dobbins",
+        "slot": "BE",
+        "nflTeam": "DEN",
+        "position": "RB",
+        "points": 0.0,
+        "nflOpponent": "LV"
+      },
+      {
+        "playerId": 3121023,
+        "name": "Dallas Goedert",
+        "slot": "TE",
+        "nflTeam": "PHI",
+        "position": "TE",
+        "points": 15.8,
+        "nflOpponent": "LAC"
+      },
+      {
+        "playerId": 4685702,
+        "name": "Quinshon Judkins",
+        "slot": "RB",
+        "nflTeam": "CLE",
+        "position": "RB",
+        "points": 9.4,
+        "nflOpponent": "TEN"
+      },
+      {
+        "playerId": 3953687,
+        "name": "Brandon Aubrey",
+        "slot": "K",
+        "nflTeam": "DAL",
+        "position": "K",
+        "points": 24.0,
+        "nflOpponent": "DET"
+      },
+      {
+        "playerId": 4432577,
+        "name": "C.J. Stroud",
+        "slot": "BE",
+        "nflTeam": "HOU",
+        "position": "QB",
+        "points": 12.62,
+        "nflOpponent": "KC"
+      },
+      {
+        "playerId": 5083076,
+        "name": "Harold Fannin Jr.",
+        "slot": "BE",
+        "nflTeam": "CLE",
+        "position": "TE",
+        "points": 25.4,
+        "nflOpponent": "TEN"
+      },
+      {
+        "playerId": -16002,
+        "name": "Bills D/ST",
+        "slot": "D/ST",
+        "nflTeam": "BUF",
+        "position": "D/ST",
+        "points": 10.0,
+        "nflOpponent": "CIN"
+      },
+      {
+        "playerId": -16012,
+        "name": "Chiefs D/ST",
+        "slot": "BE",
+        "nflTeam": "KC",
+        "position": "D/ST",
+        "points": 5.0,
+        "nflOpponent": "HOU"
+      },
+      {
+        "playerId": 11122,
+        "name": "Matt Prater",
+        "slot": "BE",
+        "nflTeam": "BUF",
+        "position": "K",
+        "points": 7.0,
+        "nflOpponent": "CIN"
+      },
+      {
+        "playerId": 4431611,
+        "name": "Caleb Williams",
+        "slot": "QB",
+        "nflTeam": "CHI",
+        "position": "QB",
+        "points": 14.94,
+        "nflOpponent": "GB"
+      }
+    ],
+    "12": [
+      {
+        "playerId": 4241389,
+        "name": "CeeDee Lamb",
+        "slot": "WR",
+        "nflTeam": "DAL",
+        "position": "WR",
+        "points": 18.1,
+        "nflOpponent": "DET"
+      },
+      {
+        "playerId": 3916387,
+        "name": "Lamar Jackson",
+        "slot": "QB",
+        "nflTeam": "BAL",
+        "position": "QB",
+        "points": 21.06,
+        "nflOpponent": "PIT"
+      },
+      {
+        "playerId": 4379399,
+        "name": "James Cook III",
+        "slot": "RB",
+        "nflTeam": "BUF",
+        "position": "RB",
+        "points": 11.1,
+        "nflOpponent": "CIN"
+      },
+      {
+        "playerId": 4035538,
+        "name": "David Montgomery",
+        "slot": "RB",
+        "nflTeam": "DET",
+        "position": "RB",
+        "points": 14.3,
+        "nflOpponent": "DAL"
+      },
+      {
+        "playerId": 4431299,
+        "name": "Rome Odunze",
+        "slot": "WR",
+        "nflTeam": "CHI",
+        "position": "WR",
+        "points": 0.0,
+        "nflOpponent": "GB"
+      },
+      {
+        "playerId": 4428209,
+        "name": "Ricky Pearsall",
+        "slot": "BE",
+        "nflTeam": "SF",
+        "position": "WR",
+        "points": null
+      },
+      {
+        "playerId": -16007,
+        "name": "Broncos D/ST",
+        "slot": "D/ST",
+        "nflTeam": "DEN",
+        "position": "D/ST",
+        "points": 13.0,
+        "nflOpponent": "LV"
+      },
+      {
+        "playerId": 4361432,
+        "name": "Romeo Doubs",
+        "slot": "BE",
+        "nflTeam": "GB",
+        "position": "WR",
+        "points": 0.0,
+        "nflOpponent": "CHI"
+      },
+      {
+        "playerId": 4595342,
+        "name": "Oronde Gadsden",
+        "slot": "TE",
+        "nflTeam": "LAC",
+        "position": "TE",
+        "points": 1.7,
+        "nflOpponent": "PHI"
+      },
+      {
+        "playerId": 4373678,
+        "name": "Khalil Shakir",
+        "slot": "BE",
+        "nflTeam": "BUF",
+        "position": "WR",
+        "points": 9.6,
+        "nflOpponent": "CIN"
+      },
+      {
+        "playerId": 4689936,
+        "name": "Jake Bates",
+        "slot": "K",
+        "nflTeam": "DET",
+        "position": "K",
+        "points": 15.0,
+        "nflOpponent": "DAL"
+      },
+      {
+        "playerId": 4360078,
+        "name": "Alec Pierce",
+        "slot": "BE",
+        "nflTeam": "IND",
+        "position": "WR",
+        "points": 13.0,
+        "nflOpponent": "JAX"
+      },
+      {
+        "playerId": 4360310,
+        "name": "Trevor Lawrence",
+        "slot": "BE",
+        "nflTeam": "JAX",
+        "position": "QB",
+        "points": 19.36,
+        "nflOpponent": "IND"
+      },
+      {
+        "playerId": -16030,
+        "name": "Jaguars D/ST",
+        "slot": "BE",
+        "nflTeam": "JAX",
+        "position": "D/ST",
+        "points": 11.0,
+        "nflOpponent": "IND"
+      },
+      {
+        "playerId": 4682652,
+        "name": "Devin Neal",
+        "slot": "FLEX",
+        "nflTeam": "NO",
+        "position": "RB",
+        "points": 15.4,
+        "nflOpponent": "TB"
+      },
+      {
+        "playerId": 16737,
+        "name": "Mike Evans",
+        "slot": "IR",
+        "nflTeam": "TB",
+        "position": "WR",
+        "points": 0.0,
+        "nflOpponent": "NO"
+      },
+      {
+        "playerId": 3116165,
+        "name": "Chris Godwin Jr.",
+        "slot": "BE",
+        "nflTeam": "TB",
+        "position": "WR",
+        "points": 10.5,
+        "nflOpponent": "NO"
+      }
+    ]
+  }
+}

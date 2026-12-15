@@ -1,0 +1,2167 @@
+{
+  "schemaVersion": 1,
+  "historical": {
+    "4": {
+      "teamAId": 4,
+      "teamBId": 10,
+      "summary": {
+        "wins": 3,
+        "losses": 1,
+        "ties": 0,
+        "total": 4
+      },
+      "rows": [
+        {
+          "season": 2026,
+          "week": 10,
+          "teamAId": 4,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 141.92,
+          "teamBScore": 99.54,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
+        {
+          "season": 2025,
+          "week": 10,
+          "teamAId": 4,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 139.44,
+          "teamBScore": 84.5,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
+        {
+          "season": 2024,
+          "week": 16,
+          "teamAId": 4,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 4,
+            "name": "I Thought You Said Futbol",
+            "logo": "data/williams-multiverse/team-logos/253539a8ad2fcc4652eae32877045432c29b691f888d313ee152ccb50beb0802.webp"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 240.02,
+          "teamBScore": 225.98,
+          "result": "W",
+          "isPlayoff": true,
+          "roundLabel": "Championship",
+          "actualMeeting": true,
+          "scoringWeeks": [
+            17,
+            18
+          ]
+        },
+        {
+          "season": 2024,
+          "week": 8,
+          "teamAId": 4,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 4,
+            "name": "I Thought You Said Futbol",
+            "logo": "data/williams-multiverse/team-logos/253539a8ad2fcc4652eae32877045432c29b691f888d313ee152ccb50beb0802.webp"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 117.62,
+          "teamBScore": 144.88,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        }
+      ],
+      "seasons": [
+        2026,
+        2025,
+        2024
+      ],
+      "seasonSummaries": {
+        "2026": {
+          "wins": 1,
+          "losses": 0,
+          "ties": 0,
+          "total": 1
+        },
+        "2025": {
+          "wins": 1,
+          "losses": 0,
+          "ties": 0,
+          "total": 1
+        },
+        "2024": {
+          "wins": 1,
+          "losses": 1,
+          "ties": 0,
+          "total": 2
+        }
+      },
+      "regularSummary": {
+        "wins": 2,
+        "losses": 1,
+        "ties": 0,
+        "total": 3
+      },
+      "playoffSummary": {
+        "wins": 1,
+        "losses": 0,
+        "ties": 0,
+        "total": 1
+      }
+    },
+    "10": {
+      "teamAId": 10,
+      "teamBId": 4,
+      "summary": {
+        "wins": 1,
+        "losses": 3,
+        "ties": 0,
+        "total": 4
+      },
+      "rows": [
+        {
+          "season": 2026,
+          "week": 10,
+          "teamAId": 10,
+          "teamBId": 4,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamAScore": 99.54,
+          "teamBScore": 141.92,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
+        {
+          "season": 2025,
+          "week": 10,
+          "teamAId": 10,
+          "teamBId": 4,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamAScore": 84.5,
+          "teamBScore": 139.44,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
+        {
+          "season": 2024,
+          "week": 16,
+          "teamAId": 10,
+          "teamBId": 4,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 4,
+            "name": "I Thought You Said Futbol",
+            "logo": "data/williams-multiverse/team-logos/253539a8ad2fcc4652eae32877045432c29b691f888d313ee152ccb50beb0802.webp"
+          },
+          "teamAScore": 225.98,
+          "teamBScore": 240.02,
+          "result": "L",
+          "isPlayoff": true,
+          "roundLabel": "Championship",
+          "actualMeeting": true,
+          "scoringWeeks": [
+            17,
+            18
+          ]
+        },
+        {
+          "season": 2024,
+          "week": 8,
+          "teamAId": 10,
+          "teamBId": 4,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 4,
+            "name": "I Thought You Said Futbol",
+            "logo": "data/williams-multiverse/team-logos/253539a8ad2fcc4652eae32877045432c29b691f888d313ee152ccb50beb0802.webp"
+          },
+          "teamAScore": 144.88,
+          "teamBScore": 117.62,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        }
+      ],
+      "seasons": [
+        2026,
+        2025,
+        2024
+      ],
+      "seasonSummaries": {
+        "2026": {
+          "wins": 0,
+          "losses": 1,
+          "ties": 0,
+          "total": 1
+        },
+        "2025": {
+          "wins": 0,
+          "losses": 1,
+          "ties": 0,
+          "total": 1
+        },
+        "2024": {
+          "wins": 1,
+          "losses": 1,
+          "ties": 0,
+          "total": 2
+        }
+      },
+      "regularSummary": {
+        "wins": 1,
+        "losses": 2,
+        "ties": 0,
+        "total": 3
+      },
+      "playoffSummary": {
+        "wins": 0,
+        "losses": 1,
+        "ties": 0,
+        "total": 1
+      }
+    }
+  },
+  "theoretical": {
+    "4": {
+      "teamAId": 4,
+      "teamBId": 10,
+      "summary": {
+        "wins": 26,
+        "losses": 15,
+        "ties": 0,
+        "total": 41
+      },
+      "rows": [
+        {
+          "season": 2026,
+          "week": 13,
+          "teamAId": 4,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 174.6,
+          "teamBScore": 101.02,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 12,
+          "teamAId": 4,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 125.12,
+          "teamBScore": 123.44,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 11,
+          "teamAId": 4,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 124.72,
+          "teamBScore": 123.46,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 10,
+          "teamAId": 4,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 141.92,
+          "teamBScore": 99.54,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
+        {
+          "season": 2026,
+          "week": 9,
+          "teamAId": 4,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 102.76,
+          "teamBScore": 137.76,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 8,
+          "teamAId": 4,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 98.9,
+          "teamBScore": 129.98,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 7,
+          "teamAId": 4,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 74.08,
+          "teamBScore": 133.52,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 6,
+          "teamAId": 4,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 88.18,
+          "teamBScore": 111.38,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 5,
+          "teamAId": 4,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 138.72,
+          "teamBScore": 130.14,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 4,
+          "teamAId": 4,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 123.28,
+          "teamBScore": 87.74,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 3,
+          "teamAId": 4,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 103.84,
+          "teamBScore": 115.48,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 2,
+          "teamAId": 4,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 97.4,
+          "teamBScore": 119.5,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 1,
+          "teamAId": 4,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 146.56,
+          "teamBScore": 145.1,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 14,
+          "teamAId": 4,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 150.44,
+          "teamBScore": 42.3,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 13,
+          "teamAId": 4,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 112.82,
+          "teamBScore": 88.84,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 12,
+          "teamAId": 4,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 165.62,
+          "teamBScore": 130.38,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 11,
+          "teamAId": 4,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 133.28,
+          "teamBScore": 111.74,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 10,
+          "teamAId": 4,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 139.44,
+          "teamBScore": 84.5,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
+        {
+          "season": 2025,
+          "week": 9,
+          "teamAId": 4,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 133.32,
+          "teamBScore": 143.18,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 8,
+          "teamAId": 4,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 94.42,
+          "teamBScore": 97.06,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 7,
+          "teamAId": 4,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 125.14,
+          "teamBScore": 94.74,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 6,
+          "teamAId": 4,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 107.8,
+          "teamBScore": 106.78,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 5,
+          "teamAId": 4,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 137.52,
+          "teamBScore": 100.74,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 4,
+          "teamAId": 4,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 116.86,
+          "teamBScore": 138.4,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 3,
+          "teamAId": 4,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 120.12,
+          "teamBScore": 109.66,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 2,
+          "teamAId": 4,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 116.32,
+          "teamBScore": 96.88,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 1,
+          "teamAId": 4,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 120.16,
+          "teamBScore": 109.02,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2024,
+          "week": 14,
+          "teamAId": 4,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 4,
+            "name": "I Thought You Said Futbol",
+            "logo": "data/williams-multiverse/team-logos/253539a8ad2fcc4652eae32877045432c29b691f888d313ee152ccb50beb0802.webp"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 195.78,
+          "teamBScore": 148.88,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2024,
+          "week": 13,
+          "teamAId": 4,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 4,
+            "name": "I Thought You Said Futbol",
+            "logo": "data/williams-multiverse/team-logos/253539a8ad2fcc4652eae32877045432c29b691f888d313ee152ccb50beb0802.webp"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 146.52,
+          "teamBScore": 121.4,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2024,
+          "week": 12,
+          "teamAId": 4,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 4,
+            "name": "I Thought You Said Futbol",
+            "logo": "data/williams-multiverse/team-logos/253539a8ad2fcc4652eae32877045432c29b691f888d313ee152ccb50beb0802.webp"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 101.96,
+          "teamBScore": 140.4,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2024,
+          "week": 11,
+          "teamAId": 4,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 4,
+            "name": "I Thought You Said Futbol",
+            "logo": "data/williams-multiverse/team-logos/253539a8ad2fcc4652eae32877045432c29b691f888d313ee152ccb50beb0802.webp"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 102.28,
+          "teamBScore": 120.64,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2024,
+          "week": 10,
+          "teamAId": 4,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 4,
+            "name": "I Thought You Said Futbol",
+            "logo": "data/williams-multiverse/team-logos/253539a8ad2fcc4652eae32877045432c29b691f888d313ee152ccb50beb0802.webp"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 167.6,
+          "teamBScore": 97.64,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2024,
+          "week": 9,
+          "teamAId": 4,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 4,
+            "name": "I Thought You Said Futbol",
+            "logo": "data/williams-multiverse/team-logos/253539a8ad2fcc4652eae32877045432c29b691f888d313ee152ccb50beb0802.webp"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 134.0,
+          "teamBScore": 136.24,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2024,
+          "week": 8,
+          "teamAId": 4,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 4,
+            "name": "I Thought You Said Futbol",
+            "logo": "data/williams-multiverse/team-logos/253539a8ad2fcc4652eae32877045432c29b691f888d313ee152ccb50beb0802.webp"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 117.62,
+          "teamBScore": 144.88,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
+        {
+          "season": 2024,
+          "week": 7,
+          "teamAId": 4,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 4,
+            "name": "I Thought You Said Futbol",
+            "logo": "data/williams-multiverse/team-logos/253539a8ad2fcc4652eae32877045432c29b691f888d313ee152ccb50beb0802.webp"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 145.62,
+          "teamBScore": 118.3,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2024,
+          "week": 6,
+          "teamAId": 4,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 4,
+            "name": "I Thought You Said Futbol",
+            "logo": "data/williams-multiverse/team-logos/253539a8ad2fcc4652eae32877045432c29b691f888d313ee152ccb50beb0802.webp"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 134.4,
+          "teamBScore": 118.16,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2024,
+          "week": 5,
+          "teamAId": 4,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 4,
+            "name": "I Thought You Said Futbol",
+            "logo": "data/williams-multiverse/team-logos/253539a8ad2fcc4652eae32877045432c29b691f888d313ee152ccb50beb0802.webp"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 152.84,
+          "teamBScore": 136.0,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2024,
+          "week": 4,
+          "teamAId": 4,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 4,
+            "name": "I Thought You Said Futbol",
+            "logo": "data/williams-multiverse/team-logos/253539a8ad2fcc4652eae32877045432c29b691f888d313ee152ccb50beb0802.webp"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 116.7,
+          "teamBScore": 118.98,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2024,
+          "week": 3,
+          "teamAId": 4,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 4,
+            "name": "I Thought You Said Futbol",
+            "logo": "data/williams-multiverse/team-logos/253539a8ad2fcc4652eae32877045432c29b691f888d313ee152ccb50beb0802.webp"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 128.62,
+          "teamBScore": 120.08,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2024,
+          "week": 2,
+          "teamAId": 4,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 4,
+            "name": "I Thought You Said Futbol",
+            "logo": "data/williams-multiverse/team-logos/253539a8ad2fcc4652eae32877045432c29b691f888d313ee152ccb50beb0802.webp"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 77.96,
+          "teamBScore": 164.64,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2024,
+          "week": 1,
+          "teamAId": 4,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 4,
+            "name": "I Thought You Said Futbol",
+            "logo": "data/williams-multiverse/team-logos/253539a8ad2fcc4652eae32877045432c29b691f888d313ee152ccb50beb0802.webp"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 125.68,
+          "teamBScore": 107.28,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        }
+      ],
+      "seasons": [
+        2026,
+        2025,
+        2024
+      ],
+      "seasonSummaries": {
+        "2026": {
+          "wins": 7,
+          "losses": 6,
+          "ties": 0,
+          "total": 13
+        },
+        "2025": {
+          "wins": 11,
+          "losses": 3,
+          "ties": 0,
+          "total": 14
+        },
+        "2024": {
+          "wins": 8,
+          "losses": 6,
+          "ties": 0,
+          "total": 14
+        }
+      }
+    },
+    "10": {
+      "teamAId": 10,
+      "teamBId": 4,
+      "summary": {
+        "wins": 15,
+        "losses": 26,
+        "ties": 0,
+        "total": 41
+      },
+      "rows": [
+        {
+          "season": 2026,
+          "week": 13,
+          "teamAId": 10,
+          "teamBId": 4,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamAScore": 101.02,
+          "teamBScore": 174.6,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 12,
+          "teamAId": 10,
+          "teamBId": 4,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamAScore": 123.44,
+          "teamBScore": 125.12,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 11,
+          "teamAId": 10,
+          "teamBId": 4,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamAScore": 123.46,
+          "teamBScore": 124.72,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 10,
+          "teamAId": 10,
+          "teamBId": 4,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamAScore": 99.54,
+          "teamBScore": 141.92,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
+        {
+          "season": 2026,
+          "week": 9,
+          "teamAId": 10,
+          "teamBId": 4,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamAScore": 137.76,
+          "teamBScore": 102.76,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 8,
+          "teamAId": 10,
+          "teamBId": 4,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamAScore": 129.98,
+          "teamBScore": 98.9,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 7,
+          "teamAId": 10,
+          "teamBId": 4,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamAScore": 133.52,
+          "teamBScore": 74.08,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 6,
+          "teamAId": 10,
+          "teamBId": 4,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamAScore": 111.38,
+          "teamBScore": 88.18,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 5,
+          "teamAId": 10,
+          "teamBId": 4,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamAScore": 130.14,
+          "teamBScore": 138.72,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 4,
+          "teamAId": 10,
+          "teamBId": 4,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamAScore": 87.74,
+          "teamBScore": 123.28,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 3,
+          "teamAId": 10,
+          "teamBId": 4,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamAScore": 115.48,
+          "teamBScore": 103.84,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 2,
+          "teamAId": 10,
+          "teamBId": 4,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamAScore": 119.5,
+          "teamBScore": 97.4,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 1,
+          "teamAId": 10,
+          "teamBId": 4,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamAScore": 145.1,
+          "teamBScore": 146.56,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 14,
+          "teamAId": 10,
+          "teamBId": 4,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamAScore": 42.3,
+          "teamBScore": 150.44,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 13,
+          "teamAId": 10,
+          "teamBId": 4,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamAScore": 88.84,
+          "teamBScore": 112.82,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 12,
+          "teamAId": 10,
+          "teamBId": 4,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamAScore": 130.38,
+          "teamBScore": 165.62,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 11,
+          "teamAId": 10,
+          "teamBId": 4,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamAScore": 111.74,
+          "teamBScore": 133.28,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 10,
+          "teamAId": 10,
+          "teamBId": 4,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamAScore": 84.5,
+          "teamBScore": 139.44,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
+        {
+          "season": 2025,
+          "week": 9,
+          "teamAId": 10,
+          "teamBId": 4,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamAScore": 143.18,
+          "teamBScore": 133.32,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 8,
+          "teamAId": 10,
+          "teamBId": 4,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamAScore": 97.06,
+          "teamBScore": 94.42,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 7,
+          "teamAId": 10,
+          "teamBId": 4,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamAScore": 94.74,
+          "teamBScore": 125.14,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 6,
+          "teamAId": 10,
+          "teamBId": 4,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamAScore": 106.78,
+          "teamBScore": 107.8,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 5,
+          "teamAId": 10,
+          "teamBId": 4,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamAScore": 100.74,
+          "teamBScore": 137.52,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 4,
+          "teamAId": 10,
+          "teamBId": 4,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamAScore": 138.4,
+          "teamBScore": 116.86,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 3,
+          "teamAId": 10,
+          "teamBId": 4,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamAScore": 109.66,
+          "teamBScore": 120.12,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 2,
+          "teamAId": 10,
+          "teamBId": 4,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamAScore": 96.88,
+          "teamBScore": 116.32,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 1,
+          "teamAId": 10,
+          "teamBId": 4,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamAScore": 109.02,
+          "teamBScore": 120.16,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2024,
+          "week": 14,
+          "teamAId": 10,
+          "teamBId": 4,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 4,
+            "name": "I Thought You Said Futbol",
+            "logo": "data/williams-multiverse/team-logos/253539a8ad2fcc4652eae32877045432c29b691f888d313ee152ccb50beb0802.webp"
+          },
+          "teamAScore": 148.88,
+          "teamBScore": 195.78,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2024,
+          "week": 13,
+          "teamAId": 10,
+          "teamBId": 4,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 4,
+            "name": "I Thought You Said Futbol",
+            "logo": "data/williams-multiverse/team-logos/253539a8ad2fcc4652eae32877045432c29b691f888d313ee152ccb50beb0802.webp"
+          },
+          "teamAScore": 121.4,
+          "teamBScore": 146.52,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2024,
+          "week": 12,
+          "teamAId": 10,
+          "teamBId": 4,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 4,
+            "name": "I Thought You Said Futbol",
+            "logo": "data/williams-multiverse/team-logos/253539a8ad2fcc4652eae32877045432c29b691f888d313ee152ccb50beb0802.webp"
+          },
+          "teamAScore": 140.4,
+          "teamBScore": 101.96,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2024,
+          "week": 11,
+          "teamAId": 10,
+          "teamBId": 4,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 4,
+            "name": "I Thought You Said Futbol",
+            "logo": "data/williams-multiverse/team-logos/253539a8ad2fcc4652eae32877045432c29b691f888d313ee152ccb50beb0802.webp"
+          },
+          "teamAScore": 120.64,
+          "teamBScore": 102.28,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2024,
+          "week": 10,
+          "teamAId": 10,
+          "teamBId": 4,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 4,
+            "name": "I Thought You Said Futbol",
+            "logo": "data/williams-multiverse/team-logos/253539a8ad2fcc4652eae32877045432c29b691f888d313ee152ccb50beb0802.webp"
+          },
+          "teamAScore": 97.64,
+          "teamBScore": 167.6,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2024,
+          "week": 9,
+          "teamAId": 10,
+          "teamBId": 4,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 4,
+            "name": "I Thought You Said Futbol",
+            "logo": "data/williams-multiverse/team-logos/253539a8ad2fcc4652eae32877045432c29b691f888d313ee152ccb50beb0802.webp"
+          },
+          "teamAScore": 136.24,
+          "teamBScore": 134.0,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2024,
+          "week": 8,
+          "teamAId": 10,
+          "teamBId": 4,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 4,
+            "name": "I Thought You Said Futbol",
+            "logo": "data/williams-multiverse/team-logos/253539a8ad2fcc4652eae32877045432c29b691f888d313ee152ccb50beb0802.webp"
+          },
+          "teamAScore": 144.88,
+          "teamBScore": 117.62,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
+        {
+          "season": 2024,
+          "week": 7,
+          "teamAId": 10,
+          "teamBId": 4,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 4,
+            "name": "I Thought You Said Futbol",
+            "logo": "data/williams-multiverse/team-logos/253539a8ad2fcc4652eae32877045432c29b691f888d313ee152ccb50beb0802.webp"
+          },
+          "teamAScore": 118.3,
+          "teamBScore": 145.62,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2024,
+          "week": 6,
+          "teamAId": 10,
+          "teamBId": 4,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 4,
+            "name": "I Thought You Said Futbol",
+            "logo": "data/williams-multiverse/team-logos/253539a8ad2fcc4652eae32877045432c29b691f888d313ee152ccb50beb0802.webp"
+          },
+          "teamAScore": 118.16,
+          "teamBScore": 134.4,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2024,
+          "week": 5,
+          "teamAId": 10,
+          "teamBId": 4,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 4,
+            "name": "I Thought You Said Futbol",
+            "logo": "data/williams-multiverse/team-logos/253539a8ad2fcc4652eae32877045432c29b691f888d313ee152ccb50beb0802.webp"
+          },
+          "teamAScore": 136.0,
+          "teamBScore": 152.84,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2024,
+          "week": 4,
+          "teamAId": 10,
+          "teamBId": 4,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 4,
+            "name": "I Thought You Said Futbol",
+            "logo": "data/williams-multiverse/team-logos/253539a8ad2fcc4652eae32877045432c29b691f888d313ee152ccb50beb0802.webp"
+          },
+          "teamAScore": 118.98,
+          "teamBScore": 116.7,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2024,
+          "week": 3,
+          "teamAId": 10,
+          "teamBId": 4,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 4,
+            "name": "I Thought You Said Futbol",
+            "logo": "data/williams-multiverse/team-logos/253539a8ad2fcc4652eae32877045432c29b691f888d313ee152ccb50beb0802.webp"
+          },
+          "teamAScore": 120.08,
+          "teamBScore": 128.62,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2024,
+          "week": 2,
+          "teamAId": 10,
+          "teamBId": 4,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 4,
+            "name": "I Thought You Said Futbol",
+            "logo": "data/williams-multiverse/team-logos/253539a8ad2fcc4652eae32877045432c29b691f888d313ee152ccb50beb0802.webp"
+          },
+          "teamAScore": 164.64,
+          "teamBScore": 77.96,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2024,
+          "week": 1,
+          "teamAId": 10,
+          "teamBId": 4,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 4,
+            "name": "I Thought You Said Futbol",
+            "logo": "data/williams-multiverse/team-logos/253539a8ad2fcc4652eae32877045432c29b691f888d313ee152ccb50beb0802.webp"
+          },
+          "teamAScore": 107.28,
+          "teamBScore": 125.68,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        }
+      ],
+      "seasons": [
+        2026,
+        2025,
+        2024
+      ],
+      "seasonSummaries": {
+        "2026": {
+          "wins": 6,
+          "losses": 7,
+          "ties": 0,
+          "total": 13
+        },
+        "2025": {
+          "wins": 3,
+          "losses": 11,
+          "ties": 0,
+          "total": 14
+        },
+        "2024": {
+          "wins": 6,
+          "losses": 8,
+          "ties": 0,
+          "total": 14
+        }
+      }
+    }
+  }
+}

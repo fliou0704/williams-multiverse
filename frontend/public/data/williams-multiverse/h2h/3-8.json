@@ -1,0 +1,2159 @@
+{
+  "schemaVersion": 1,
+  "historical": {
+    "3": {
+      "teamAId": 3,
+      "teamBId": 8,
+      "summary": {
+        "wins": 1,
+        "losses": 3,
+        "ties": 0,
+        "total": 4
+      },
+      "rows": [
+        {
+          "season": 2026,
+          "week": 9,
+          "teamAId": 3,
+          "teamBId": 8,
+          "teamA": {
+            "teamId": 3,
+            "name": "Cmon, gimme achane",
+            "logo": "data/williams-multiverse/team-logos/7068d904106956c621f784a8a48f75baff5b84f2805d3870e29d16afe53d543f.webp"
+          },
+          "teamB": {
+            "teamId": 8,
+            "name": "It's a Loaf Story",
+            "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+          },
+          "teamAScore": 72.22,
+          "teamBScore": 138.14,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
+        {
+          "season": 2025,
+          "week": 9,
+          "teamAId": 3,
+          "teamBId": 8,
+          "teamA": {
+            "teamId": 3,
+            "name": "Got dert?",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamB": {
+            "teamId": 8,
+            "name": "It's a Loaf Story",
+            "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+          },
+          "teamAScore": 74.86,
+          "teamBScore": 89.98,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
+        {
+          "season": 2024,
+          "week": 14,
+          "teamAId": 3,
+          "teamBId": 8,
+          "teamA": {
+            "teamId": 3,
+            "name": "Amon man!",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamB": {
+            "teamId": 8,
+            "name": "QB 1, 2, 3, LGB",
+            "logo": "data/williams-multiverse/team-logos/14f5e7b7003462fc3548fb8750d2dc1b088eebd6718d01e12a0ce9477597628c.svg"
+          },
+          "teamAScore": 148.74,
+          "teamBScore": 118.26,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
+        {
+          "season": 2024,
+          "week": 5,
+          "teamAId": 3,
+          "teamBId": 8,
+          "teamA": {
+            "teamId": 3,
+            "name": "Amon man!",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamB": {
+            "teamId": 8,
+            "name": "QB 1, 2, 3, LGB",
+            "logo": "data/williams-multiverse/team-logos/14f5e7b7003462fc3548fb8750d2dc1b088eebd6718d01e12a0ce9477597628c.svg"
+          },
+          "teamAScore": 124.12,
+          "teamBScore": 128.78,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        }
+      ],
+      "seasons": [
+        2026,
+        2025,
+        2024
+      ],
+      "seasonSummaries": {
+        "2026": {
+          "wins": 0,
+          "losses": 1,
+          "ties": 0,
+          "total": 1
+        },
+        "2025": {
+          "wins": 0,
+          "losses": 1,
+          "ties": 0,
+          "total": 1
+        },
+        "2024": {
+          "wins": 1,
+          "losses": 1,
+          "ties": 0,
+          "total": 2
+        }
+      },
+      "regularSummary": {
+        "wins": 1,
+        "losses": 3,
+        "ties": 0,
+        "total": 4
+      },
+      "playoffSummary": {
+        "wins": 0,
+        "losses": 0,
+        "ties": 0,
+        "total": 0
+      }
+    },
+    "8": {
+      "teamAId": 8,
+      "teamBId": 3,
+      "summary": {
+        "wins": 3,
+        "losses": 1,
+        "ties": 0,
+        "total": 4
+      },
+      "rows": [
+        {
+          "season": 2026,
+          "week": 9,
+          "teamAId": 8,
+          "teamBId": 3,
+          "teamA": {
+            "teamId": 8,
+            "name": "It's a Loaf Story",
+            "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+          },
+          "teamB": {
+            "teamId": 3,
+            "name": "Cmon, gimme achane",
+            "logo": "data/williams-multiverse/team-logos/7068d904106956c621f784a8a48f75baff5b84f2805d3870e29d16afe53d543f.webp"
+          },
+          "teamAScore": 138.14,
+          "teamBScore": 72.22,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
+        {
+          "season": 2025,
+          "week": 9,
+          "teamAId": 8,
+          "teamBId": 3,
+          "teamA": {
+            "teamId": 8,
+            "name": "It's a Loaf Story",
+            "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+          },
+          "teamB": {
+            "teamId": 3,
+            "name": "Got dert?",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamAScore": 89.98,
+          "teamBScore": 74.86,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
+        {
+          "season": 2024,
+          "week": 14,
+          "teamAId": 8,
+          "teamBId": 3,
+          "teamA": {
+            "teamId": 8,
+            "name": "QB 1, 2, 3, LGB",
+            "logo": "data/williams-multiverse/team-logos/14f5e7b7003462fc3548fb8750d2dc1b088eebd6718d01e12a0ce9477597628c.svg"
+          },
+          "teamB": {
+            "teamId": 3,
+            "name": "Amon man!",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamAScore": 118.26,
+          "teamBScore": 148.74,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
+        {
+          "season": 2024,
+          "week": 5,
+          "teamAId": 8,
+          "teamBId": 3,
+          "teamA": {
+            "teamId": 8,
+            "name": "QB 1, 2, 3, LGB",
+            "logo": "data/williams-multiverse/team-logos/14f5e7b7003462fc3548fb8750d2dc1b088eebd6718d01e12a0ce9477597628c.svg"
+          },
+          "teamB": {
+            "teamId": 3,
+            "name": "Amon man!",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamAScore": 128.78,
+          "teamBScore": 124.12,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        }
+      ],
+      "seasons": [
+        2026,
+        2025,
+        2024
+      ],
+      "seasonSummaries": {
+        "2026": {
+          "wins": 1,
+          "losses": 0,
+          "ties": 0,
+          "total": 1
+        },
+        "2025": {
+          "wins": 1,
+          "losses": 0,
+          "ties": 0,
+          "total": 1
+        },
+        "2024": {
+          "wins": 1,
+          "losses": 1,
+          "ties": 0,
+          "total": 2
+        }
+      },
+      "regularSummary": {
+        "wins": 3,
+        "losses": 1,
+        "ties": 0,
+        "total": 4
+      },
+      "playoffSummary": {
+        "wins": 0,
+        "losses": 0,
+        "ties": 0,
+        "total": 0
+      }
+    }
+  },
+  "theoretical": {
+    "3": {
+      "teamAId": 3,
+      "teamBId": 8,
+      "summary": {
+        "wins": 15,
+        "losses": 26,
+        "ties": 0,
+        "total": 41
+      },
+      "rows": [
+        {
+          "season": 2026,
+          "week": 13,
+          "teamAId": 3,
+          "teamBId": 8,
+          "teamA": {
+            "teamId": 3,
+            "name": "Cmon, gimme achane",
+            "logo": "data/williams-multiverse/team-logos/7068d904106956c621f784a8a48f75baff5b84f2805d3870e29d16afe53d543f.webp"
+          },
+          "teamB": {
+            "teamId": 8,
+            "name": "It's a Loaf Story",
+            "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+          },
+          "teamAScore": 71.44,
+          "teamBScore": 86.74,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 12,
+          "teamAId": 3,
+          "teamBId": 8,
+          "teamA": {
+            "teamId": 3,
+            "name": "Cmon, gimme achane",
+            "logo": "data/williams-multiverse/team-logos/7068d904106956c621f784a8a48f75baff5b84f2805d3870e29d16afe53d543f.webp"
+          },
+          "teamB": {
+            "teamId": 8,
+            "name": "It's a Loaf Story",
+            "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+          },
+          "teamAScore": 138.8,
+          "teamBScore": 138.94,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 11,
+          "teamAId": 3,
+          "teamBId": 8,
+          "teamA": {
+            "teamId": 3,
+            "name": "Cmon, gimme achane",
+            "logo": "data/williams-multiverse/team-logos/7068d904106956c621f784a8a48f75baff5b84f2805d3870e29d16afe53d543f.webp"
+          },
+          "teamB": {
+            "teamId": 8,
+            "name": "It's a Loaf Story",
+            "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+          },
+          "teamAScore": 83.06,
+          "teamBScore": 69.1,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 10,
+          "teamAId": 3,
+          "teamBId": 8,
+          "teamA": {
+            "teamId": 3,
+            "name": "Cmon, gimme achane",
+            "logo": "data/williams-multiverse/team-logos/7068d904106956c621f784a8a48f75baff5b84f2805d3870e29d16afe53d543f.webp"
+          },
+          "teamB": {
+            "teamId": 8,
+            "name": "It's a Loaf Story",
+            "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+          },
+          "teamAScore": 76.96,
+          "teamBScore": 117.96,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 9,
+          "teamAId": 3,
+          "teamBId": 8,
+          "teamA": {
+            "teamId": 3,
+            "name": "Cmon, gimme achane",
+            "logo": "data/williams-multiverse/team-logos/7068d904106956c621f784a8a48f75baff5b84f2805d3870e29d16afe53d543f.webp"
+          },
+          "teamB": {
+            "teamId": 8,
+            "name": "It's a Loaf Story",
+            "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+          },
+          "teamAScore": 72.22,
+          "teamBScore": 138.14,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
+        {
+          "season": 2026,
+          "week": 8,
+          "teamAId": 3,
+          "teamBId": 8,
+          "teamA": {
+            "teamId": 3,
+            "name": "Cmon, gimme achane",
+            "logo": "data/williams-multiverse/team-logos/7068d904106956c621f784a8a48f75baff5b84f2805d3870e29d16afe53d543f.webp"
+          },
+          "teamB": {
+            "teamId": 8,
+            "name": "It's a Loaf Story",
+            "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+          },
+          "teamAScore": 59.38,
+          "teamBScore": 133.28,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 7,
+          "teamAId": 3,
+          "teamBId": 8,
+          "teamA": {
+            "teamId": 3,
+            "name": "Cmon, gimme achane",
+            "logo": "data/williams-multiverse/team-logos/7068d904106956c621f784a8a48f75baff5b84f2805d3870e29d16afe53d543f.webp"
+          },
+          "teamB": {
+            "teamId": 8,
+            "name": "It's a Loaf Story",
+            "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+          },
+          "teamAScore": 111.9,
+          "teamBScore": 129.18,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 6,
+          "teamAId": 3,
+          "teamBId": 8,
+          "teamA": {
+            "teamId": 3,
+            "name": "Cmon, gimme achane",
+            "logo": "data/williams-multiverse/team-logos/7068d904106956c621f784a8a48f75baff5b84f2805d3870e29d16afe53d543f.webp"
+          },
+          "teamB": {
+            "teamId": 8,
+            "name": "It's a Loaf Story",
+            "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+          },
+          "teamAScore": 123.48,
+          "teamBScore": 83.32,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 5,
+          "teamAId": 3,
+          "teamBId": 8,
+          "teamA": {
+            "teamId": 3,
+            "name": "Cmon, gimme achane",
+            "logo": "data/williams-multiverse/team-logos/7068d904106956c621f784a8a48f75baff5b84f2805d3870e29d16afe53d543f.webp"
+          },
+          "teamB": {
+            "teamId": 8,
+            "name": "It's a Loaf Story",
+            "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+          },
+          "teamAScore": 98.0,
+          "teamBScore": 167.2,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 4,
+          "teamAId": 3,
+          "teamBId": 8,
+          "teamA": {
+            "teamId": 3,
+            "name": "Cmon, gimme achane",
+            "logo": "data/williams-multiverse/team-logos/7068d904106956c621f784a8a48f75baff5b84f2805d3870e29d16afe53d543f.webp"
+          },
+          "teamB": {
+            "teamId": 8,
+            "name": "It's a Loaf Story",
+            "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+          },
+          "teamAScore": 102.18,
+          "teamBScore": 115.02,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 3,
+          "teamAId": 3,
+          "teamBId": 8,
+          "teamA": {
+            "teamId": 3,
+            "name": "Cmon, gimme achane",
+            "logo": "data/williams-multiverse/team-logos/7068d904106956c621f784a8a48f75baff5b84f2805d3870e29d16afe53d543f.webp"
+          },
+          "teamB": {
+            "teamId": 8,
+            "name": "It's a Loaf Story",
+            "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+          },
+          "teamAScore": 82.5,
+          "teamBScore": 98.98,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 2,
+          "teamAId": 3,
+          "teamBId": 8,
+          "teamA": {
+            "teamId": 3,
+            "name": "Cmon, gimme achane",
+            "logo": "data/williams-multiverse/team-logos/7068d904106956c621f784a8a48f75baff5b84f2805d3870e29d16afe53d543f.webp"
+          },
+          "teamB": {
+            "teamId": 8,
+            "name": "It's a Loaf Story",
+            "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+          },
+          "teamAScore": 137.48,
+          "teamBScore": 75.88,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 1,
+          "teamAId": 3,
+          "teamBId": 8,
+          "teamA": {
+            "teamId": 3,
+            "name": "Cmon, gimme achane",
+            "logo": "data/williams-multiverse/team-logos/7068d904106956c621f784a8a48f75baff5b84f2805d3870e29d16afe53d543f.webp"
+          },
+          "teamB": {
+            "teamId": 8,
+            "name": "It's a Loaf Story",
+            "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+          },
+          "teamAScore": 72.3,
+          "teamBScore": 126.36,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 14,
+          "teamAId": 3,
+          "teamBId": 8,
+          "teamA": {
+            "teamId": 3,
+            "name": "Got dert?",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamB": {
+            "teamId": 8,
+            "name": "It's a Loaf Story",
+            "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+          },
+          "teamAScore": 122.74,
+          "teamBScore": 101.26,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 13,
+          "teamAId": 3,
+          "teamBId": 8,
+          "teamA": {
+            "teamId": 3,
+            "name": "Got dert?",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamB": {
+            "teamId": 8,
+            "name": "It's a Loaf Story",
+            "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+          },
+          "teamAScore": 111.66,
+          "teamBScore": 108.04,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 12,
+          "teamAId": 3,
+          "teamBId": 8,
+          "teamA": {
+            "teamId": 3,
+            "name": "Got dert?",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamB": {
+            "teamId": 8,
+            "name": "It's a Loaf Story",
+            "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+          },
+          "teamAScore": 126.86,
+          "teamBScore": 97.74,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 11,
+          "teamAId": 3,
+          "teamBId": 8,
+          "teamA": {
+            "teamId": 3,
+            "name": "Got dert?",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamB": {
+            "teamId": 8,
+            "name": "It's a Loaf Story",
+            "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+          },
+          "teamAScore": 66.62,
+          "teamBScore": 80.06,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 10,
+          "teamAId": 3,
+          "teamBId": 8,
+          "teamA": {
+            "teamId": 3,
+            "name": "Got dert?",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamB": {
+            "teamId": 8,
+            "name": "It's a Loaf Story",
+            "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+          },
+          "teamAScore": 98.18,
+          "teamBScore": 151.3,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 9,
+          "teamAId": 3,
+          "teamBId": 8,
+          "teamA": {
+            "teamId": 3,
+            "name": "Got dert?",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamB": {
+            "teamId": 8,
+            "name": "It's a Loaf Story",
+            "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+          },
+          "teamAScore": 74.86,
+          "teamBScore": 89.98,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
+        {
+          "season": 2025,
+          "week": 8,
+          "teamAId": 3,
+          "teamBId": 8,
+          "teamA": {
+            "teamId": 3,
+            "name": "Got dert?",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamB": {
+            "teamId": 8,
+            "name": "It's a Loaf Story",
+            "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+          },
+          "teamAScore": 143.28,
+          "teamBScore": 137.48,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 7,
+          "teamAId": 3,
+          "teamBId": 8,
+          "teamA": {
+            "teamId": 3,
+            "name": "Got dert?",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamB": {
+            "teamId": 8,
+            "name": "It's a Loaf Story",
+            "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+          },
+          "teamAScore": 142.8,
+          "teamBScore": 134.12,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 6,
+          "teamAId": 3,
+          "teamBId": 8,
+          "teamA": {
+            "teamId": 3,
+            "name": "Got dert?",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamB": {
+            "teamId": 8,
+            "name": "It's a Loaf Story",
+            "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+          },
+          "teamAScore": 104.8,
+          "teamBScore": 147.9,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 5,
+          "teamAId": 3,
+          "teamBId": 8,
+          "teamA": {
+            "teamId": 3,
+            "name": "Got dert?",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamB": {
+            "teamId": 8,
+            "name": "It's a Loaf Story",
+            "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+          },
+          "teamAScore": 136.2,
+          "teamBScore": 169.08,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 4,
+          "teamAId": 3,
+          "teamBId": 8,
+          "teamA": {
+            "teamId": 3,
+            "name": "Got dert?",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamB": {
+            "teamId": 8,
+            "name": "It's a Loaf Story",
+            "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+          },
+          "teamAScore": 109.9,
+          "teamBScore": 123.58,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 3,
+          "teamAId": 3,
+          "teamBId": 8,
+          "teamA": {
+            "teamId": 3,
+            "name": "Got dert?",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamB": {
+            "teamId": 8,
+            "name": "It's a Loaf Story",
+            "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+          },
+          "teamAScore": 82.16,
+          "teamBScore": 172.72,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 2,
+          "teamAId": 3,
+          "teamBId": 8,
+          "teamA": {
+            "teamId": 3,
+            "name": "Got dert?",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamB": {
+            "teamId": 8,
+            "name": "It's a Loaf Story",
+            "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+          },
+          "teamAScore": 143.1,
+          "teamBScore": 122.84,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 1,
+          "teamAId": 3,
+          "teamBId": 8,
+          "teamA": {
+            "teamId": 3,
+            "name": "Got dert?",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamB": {
+            "teamId": 8,
+            "name": "It's a Loaf Story",
+            "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+          },
+          "teamAScore": 106.02,
+          "teamBScore": 91.92,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2024,
+          "week": 14,
+          "teamAId": 3,
+          "teamBId": 8,
+          "teamA": {
+            "teamId": 3,
+            "name": "Amon man!",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamB": {
+            "teamId": 8,
+            "name": "QB 1, 2, 3, LGB",
+            "logo": "data/williams-multiverse/team-logos/14f5e7b7003462fc3548fb8750d2dc1b088eebd6718d01e12a0ce9477597628c.svg"
+          },
+          "teamAScore": 148.74,
+          "teamBScore": 118.26,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
+        {
+          "season": 2024,
+          "week": 13,
+          "teamAId": 3,
+          "teamBId": 8,
+          "teamA": {
+            "teamId": 3,
+            "name": "Amon man!",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamB": {
+            "teamId": 8,
+            "name": "QB 1, 2, 3, LGB",
+            "logo": "data/williams-multiverse/team-logos/14f5e7b7003462fc3548fb8750d2dc1b088eebd6718d01e12a0ce9477597628c.svg"
+          },
+          "teamAScore": 121.88,
+          "teamBScore": 135.26,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2024,
+          "week": 12,
+          "teamAId": 3,
+          "teamBId": 8,
+          "teamA": {
+            "teamId": 3,
+            "name": "Amon man!",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamB": {
+            "teamId": 8,
+            "name": "QB 1, 2, 3, LGB",
+            "logo": "data/williams-multiverse/team-logos/14f5e7b7003462fc3548fb8750d2dc1b088eebd6718d01e12a0ce9477597628c.svg"
+          },
+          "teamAScore": 106.88,
+          "teamBScore": 110.16,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2024,
+          "week": 11,
+          "teamAId": 3,
+          "teamBId": 8,
+          "teamA": {
+            "teamId": 3,
+            "name": "Amon man!",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamB": {
+            "teamId": 8,
+            "name": "QB 1, 2, 3, LGB",
+            "logo": "data/williams-multiverse/team-logos/14f5e7b7003462fc3548fb8750d2dc1b088eebd6718d01e12a0ce9477597628c.svg"
+          },
+          "teamAScore": 156.18,
+          "teamBScore": 116.44,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2024,
+          "week": 10,
+          "teamAId": 3,
+          "teamBId": 8,
+          "teamA": {
+            "teamId": 3,
+            "name": "Amon man!",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamB": {
+            "teamId": 8,
+            "name": "QB 1, 2, 3, LGB",
+            "logo": "data/williams-multiverse/team-logos/14f5e7b7003462fc3548fb8750d2dc1b088eebd6718d01e12a0ce9477597628c.svg"
+          },
+          "teamAScore": 148.6,
+          "teamBScore": 128.72,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2024,
+          "week": 9,
+          "teamAId": 3,
+          "teamBId": 8,
+          "teamA": {
+            "teamId": 3,
+            "name": "Amon man!",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamB": {
+            "teamId": 8,
+            "name": "QB 1, 2, 3, LGB",
+            "logo": "data/williams-multiverse/team-logos/14f5e7b7003462fc3548fb8750d2dc1b088eebd6718d01e12a0ce9477597628c.svg"
+          },
+          "teamAScore": 110.8,
+          "teamBScore": 140.64,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2024,
+          "week": 8,
+          "teamAId": 3,
+          "teamBId": 8,
+          "teamA": {
+            "teamId": 3,
+            "name": "Amon man!",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamB": {
+            "teamId": 8,
+            "name": "QB 1, 2, 3, LGB",
+            "logo": "data/williams-multiverse/team-logos/14f5e7b7003462fc3548fb8750d2dc1b088eebd6718d01e12a0ce9477597628c.svg"
+          },
+          "teamAScore": 120.16,
+          "teamBScore": 107.86,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2024,
+          "week": 7,
+          "teamAId": 3,
+          "teamBId": 8,
+          "teamA": {
+            "teamId": 3,
+            "name": "Amon man!",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamB": {
+            "teamId": 8,
+            "name": "QB 1, 2, 3, LGB",
+            "logo": "data/williams-multiverse/team-logos/14f5e7b7003462fc3548fb8750d2dc1b088eebd6718d01e12a0ce9477597628c.svg"
+          },
+          "teamAScore": 142.74,
+          "teamBScore": 128.34,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2024,
+          "week": 6,
+          "teamAId": 3,
+          "teamBId": 8,
+          "teamA": {
+            "teamId": 3,
+            "name": "Amon man!",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamB": {
+            "teamId": 8,
+            "name": "QB 1, 2, 3, LGB",
+            "logo": "data/williams-multiverse/team-logos/14f5e7b7003462fc3548fb8750d2dc1b088eebd6718d01e12a0ce9477597628c.svg"
+          },
+          "teamAScore": 102.32,
+          "teamBScore": 112.92,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2024,
+          "week": 5,
+          "teamAId": 3,
+          "teamBId": 8,
+          "teamA": {
+            "teamId": 3,
+            "name": "Amon man!",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamB": {
+            "teamId": 8,
+            "name": "QB 1, 2, 3, LGB",
+            "logo": "data/williams-multiverse/team-logos/14f5e7b7003462fc3548fb8750d2dc1b088eebd6718d01e12a0ce9477597628c.svg"
+          },
+          "teamAScore": 124.12,
+          "teamBScore": 128.78,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
+        {
+          "season": 2024,
+          "week": 4,
+          "teamAId": 3,
+          "teamBId": 8,
+          "teamA": {
+            "teamId": 3,
+            "name": "Amon man!",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamB": {
+            "teamId": 8,
+            "name": "QB 1, 2, 3, LGB",
+            "logo": "data/williams-multiverse/team-logos/14f5e7b7003462fc3548fb8750d2dc1b088eebd6718d01e12a0ce9477597628c.svg"
+          },
+          "teamAScore": 124.62,
+          "teamBScore": 128.68,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2024,
+          "week": 3,
+          "teamAId": 3,
+          "teamBId": 8,
+          "teamA": {
+            "teamId": 3,
+            "name": "Amon man!",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamB": {
+            "teamId": 8,
+            "name": "QB 1, 2, 3, LGB",
+            "logo": "data/williams-multiverse/team-logos/14f5e7b7003462fc3548fb8750d2dc1b088eebd6718d01e12a0ce9477597628c.svg"
+          },
+          "teamAScore": 126.08,
+          "teamBScore": 161.46,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2024,
+          "week": 2,
+          "teamAId": 3,
+          "teamBId": 8,
+          "teamA": {
+            "teamId": 3,
+            "name": "Amon man!",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamB": {
+            "teamId": 8,
+            "name": "QB 1, 2, 3, LGB",
+            "logo": "data/williams-multiverse/team-logos/14f5e7b7003462fc3548fb8750d2dc1b088eebd6718d01e12a0ce9477597628c.svg"
+          },
+          "teamAScore": 129.38,
+          "teamBScore": 159.82,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2024,
+          "week": 1,
+          "teamAId": 3,
+          "teamBId": 8,
+          "teamA": {
+            "teamId": 3,
+            "name": "Amon man!",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamB": {
+            "teamId": 8,
+            "name": "QB 1, 2, 3, LGB",
+            "logo": "data/williams-multiverse/team-logos/14f5e7b7003462fc3548fb8750d2dc1b088eebd6718d01e12a0ce9477597628c.svg"
+          },
+          "teamAScore": 97.92,
+          "teamBScore": 124.76,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        }
+      ],
+      "seasons": [
+        2026,
+        2025,
+        2024
+      ],
+      "seasonSummaries": {
+        "2026": {
+          "wins": 3,
+          "losses": 10,
+          "ties": 0,
+          "total": 13
+        },
+        "2025": {
+          "wins": 7,
+          "losses": 7,
+          "ties": 0,
+          "total": 14
+        },
+        "2024": {
+          "wins": 5,
+          "losses": 9,
+          "ties": 0,
+          "total": 14
+        }
+      }
+    },
+    "8": {
+      "teamAId": 8,
+      "teamBId": 3,
+      "summary": {
+        "wins": 26,
+        "losses": 15,
+        "ties": 0,
+        "total": 41
+      },
+      "rows": [
+        {
+          "season": 2026,
+          "week": 13,
+          "teamAId": 8,
+          "teamBId": 3,
+          "teamA": {
+            "teamId": 8,
+            "name": "It's a Loaf Story",
+            "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+          },
+          "teamB": {
+            "teamId": 3,
+            "name": "Cmon, gimme achane",
+            "logo": "data/williams-multiverse/team-logos/7068d904106956c621f784a8a48f75baff5b84f2805d3870e29d16afe53d543f.webp"
+          },
+          "teamAScore": 86.74,
+          "teamBScore": 71.44,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 12,
+          "teamAId": 8,
+          "teamBId": 3,
+          "teamA": {
+            "teamId": 8,
+            "name": "It's a Loaf Story",
+            "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+          },
+          "teamB": {
+            "teamId": 3,
+            "name": "Cmon, gimme achane",
+            "logo": "data/williams-multiverse/team-logos/7068d904106956c621f784a8a48f75baff5b84f2805d3870e29d16afe53d543f.webp"
+          },
+          "teamAScore": 138.94,
+          "teamBScore": 138.8,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 11,
+          "teamAId": 8,
+          "teamBId": 3,
+          "teamA": {
+            "teamId": 8,
+            "name": "It's a Loaf Story",
+            "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+          },
+          "teamB": {
+            "teamId": 3,
+            "name": "Cmon, gimme achane",
+            "logo": "data/williams-multiverse/team-logos/7068d904106956c621f784a8a48f75baff5b84f2805d3870e29d16afe53d543f.webp"
+          },
+          "teamAScore": 69.1,
+          "teamBScore": 83.06,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 10,
+          "teamAId": 8,
+          "teamBId": 3,
+          "teamA": {
+            "teamId": 8,
+            "name": "It's a Loaf Story",
+            "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+          },
+          "teamB": {
+            "teamId": 3,
+            "name": "Cmon, gimme achane",
+            "logo": "data/williams-multiverse/team-logos/7068d904106956c621f784a8a48f75baff5b84f2805d3870e29d16afe53d543f.webp"
+          },
+          "teamAScore": 117.96,
+          "teamBScore": 76.96,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 9,
+          "teamAId": 8,
+          "teamBId": 3,
+          "teamA": {
+            "teamId": 8,
+            "name": "It's a Loaf Story",
+            "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+          },
+          "teamB": {
+            "teamId": 3,
+            "name": "Cmon, gimme achane",
+            "logo": "data/williams-multiverse/team-logos/7068d904106956c621f784a8a48f75baff5b84f2805d3870e29d16afe53d543f.webp"
+          },
+          "teamAScore": 138.14,
+          "teamBScore": 72.22,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
+        {
+          "season": 2026,
+          "week": 8,
+          "teamAId": 8,
+          "teamBId": 3,
+          "teamA": {
+            "teamId": 8,
+            "name": "It's a Loaf Story",
+            "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+          },
+          "teamB": {
+            "teamId": 3,
+            "name": "Cmon, gimme achane",
+            "logo": "data/williams-multiverse/team-logos/7068d904106956c621f784a8a48f75baff5b84f2805d3870e29d16afe53d543f.webp"
+          },
+          "teamAScore": 133.28,
+          "teamBScore": 59.38,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 7,
+          "teamAId": 8,
+          "teamBId": 3,
+          "teamA": {
+            "teamId": 8,
+            "name": "It's a Loaf Story",
+            "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+          },
+          "teamB": {
+            "teamId": 3,
+            "name": "Cmon, gimme achane",
+            "logo": "data/williams-multiverse/team-logos/7068d904106956c621f784a8a48f75baff5b84f2805d3870e29d16afe53d543f.webp"
+          },
+          "teamAScore": 129.18,
+          "teamBScore": 111.9,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 6,
+          "teamAId": 8,
+          "teamBId": 3,
+          "teamA": {
+            "teamId": 8,
+            "name": "It's a Loaf Story",
+            "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+          },
+          "teamB": {
+            "teamId": 3,
+            "name": "Cmon, gimme achane",
+            "logo": "data/williams-multiverse/team-logos/7068d904106956c621f784a8a48f75baff5b84f2805d3870e29d16afe53d543f.webp"
+          },
+          "teamAScore": 83.32,
+          "teamBScore": 123.48,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 5,
+          "teamAId": 8,
+          "teamBId": 3,
+          "teamA": {
+            "teamId": 8,
+            "name": "It's a Loaf Story",
+            "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+          },
+          "teamB": {
+            "teamId": 3,
+            "name": "Cmon, gimme achane",
+            "logo": "data/williams-multiverse/team-logos/7068d904106956c621f784a8a48f75baff5b84f2805d3870e29d16afe53d543f.webp"
+          },
+          "teamAScore": 167.2,
+          "teamBScore": 98.0,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 4,
+          "teamAId": 8,
+          "teamBId": 3,
+          "teamA": {
+            "teamId": 8,
+            "name": "It's a Loaf Story",
+            "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+          },
+          "teamB": {
+            "teamId": 3,
+            "name": "Cmon, gimme achane",
+            "logo": "data/williams-multiverse/team-logos/7068d904106956c621f784a8a48f75baff5b84f2805d3870e29d16afe53d543f.webp"
+          },
+          "teamAScore": 115.02,
+          "teamBScore": 102.18,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 3,
+          "teamAId": 8,
+          "teamBId": 3,
+          "teamA": {
+            "teamId": 8,
+            "name": "It's a Loaf Story",
+            "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+          },
+          "teamB": {
+            "teamId": 3,
+            "name": "Cmon, gimme achane",
+            "logo": "data/williams-multiverse/team-logos/7068d904106956c621f784a8a48f75baff5b84f2805d3870e29d16afe53d543f.webp"
+          },
+          "teamAScore": 98.98,
+          "teamBScore": 82.5,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 2,
+          "teamAId": 8,
+          "teamBId": 3,
+          "teamA": {
+            "teamId": 8,
+            "name": "It's a Loaf Story",
+            "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+          },
+          "teamB": {
+            "teamId": 3,
+            "name": "Cmon, gimme achane",
+            "logo": "data/williams-multiverse/team-logos/7068d904106956c621f784a8a48f75baff5b84f2805d3870e29d16afe53d543f.webp"
+          },
+          "teamAScore": 75.88,
+          "teamBScore": 137.48,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 1,
+          "teamAId": 8,
+          "teamBId": 3,
+          "teamA": {
+            "teamId": 8,
+            "name": "It's a Loaf Story",
+            "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+          },
+          "teamB": {
+            "teamId": 3,
+            "name": "Cmon, gimme achane",
+            "logo": "data/williams-multiverse/team-logos/7068d904106956c621f784a8a48f75baff5b84f2805d3870e29d16afe53d543f.webp"
+          },
+          "teamAScore": 126.36,
+          "teamBScore": 72.3,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 14,
+          "teamAId": 8,
+          "teamBId": 3,
+          "teamA": {
+            "teamId": 8,
+            "name": "It's a Loaf Story",
+            "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+          },
+          "teamB": {
+            "teamId": 3,
+            "name": "Got dert?",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamAScore": 101.26,
+          "teamBScore": 122.74,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 13,
+          "teamAId": 8,
+          "teamBId": 3,
+          "teamA": {
+            "teamId": 8,
+            "name": "It's a Loaf Story",
+            "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+          },
+          "teamB": {
+            "teamId": 3,
+            "name": "Got dert?",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamAScore": 108.04,
+          "teamBScore": 111.66,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 12,
+          "teamAId": 8,
+          "teamBId": 3,
+          "teamA": {
+            "teamId": 8,
+            "name": "It's a Loaf Story",
+            "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+          },
+          "teamB": {
+            "teamId": 3,
+            "name": "Got dert?",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamAScore": 97.74,
+          "teamBScore": 126.86,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 11,
+          "teamAId": 8,
+          "teamBId": 3,
+          "teamA": {
+            "teamId": 8,
+            "name": "It's a Loaf Story",
+            "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+          },
+          "teamB": {
+            "teamId": 3,
+            "name": "Got dert?",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamAScore": 80.06,
+          "teamBScore": 66.62,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 10,
+          "teamAId": 8,
+          "teamBId": 3,
+          "teamA": {
+            "teamId": 8,
+            "name": "It's a Loaf Story",
+            "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+          },
+          "teamB": {
+            "teamId": 3,
+            "name": "Got dert?",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamAScore": 151.3,
+          "teamBScore": 98.18,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 9,
+          "teamAId": 8,
+          "teamBId": 3,
+          "teamA": {
+            "teamId": 8,
+            "name": "It's a Loaf Story",
+            "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+          },
+          "teamB": {
+            "teamId": 3,
+            "name": "Got dert?",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamAScore": 89.98,
+          "teamBScore": 74.86,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
+        {
+          "season": 2025,
+          "week": 8,
+          "teamAId": 8,
+          "teamBId": 3,
+          "teamA": {
+            "teamId": 8,
+            "name": "It's a Loaf Story",
+            "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+          },
+          "teamB": {
+            "teamId": 3,
+            "name": "Got dert?",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamAScore": 137.48,
+          "teamBScore": 143.28,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 7,
+          "teamAId": 8,
+          "teamBId": 3,
+          "teamA": {
+            "teamId": 8,
+            "name": "It's a Loaf Story",
+            "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+          },
+          "teamB": {
+            "teamId": 3,
+            "name": "Got dert?",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamAScore": 134.12,
+          "teamBScore": 142.8,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 6,
+          "teamAId": 8,
+          "teamBId": 3,
+          "teamA": {
+            "teamId": 8,
+            "name": "It's a Loaf Story",
+            "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+          },
+          "teamB": {
+            "teamId": 3,
+            "name": "Got dert?",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamAScore": 147.9,
+          "teamBScore": 104.8,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 5,
+          "teamAId": 8,
+          "teamBId": 3,
+          "teamA": {
+            "teamId": 8,
+            "name": "It's a Loaf Story",
+            "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+          },
+          "teamB": {
+            "teamId": 3,
+            "name": "Got dert?",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamAScore": 169.08,
+          "teamBScore": 136.2,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 4,
+          "teamAId": 8,
+          "teamBId": 3,
+          "teamA": {
+            "teamId": 8,
+            "name": "It's a Loaf Story",
+            "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+          },
+          "teamB": {
+            "teamId": 3,
+            "name": "Got dert?",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamAScore": 123.58,
+          "teamBScore": 109.9,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 3,
+          "teamAId": 8,
+          "teamBId": 3,
+          "teamA": {
+            "teamId": 8,
+            "name": "It's a Loaf Story",
+            "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+          },
+          "teamB": {
+            "teamId": 3,
+            "name": "Got dert?",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamAScore": 172.72,
+          "teamBScore": 82.16,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 2,
+          "teamAId": 8,
+          "teamBId": 3,
+          "teamA": {
+            "teamId": 8,
+            "name": "It's a Loaf Story",
+            "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+          },
+          "teamB": {
+            "teamId": 3,
+            "name": "Got dert?",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamAScore": 122.84,
+          "teamBScore": 143.1,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 1,
+          "teamAId": 8,
+          "teamBId": 3,
+          "teamA": {
+            "teamId": 8,
+            "name": "It's a Loaf Story",
+            "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+          },
+          "teamB": {
+            "teamId": 3,
+            "name": "Got dert?",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamAScore": 91.92,
+          "teamBScore": 106.02,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2024,
+          "week": 14,
+          "teamAId": 8,
+          "teamBId": 3,
+          "teamA": {
+            "teamId": 8,
+            "name": "QB 1, 2, 3, LGB",
+            "logo": "data/williams-multiverse/team-logos/14f5e7b7003462fc3548fb8750d2dc1b088eebd6718d01e12a0ce9477597628c.svg"
+          },
+          "teamB": {
+            "teamId": 3,
+            "name": "Amon man!",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamAScore": 118.26,
+          "teamBScore": 148.74,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
+        {
+          "season": 2024,
+          "week": 13,
+          "teamAId": 8,
+          "teamBId": 3,
+          "teamA": {
+            "teamId": 8,
+            "name": "QB 1, 2, 3, LGB",
+            "logo": "data/williams-multiverse/team-logos/14f5e7b7003462fc3548fb8750d2dc1b088eebd6718d01e12a0ce9477597628c.svg"
+          },
+          "teamB": {
+            "teamId": 3,
+            "name": "Amon man!",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamAScore": 135.26,
+          "teamBScore": 121.88,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2024,
+          "week": 12,
+          "teamAId": 8,
+          "teamBId": 3,
+          "teamA": {
+            "teamId": 8,
+            "name": "QB 1, 2, 3, LGB",
+            "logo": "data/williams-multiverse/team-logos/14f5e7b7003462fc3548fb8750d2dc1b088eebd6718d01e12a0ce9477597628c.svg"
+          },
+          "teamB": {
+            "teamId": 3,
+            "name": "Amon man!",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamAScore": 110.16,
+          "teamBScore": 106.88,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2024,
+          "week": 11,
+          "teamAId": 8,
+          "teamBId": 3,
+          "teamA": {
+            "teamId": 8,
+            "name": "QB 1, 2, 3, LGB",
+            "logo": "data/williams-multiverse/team-logos/14f5e7b7003462fc3548fb8750d2dc1b088eebd6718d01e12a0ce9477597628c.svg"
+          },
+          "teamB": {
+            "teamId": 3,
+            "name": "Amon man!",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamAScore": 116.44,
+          "teamBScore": 156.18,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2024,
+          "week": 10,
+          "teamAId": 8,
+          "teamBId": 3,
+          "teamA": {
+            "teamId": 8,
+            "name": "QB 1, 2, 3, LGB",
+            "logo": "data/williams-multiverse/team-logos/14f5e7b7003462fc3548fb8750d2dc1b088eebd6718d01e12a0ce9477597628c.svg"
+          },
+          "teamB": {
+            "teamId": 3,
+            "name": "Amon man!",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamAScore": 128.72,
+          "teamBScore": 148.6,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2024,
+          "week": 9,
+          "teamAId": 8,
+          "teamBId": 3,
+          "teamA": {
+            "teamId": 8,
+            "name": "QB 1, 2, 3, LGB",
+            "logo": "data/williams-multiverse/team-logos/14f5e7b7003462fc3548fb8750d2dc1b088eebd6718d01e12a0ce9477597628c.svg"
+          },
+          "teamB": {
+            "teamId": 3,
+            "name": "Amon man!",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamAScore": 140.64,
+          "teamBScore": 110.8,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2024,
+          "week": 8,
+          "teamAId": 8,
+          "teamBId": 3,
+          "teamA": {
+            "teamId": 8,
+            "name": "QB 1, 2, 3, LGB",
+            "logo": "data/williams-multiverse/team-logos/14f5e7b7003462fc3548fb8750d2dc1b088eebd6718d01e12a0ce9477597628c.svg"
+          },
+          "teamB": {
+            "teamId": 3,
+            "name": "Amon man!",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamAScore": 107.86,
+          "teamBScore": 120.16,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2024,
+          "week": 7,
+          "teamAId": 8,
+          "teamBId": 3,
+          "teamA": {
+            "teamId": 8,
+            "name": "QB 1, 2, 3, LGB",
+            "logo": "data/williams-multiverse/team-logos/14f5e7b7003462fc3548fb8750d2dc1b088eebd6718d01e12a0ce9477597628c.svg"
+          },
+          "teamB": {
+            "teamId": 3,
+            "name": "Amon man!",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamAScore": 128.34,
+          "teamBScore": 142.74,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2024,
+          "week": 6,
+          "teamAId": 8,
+          "teamBId": 3,
+          "teamA": {
+            "teamId": 8,
+            "name": "QB 1, 2, 3, LGB",
+            "logo": "data/williams-multiverse/team-logos/14f5e7b7003462fc3548fb8750d2dc1b088eebd6718d01e12a0ce9477597628c.svg"
+          },
+          "teamB": {
+            "teamId": 3,
+            "name": "Amon man!",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamAScore": 112.92,
+          "teamBScore": 102.32,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2024,
+          "week": 5,
+          "teamAId": 8,
+          "teamBId": 3,
+          "teamA": {
+            "teamId": 8,
+            "name": "QB 1, 2, 3, LGB",
+            "logo": "data/williams-multiverse/team-logos/14f5e7b7003462fc3548fb8750d2dc1b088eebd6718d01e12a0ce9477597628c.svg"
+          },
+          "teamB": {
+            "teamId": 3,
+            "name": "Amon man!",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamAScore": 128.78,
+          "teamBScore": 124.12,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
+        {
+          "season": 2024,
+          "week": 4,
+          "teamAId": 8,
+          "teamBId": 3,
+          "teamA": {
+            "teamId": 8,
+            "name": "QB 1, 2, 3, LGB",
+            "logo": "data/williams-multiverse/team-logos/14f5e7b7003462fc3548fb8750d2dc1b088eebd6718d01e12a0ce9477597628c.svg"
+          },
+          "teamB": {
+            "teamId": 3,
+            "name": "Amon man!",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamAScore": 128.68,
+          "teamBScore": 124.62,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2024,
+          "week": 3,
+          "teamAId": 8,
+          "teamBId": 3,
+          "teamA": {
+            "teamId": 8,
+            "name": "QB 1, 2, 3, LGB",
+            "logo": "data/williams-multiverse/team-logos/14f5e7b7003462fc3548fb8750d2dc1b088eebd6718d01e12a0ce9477597628c.svg"
+          },
+          "teamB": {
+            "teamId": 3,
+            "name": "Amon man!",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamAScore": 161.46,
+          "teamBScore": 126.08,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2024,
+          "week": 2,
+          "teamAId": 8,
+          "teamBId": 3,
+          "teamA": {
+            "teamId": 8,
+            "name": "QB 1, 2, 3, LGB",
+            "logo": "data/williams-multiverse/team-logos/14f5e7b7003462fc3548fb8750d2dc1b088eebd6718d01e12a0ce9477597628c.svg"
+          },
+          "teamB": {
+            "teamId": 3,
+            "name": "Amon man!",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamAScore": 159.82,
+          "teamBScore": 129.38,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2024,
+          "week": 1,
+          "teamAId": 8,
+          "teamBId": 3,
+          "teamA": {
+            "teamId": 8,
+            "name": "QB 1, 2, 3, LGB",
+            "logo": "data/williams-multiverse/team-logos/14f5e7b7003462fc3548fb8750d2dc1b088eebd6718d01e12a0ce9477597628c.svg"
+          },
+          "teamB": {
+            "teamId": 3,
+            "name": "Amon man!",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamAScore": 124.76,
+          "teamBScore": 97.92,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        }
+      ],
+      "seasons": [
+        2026,
+        2025,
+        2024
+      ],
+      "seasonSummaries": {
+        "2026": {
+          "wins": 10,
+          "losses": 3,
+          "ties": 0,
+          "total": 13
+        },
+        "2025": {
+          "wins": 7,
+          "losses": 7,
+          "ties": 0,
+          "total": 14
+        },
+        "2024": {
+          "wins": 9,
+          "losses": 5,
+          "ties": 0,
+          "total": 14
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,2211 @@
+{
+  "schemaVersion": 1,
+  "historical": {
+    "3": {
+      "teamAId": 3,
+      "teamBId": 10,
+      "summary": {
+        "wins": 3,
+        "losses": 2,
+        "ties": 0,
+        "total": 5
+      },
+      "rows": [
+        {
+          "season": 2026,
+          "week": 5,
+          "teamAId": 3,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 3,
+            "name": "Cmon, gimme achane",
+            "logo": "data/williams-multiverse/team-logos/7068d904106956c621f784a8a48f75baff5b84f2805d3870e29d16afe53d543f.webp"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 98.0,
+          "teamBScore": 130.14,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
+        {
+          "season": 2025,
+          "week": 16,
+          "teamAId": 3,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 3,
+            "name": "Got dert?",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 209.38,
+          "teamBScore": 167.14,
+          "result": "W",
+          "isPlayoff": true,
+          "roundLabel": "Losers Consolation",
+          "actualMeeting": true,
+          "scoringWeeks": [
+            17,
+            18
+          ]
+        },
+        {
+          "season": 2025,
+          "week": 5,
+          "teamAId": 3,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 3,
+            "name": "Got dert?",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 136.2,
+          "teamBScore": 100.74,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
+        {
+          "season": 2024,
+          "week": 10,
+          "teamAId": 3,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 3,
+            "name": "Amon man!",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 148.6,
+          "teamBScore": 97.64,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
+        {
+          "season": 2024,
+          "week": 1,
+          "teamAId": 3,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 3,
+            "name": "Amon man!",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 97.92,
+          "teamBScore": 107.28,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        }
+      ],
+      "seasons": [
+        2026,
+        2025,
+        2024
+      ],
+      "seasonSummaries": {
+        "2026": {
+          "wins": 0,
+          "losses": 1,
+          "ties": 0,
+          "total": 1
+        },
+        "2025": {
+          "wins": 2,
+          "losses": 0,
+          "ties": 0,
+          "total": 2
+        },
+        "2024": {
+          "wins": 1,
+          "losses": 1,
+          "ties": 0,
+          "total": 2
+        }
+      },
+      "regularSummary": {
+        "wins": 2,
+        "losses": 2,
+        "ties": 0,
+        "total": 4
+      },
+      "playoffSummary": {
+        "wins": 1,
+        "losses": 0,
+        "ties": 0,
+        "total": 1
+      }
+    },
+    "10": {
+      "teamAId": 10,
+      "teamBId": 3,
+      "summary": {
+        "wins": 2,
+        "losses": 3,
+        "ties": 0,
+        "total": 5
+      },
+      "rows": [
+        {
+          "season": 2026,
+          "week": 5,
+          "teamAId": 10,
+          "teamBId": 3,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 3,
+            "name": "Cmon, gimme achane",
+            "logo": "data/williams-multiverse/team-logos/7068d904106956c621f784a8a48f75baff5b84f2805d3870e29d16afe53d543f.webp"
+          },
+          "teamAScore": 130.14,
+          "teamBScore": 98.0,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
+        {
+          "season": 2025,
+          "week": 16,
+          "teamAId": 10,
+          "teamBId": 3,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 3,
+            "name": "Got dert?",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamAScore": 167.14,
+          "teamBScore": 209.38,
+          "result": "L",
+          "isPlayoff": true,
+          "roundLabel": "Losers Consolation",
+          "actualMeeting": true,
+          "scoringWeeks": [
+            17,
+            18
+          ]
+        },
+        {
+          "season": 2025,
+          "week": 5,
+          "teamAId": 10,
+          "teamBId": 3,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 3,
+            "name": "Got dert?",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamAScore": 100.74,
+          "teamBScore": 136.2,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
+        {
+          "season": 2024,
+          "week": 10,
+          "teamAId": 10,
+          "teamBId": 3,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 3,
+            "name": "Amon man!",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamAScore": 97.64,
+          "teamBScore": 148.6,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
+        {
+          "season": 2024,
+          "week": 1,
+          "teamAId": 10,
+          "teamBId": 3,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 3,
+            "name": "Amon man!",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamAScore": 107.28,
+          "teamBScore": 97.92,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        }
+      ],
+      "seasons": [
+        2026,
+        2025,
+        2024
+      ],
+      "seasonSummaries": {
+        "2026": {
+          "wins": 1,
+          "losses": 0,
+          "ties": 0,
+          "total": 1
+        },
+        "2025": {
+          "wins": 0,
+          "losses": 2,
+          "ties": 0,
+          "total": 2
+        },
+        "2024": {
+          "wins": 1,
+          "losses": 1,
+          "ties": 0,
+          "total": 2
+        }
+      },
+      "regularSummary": {
+        "wins": 2,
+        "losses": 2,
+        "ties": 0,
+        "total": 4
+      },
+      "playoffSummary": {
+        "wins": 0,
+        "losses": 1,
+        "ties": 0,
+        "total": 1
+      }
+    }
+  },
+  "theoretical": {
+    "3": {
+      "teamAId": 3,
+      "teamBId": 10,
+      "summary": {
+        "wins": 17,
+        "losses": 24,
+        "ties": 0,
+        "total": 41
+      },
+      "rows": [
+        {
+          "season": 2026,
+          "week": 13,
+          "teamAId": 3,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 3,
+            "name": "Cmon, gimme achane",
+            "logo": "data/williams-multiverse/team-logos/7068d904106956c621f784a8a48f75baff5b84f2805d3870e29d16afe53d543f.webp"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 71.44,
+          "teamBScore": 101.02,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 12,
+          "teamAId": 3,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 3,
+            "name": "Cmon, gimme achane",
+            "logo": "data/williams-multiverse/team-logos/7068d904106956c621f784a8a48f75baff5b84f2805d3870e29d16afe53d543f.webp"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 138.8,
+          "teamBScore": 123.44,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 11,
+          "teamAId": 3,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 3,
+            "name": "Cmon, gimme achane",
+            "logo": "data/williams-multiverse/team-logos/7068d904106956c621f784a8a48f75baff5b84f2805d3870e29d16afe53d543f.webp"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 83.06,
+          "teamBScore": 123.46,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 10,
+          "teamAId": 3,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 3,
+            "name": "Cmon, gimme achane",
+            "logo": "data/williams-multiverse/team-logos/7068d904106956c621f784a8a48f75baff5b84f2805d3870e29d16afe53d543f.webp"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 76.96,
+          "teamBScore": 99.54,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 9,
+          "teamAId": 3,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 3,
+            "name": "Cmon, gimme achane",
+            "logo": "data/williams-multiverse/team-logos/7068d904106956c621f784a8a48f75baff5b84f2805d3870e29d16afe53d543f.webp"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 72.22,
+          "teamBScore": 137.76,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 8,
+          "teamAId": 3,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 3,
+            "name": "Cmon, gimme achane",
+            "logo": "data/williams-multiverse/team-logos/7068d904106956c621f784a8a48f75baff5b84f2805d3870e29d16afe53d543f.webp"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 59.38,
+          "teamBScore": 129.98,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 7,
+          "teamAId": 3,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 3,
+            "name": "Cmon, gimme achane",
+            "logo": "data/williams-multiverse/team-logos/7068d904106956c621f784a8a48f75baff5b84f2805d3870e29d16afe53d543f.webp"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 111.9,
+          "teamBScore": 133.52,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 6,
+          "teamAId": 3,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 3,
+            "name": "Cmon, gimme achane",
+            "logo": "data/williams-multiverse/team-logos/7068d904106956c621f784a8a48f75baff5b84f2805d3870e29d16afe53d543f.webp"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 123.48,
+          "teamBScore": 111.38,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 5,
+          "teamAId": 3,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 3,
+            "name": "Cmon, gimme achane",
+            "logo": "data/williams-multiverse/team-logos/7068d904106956c621f784a8a48f75baff5b84f2805d3870e29d16afe53d543f.webp"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 98.0,
+          "teamBScore": 130.14,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
+        {
+          "season": 2026,
+          "week": 4,
+          "teamAId": 3,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 3,
+            "name": "Cmon, gimme achane",
+            "logo": "data/williams-multiverse/team-logos/7068d904106956c621f784a8a48f75baff5b84f2805d3870e29d16afe53d543f.webp"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 102.18,
+          "teamBScore": 87.74,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 3,
+          "teamAId": 3,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 3,
+            "name": "Cmon, gimme achane",
+            "logo": "data/williams-multiverse/team-logos/7068d904106956c621f784a8a48f75baff5b84f2805d3870e29d16afe53d543f.webp"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 82.5,
+          "teamBScore": 115.48,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 2,
+          "teamAId": 3,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 3,
+            "name": "Cmon, gimme achane",
+            "logo": "data/williams-multiverse/team-logos/7068d904106956c621f784a8a48f75baff5b84f2805d3870e29d16afe53d543f.webp"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 137.48,
+          "teamBScore": 119.5,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 1,
+          "teamAId": 3,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 3,
+            "name": "Cmon, gimme achane",
+            "logo": "data/williams-multiverse/team-logos/7068d904106956c621f784a8a48f75baff5b84f2805d3870e29d16afe53d543f.webp"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 72.3,
+          "teamBScore": 145.1,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 14,
+          "teamAId": 3,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 3,
+            "name": "Got dert?",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 122.74,
+          "teamBScore": 42.3,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 13,
+          "teamAId": 3,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 3,
+            "name": "Got dert?",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 111.66,
+          "teamBScore": 88.84,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 12,
+          "teamAId": 3,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 3,
+            "name": "Got dert?",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 126.86,
+          "teamBScore": 130.38,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 11,
+          "teamAId": 3,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 3,
+            "name": "Got dert?",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 66.62,
+          "teamBScore": 111.74,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 10,
+          "teamAId": 3,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 3,
+            "name": "Got dert?",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 98.18,
+          "teamBScore": 84.5,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 9,
+          "teamAId": 3,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 3,
+            "name": "Got dert?",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 74.86,
+          "teamBScore": 143.18,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 8,
+          "teamAId": 3,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 3,
+            "name": "Got dert?",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 143.28,
+          "teamBScore": 97.06,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 7,
+          "teamAId": 3,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 3,
+            "name": "Got dert?",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 142.8,
+          "teamBScore": 94.74,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 6,
+          "teamAId": 3,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 3,
+            "name": "Got dert?",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 104.8,
+          "teamBScore": 106.78,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 5,
+          "teamAId": 3,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 3,
+            "name": "Got dert?",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 136.2,
+          "teamBScore": 100.74,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
+        {
+          "season": 2025,
+          "week": 4,
+          "teamAId": 3,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 3,
+            "name": "Got dert?",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 109.9,
+          "teamBScore": 138.4,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 3,
+          "teamAId": 3,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 3,
+            "name": "Got dert?",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 82.16,
+          "teamBScore": 109.66,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 2,
+          "teamAId": 3,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 3,
+            "name": "Got dert?",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 143.1,
+          "teamBScore": 96.88,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 1,
+          "teamAId": 3,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 3,
+            "name": "Got dert?",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 106.02,
+          "teamBScore": 109.02,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2024,
+          "week": 14,
+          "teamAId": 3,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 3,
+            "name": "Amon man!",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 148.74,
+          "teamBScore": 148.88,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2024,
+          "week": 13,
+          "teamAId": 3,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 3,
+            "name": "Amon man!",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 121.88,
+          "teamBScore": 121.4,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2024,
+          "week": 12,
+          "teamAId": 3,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 3,
+            "name": "Amon man!",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 106.88,
+          "teamBScore": 140.4,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2024,
+          "week": 11,
+          "teamAId": 3,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 3,
+            "name": "Amon man!",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 156.18,
+          "teamBScore": 120.64,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2024,
+          "week": 10,
+          "teamAId": 3,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 3,
+            "name": "Amon man!",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 148.6,
+          "teamBScore": 97.64,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
+        {
+          "season": 2024,
+          "week": 9,
+          "teamAId": 3,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 3,
+            "name": "Amon man!",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 110.8,
+          "teamBScore": 136.24,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2024,
+          "week": 8,
+          "teamAId": 3,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 3,
+            "name": "Amon man!",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 120.16,
+          "teamBScore": 144.88,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2024,
+          "week": 7,
+          "teamAId": 3,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 3,
+            "name": "Amon man!",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 142.74,
+          "teamBScore": 118.3,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2024,
+          "week": 6,
+          "teamAId": 3,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 3,
+            "name": "Amon man!",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 102.32,
+          "teamBScore": 118.16,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2024,
+          "week": 5,
+          "teamAId": 3,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 3,
+            "name": "Amon man!",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 124.12,
+          "teamBScore": 136.0,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2024,
+          "week": 4,
+          "teamAId": 3,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 3,
+            "name": "Amon man!",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 124.62,
+          "teamBScore": 118.98,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2024,
+          "week": 3,
+          "teamAId": 3,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 3,
+            "name": "Amon man!",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 126.08,
+          "teamBScore": 120.08,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2024,
+          "week": 2,
+          "teamAId": 3,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 3,
+            "name": "Amon man!",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 129.38,
+          "teamBScore": 164.64,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2024,
+          "week": 1,
+          "teamAId": 3,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 3,
+            "name": "Amon man!",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 97.92,
+          "teamBScore": 107.28,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        }
+      ],
+      "seasons": [
+        2026,
+        2025,
+        2024
+      ],
+      "seasonSummaries": {
+        "2026": {
+          "wins": 4,
+          "losses": 9,
+          "ties": 0,
+          "total": 13
+        },
+        "2025": {
+          "wins": 7,
+          "losses": 7,
+          "ties": 0,
+          "total": 14
+        },
+        "2024": {
+          "wins": 6,
+          "losses": 8,
+          "ties": 0,
+          "total": 14
+        }
+      }
+    },
+    "10": {
+      "teamAId": 10,
+      "teamBId": 3,
+      "summary": {
+        "wins": 24,
+        "losses": 17,
+        "ties": 0,
+        "total": 41
+      },
+      "rows": [
+        {
+          "season": 2026,
+          "week": 13,
+          "teamAId": 10,
+          "teamBId": 3,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 3,
+            "name": "Cmon, gimme achane",
+            "logo": "data/williams-multiverse/team-logos/7068d904106956c621f784a8a48f75baff5b84f2805d3870e29d16afe53d543f.webp"
+          },
+          "teamAScore": 101.02,
+          "teamBScore": 71.44,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 12,
+          "teamAId": 10,
+          "teamBId": 3,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 3,
+            "name": "Cmon, gimme achane",
+            "logo": "data/williams-multiverse/team-logos/7068d904106956c621f784a8a48f75baff5b84f2805d3870e29d16afe53d543f.webp"
+          },
+          "teamAScore": 123.44,
+          "teamBScore": 138.8,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 11,
+          "teamAId": 10,
+          "teamBId": 3,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 3,
+            "name": "Cmon, gimme achane",
+            "logo": "data/williams-multiverse/team-logos/7068d904106956c621f784a8a48f75baff5b84f2805d3870e29d16afe53d543f.webp"
+          },
+          "teamAScore": 123.46,
+          "teamBScore": 83.06,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 10,
+          "teamAId": 10,
+          "teamBId": 3,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 3,
+            "name": "Cmon, gimme achane",
+            "logo": "data/williams-multiverse/team-logos/7068d904106956c621f784a8a48f75baff5b84f2805d3870e29d16afe53d543f.webp"
+          },
+          "teamAScore": 99.54,
+          "teamBScore": 76.96,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 9,
+          "teamAId": 10,
+          "teamBId": 3,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 3,
+            "name": "Cmon, gimme achane",
+            "logo": "data/williams-multiverse/team-logos/7068d904106956c621f784a8a48f75baff5b84f2805d3870e29d16afe53d543f.webp"
+          },
+          "teamAScore": 137.76,
+          "teamBScore": 72.22,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 8,
+          "teamAId": 10,
+          "teamBId": 3,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 3,
+            "name": "Cmon, gimme achane",
+            "logo": "data/williams-multiverse/team-logos/7068d904106956c621f784a8a48f75baff5b84f2805d3870e29d16afe53d543f.webp"
+          },
+          "teamAScore": 129.98,
+          "teamBScore": 59.38,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 7,
+          "teamAId": 10,
+          "teamBId": 3,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 3,
+            "name": "Cmon, gimme achane",
+            "logo": "data/williams-multiverse/team-logos/7068d904106956c621f784a8a48f75baff5b84f2805d3870e29d16afe53d543f.webp"
+          },
+          "teamAScore": 133.52,
+          "teamBScore": 111.9,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 6,
+          "teamAId": 10,
+          "teamBId": 3,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 3,
+            "name": "Cmon, gimme achane",
+            "logo": "data/williams-multiverse/team-logos/7068d904106956c621f784a8a48f75baff5b84f2805d3870e29d16afe53d543f.webp"
+          },
+          "teamAScore": 111.38,
+          "teamBScore": 123.48,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 5,
+          "teamAId": 10,
+          "teamBId": 3,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 3,
+            "name": "Cmon, gimme achane",
+            "logo": "data/williams-multiverse/team-logos/7068d904106956c621f784a8a48f75baff5b84f2805d3870e29d16afe53d543f.webp"
+          },
+          "teamAScore": 130.14,
+          "teamBScore": 98.0,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
+        {
+          "season": 2026,
+          "week": 4,
+          "teamAId": 10,
+          "teamBId": 3,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 3,
+            "name": "Cmon, gimme achane",
+            "logo": "data/williams-multiverse/team-logos/7068d904106956c621f784a8a48f75baff5b84f2805d3870e29d16afe53d543f.webp"
+          },
+          "teamAScore": 87.74,
+          "teamBScore": 102.18,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 3,
+          "teamAId": 10,
+          "teamBId": 3,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 3,
+            "name": "Cmon, gimme achane",
+            "logo": "data/williams-multiverse/team-logos/7068d904106956c621f784a8a48f75baff5b84f2805d3870e29d16afe53d543f.webp"
+          },
+          "teamAScore": 115.48,
+          "teamBScore": 82.5,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 2,
+          "teamAId": 10,
+          "teamBId": 3,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 3,
+            "name": "Cmon, gimme achane",
+            "logo": "data/williams-multiverse/team-logos/7068d904106956c621f784a8a48f75baff5b84f2805d3870e29d16afe53d543f.webp"
+          },
+          "teamAScore": 119.5,
+          "teamBScore": 137.48,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 1,
+          "teamAId": 10,
+          "teamBId": 3,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 3,
+            "name": "Cmon, gimme achane",
+            "logo": "data/williams-multiverse/team-logos/7068d904106956c621f784a8a48f75baff5b84f2805d3870e29d16afe53d543f.webp"
+          },
+          "teamAScore": 145.1,
+          "teamBScore": 72.3,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 14,
+          "teamAId": 10,
+          "teamBId": 3,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 3,
+            "name": "Got dert?",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamAScore": 42.3,
+          "teamBScore": 122.74,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 13,
+          "teamAId": 10,
+          "teamBId": 3,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 3,
+            "name": "Got dert?",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamAScore": 88.84,
+          "teamBScore": 111.66,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 12,
+          "teamAId": 10,
+          "teamBId": 3,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 3,
+            "name": "Got dert?",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamAScore": 130.38,
+          "teamBScore": 126.86,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 11,
+          "teamAId": 10,
+          "teamBId": 3,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 3,
+            "name": "Got dert?",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamAScore": 111.74,
+          "teamBScore": 66.62,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 10,
+          "teamAId": 10,
+          "teamBId": 3,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 3,
+            "name": "Got dert?",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamAScore": 84.5,
+          "teamBScore": 98.18,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 9,
+          "teamAId": 10,
+          "teamBId": 3,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 3,
+            "name": "Got dert?",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamAScore": 143.18,
+          "teamBScore": 74.86,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 8,
+          "teamAId": 10,
+          "teamBId": 3,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 3,
+            "name": "Got dert?",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamAScore": 97.06,
+          "teamBScore": 143.28,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 7,
+          "teamAId": 10,
+          "teamBId": 3,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 3,
+            "name": "Got dert?",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamAScore": 94.74,
+          "teamBScore": 142.8,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 6,
+          "teamAId": 10,
+          "teamBId": 3,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 3,
+            "name": "Got dert?",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamAScore": 106.78,
+          "teamBScore": 104.8,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 5,
+          "teamAId": 10,
+          "teamBId": 3,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 3,
+            "name": "Got dert?",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamAScore": 100.74,
+          "teamBScore": 136.2,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
+        {
+          "season": 2025,
+          "week": 4,
+          "teamAId": 10,
+          "teamBId": 3,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 3,
+            "name": "Got dert?",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamAScore": 138.4,
+          "teamBScore": 109.9,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 3,
+          "teamAId": 10,
+          "teamBId": 3,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 3,
+            "name": "Got dert?",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamAScore": 109.66,
+          "teamBScore": 82.16,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 2,
+          "teamAId": 10,
+          "teamBId": 3,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 3,
+            "name": "Got dert?",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamAScore": 96.88,
+          "teamBScore": 143.1,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2025,
+          "week": 1,
+          "teamAId": 10,
+          "teamBId": 3,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 3,
+            "name": "Got dert?",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamAScore": 109.02,
+          "teamBScore": 106.02,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2024,
+          "week": 14,
+          "teamAId": 10,
+          "teamBId": 3,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 3,
+            "name": "Amon man!",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamAScore": 148.88,
+          "teamBScore": 148.74,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2024,
+          "week": 13,
+          "teamAId": 10,
+          "teamBId": 3,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 3,
+            "name": "Amon man!",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamAScore": 121.4,
+          "teamBScore": 121.88,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2024,
+          "week": 12,
+          "teamAId": 10,
+          "teamBId": 3,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 3,
+            "name": "Amon man!",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamAScore": 140.4,
+          "teamBScore": 106.88,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2024,
+          "week": 11,
+          "teamAId": 10,
+          "teamBId": 3,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 3,
+            "name": "Amon man!",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamAScore": 120.64,
+          "teamBScore": 156.18,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2024,
+          "week": 10,
+          "teamAId": 10,
+          "teamBId": 3,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 3,
+            "name": "Amon man!",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamAScore": 97.64,
+          "teamBScore": 148.6,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
+        {
+          "season": 2024,
+          "week": 9,
+          "teamAId": 10,
+          "teamBId": 3,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 3,
+            "name": "Amon man!",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamAScore": 136.24,
+          "teamBScore": 110.8,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2024,
+          "week": 8,
+          "teamAId": 10,
+          "teamBId": 3,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 3,
+            "name": "Amon man!",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamAScore": 144.88,
+          "teamBScore": 120.16,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2024,
+          "week": 7,
+          "teamAId": 10,
+          "teamBId": 3,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 3,
+            "name": "Amon man!",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamAScore": 118.3,
+          "teamBScore": 142.74,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2024,
+          "week": 6,
+          "teamAId": 10,
+          "teamBId": 3,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 3,
+            "name": "Amon man!",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamAScore": 118.16,
+          "teamBScore": 102.32,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2024,
+          "week": 5,
+          "teamAId": 10,
+          "teamBId": 3,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 3,
+            "name": "Amon man!",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamAScore": 136.0,
+          "teamBScore": 124.12,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2024,
+          "week": 4,
+          "teamAId": 10,
+          "teamBId": 3,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 3,
+            "name": "Amon man!",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamAScore": 118.98,
+          "teamBScore": 124.62,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2024,
+          "week": 3,
+          "teamAId": 10,
+          "teamBId": 3,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 3,
+            "name": "Amon man!",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamAScore": 120.08,
+          "teamBScore": 126.08,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2024,
+          "week": 2,
+          "teamAId": 10,
+          "teamBId": 3,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 3,
+            "name": "Amon man!",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamAScore": 164.64,
+          "teamBScore": 129.38,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2024,
+          "week": 1,
+          "teamAId": 10,
+          "teamBId": 3,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 3,
+            "name": "Amon man!",
+            "logo": "data/williams-multiverse/team-logos/afa5b4288d0e0c55829ff55a1132c146d2d8b67e0ad2a377fac93dfa8b5b4794.svg"
+          },
+          "teamAScore": 107.28,
+          "teamBScore": 97.92,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        }
+      ],
+      "seasons": [
+        2026,
+        2025,
+        2024
+      ],
+      "seasonSummaries": {
+        "2026": {
+          "wins": 9,
+          "losses": 4,
+          "ties": 0,
+          "total": 13
+        },
+        "2025": {
+          "wins": 7,
+          "losses": 7,
+          "ties": 0,
+          "total": 14
+        },
+        "2024": {
+          "wins": 8,
+          "losses": 6,
+          "ties": 0,
+          "total": 14
+        }
+      }
+    }
+  }
+}

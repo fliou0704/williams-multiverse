@@ -1,0 +1,174 @@
+{
+  "previouslyUnevaluable": 8,
+  "fixed": 8,
+  "remaining": 0,
+  "picks": [
+    {
+      "season": 2024,
+      "overallPick": 29,
+      "playerId": 16800,
+      "playerName": "Davante Adams",
+      "position": "WR",
+      "scoringIdMatched": true,
+      "metadataIdMatched": true,
+      "fixed": true,
+      "points": 210.8,
+      "recoveredWeeks": [
+        {
+          "week": 12,
+          "reason": "schedule_bye",
+          "points": 0
+        }
+      ],
+      "unresolvedWeeks": [],
+      "status": "final"
+    },
+    {
+      "season": 2024,
+      "overallPick": 73,
+      "playerId": 2976499,
+      "playerName": "Amari Cooper",
+      "position": "WR",
+      "scoringIdMatched": true,
+      "metadataIdMatched": true,
+      "fixed": true,
+      "points": 108.1,
+      "recoveredWeeks": [
+        {
+          "week": 12,
+          "reason": "schedule_bye",
+          "points": 0
+        }
+      ],
+      "unresolvedWeeks": [],
+      "status": "final"
+    },
+    {
+      "season": 2024,
+      "overallPick": 80,
+      "playerId": 3932905,
+      "playerName": "Diontae Johnson",
+      "position": "WR",
+      "scoringIdMatched": true,
+      "metadataIdMatched": true,
+      "fixed": true,
+      "points": 85.9,
+      "recoveredWeeks": [
+        {
+          "week": 14,
+          "reason": "schedule_bye",
+          "points": 0
+        },
+        {
+          "week": 16,
+          "reason": "covered_no_actual_record",
+          "points": 0
+        }
+      ],
+      "unresolvedWeeks": [],
+      "status": "final"
+    },
+    {
+      "season": 2024,
+      "overallPick": 97,
+      "playerId": 15795,
+      "playerName": "DeAndre Hopkins",
+      "position": "WR",
+      "scoringIdMatched": true,
+      "metadataIdMatched": true,
+      "fixed": true,
+      "points": 144.3,
+      "recoveredWeeks": [
+        {
+          "week": 5,
+          "reason": "schedule_bye",
+          "points": 0
+        }
+      ],
+      "unresolvedWeeks": [],
+      "status": "final"
+    },
+    {
+      "season": 2025,
+      "overallPick": 78,
+      "playerId": 3916433,
+      "playerName": "Jakobi Meyers",
+      "position": "WR",
+      "scoringIdMatched": true,
+      "metadataIdMatched": true,
+      "fixed": true,
+      "points": 158.5,
+      "recoveredWeeks": [
+        {
+          "week": 8,
+          "reason": "schedule_bye",
+          "points": 0
+        }
+      ],
+      "unresolvedWeeks": [],
+      "status": "final"
+    },
+    {
+      "season": 2025,
+      "overallPick": 131,
+      "playerId": 4429013,
+      "playerName": "Tank Bigsby",
+      "position": "RB",
+      "scoringIdMatched": true,
+      "metadataIdMatched": true,
+      "fixed": true,
+      "points": 34.3,
+      "recoveredWeeks": [
+        {
+          "week": 9,
+          "reason": "schedule_bye",
+          "points": 0
+        }
+      ],
+      "unresolvedWeeks": [],
+      "status": "final"
+    },
+    {
+      "season": 2025,
+      "overallPick": 147,
+      "playerId": 16460,
+      "playerName": "Adam Thielen",
+      "position": "WR",
+      "scoringIdMatched": true,
+      "metadataIdMatched": true,
+      "fixed": true,
+      "points": 28.9,
+      "recoveredWeeks": [
+        {
+          "week": 6,
+          "reason": "schedule_bye",
+          "points": 0
+        }
+      ],
+      "unresolvedWeeks": [],
+      "status": "final"
+    },
+    {
+      "season": 2025,
+      "overallPick": 192,
+      "playerId": 2577327,
+      "playerName": "Tyler Lockett",
+      "position": "WR",
+      "scoringIdMatched": true,
+      "metadataIdMatched": true,
+      "fixed": true,
+      "points": 62.7,
+      "recoveredWeeks": [
+        {
+          "week": 8,
+          "reason": "covered_no_actual_record",
+          "points": 0
+        }
+      ],
+      "unresolvedWeeks": [],
+      "status": "final"
+    }
+  ],
+  "provisionalPicks": 192,
+  "scope": "Previous coverage exclusions in completed seasons; incomplete seasons are separately provisional."
+}

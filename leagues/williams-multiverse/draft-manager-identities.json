@@ -1,0 +1,235 @@
+{
+  "schemaVersion": 1,
+  "managers": {
+    "manager-1": {
+      "name": "Brittany Cochario",
+      "memberships": [
+        {
+          "season": 2024,
+          "teamId": 8,
+          "expectedOwner": "Brittany Cochario"
+        },
+        {
+          "season": 2025,
+          "teamId": 8,
+          "expectedOwner": "Brittany Cochario"
+        },
+        {
+          "season": 2026,
+          "teamId": 8,
+          "expectedOwner": "Brittany Cochario"
+        }
+      ]
+    },
+    "manager-2": {
+      "name": "ERIC LIOU",
+      "memberships": [
+        {
+          "season": 2024,
+          "teamId": 7,
+          "expectedOwner": "ERIC LIOU"
+        },
+        {
+          "season": 2025,
+          "teamId": 7,
+          "expectedOwner": "ERIC LIOU"
+        },
+        {
+          "season": 2026,
+          "teamId": 7,
+          "expectedOwner": "ERIC LIOU"
+        }
+      ]
+    },
+    "manager-3": {
+      "name": "Dennis O'Heney",
+      "memberships": [
+        {
+          "season": 2024,
+          "teamId": 4,
+          "expectedOwner": "Dennis O'Heney"
+        },
+        {
+          "season": 2025,
+          "teamId": 4,
+          "expectedOwner": "Dennis O'Heney"
+        },
+        {
+          "season": 2026,
+          "teamId": 4,
+          "expectedOwner": "Dennis O'Heney"
+        }
+      ]
+    },
+    "manager-4": {
+      "name": "Lauren Donahue",
+      "memberships": [
+        {
+          "season": 2024,
+          "teamId": 10,
+          "expectedOwner": "Lauren Donahue"
+        },
+        {
+          "season": 2025,
+          "teamId": 10,
+          "expectedOwner": "Lauren Donahue"
+        },
+        {
+          "season": 2026,
+          "teamId": 10,
+          "expectedOwner": "Lauren Donahue"
+        }
+      ]
+    },
+    "manager-5": {
+      "name": "Paul Liou",
+      "memberships": [
+        {
+          "season": 2024,
+          "teamId": 3,
+          "expectedOwner": "Paul Liou"
+        },
+        {
+          "season": 2025,
+          "teamId": 3,
+          "expectedOwner": "Paul Liou"
+        },
+        {
+          "season": 2026,
+          "teamId": 3,
+          "expectedOwner": "Paul Liou"
+        }
+      ]
+    },
+    "manager-6": {
+      "name": "Tim OHeney",
+      "memberships": [
+        {
+          "season": 2024,
+          "teamId": 5,
+          "expectedOwner": "Tim OHeney"
+        },
+        {
+          "season": 2025,
+          "teamId": 5,
+          "expectedOwner": "Tim OHeney"
+        },
+        {
+          "season": 2026,
+          "teamId": 5,
+          "expectedOwner": "Tim OHeney"
+        }
+      ]
+    },
+    "manager-7": {
+      "name": "Chrysa Williams",
+      "memberships": [
+        {
+          "season": 2024,
+          "teamId": 2,
+          "expectedOwner": "Chrysa Williams"
+        },
+        {
+          "season": 2025,
+          "teamId": 2,
+          "expectedOwner": "Chrysa Williams"
+        },
+        {
+          "season": 2026,
+          "teamId": 2,
+          "expectedOwner": "Chrysa Williams"
+        }
+      ]
+    },
+    "manager-8": {
+      "name": "Matt Brusich",
+      "memberships": [
+        {
+          "season": 2024,
+          "teamId": 6,
+          "expectedOwner": "Matt Brusich"
+        },
+        {
+          "season": 2025,
+          "teamId": 6,
+          "expectedOwner": "Matt Brusich"
+        },
+        {
+          "season": 2026,
+          "teamId": 6,
+          "expectedOwner": "Matt Brusich"
+        }
+      ]
+    },
+    "manager-9": {
+      "name": "Tommy O'Heney",
+      "memberships": [
+        {
+          "season": 2024,
+          "teamId": 9,
+          "expectedOwner": "Tommy O'Heney"
+        },
+        {
+          "season": 2025,
+          "teamId": 9,
+          "expectedOwner": "Tommy O'Heney"
+        },
+        {
+          "season": 2026,
+          "teamId": 9,
+          "expectedOwner": "Tommy O'Heney"
+        }
+      ]
+    },
+    "manager-10": {
+      "name": "Frank Liou",
+      "memberships": [
+        {
+          "season": 2024,
+          "teamId": 1,
+          "expectedOwner": "Frank Liou"
+        },
+        {
+          "season": 2025,
+          "teamId": 1,
+          "expectedOwner": "Frank Liou"
+        },
+        {
+          "season": 2026,
+          "teamId": 1,
+          "expectedOwner": "Frank Liou"
+        }
+      ]
+    },
+    "manager-11": {
+      "name": "Ryan Bova",
+      "memberships": [
+        {
+          "season": 2025,
+          "teamId": 12,
+          "expectedOwner": "Ryan Bova"
+        },
+        {
+          "season": 2026,
+          "teamId": 12,
+          "expectedOwner": "Ryan Bova"
+        }
+      ]
+    },
+    "manager-12": {
+      "name": "Nicholas Williams",
+      "memberships": [
+        {
+          "season": 2025,
+          "teamId": 11,
+          "expectedOwner": "Nicholas Williams"
+        },
+        {
+          "season": 2026,
+          "teamId": 11,
+          "expectedOwner": "Nicholas Williams"
+        }
+      ]
+    }
+  }
+}

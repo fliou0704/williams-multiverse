@@ -1,0 +1,2842 @@
+{
+  "schemaVersion": 1,
+  "season": 2024,
+  "allPlay": {
+    "1": {
+      "wins": 40,
+      "losses": 85,
+      "ties": 1
+    },
+    "2": {
+      "wins": 59,
+      "losses": 67,
+      "ties": 0
+    },
+    "3": {
+      "wins": 74,
+      "losses": 52,
+      "ties": 0
+    },
+    "4": {
+      "wins": 85,
+      "losses": 41,
+      "ties": 0
+    },
+    "5": {
+      "wins": 58,
+      "losses": 68,
+      "ties": 0
+    },
+    "6": {
+      "wins": 46,
+      "losses": 80,
+      "ties": 0
+    },
+    "7": {
+      "wins": 78,
+      "losses": 47,
+      "ties": 1
+    },
+    "8": {
+      "wins": 81,
+      "losses": 45,
+      "ties": 0
+    },
+    "9": {
+      "wins": 23,
+      "losses": 103,
+      "ties": 0
+    },
+    "10": {
+      "wins": 85,
+      "losses": 41,
+      "ties": 0
+    }
+  },
+  "excludedAllPlayWeeks": [],
+  "weeks": {
+    "1": {
+      "week": 1,
+      "phase": "regular",
+      "topTeam": {
+        "teamId": 1,
+        "points": 137.78,
+        "rank": 1
+      },
+      "leaderboard": [
+        {
+          "teamId": 1,
+          "points": 137.78,
+          "rank": 1
+        },
+        {
+          "teamId": 7,
+          "points": 137.78,
+          "rank": 1
+        },
+        {
+          "teamId": 4,
+          "points": 125.68,
+          "rank": 3
+        },
+        {
+          "teamId": 8,
+          "points": 124.76,
+          "rank": 4
+        },
+        {
+          "teamId": 5,
+          "points": 118.66,
+          "rank": 5
+        },
+        {
+          "teamId": 2,
+          "points": 118.26,
+          "rank": 6
+        },
+        {
+          "teamId": 10,
+          "points": 107.28,
+          "rank": 7
+        },
+        {
+          "teamId": 6,
+          "points": 101.32,
+          "rank": 8
+        },
+        {
+          "teamId": 3,
+          "points": 97.92,
+          "rank": 9
+        },
+        {
+          "teamId": 9,
+          "points": 83.74,
+          "rank": 10
+        }
+      ],
+      "topPlayers": [
+        {
+          "playerId": 3929630,
+          "name": "Saquon Barkley",
+          "slot": "RB",
+          "nflTeam": "PHI",
+          "position": "RB",
+          "points": 33.2,
+          "nflOpponent": "GB",
+          "teamId": 10,
+          "bench": false
+        },
+        {
+          "playerId": 4362249,
+          "name": "Jayden Reed",
+          "slot": "BE",
+          "nflTeam": "GB",
+          "position": "WR",
+          "points": 33.1,
+          "nflOpponent": "PHI",
+          "teamId": 3,
+          "bench": true
+        },
+        {
+          "playerId": 2977187,
+          "name": "Cooper Kupp",
+          "slot": "FLEX",
+          "nflTeam": "LAR",
+          "position": "WR",
+          "points": 32.0,
+          "nflOpponent": "DET",
+          "teamId": 1,
+          "bench": false
+        },
+        {
+          "playerId": 3918298,
+          "name": "Josh Allen",
+          "slot": "QB",
+          "nflTeam": "BUF",
+          "position": "QB",
+          "points": 31.18,
+          "nflOpponent": "ARI",
+          "teamId": 4,
+          "bench": false
+        },
+        {
+          "playerId": 3052587,
+          "name": "Baker Mayfield",
+          "slot": "QB",
+          "nflTeam": "TB",
+          "position": "QB",
+          "points": 29.66,
+          "nflOpponent": "WSH",
+          "teamId": 5,
+          "bench": false
+        }
+      ],
+      "awards": [
+        {
+          "id": "2024-1-2-4",
+          "match": {
+            "week": 1,
+            "homeTeamId": 2,
+            "awayTeamId": 4,
+            "homeScore": 118.26,
+            "awayScore": 125.68,
+            "status": "final",
+            "winnerTeamId": 4,
+            "bracket": "regular",
+            "phase": "regular",
+            "roundLabel": null,
+            "isPlayoff": false,
+            "isBye": false
+          },
+          "labels": [
+            "Closest Matchup"
+          ]
+        }
+      ],
+      "stories": [
+        {
+          "teamId": 1,
+          "kind": "firstWin"
+        },
+        {
+          "teamId": 4,
+          "kind": "firstWin"
+        },
+        {
+          "teamId": 5,
+          "kind": "firstWin"
+        },
+        {
+          "teamId": 7,
+          "kind": "firstWin"
+        },
+        {
+          "teamId": 10,
+          "kind": "firstWin"
+        }
+      ]
+    },
+    "2": {
+      "week": 2,
+      "phase": "regular",
+      "topTeam": {
+        "teamId": 10,
+        "points": 164.64,
+        "rank": 1
+      },
+      "leaderboard": [
+        {
+          "teamId": 10,
+          "points": 164.64,
+          "rank": 1
+        },
+        {
+          "teamId": 8,
+          "points": 159.82,
+          "rank": 2
+        },
+        {
+          "teamId": 6,
+          "points": 130.52,
+          "rank": 3
+        },
+        {
+          "teamId": 3,
+          "points": 129.38,
+          "rank": 4
+        },
+        {
+          "teamId": 9,
+          "points": 119.94,
+          "rank": 5
+        },
+        {
+          "teamId": 2,
+          "points": 105.8,
+          "rank": 6
+        },
+        {
+          "teamId": 7,
+          "points": 100.18,
+          "rank": 7
+        },
+        {
+          "teamId": 1,
+          "points": 98.76,
+          "rank": 8
+        },
+        {
+          "teamId": 5,
+          "points": 94.8,
+          "rank": 9
+        },
+        {
+          "teamId": 4,
+          "points": 77.96,
+          "rank": 10
+        }
+      ],
+      "topPlayers": [
+        {
+          "playerId": 3054850,
+          "name": "Alvin Kamara",
+          "slot": "RB",
+          "nflTeam": "NO",
+          "position": "RB",
+          "points": 44.0,
+          "nflOpponent": "DAL",
+          "teamId": 9,
+          "bench": false
+        },
+        {
+          "playerId": 4429160,
+          "name": "De'Von Achane",
+          "slot": "RB",
+          "nflTeam": "MIA",
+          "position": "RB",
+          "points": 29.5,
+          "nflOpponent": "BUF",
+          "teamId": 8,
+          "bench": false
+        },
+        {
+          "playerId": 4432708,
+          "name": "Marvin Harrison Jr.",
+          "slot": "WR",
+          "nflTeam": "ARI",
+          "position": "WR",
+          "points": 29.0,
+          "nflOpponent": "LAR",
+          "teamId": 9,
+          "bench": false
+        },
+        {
+          "playerId": 4047650,
+          "name": "DK Metcalf",
+          "slot": "WR",
+          "nflTeam": "SEA",
+          "position": "WR",
+          "points": 28.9,
+          "nflOpponent": "NE",
+          "teamId": 3,
+          "bench": false
+        },
+        {
+          "playerId": 4595348,
+          "name": "Malik Nabers",
+          "slot": "WR",
+          "nflTeam": "NYG",
+          "position": "WR",
+          "points": 28.7,
+          "nflOpponent": "WSH",
+          "teamId": 8,
+          "bench": false
+        }
+      ],
+      "awards": [
+        {
+          "id": "2024-2-1-2",
+          "match": {
+            "week": 2,
+            "homeTeamId": 1,
+            "awayTeamId": 2,
+            "homeScore": 98.76,
+            "awayScore": 105.8,
+            "status": "final",
+            "winnerTeamId": 2,
+            "bracket": "regular",
+            "phase": "regular",
+            "roundLabel": null,
+            "isPlayoff": false,
+            "isBye": false
+          },
+          "labels": [
+            "Closest Matchup"
+          ]
+        }
+      ],
+      "stories": [
+        {
+          "teamId": 2,
+          "kind": "firstWin"
+        },
+        {
+          "teamId": 3,
+          "kind": "firstWin"
+        },
+        {
+          "teamId": 8,
+          "kind": "firstWin"
+        }
+      ]
+    },
+    "3": {
+      "week": 3,
+      "phase": "regular",
+      "topTeam": {
+        "teamId": 8,
+        "points": 161.46,
+        "rank": 1
+      },
+      "leaderboard": [
+        {
+          "teamId": 8,
+          "points": 161.46,
+          "rank": 1
+        },
+        {
+          "teamId": 4,
+          "points": 128.62,
+          "rank": 2
+        },
+        {
+          "teamId": 3,
+          "points": 126.08,
+          "rank": 3
+        },
+        {
+          "teamId": 10,
+          "points": 120.08,
+          "rank": 4
+        },
+        {
+          "teamId": 6,
+          "points": 116.66,
+          "rank": 5
+        },
+        {
+          "teamId": 7,
+          "points": 89.88,
+          "rank": 6
+        },
+        {
+          "teamId": 1,
+          "points": 88.68,
+          "rank": 7
+        },
+        {
+          "teamId": 5,
+          "points": 78.42,
+          "rank": 8
+        },
+        {
+          "teamId": 9,
+          "points": 77.38,
+          "rank": 9
+        },
+        {
+          "teamId": 2,
+          "points": 76.4,
+          "rank": 10
+        }
+      ],
+      "topPlayers": [
+        {
+          "playerId": 3929630,
+          "name": "Saquon Barkley",
+          "slot": "RB",
+          "nflTeam": "PHI",
+          "position": "RB",
+          "points": 33.6,
+          "nflOpponent": "NO",
+          "teamId": 10,
+          "bench": false
+        },
+        {
+          "playerId": 4430737,
+          "name": "Kyren Williams",
+          "slot": "RB",
+          "nflTeam": "LAR",
+          "position": "RB",
+          "points": 31.6,
+          "nflOpponent": "SF",
+          "teamId": 6,
+          "bench": false
+        },
+        {
+          "playerId": 3918298,
+          "name": "Josh Allen",
+          "slot": "QB",
+          "nflTeam": "BUF",
+          "position": "QB",
+          "points": 30.92,
+          "nflOpponent": "JAX",
+          "teamId": 4,
+          "bench": false
+        },
+        {
+          "playerId": 3043078,
+          "name": "Derrick Henry",
+          "slot": "RB",
+          "nflTeam": "BAL",
+          "position": "RB",
+          "points": 30.4,
+          "nflOpponent": "DAL",
+          "teamId": 8,
+          "bench": false
+        },
+        {
+          "playerId": 2577417,
+          "name": "Dak Prescott",
+          "slot": "BE",
+          "nflTeam": "DAL",
+          "position": "QB",
+          "points": 29.86,
+          "nflOpponent": "BAL",
+          "teamId": 5,
+          "bench": true
+        }
+      ],
+      "awards": [
+        {
+          "id": "2024-3-5-9",
+          "match": {
+            "week": 3,
+            "homeTeamId": 5,
+            "awayTeamId": 9,
+            "homeScore": 78.42,
+            "awayScore": 77.38,
+            "status": "final",
+            "winnerTeamId": 5,
+            "bracket": "regular",
+            "phase": "regular",
+            "roundLabel": null,
+            "isPlayoff": false,
+            "isBye": false
+          },
+          "labels": [
+            "Closest Matchup"
+          ]
+        },
+        {
+          "id": "2024-3-4-8",
+          "match": {
+            "week": 3,
+            "homeTeamId": 8,
+            "awayTeamId": 4,
+            "homeScore": 161.46,
+            "awayScore": 128.62,
+            "status": "final",
+            "winnerTeamId": 8,
+            "bracket": "regular",
+            "phase": "regular",
+            "roundLabel": null,
+            "isPlayoff": false,
+            "isBye": false
+          },
+          "labels": [
+            "Top Two Scorers"
+          ]
+        }
+      ],
+      "stories": [
+        {
+          "teamId": 7,
+          "kind": "streak",
+          "count": 3
+        },
+        {
+          "teamId": 10,
+          "kind": "streak",
+          "count": 3
+        }
+      ]
+    },
+    "4": {
+      "week": 4,
+      "phase": "regular",
+      "topTeam": {
+        "teamId": 2,
+        "points": 135.3,
+        "rank": 1
+      },
+      "leaderboard": [
+        {
+          "teamId": 2,
+          "points": 135.3,
+          "rank": 1
+        },
+        {
+          "teamId": 8,
+          "points": 128.68,
+          "rank": 2
+        },
+        {
+          "teamId": 9,
+          "points": 125.9,
+          "rank": 3
+        },
+        {
+          "teamId": 3,
+          "points": 124.62,
+          "rank": 4
+        },
+        {
+          "teamId": 10,
+          "points": 118.98,
+          "rank": 5
+        },
+        {
+          "teamId": 4,
+          "points": 116.7,
+          "rank": 6
+        },
+        {
+          "teamId": 6,
+          "points": 116.02,
+          "rank": 7
+        },
+        {
+          "teamId": 1,
+          "points": 113.44,
+          "rank": 8
+        },
+        {
+          "teamId": 5,
+          "points": 112.94,
+          "rank": 9
+        },
+        {
+          "teamId": 7,
+          "points": 94.06,
+          "rank": 10
+        }
+      ],
+      "topPlayers": [
+        {
+          "playerId": 3043078,
+          "name": "Derrick Henry",
+          "slot": "RB",
+          "nflTeam": "BAL",
+          "position": "RB",
+          "points": 35.9,
+          "nflOpponent": "BUF",
+          "teamId": 8,
+          "bench": false
+        },
+        {
+          "playerId": 4567048,
+          "name": "Kenneth Walker III",
+          "slot": "RB",
+          "nflTeam": "SEA",
+          "position": "RB",
+          "points": 33.6,
+          "nflOpponent": "DET",
+          "teamId": 4,
+          "bench": false
+        },
+        {
+          "playerId": 4258173,
+          "name": "Nico Collins",
+          "slot": "WR",
+          "nflTeam": "HOU",
+          "position": "WR",
+          "points": 33.1,
+          "nflOpponent": "JAX",
+          "teamId": 2,
+          "bench": false
+        },
+        {
+          "playerId": 4259545,
+          "name": "D'Andre Swift",
+          "slot": "RB",
+          "nflTeam": "CHI",
+          "position": "RB",
+          "points": 29.5,
+          "nflOpponent": "LAR",
+          "teamId": 2,
+          "bench": false
+        },
+        {
+          "playerId": 4036378,
+          "name": "Jordan Love",
+          "slot": "BE",
+          "nflTeam": "GB",
+          "position": "QB",
+          "points": 28.16,
+          "nflOpponent": "MIN",
+          "teamId": 5,
+          "bench": true
+        }
+      ],
+      "awards": [
+        {
+          "id": "2024-4-4-6",
+          "match": {
+            "week": 4,
+            "homeTeamId": 6,
+            "awayTeamId": 4,
+            "homeScore": 116.02,
+            "awayScore": 116.7,
+            "status": "final",
+            "winnerTeamId": 4,
+            "bracket": "regular",
+            "phase": "regular",
+            "roundLabel": null,
+            "isPlayoff": false,
+            "isBye": false
+          },
+          "labels": [
+            "Closest Matchup"
+          ]
+        }
+      ],
+      "stories": [
+        {
+          "teamId": 3,
+          "kind": "streak",
+          "count": 3
+        },
+        {
+          "teamId": 8,
+          "kind": "streak",
+          "count": 3
+        },
+        {
+          "teamId": 9,
+          "kind": "firstWin"
+        }
+      ]
+    },
+    "5": {
+      "week": 5,
+      "phase": "regular",
+      "topTeam": {
+        "teamId": 4,
+        "points": 152.84,
+        "rank": 1
+      },
+      "leaderboard": [
+        {
+          "teamId": 4,
+          "points": 152.84,
+          "rank": 1
+        },
+        {
+          "teamId": 5,
+          "points": 142.26,
+          "rank": 2
+        },
+        {
+          "teamId": 10,
+          "points": 136.0,
+          "rank": 3
+        },
+        {
+          "teamId": 8,
+          "points": 128.78,
+          "rank": 4
+        },
+        {
+          "teamId": 1,
+          "points": 125.34,
+          "rank": 5
+        },
+        {
+          "teamId": 3,
+          "points": 124.12,
+          "rank": 6
+        },
+        {
+          "teamId": 2,
+          "points": 118.02,
+          "rank": 7
+        },
+        {
+          "teamId": 7,
+          "points": 106.8,
+          "rank": 8
+        },
+        {
+          "teamId": 9,
+          "points": 103.44,
+          "rank": 9
+        },
+        {
+          "teamId": 6,
+          "points": 90.44,
+          "rank": 10
+        }
+      ],
+      "topPlayers": [
+        {
+          "playerId": 4362628,
+          "name": "Ja'Marr Chase",
+          "slot": "WR",
+          "nflTeam": "CIN",
+          "position": "WR",
+          "points": 41.3,
+          "nflOpponent": "BAL",
+          "teamId": 4,
+          "bench": false
+        },
+        {
+          "playerId": 14880,
+          "name": "Kirk Cousins",
+          "slot": "BE",
+          "nflTeam": "ATL",
+          "position": "QB",
+          "points": 34.36,
+          "nflOpponent": "TB",
+          "teamId": 6,
+          "bench": true
+        },
+        {
+          "playerId": 3915511,
+          "name": "Joe Burrow",
+          "slot": "QB",
+          "nflTeam": "CIN",
+          "position": "QB",
+          "points": 33.78,
+          "nflOpponent": "BAL",
+          "teamId": 8,
+          "bench": false
+        },
+        {
+          "playerId": 3916387,
+          "name": "Lamar Jackson",
+          "slot": "QB",
+          "nflTeam": "BAL",
+          "position": "QB",
+          "points": 33.42,
+          "nflOpponent": "CIN",
+          "teamId": 3,
+          "bench": false
+        },
+        {
+          "playerId": 4426502,
+          "name": "Drake London",
+          "slot": "WR",
+          "nflTeam": "ATL",
+          "position": "WR",
+          "points": 33.4,
+          "nflOpponent": "TB",
+          "teamId": 5,
+          "bench": false
+        }
+      ],
+      "awards": [
+        {
+          "id": "2024-5-3-8",
+          "match": {
+            "week": 5,
+            "homeTeamId": 8,
+            "awayTeamId": 3,
+            "homeScore": 128.78,
+            "awayScore": 124.12,
+            "status": "final",
+            "winnerTeamId": 8,
+            "bracket": "regular",
+            "phase": "regular",
+            "roundLabel": null,
+            "isPlayoff": false,
+            "isBye": false
+          },
+          "labels": [
+            "Closest Matchup"
+          ]
+        }
+      ],
+      "stories": [
+        {
+          "teamId": 8,
+          "kind": "streak",
+          "count": 4
+        }
+      ]
+    },
+    "6": {
+      "week": 6,
+      "phase": "regular",
+      "topTeam": {
+        "teamId": 7,
+        "points": 137.4,
+        "rank": 1
+      },
+      "leaderboard": [
+        {
+          "teamId": 7,
+          "points": 137.4,
+          "rank": 1
+        },
+        {
+          "teamId": 4,
+          "points": 134.4,
+          "rank": 2
+        },
+        {
+          "teamId": 2,
+          "points": 130.16,
+          "rank": 3
+        },
+        {
+          "teamId": 10,
+          "points": 118.16,
+          "rank": 4
+        },
+        {
+          "teamId": 8,
+          "points": 112.92,
+          "rank": 5
+        },
+        {
+          "teamId": 3,
+          "points": 102.32,
+          "rank": 6
+        },
+        {
+          "teamId": 5,
+          "points": 101.72,
+          "rank": 7
+        },
+        {
+          "teamId": 6,
+          "points": 96.7,
+          "rank": 8
+        },
+        {
+          "teamId": 1,
+          "points": 96.4,
+          "rank": 9
+        },
+        {
+          "teamId": 9,
+          "points": 79.9,
+          "rank": 10
+        }
+      ],
+      "topPlayers": [
+        {
+          "playerId": 3116165,
+          "name": "Chris Godwin",
+          "slot": "WR",
+          "nflTeam": "TB",
+          "position": "WR",
+          "points": 35.5,
+          "nflOpponent": "NO",
+          "teamId": 10,
+          "bench": false
+        },
+        {
+          "playerId": 3116385,
+          "name": "Joe Mixon",
+          "slot": "BE",
+          "nflTeam": "HOU",
+          "position": "RB",
+          "points": 27.2,
+          "nflOpponent": "NE",
+          "teamId": 7,
+          "bench": true
+        },
+        {
+          "playerId": 3052587,
+          "name": "Baker Mayfield",
+          "slot": "QB",
+          "nflTeam": "TB",
+          "position": "QB",
+          "points": 25.9,
+          "nflOpponent": "NO",
+          "teamId": 7,
+          "bench": false
+        },
+        {
+          "playerId": 4036378,
+          "name": "Jordan Love",
+          "slot": "BE",
+          "nflTeam": "GB",
+          "position": "QB",
+          "points": 25.62,
+          "nflOpponent": "ARI",
+          "teamId": 5,
+          "bench": true
+        },
+        {
+          "playerId": 4430807,
+          "name": "Bijan Robinson",
+          "slot": "RB",
+          "nflTeam": "ATL",
+          "position": "RB",
+          "points": 25.5,
+          "nflOpponent": "CAR",
+          "teamId": 7,
+          "bench": false
+        }
+      ],
+      "awards": [
+        {
+          "id": "2024-6-1-6",
+          "match": {
+            "week": 6,
+            "homeTeamId": 6,
+            "awayTeamId": 1,
+            "homeScore": 96.7,
+            "awayScore": 96.4,
+            "status": "final",
+            "winnerTeamId": 6,
+            "bracket": "regular",
+            "phase": "regular",
+            "roundLabel": null,
+            "isPlayoff": false,
+            "isBye": false
+          },
+          "labels": [
+            "Closest Matchup"
+          ]
+        }
+      ],
+      "stories": [
+        {
+          "teamId": 4,
+          "kind": "streak",
+          "count": 3
+        },
+        {
+          "teamId": 6,
+          "kind": "firstWin"
+        },
+        {
+          "teamId": 8,
+          "kind": "streak",
+          "count": 5
+        }
+      ]
+    },
+    "7": {
+      "week": 7,
+      "phase": "regular",
+      "topTeam": {
+        "teamId": 4,
+        "points": 145.62,
+        "rank": 1
+      },
+      "leaderboard": [
+        {
+          "teamId": 4,
+          "points": 145.62,
+          "rank": 1
+        },
+        {
+          "teamId": 7,
+          "points": 143.0,
+          "rank": 2
+        },
+        {
+          "teamId": 3,
+          "points": 142.74,
+          "rank": 3
+        },
+        {
+          "teamId": 5,
+          "points": 140.2,
+          "rank": 4
+        },
+        {
+          "teamId": 8,
+          "points": 128.34,
+          "rank": 5
+        },
+        {
+          "teamId": 10,
+          "points": 118.3,
+          "rank": 6
+        },
+        {
+          "teamId": 1,
+          "points": 103.08,
+          "rank": 7
+        },
+        {
+          "teamId": 2,
+          "points": 89.44,
+          "rank": 8
+        },
+        {
+          "teamId": 9,
+          "points": 63.96,
+          "rank": 9
+        },
+        {
+          "teamId": 6,
+          "points": 49.78,
+          "rank": 10
+        }
+      ],
+      "topPlayers": [
+        {
+          "playerId": 3916387,
+          "name": "Lamar Jackson",
+          "slot": "QB",
+          "nflTeam": "BAL",
+          "position": "QB",
+          "points": 34.44,
+          "nflOpponent": "TB",
+          "teamId": 3,
+          "bench": false
+        },
+        {
+          "playerId": 4429795,
+          "name": "Jahmyr Gibbs",
+          "slot": "BE",
+          "nflTeam": "DET",
+          "position": "RB",
+          "points": 32.0,
+          "nflOpponent": "MIN",
+          "teamId": 5,
+          "bench": true
+        },
+        {
+          "playerId": 4697815,
+          "name": "Rachaad White",
+          "slot": "BE",
+          "nflTeam": "TB",
+          "position": "RB",
+          "points": 29.1,
+          "nflOpponent": "BAL",
+          "teamId": 3,
+          "bench": true
+        },
+        {
+          "playerId": 3052587,
+          "name": "Baker Mayfield",
+          "slot": "QB",
+          "nflTeam": "TB",
+          "position": "QB",
+          "points": 27.0,
+          "nflOpponent": "BAL",
+          "teamId": 7,
+          "bench": false
+        },
+        {
+          "playerId": 3929630,
+          "name": "Saquon Barkley",
+          "slot": "RB",
+          "nflTeam": "PHI",
+          "position": "RB",
+          "points": 26.7,
+          "nflOpponent": "NYG",
+          "teamId": 10,
+          "bench": false
+        }
+      ],
+      "awards": [
+        {
+          "id": "2024-7-4-5",
+          "match": {
+            "week": 7,
+            "homeTeamId": 4,
+            "awayTeamId": 5,
+            "homeScore": 145.62,
+            "awayScore": 140.2,
+            "status": "final",
+            "winnerTeamId": 4,
+            "bracket": "regular",
+            "phase": "regular",
+            "roundLabel": null,
+            "isPlayoff": false,
+            "isBye": false
+          },
+          "labels": [
+            "Closest Matchup"
+          ]
+        }
+      ],
+      "stories": [
+        {
+          "teamId": 4,
+          "kind": "streak",
+          "count": 4
+        },
+        {
+          "teamId": 8,
+          "kind": "streak",
+          "count": 6
+        }
+      ]
+    },
+    "8": {
+      "week": 8,
+      "phase": "regular",
+      "topTeam": {
+        "teamId": 7,
+        "points": 161.5,
+        "rank": 1
+      },
+      "leaderboard": [
+        {
+          "teamId": 7,
+          "points": 161.5,
+          "rank": 1
+        },
+        {
+          "teamId": 6,
+          "points": 146.14,
+          "rank": 2
+        },
+        {
+          "teamId": 10,
+          "points": 144.88,
+          "rank": 3
+        },
+        {
+          "teamId": 2,
+          "points": 131.34,
+          "rank": 4
+        },
+        {
+          "teamId": 3,
+          "points": 120.16,
+          "rank": 5
+        },
+        {
+          "teamId": 4,
+          "points": 117.62,
+          "rank": 6
+        },
+        {
+          "teamId": 5,
+          "points": 114.94,
+          "rank": 7
+        },
+        {
+          "teamId": 8,
+          "points": 107.86,
+          "rank": 8
+        },
+        {
+          "teamId": 9,
+          "points": 99.88,
+          "rank": 9
+        },
+        {
+          "teamId": 1,
+          "points": 91.78,
+          "rank": 10
+        }
+      ],
+      "topPlayers": [
+        {
+          "playerId": 4241389,
+          "name": "CeeDee Lamb",
+          "slot": "WR",
+          "nflTeam": "DAL",
+          "position": "WR",
+          "points": 39.6,
+          "nflOpponent": "SF",
+          "teamId": 6,
+          "bench": false
+        },
+        {
+          "playerId": 4040715,
+          "name": "Jalen Hurts",
+          "slot": "QB",
+          "nflTeam": "PHI",
+          "position": "QB",
+          "points": 35.14,
+          "nflOpponent": "CIN",
+          "teamId": 6,
+          "bench": false
+        },
+        {
+          "playerId": 4243331,
+          "name": "Cade Otton",
+          "slot": "TE",
+          "nflTeam": "TB",
+          "position": "TE",
+          "points": 29.1,
+          "nflOpponent": "ATL",
+          "teamId": 5,
+          "bench": false
+        },
+        {
+          "playerId": 4612826,
+          "name": "Ladd McConkey",
+          "slot": "BE",
+          "nflTeam": "LAC",
+          "position": "WR",
+          "points": 29.1,
+          "nflOpponent": "NO",
+          "teamId": 1,
+          "bench": true
+        },
+        {
+          "playerId": 4369863,
+          "name": "Cedric Tillman",
+          "slot": "BE",
+          "nflTeam": "CLE",
+          "position": "WR",
+          "points": 28.9,
+          "nflOpponent": "BAL",
+          "teamId": 8,
+          "bench": true
+        }
+      ],
+      "awards": [
+        {
+          "id": "2024-8-8-9",
+          "match": {
+            "week": 8,
+            "homeTeamId": 8,
+            "awayTeamId": 9,
+            "homeScore": 107.86,
+            "awayScore": 99.88,
+            "status": "final",
+            "winnerTeamId": 8,
+            "bracket": "regular",
+            "phase": "regular",
+            "roundLabel": null,
+            "isPlayoff": false,
+            "isBye": false
+          },
+          "labels": [
+            "Closest Matchup"
+          ]
+        }
+      ],
+      "stories": [
+        {
+          "teamId": 7,
+          "kind": "streak",
+          "count": 3
+        },
+        {
+          "teamId": 8,
+          "kind": "streak",
+          "count": 7
+        }
+      ]
+    },
+    "9": {
+      "week": 9,
+      "phase": "regular",
+      "topTeam": {
+        "teamId": 8,
+        "points": 140.64,
+        "rank": 1
+      },
+      "leaderboard": [
+        {
+          "teamId": 8,
+          "points": 140.64,
+          "rank": 1
+        },
+        {
+          "teamId": 10,
+          "points": 136.24,
+          "rank": 2
+        },
+        {
+          "teamId": 4,
+          "points": 134.0,
+          "rank": 3
+        },
+        {
+          "teamId": 5,
+          "points": 124.12,
+          "rank": 4
+        },
+        {
+          "teamId": 1,
+          "points": 112.22,
+          "rank": 5
+        },
+        {
+          "teamId": 6,
+          "points": 111.5,
+          "rank": 6
+        },
+        {
+          "teamId": 3,
+          "points": 110.8,
+          "rank": 7
+        },
+        {
+          "teamId": 2,
+          "points": 108.06,
+          "rank": 8
+        },
+        {
+          "teamId": 7,
+          "points": 100.8,
+          "rank": 9
+        },
+        {
+          "teamId": 9,
+          "points": 91.14,
+          "rank": 10
+        }
+      ],
+      "topPlayers": [
+        {
+          "playerId": 4430878,
+          "name": "Jaxon Smith-Njigba",
+          "slot": "BE",
+          "nflTeam": "SEA",
+          "position": "WR",
+          "points": 37.0,
+          "nflOpponent": "LAR",
+          "teamId": 9,
+          "bench": true
+        },
+        {
+          "playerId": 3929630,
+          "name": "Saquon Barkley",
+          "slot": "RB",
+          "nflTeam": "PHI",
+          "position": "RB",
+          "points": 32.9,
+          "nflOpponent": "JAX",
+          "teamId": 10,
+          "bench": false
+        },
+        {
+          "playerId": 4429160,
+          "name": "De'Von Achane",
+          "slot": "RB",
+          "nflTeam": "MIA",
+          "position": "RB",
+          "points": 32.1,
+          "nflOpponent": "BUF",
+          "teamId": 8,
+          "bench": false
+        },
+        {
+          "playerId": 4569618,
+          "name": "Garrett Wilson",
+          "slot": "WR",
+          "nflTeam": "NYJ",
+          "position": "WR",
+          "points": 30.0,
+          "nflOpponent": "HOU",
+          "teamId": 4,
+          "bench": false
+        },
+        {
+          "playerId": 4040715,
+          "name": "Jalen Hurts",
+          "slot": "QB",
+          "nflTeam": "PHI",
+          "position": "QB",
+          "points": 29.9,
+          "nflOpponent": "JAX",
+          "teamId": 6,
+          "bench": false
+        }
+      ],
+      "awards": [
+        {
+          "id": "2024-9-6-7",
+          "match": {
+            "week": 9,
+            "homeTeamId": 7,
+            "awayTeamId": 6,
+            "homeScore": 100.8,
+            "awayScore": 111.5,
+            "status": "final",
+            "winnerTeamId": 6,
+            "bracket": "regular",
+            "phase": "regular",
+            "roundLabel": null,
+            "isPlayoff": false,
+            "isBye": false
+          },
+          "labels": [
+            "Closest Matchup"
+          ]
+        }
+      ],
+      "stories": [
+        {
+          "teamId": 8,
+          "kind": "streak",
+          "count": 8
+        }
+      ]
+    },
+    "10": {
+      "week": 10,
+      "phase": "regular",
+      "topTeam": {
+        "teamId": 4,
+        "points": 167.6,
+        "rank": 1
+      },
+      "leaderboard": [
+        {
+          "teamId": 4,
+          "points": 167.6,
+          "rank": 1
+        },
+        {
+          "teamId": 3,
+          "points": 148.6,
+          "rank": 2
+        },
+        {
+          "teamId": 8,
+          "points": 128.72,
+          "rank": 3
+        },
+        {
+          "teamId": 7,
+          "points": 114.64,
+          "rank": 4
+        },
+        {
+          "teamId": 9,
+          "points": 99.44,
+          "rank": 5
+        },
+        {
+          "teamId": 10,
+          "points": 97.64,
+          "rank": 6
+        },
+        {
+          "teamId": 1,
+          "points": 95.9,
+          "rank": 7
+        },
+        {
+          "teamId": 6,
+          "points": 95.88,
+          "rank": 8
+        },
+        {
+          "teamId": 2,
+          "points": 91.18,
+          "rank": 9
+        },
+        {
+          "teamId": 5,
+          "points": 82.4,
+          "rank": 10
+        }
+      ],
+      "topPlayers": [
+        {
+          "playerId": 4362628,
+          "name": "Ja'Marr Chase",
+          "slot": "WR",
+          "nflTeam": "CIN",
+          "position": "WR",
+          "points": 55.4,
+          "nflOpponent": "BAL",
+          "teamId": 4,
+          "bench": false
+        },
+        {
+          "playerId": 3915511,
+          "name": "Joe Burrow",
+          "slot": "QB",
+          "nflTeam": "CIN",
+          "position": "QB",
+          "points": 33.72,
+          "nflOpponent": "BAL",
+          "teamId": 8,
+          "bench": false
+        },
+        {
+          "playerId": 3916387,
+          "name": "Lamar Jackson",
+          "slot": "QB",
+          "nflTeam": "BAL",
+          "position": "QB",
+          "points": 32.9,
+          "nflOpponent": "CIN",
+          "teamId": 3,
+          "bench": false
+        },
+        {
+          "playerId": 4040715,
+          "name": "Jalen Hurts",
+          "slot": "QB",
+          "nflTeam": "PHI",
+          "position": "QB",
+          "points": 29.68,
+          "nflOpponent": "DAL",
+          "teamId": 6,
+          "bench": false
+        },
+        {
+          "playerId": 4430807,
+          "name": "Bijan Robinson",
+          "slot": "RB",
+          "nflTeam": "ATL",
+          "position": "RB",
+          "points": 29.4,
+          "nflOpponent": "NO",
+          "teamId": 7,
+          "bench": false
+        }
+      ],
+      "awards": [
+        {
+          "id": "2024-10-1-9",
+          "match": {
+            "week": 10,
+            "homeTeamId": 9,
+            "awayTeamId": 1,
+            "homeScore": 99.44,
+            "awayScore": 95.9,
+            "status": "final",
+            "winnerTeamId": 9,
+            "bracket": "regular",
+            "phase": "regular",
+            "roundLabel": null,
+            "isPlayoff": false,
+            "isBye": false
+          },
+          "labels": [
+            "Closest Matchup"
+          ]
+        }
+      ],
+      "stories": [
+        {
+          "teamId": 6,
+          "kind": "streak",
+          "count": 3
+        },
+        {
+          "teamId": 8,
+          "kind": "streak",
+          "count": 9
+        }
+      ]
+    },
+    "11": {
+      "week": 11,
+      "phase": "regular",
+      "topTeam": {
+        "teamId": 3,
+        "points": 156.18,
+        "rank": 1
+      },
+      "leaderboard": [
+        {
+          "teamId": 3,
+          "points": 156.18,
+          "rank": 1
+        },
+        {
+          "teamId": 7,
+          "points": 140.18,
+          "rank": 2
+        },
+        {
+          "teamId": 5,
+          "points": 131.44,
+          "rank": 3
+        },
+        {
+          "teamId": 2,
+          "points": 128.44,
+          "rank": 4
+        },
+        {
+          "teamId": 10,
+          "points": 120.64,
+          "rank": 5
+        },
+        {
+          "teamId": 8,
+          "points": 116.44,
+          "rank": 6
+        },
+        {
+          "teamId": 1,
+          "points": 105.7,
+          "rank": 7
+        },
+        {
+          "teamId": 4,
+          "points": 102.28,
+          "rank": 8
+        },
+        {
+          "teamId": 6,
+          "points": 94.24,
+          "rank": 9
+        },
+        {
+          "teamId": 9,
+          "points": 91.34,
+          "rank": 10
+        }
+      ],
+      "topPlayers": [
+        {
+          "playerId": 4374302,
+          "name": "Amon-Ra St. Brown",
+          "slot": "FLEX",
+          "nflTeam": "DET",
+          "position": "WR",
+          "points": 38.7,
+          "nflOpponent": "JAX",
+          "teamId": 3,
+          "bench": false
+        },
+        {
+          "playerId": 3116385,
+          "name": "Joe Mixon",
+          "slot": "RB",
+          "nflTeam": "HOU",
+          "position": "RB",
+          "points": 35.3,
+          "nflOpponent": "DAL",
+          "teamId": 7,
+          "bench": false
+        },
+        {
+          "playerId": 3929630,
+          "name": "Saquon Barkley",
+          "slot": "RB",
+          "nflTeam": "PHI",
+          "position": "RB",
+          "points": 33.8,
+          "nflOpponent": "WSH",
+          "teamId": 10,
+          "bench": false
+        },
+        {
+          "playerId": 4432665,
+          "name": "Brock Bowers",
+          "slot": "BE",
+          "nflTeam": "LV",
+          "position": "TE",
+          "points": 31.3,
+          "nflOpponent": "MIA",
+          "teamId": 4,
+          "bench": true
+        },
+        {
+          "playerId": 4427366,
+          "name": "Breece Hall",
+          "slot": "RB",
+          "nflTeam": "NYJ",
+          "position": "RB",
+          "points": 31.1,
+          "nflOpponent": "IND",
+          "teamId": 1,
+          "bench": false
+        }
+      ],
+      "awards": [
+        {
+          "id": "2024-11-5-10",
+          "match": {
+            "week": 11,
+            "homeTeamId": 5,
+            "awayTeamId": 10,
+            "homeScore": 131.44,
+            "awayScore": 120.64,
+            "status": "final",
+            "winnerTeamId": 5,
+            "bracket": "regular",
+            "phase": "regular",
+            "roundLabel": null,
+            "isPlayoff": false,
+            "isBye": false
+          },
+          "labels": [
+            "Closest Matchup"
+          ]
+        }
+      ],
+      "stories": [
+        {
+          "teamId": 8,
+          "kind": "streak",
+          "count": 10
+        }
+      ]
+    },
+    "12": {
+      "week": 12,
+      "phase": "regular",
+      "topTeam": {
+        "teamId": 10,
+        "points": 140.4,
+        "rank": 1
+      },
+      "leaderboard": [
+        {
+          "teamId": 10,
+          "points": 140.4,
+          "rank": 1
+        },
+        {
+          "teamId": 5,
+          "points": 134.92,
+          "rank": 2
+        },
+        {
+          "teamId": 6,
+          "points": 129.56,
+          "rank": 3
+        },
+        {
+          "teamId": 2,
+          "points": 127.3,
+          "rank": 4
+        },
+        {
+          "teamId": 7,
+          "points": 118.52,
+          "rank": 5
+        },
+        {
+          "teamId": 1,
+          "points": 112.9,
+          "rank": 6
+        },
+        {
+          "teamId": 8,
+          "points": 110.16,
+          "rank": 7
+        },
+        {
+          "teamId": 3,
+          "points": 106.88,
+          "rank": 8
+        },
+        {
+          "teamId": 4,
+          "points": 101.96,
+          "rank": 9
+        },
+        {
+          "teamId": 9,
+          "points": 75.36,
+          "rank": 10
+        }
+      ],
+      "topPlayers": [
+        {
+          "playerId": 3929630,
+          "name": "Saquon Barkley",
+          "slot": "RB",
+          "nflTeam": "PHI",
+          "position": "RB",
+          "points": 46.2,
+          "nflOpponent": "LAR",
+          "teamId": 10,
+          "bench": false
+        },
+        {
+          "playerId": 4426348,
+          "name": "Jayden Daniels",
+          "slot": "QB",
+          "nflTeam": "WSH",
+          "position": "QB",
+          "points": 30.4,
+          "nflOpponent": "DAL",
+          "teamId": 2,
+          "bench": false
+        },
+        {
+          "playerId": 4429205,
+          "name": "Jordan Addison",
+          "slot": "BE",
+          "nflTeam": "MIN",
+          "position": "WR",
+          "points": 30.2,
+          "nflOpponent": "CHI",
+          "teamId": 2,
+          "bench": true
+        },
+        {
+          "playerId": 3128429,
+          "name": "Courtland Sutton",
+          "slot": "FLEX",
+          "nflTeam": "DEN",
+          "position": "WR",
+          "points": 29.7,
+          "nflOpponent": "LV",
+          "teamId": 10,
+          "bench": false
+        },
+        {
+          "playerId": 3139477,
+          "name": "Patrick Mahomes",
+          "slot": "QB",
+          "nflTeam": "KC",
+          "position": "QB",
+          "points": 28.76,
+          "nflOpponent": "CAR",
+          "teamId": 9,
+          "bench": false
+        }
+      ],
+      "awards": [
+        {
+          "id": "2024-12-1-7",
+          "match": {
+            "week": 12,
+            "homeTeamId": 1,
+            "awayTeamId": 7,
+            "homeScore": 112.9,
+            "awayScore": 118.52,
+            "status": "final",
+            "winnerTeamId": 7,
+            "bracket": "regular",
+            "phase": "regular",
+            "roundLabel": null,
+            "isPlayoff": false,
+            "isBye": false
+          },
+          "labels": [
+            "Closest Matchup"
+          ]
+        }
+      ],
+      "stories": [
+        {
+          "teamId": 8,
+          "kind": "streak",
+          "count": 11
+        }
+      ]
+    },
+    "13": {
+      "week": 13,
+      "phase": "regular",
+      "topTeam": {
+        "teamId": 7,
+        "points": 174.3,
+        "rank": 1
+      },
+      "leaderboard": [
+        {
+          "teamId": 7,
+          "points": 174.3,
+          "rank": 1
+        },
+        {
+          "teamId": 4,
+          "points": 146.52,
+          "rank": 2
+        },
+        {
+          "teamId": 2,
+          "points": 136.44,
+          "rank": 3
+        },
+        {
+          "teamId": 8,
+          "points": 135.26,
+          "rank": 4
+        },
+        {
+          "teamId": 3,
+          "points": 121.88,
+          "rank": 5
+        },
+        {
+          "teamId": 10,
+          "points": 121.4,
+          "rank": 6
+        },
+        {
+          "teamId": 5,
+          "points": 111.66,
+          "rank": 7
+        },
+        {
+          "teamId": 9,
+          "points": 105.24,
+          "rank": 8
+        },
+        {
+          "teamId": 6,
+          "points": 94.72,
+          "rank": 9
+        },
+        {
+          "teamId": 1,
+          "points": 93.64,
+          "rank": 10
+        }
+      ],
+      "topPlayers": [
+        {
+          "playerId": 4241463,
+          "name": "Jerry Jeudy",
+          "slot": "BE",
+          "nflTeam": "CLE",
+          "position": "WR",
+          "points": 40.5,
+          "nflOpponent": "DEN",
+          "teamId": 10,
+          "bench": true
+        },
+        {
+          "playerId": 4432665,
+          "name": "Brock Bowers",
+          "slot": "FLEX",
+          "nflTeam": "LV",
+          "position": "TE",
+          "points": 30.2,
+          "nflOpponent": "KC",
+          "teamId": 4,
+          "bench": false
+        },
+        {
+          "playerId": 3918298,
+          "name": "Josh Allen",
+          "slot": "QB",
+          "nflTeam": "BUF",
+          "position": "QB",
+          "points": 28.42,
+          "nflOpponent": "SF",
+          "teamId": 4,
+          "bench": false
+        },
+        {
+          "playerId": 4426348,
+          "name": "Jayden Daniels",
+          "slot": "QB",
+          "nflTeam": "WSH",
+          "position": "QB",
+          "points": 27.64,
+          "nflOpponent": "TEN",
+          "teamId": 2,
+          "bench": false
+        },
+        {
+          "playerId": 4596448,
+          "name": "Bucky Irving",
+          "slot": "FLEX",
+          "nflTeam": "TB",
+          "position": "RB",
+          "points": 27.5,
+          "nflOpponent": "CAR",
+          "teamId": 8,
+          "bench": false
+        }
+      ],
+      "awards": [
+        {
+          "id": "2024-13-9-10",
+          "match": {
+            "week": 13,
+            "homeTeamId": 10,
+            "awayTeamId": 9,
+            "homeScore": 121.4,
+            "awayScore": 105.24,
+            "status": "final",
+            "winnerTeamId": 10,
+            "bracket": "regular",
+            "phase": "regular",
+            "roundLabel": null,
+            "isPlayoff": false,
+            "isBye": false
+          },
+          "labels": [
+            "Closest Matchup"
+          ]
+        }
+      ],
+      "stories": [
+        {
+          "teamId": 2,
+          "kind": "streak",
+          "count": 3
+        },
+        {
+          "teamId": 7,
+          "kind": "streak",
+          "count": 3
+        },
+        {
+          "teamId": 8,
+          "kind": "streak",
+          "count": 12
+        }
+      ]
+    },
+    "14": {
+      "week": 14,
+      "phase": "regular",
+      "topTeam": {
+        "teamId": 4,
+        "points": 195.78,
+        "rank": 1
+      },
+      "leaderboard": [
+        {
+          "teamId": 4,
+          "points": 195.78,
+          "rank": 1
+        },
+        {
+          "teamId": 10,
+          "points": 148.88,
+          "rank": 2
+        },
+        {
+          "teamId": 3,
+          "points": 148.74,
+          "rank": 3
+        },
+        {
+          "teamId": 7,
+          "points": 137.5,
+          "rank": 4
+        },
+        {
+          "teamId": 5,
+          "points": 128.96,
+          "rank": 5
+        },
+        {
+          "teamId": 6,
+          "points": 120.32,
+          "rank": 6
+        },
+        {
+          "teamId": 8,
+          "points": 118.26,
+          "rank": 7
+        },
+        {
+          "teamId": 2,
+          "points": 86.32,
+          "rank": 8
+        },
+        {
+          "teamId": 1,
+          "points": 86.02,
+          "rank": 9
+        },
+        {
+          "teamId": 9,
+          "points": 72.4,
+          "rank": 10
+        }
+      ],
+      "topPlayers": [
+        {
+          "playerId": 3918298,
+          "name": "Josh Allen",
+          "slot": "QB",
+          "nflTeam": "BUF",
+          "position": "QB",
+          "points": 51.88,
+          "nflOpponent": "LAR",
+          "teamId": 4,
+          "bench": false
+        },
+        {
+          "playerId": 4362628,
+          "name": "Ja'Marr Chase",
+          "slot": "WR",
+          "nflTeam": "CIN",
+          "position": "WR",
+          "points": 45.1,
+          "nflOpponent": "DAL",
+          "teamId": 4,
+          "bench": false
+        },
+        {
+          "playerId": 4426515,
+          "name": "Puka Nacua",
+          "slot": "WR",
+          "nflTeam": "LAR",
+          "position": "WR",
+          "points": 41.8,
+          "nflOpponent": "BUF",
+          "teamId": 3,
+          "bench": false
+        },
+        {
+          "playerId": 4429205,
+          "name": "Jordan Addison",
+          "slot": "WR",
+          "nflTeam": "MIN",
+          "position": "WR",
+          "points": 39.3,
+          "nflOpponent": "ATL",
+          "teamId": 2,
+          "bench": false
+        },
+        {
+          "playerId": 4426385,
+          "name": "Zach Charbonnet",
+          "slot": "RB",
+          "nflTeam": "SEA",
+          "position": "RB",
+          "points": 38.3,
+          "nflOpponent": "ARI",
+          "teamId": 4,
+          "bench": false
+        }
+      ],
+      "awards": [
+        {
+          "id": "2024-14-5-7",
+          "match": {
+            "week": 14,
+            "homeTeamId": 7,
+            "awayTeamId": 5,
+            "homeScore": 137.5,
+            "awayScore": 128.96,
+            "status": "final",
+            "winnerTeamId": 7,
+            "bracket": "regular",
+            "phase": "regular",
+            "roundLabel": null,
+            "isPlayoff": false,
+            "isBye": false
+          },
+          "labels": [
+            "Closest Matchup"
+          ]
+        }
+      ],
+      "stories": [
+        {
+          "teamId": 7,
+          "kind": "streak",
+          "count": 4
+        },
+        {
+          "teamId": 10,
+          "kind": "streak",
+          "count": 3
+        }
+      ]
+    },
+    "15": {
+      "week": 15,
+      "phase": "playoffs",
+      "topTeam": {
+        "teamId": 10,
+        "points": 166.04,
+        "rank": 1
+      },
+      "leaderboard": [
+        {
+          "teamId": 10,
+          "points": 166.04,
+          "rank": 1
+        },
+        {
+          "teamId": 4,
+          "points": 156.68,
+          "rank": 2
+        },
+        {
+          "teamId": 5,
+          "points": 143.64,
+          "rank": 3
+        },
+        {
+          "teamId": 3,
+          "points": 130.4,
+          "rank": 4
+        },
+        {
+          "teamId": 7,
+          "points": 124.62,
+          "rank": 5
+        },
+        {
+          "teamId": 6,
+          "points": 121.9,
+          "rank": 6
+        },
+        {
+          "teamId": 8,
+          "points": 103.74,
+          "rank": 7
+        },
+        {
+          "teamId": 1,
+          "points": 98.96,
+          "rank": 8
+        },
+        {
+          "teamId": 2,
+          "points": 91.76,
+          "rank": 9
+        },
+        {
+          "teamId": 9,
+          "points": 88.06,
+          "rank": 10
+        }
+      ],
+      "topPlayers": [
+        {
+          "playerId": 16800,
+          "name": "Davante Adams",
+          "slot": "WR",
+          "nflTeam": "NYJ",
+          "position": "WR",
+          "points": 42.8,
+          "nflOpponent": "JAX",
+          "teamId": 10,
+          "bench": false
+        },
+        {
+          "playerId": 3918298,
+          "name": "Josh Allen",
+          "slot": "QB",
+          "nflTeam": "BUF",
+          "position": "QB",
+          "points": 41.28,
+          "nflOpponent": "DET",
+          "teamId": 4,
+          "bench": false
+        },
+        {
+          "playerId": 3046779,
+          "name": "Jared Goff",
+          "slot": "BE",
+          "nflTeam": "DET",
+          "position": "QB",
+          "points": 41.06,
+          "nflOpponent": "BUF",
+          "teamId": 8,
+          "bench": true
+        },
+        {
+          "playerId": 4374302,
+          "name": "Amon-Ra St. Brown",
+          "slot": "FLEX",
+          "nflTeam": "DET",
+          "position": "WR",
+          "points": 37.3,
+          "nflOpponent": "BUF",
+          "teamId": 3,
+          "bench": false
+        },
+        {
+          "playerId": 16737,
+          "name": "Mike Evans",
+          "slot": "BE",
+          "nflTeam": "TB",
+          "position": "WR",
+          "points": 36.9,
+          "nflOpponent": "LAC",
+          "teamId": 7,
+          "bench": true
+        }
+      ],
+      "awards": [
+        {
+          "id": "2024-15-4-7",
+          "match": {
+            "week": 15,
+            "homeTeamId": 7,
+            "awayTeamId": 4,
+            "homeScore": 124.62,
+            "awayScore": 156.68,
+            "status": "final",
+            "winnerTeamId": 4,
+            "bracket": "championship",
+            "phase": "playoffs",
+            "roundLabel": "Playoffs — Semifinal",
+            "isPlayoff": true,
+            "isBye": false,
+            "scoringWeeks": [
+              15,
+              16
+            ]
+          },
+          "labels": [
+            "Closest Matchup"
+          ]
+        }
+      ],
+      "stories": []
+    },
+    "16": {
+      "week": 16,
+      "phase": "playoffs",
+      "topTeam": {
+        "teamId": 10,
+        "points": 172.98,
+        "rank": 1
+      },
+      "leaderboard": [
+        {
+          "teamId": 10,
+          "points": 172.98,
+          "rank": 1
+        },
+        {
+          "teamId": 8,
+          "points": 160.38,
+          "rank": 2
+        },
+        {
+          "teamId": 5,
+          "points": 129.16,
+          "rank": 3
+        },
+        {
+          "teamId": 3,
+          "points": 123.28,
+          "rank": 4
+        },
+        {
+          "teamId": 9,
+          "points": 119.2,
+          "rank": 5
+        },
+        {
+          "teamId": 4,
+          "points": 116.36,
+          "rank": 6
+        },
+        {
+          "teamId": 2,
+          "points": 114.8,
+          "rank": 7
+        },
+        {
+          "teamId": 6,
+          "points": 102.34,
+          "rank": 8
+        },
+        {
+          "teamId": 7,
+          "points": 98.82,
+          "rank": 9
+        },
+        {
+          "teamId": 1,
+          "points": 96.36,
+          "rank": 10
+        }
+      ],
+      "topPlayers": [
+        {
+          "playerId": 4242335,
+          "name": "Jonathan Taylor",
+          "slot": "BE",
+          "nflTeam": "IND",
+          "position": "RB",
+          "points": 39.8,
+          "nflOpponent": "TEN",
+          "teamId": 2,
+          "bench": true
+        },
+        {
+          "playerId": 4262921,
+          "name": "Justin Jefferson",
+          "slot": "WR",
+          "nflTeam": "MIN",
+          "position": "WR",
+          "points": 36.4,
+          "nflOpponent": "SEA",
+          "teamId": 10,
+          "bench": false
+        },
+        {
+          "playerId": 4426348,
+          "name": "Jayden Daniels",
+          "slot": "BE",
+          "nflTeam": "WSH",
+          "position": "QB",
+          "points": 34.42,
+          "nflOpponent": "PHI",
+          "teamId": 2,
+          "bench": true
+        },
+        {
+          "playerId": 4241416,
+          "name": "Chuba Hubbard",
+          "slot": "RB",
+          "nflTeam": "CAR",
+          "position": "RB",
+          "points": 32.5,
+          "nflOpponent": "ARI",
+          "teamId": 9,
+          "bench": false
+        },
+        {
+          "playerId": 4429160,
+          "name": "De'Von Achane",
+          "slot": "RB",
+          "nflTeam": "MIA",
+          "position": "RB",
+          "points": 31.0,
+          "nflOpponent": "SF",
+          "teamId": 8,
+          "bench": false
+        }
+      ],
+      "awards": [
+        {
+          "id": "2024-16-8-10",
+          "match": {
+            "week": 16,
+            "homeTeamId": 8,
+            "awayTeamId": 10,
+            "homeScore": 160.38,
+            "awayScore": 172.98,
+            "status": "final",
+            "winnerTeamId": 10,
+            "bracket": "championship",
+            "phase": "playoffs",
+            "roundLabel": "Playoffs — Semifinal",
+            "isPlayoff": true,
+            "isBye": false,
+            "scoringWeeks": [
+              15,
+              16
+            ]
+          },
+          "labels": [
+            "Closest Matchup",
+            "Top Two Scorers"
+          ]
+        }
+      ],
+      "stories": []
+    },
+    "17": {
+      "week": 17,
+      "phase": "playoffs",
+      "topTeam": {
+        "teamId": 8,
+        "points": 196.08,
+        "rank": 1
+      },
+      "leaderboard": [
+        {
+          "teamId": 8,
+          "points": 196.08,
+          "rank": 1
+        },
+        {
+          "teamId": 7,
+          "points": 138.86,
+          "rank": 2
+        },
+        {
+          "teamId": 10,
+          "points": 134.94,
+          "rank": 3
+        },
+        {
+          "teamId": 9,
+          "points": 115.0,
+          "rank": 4
+        },
+        {
+          "teamId": 4,
+          "points": 109.78,
+          "rank": 5
+        },
+        {
+          "teamId": 3,
+          "points": 106.42,
+          "rank": 6
+        },
+        {
+          "teamId": 2,
+          "points": 93.2,
+          "rank": 7
+        },
+        {
+          "teamId": 5,
+          "points": 88.28,
+          "rank": 8
+        },
+        {
+          "teamId": 6,
+          "points": 86.0,
+          "rank": 9
+        },
+        {
+          "teamId": 1,
+          "points": 83.8,
+          "rank": 10
+        }
+      ],
+      "topPlayers": [
+        {
+          "playerId": 4239993,
+          "name": "Tee Higgins",
+          "slot": "FLEX",
+          "nflTeam": "CIN",
+          "position": "WR",
+          "points": 40.1,
+          "nflOpponent": "DEN",
+          "teamId": 9,
+          "bench": false
+        },
+        {
+          "playerId": 3915511,
+          "name": "Joe Burrow",
+          "slot": "QB",
+          "nflTeam": "CIN",
+          "position": "QB",
+          "points": 36.98,
+          "nflOpponent": "DEN",
+          "teamId": 8,
+          "bench": false
+        },
+        {
+          "playerId": 4595348,
+          "name": "Malik Nabers",
+          "slot": "WR",
+          "nflTeam": "NYG",
+          "position": "WR",
+          "points": 36.1,
+          "nflOpponent": "IND",
+          "teamId": 8,
+          "bench": false
+        },
+        {
+          "playerId": 3052587,
+          "name": "Baker Mayfield",
+          "slot": "QB",
+          "nflTeam": "TB",
+          "position": "QB",
+          "points": 34.56,
+          "nflOpponent": "CAR",
+          "teamId": 7,
+          "bench": false
+        },
+        {
+          "playerId": 4426348,
+          "name": "Jayden Daniels",
+          "slot": "BE",
+          "nflTeam": "WSH",
+          "position": "QB",
+          "points": 31.78,
+          "nflOpponent": "ATL",
+          "teamId": 2,
+          "bench": true
+        }
+      ],
+      "awards": [
+        {
+          "id": "2024-17-4-10",
+          "match": {
+            "week": 17,
+            "homeTeamId": 4,
+            "awayTeamId": 10,
+            "homeScore": 109.78,
+            "awayScore": 134.94,
+            "status": "final",
+            "winnerTeamId": 10,
+            "bracket": "championship",
+            "phase": "playoffs",
+            "roundLabel": "Championship",
+            "isPlayoff": true,
+            "isBye": false,
+            "scoringWeeks": [
+              17,
+              18
+            ]
+          },
+          "labels": [
+            "Closest Matchup"
+          ]
+        },
+        {
+          "id": "2024-17-7-8",
+          "match": {
+            "week": 17,
+            "homeTeamId": 8,
+            "awayTeamId": 7,
+            "homeScore": 196.08,
+            "awayScore": 138.86,
+            "status": "final",
+            "winnerTeamId": 8,
+            "bracket": "placement",
+            "phase": "playoffs",
+            "roundLabel": "Third Place",
+            "isPlayoff": true,
+            "isBye": false,
+            "scoringWeeks": [
+              17,
+              18
+            ]
+          },
+          "labels": [
+            "Top Two Scorers"
+          ]
+        }
+      ],
+      "stories": []
+    },
+    "18": {
+      "week": 18,
+      "phase": "playoffs",
+      "topTeam": {
+        "teamId": 5,
+        "points": 145.48,
+        "rank": 1
+      },
+      "leaderboard": [
+        {
+          "teamId": 5,
+          "points": 145.48,
+          "rank": 1
+        },
+        {
+          "teamId": 7,
+          "points": 144.94,
+          "rank": 2
+        },
+        {
+          "teamId": 8,
+          "points": 134.68,
+          "rank": 3
+        },
+        {
+          "teamId": 4,
+          "points": 130.24,
+          "rank": 4
+        },
+        {
+          "teamId": 1,
+          "points": 101.62,
+          "rank": 5
+        },
+        {
+          "teamId": 10,
+          "points": 91.04,
+          "rank": 6
+        },
+        {
+          "teamId": 6,
+          "points": 76.0,
+          "rank": 7
+        },
+        {
+          "teamId": 3,
+          "points": 75.48,
+          "rank": 8
+        },
+        {
+          "teamId": 9,
+          "points": 61.0,
+          "rank": 9
+        },
+        {
+          "teamId": 2,
+          "points": 45.3,
+          "rank": 10
+        }
+      ],
+      "topPlayers": [
+        {
+          "playerId": 4429795,
+          "name": "Jahmyr Gibbs",
+          "slot": "RB",
+          "nflTeam": "DET",
+          "position": "RB",
+          "points": 46.0,
+          "nflOpponent": "MIN",
+          "teamId": 5,
+          "bench": false
+        },
+        {
+          "playerId": 4426502,
+          "name": "Drake London",
+          "slot": "WR",
+          "nflTeam": "ATL",
+          "position": "WR",
+          "points": 40.7,
+          "nflOpponent": "CAR",
+          "teamId": 5,
+          "bench": false
+        },
+        {
+          "playerId": 4426338,
+          "name": "Bo Nix",
+          "slot": "QB",
+          "nflTeam": "DEN",
+          "position": "QB",
+          "points": 33.54,
+          "nflOpponent": "KC",
+          "teamId": 4,
+          "bench": false
+        },
+        {
+          "playerId": 4429025,
+          "name": "Quentin Johnston",
+          "slot": "BE",
+          "nflTeam": "LAC",
+          "position": "WR",
+          "points": 31.6,
+          "nflOpponent": "LV",
+          "teamId": 7,
+          "bench": true
+        },
+        {
+          "playerId": 4430807,
+          "name": "Bijan Robinson",
+          "slot": "RB",
+          "nflTeam": "ATL",
+          "position": "RB",
+          "points": 31.3,
+          "nflOpponent": "CAR",
+          "teamId": 7,
+          "bench": false
+        }
+      ],
+      "awards": [
+        {
+          "id": "2024-18-4-10",
+          "match": {
+            "week": 18,
+            "homeTeamId": 4,
+            "awayTeamId": 10,
+            "homeScore": 130.24,
+            "awayScore": 91.04,
+            "status": "final",
+            "winnerTeamId": 4,
+            "bracket": "championship",
+            "phase": "playoffs",
+            "roundLabel": "Championship",
+            "isPlayoff": true,
+            "isBye": false,
+            "scoringWeeks": [
+              17,
+              18
+            ]
+          },
+          "labels": [
+            "Closest Matchup"
+          ]
+        }
+      ],
+      "stories": []
+    }
+  },
+  "previews": {
+    "1": {},
+    "2": {},
+    "3": {},
+    "4": {},
+    "5": {},
+    "6": {},
+    "7": {},
+    "8": {},
+    "9": {},
+    "10": {},
+    "11": {},
+    "12": {},
+    "13": {},
+    "14": {},
+    "15": {},
+    "16": {},
+    "17": {},
+    "18": {}
+  },
+  "rules": {
+    "topTwo": "Requires unique first and second scores; ambiguous ties omitted.",
+    "rivalry": "Verified managers; actual prior regular and playoff meetings; W–L–T includes ties.",
+    "rankings": "Top Two Showdown requires archived official entering-week ranks; omitted when unavailable."
+  }
+}
