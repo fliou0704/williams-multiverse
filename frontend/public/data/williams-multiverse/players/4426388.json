@@ -22,7 +22,7 @@
       "team": "DET"
     }
   },
-  "metadataGeneratedAt": "2026-12-15T01:54:31.086257+00:00",
+  "metadataGeneratedAt": "2026-12-15T21:51:36.795718+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -59,9 +59,9 @@
         "starterPoints": 119.8
       },
       "seasonStats": {
-        "gp": 8,
-        "points": 88.3,
-        "fppg": 11.04,
+        "gp": 9,
+        "points": 119.8,
+        "fppg": 13.31,
         "nflStats": {
           "receptions": 49.0,
           "recYards": 839.0,
@@ -636,7 +636,7 @@
           },
           "season": 2026,
           "week": 14,
-          "fantasyStatus": "live",
+          "fantasyStatus": "final",
           "status": "final",
           "points": 31.5,
           "nflTeam": "DET",
@@ -665,7 +665,19 @@
           "points": null,
           "nflTeam": "DET",
           "nflOpponent": "MIN",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 3,
+                "name": "Cmon, gimme achane",
+                "logo": "data/williams-multiverse/team-logos/7068d904106956c621f784a8a48f75baff5b84f2805d3870e29d16afe53d543f.webp"
+              },
+              "slot": "WR",
+              "points": null,
+              "nflTeam": "DET",
+              "nflOpponent": null
+            }
+          ]
         },
         {
           "gameState": "upcoming",
@@ -725,7 +737,8 @@
             11,
             12,
             13,
-            14
+            14,
+            15
           ],
           "evidence": [
             "current_roster",

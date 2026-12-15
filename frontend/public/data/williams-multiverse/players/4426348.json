@@ -22,7 +22,7 @@
       "team": "WAS"
     }
   },
-  "metadataGeneratedAt": "2026-12-15T01:54:31.086257+00:00",
+  "metadataGeneratedAt": "2026-12-15T21:51:36.795718+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -63,9 +63,9 @@
         "starterPoints": 92.62
       },
       "seasonStats": {
-        "gp": 6,
-        "points": 77.96,
-        "fppg": 12.99,
+        "gp": 7,
+        "points": 92.62,
+        "fppg": 13.23,
         "nflStats": {
           "passYards": 2027.0,
           "passTD": 11.0,
@@ -641,7 +641,7 @@
           },
           "season": 2026,
           "week": 14,
-          "fantasyStatus": "live",
+          "fantasyStatus": "final",
           "status": "final",
           "points": 14.66,
           "nflTeam": "WSH",
@@ -670,7 +670,19 @@
           "points": null,
           "nflTeam": "WSH",
           "nflOpponent": "ATL",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 6,
+                "name": "Chicago Crew",
+                "logo": "data/williams-multiverse/team-logos/372fb2c8406c3a4d2aab0263b58f6290fbe2aa569fc754db92526fd7d5a5ba01.webp"
+              },
+              "slot": "QB",
+              "points": null,
+              "nflTeam": "WSH",
+              "nflOpponent": null
+            }
+          ]
         },
         {
           "gameState": "upcoming",
@@ -730,7 +742,8 @@
             11,
             12,
             13,
-            14
+            14,
+            15
           ],
           "evidence": [
             "current_roster",

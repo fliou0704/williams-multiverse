@@ -289,12 +289,34 @@
       "teamAId": 8,
       "teamBId": 10,
       "summary": {
-        "wins": 22,
+        "wins": 23,
         "losses": 19,
         "ties": 0,
-        "total": 41
+        "total": 42
       },
       "rows": [
+        {
+          "season": 2026,
+          "week": 14,
+          "teamAId": 8,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 8,
+            "name": "It's a Loaf Story",
+            "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 118.68,
+          "teamBScore": 103.26,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
         {
           "season": 2026,
           "week": 13,
@@ -1205,10 +1227,10 @@
       ],
       "seasonSummaries": {
         "2026": {
-          "wins": 6,
+          "wins": 7,
           "losses": 7,
           "ties": 0,
-          "total": 13
+          "total": 14
         },
         "2025": {
           "wins": 9,
@@ -1229,11 +1251,33 @@
       "teamBId": 8,
       "summary": {
         "wins": 19,
-        "losses": 22,
+        "losses": 23,
         "ties": 0,
-        "total": 41
+        "total": 42
       },
       "rows": [
+        {
+          "season": 2026,
+          "week": 14,
+          "teamAId": 10,
+          "teamBId": 8,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 8,
+            "name": "It's a Loaf Story",
+            "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+          },
+          "teamAScore": 103.26,
+          "teamBScore": 118.68,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
         {
           "season": 2026,
           "week": 13,
@@ -2145,9 +2189,9 @@
       "seasonSummaries": {
         "2026": {
           "wins": 7,
-          "losses": 6,
+          "losses": 7,
           "ties": 0,
-          "total": 13
+          "total": 14
         },
         "2025": {
           "wins": 5,

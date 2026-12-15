@@ -22,7 +22,7 @@
       "team": "DET"
     }
   },
-  "metadataGeneratedAt": "2026-12-15T01:54:31.086257+00:00",
+  "metadataGeneratedAt": "2026-12-15T21:51:36.795718+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -67,7 +67,7 @@
         "starterPoints": 198.4
       },
       "seasonStats": {
-        "gp": 13,
+        "gp": 14,
         "points": null,
         "fppg": null,
         "nflStats": {
@@ -646,7 +646,7 @@
           },
           "season": 2026,
           "week": 14,
-          "fantasyStatus": "live",
+          "fantasyStatus": "final",
           "status": "final",
           "points": 0.0,
           "nflTeam": "CHI",
@@ -675,7 +675,19 @@
           "points": null,
           "nflTeam": "CHI",
           "nflOpponent": "BUF",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 11,
+                "name": "Noodles",
+                "logo": "data/williams-multiverse/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+              },
+              "slot": "RB",
+              "points": null,
+              "nflTeam": "CHI",
+              "nflOpponent": null
+            }
+          ]
         },
         {
           "gameState": "upcoming",
@@ -735,7 +747,8 @@
             11,
             12,
             13,
-            14
+            14,
+            15
           ],
           "evidence": [
             "current_roster",

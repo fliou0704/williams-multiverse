@@ -22,7 +22,7 @@
       "team": "JAX"
     }
   },
-  "metadataGeneratedAt": "2026-12-15T01:54:31.086257+00:00",
+  "metadataGeneratedAt": "2026-12-15T21:51:36.795718+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -47,9 +47,9 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 12,
-        "points": 70.7,
-        "average": 5.89,
+        "weeks": 13,
+        "points": 80.6,
+        "average": 6.2,
         "high": {
           "season": 2026,
           "week": 10,
@@ -63,8 +63,8 @@
         "points": 3.5,
         "fppg": 3.5,
         "nflStats": {
-          "receptions": 22.0,
-          "recYards": 307.0,
+          "receptions": 27.0,
+          "recYards": 356.0,
           "recTD": 3.0,
           "rushYards": 0
         },
@@ -469,32 +469,32 @@
           ]
         },
         {
-          "gameState": "upcoming",
+          "gameState": "played",
           "nflStats": {
-            "passAttempts": null,
-            "passYards": null,
-            "passTD": null,
-            "interceptions": null,
-            "rushAttempts": null,
-            "rushYards": null,
-            "rushTD": null,
-            "receptions": null,
-            "recYards": null,
-            "recTD": null,
-            "fgMade": null,
-            "fgAttempts": null,
-            "extraPoints": null,
-            "sacks": null,
-            "defInterceptions": null,
-            "fumbleRecoveries": null,
-            "defTD": null,
-            "pointsAllowed": null
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 5.0,
+            "recYards": 49.0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
           },
           "season": 2026,
           "week": 14,
-          "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": 0.0,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 9.9,
           "nflTeam": "JAX",
           "nflOpponent": "PIT",
           "rosters": [
@@ -505,7 +505,7 @@
                 "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
               },
               "slot": "BE",
-              "points": 0.0,
+              "points": 9.9,
               "nflTeam": "JAX",
               "nflOpponent": "PIT"
             }
@@ -521,7 +521,19 @@
           "points": null,
           "nflTeam": "JAX",
           "nflOpponent": "HOU",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 10,
+                "name": "But What If They Did",
+                "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+              },
+              "slot": "BE",
+              "points": null,
+              "nflTeam": "JAX",
+              "nflOpponent": null
+            }
+          ]
         },
         {
           "gameState": "upcoming",
@@ -569,7 +581,8 @@
           },
           "weeks": [
             13,
-            14
+            14,
+            15
           ],
           "evidence": [
             "current_roster",
@@ -610,9 +623,9 @@
     }
   ],
   "career": {
-    "weeks": 12,
-    "points": 70.7,
-    "average": 5.89,
+    "weeks": 13,
+    "points": 80.6,
+    "average": 6.2,
     "high": {
       "season": 2026,
       "week": 10,

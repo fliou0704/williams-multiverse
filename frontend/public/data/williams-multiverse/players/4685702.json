@@ -22,7 +22,7 @@
       "team": "CLE"
     }
   },
-  "metadataGeneratedAt": "2026-12-15T01:54:31.086257+00:00",
+  "metadataGeneratedAt": "2026-12-15T21:51:36.795718+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -67,9 +67,9 @@
         "starterPoints": 127.2
       },
       "seasonStats": {
-        "gp": 12,
+        "gp": 13,
         "points": 127.2,
-        "fppg": 10.6,
+        "fppg": 9.78,
         "nflStats": {
           "rushAttempts": 150.0,
           "rushYards": 522.0,
@@ -646,7 +646,7 @@
           },
           "season": 2026,
           "week": 14,
-          "fantasyStatus": "live",
+          "fantasyStatus": "final",
           "status": "final",
           "points": 0.0,
           "nflTeam": "CLE",
@@ -675,7 +675,19 @@
           "points": null,
           "nflTeam": "CLE",
           "nflOpponent": "NYG",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 6,
+                "name": "Chicago Crew",
+                "logo": "data/williams-multiverse/team-logos/372fb2c8406c3a4d2aab0263b58f6290fbe2aa569fc754db92526fd7d5a5ba01.webp"
+              },
+              "slot": "RB",
+              "points": null,
+              "nflTeam": "CLE",
+              "nflOpponent": null
+            }
+          ]
         },
         {
           "gameState": "upcoming",
@@ -735,7 +747,8 @@
             11,
             12,
             13,
-            14
+            14,
+            15
           ],
           "evidence": [
             "current_roster",

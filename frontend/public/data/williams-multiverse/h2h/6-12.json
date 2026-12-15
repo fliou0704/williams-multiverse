@@ -180,11 +180,33 @@
       "teamBId": 12,
       "summary": {
         "wins": 9,
-        "losses": 18,
+        "losses": 19,
         "ties": 0,
-        "total": 27
+        "total": 28
       },
       "rows": [
+        {
+          "season": 2026,
+          "week": 14,
+          "teamAId": 6,
+          "teamBId": 12,
+          "teamA": {
+            "teamId": 6,
+            "name": "Chicago Crew",
+            "logo": "data/williams-multiverse/team-logos/372fb2c8406c3a4d2aab0263b58f6290fbe2aa569fc754db92526fd7d5a5ba01.webp"
+          },
+          "teamB": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamAScore": 72.56,
+          "teamBScore": 130.78,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
         {
           "season": 2026,
           "week": 13,
@@ -787,9 +809,9 @@
       "seasonSummaries": {
         "2026": {
           "wins": 2,
-          "losses": 11,
+          "losses": 12,
           "ties": 0,
-          "total": 13
+          "total": 14
         },
         "2025": {
           "wins": 7,
@@ -803,12 +825,34 @@
       "teamAId": 12,
       "teamBId": 6,
       "summary": {
-        "wins": 18,
+        "wins": 19,
         "losses": 9,
         "ties": 0,
-        "total": 27
+        "total": 28
       },
       "rows": [
+        {
+          "season": 2026,
+          "week": 14,
+          "teamAId": 12,
+          "teamBId": 6,
+          "teamA": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamB": {
+            "teamId": 6,
+            "name": "Chicago Crew",
+            "logo": "data/williams-multiverse/team-logos/372fb2c8406c3a4d2aab0263b58f6290fbe2aa569fc754db92526fd7d5a5ba01.webp"
+          },
+          "teamAScore": 130.78,
+          "teamBScore": 72.56,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
         {
           "season": 2026,
           "week": 13,
@@ -1410,10 +1454,10 @@
       ],
       "seasonSummaries": {
         "2026": {
-          "wins": 11,
+          "wins": 12,
           "losses": 2,
           "ties": 0,
-          "total": 13
+          "total": 14
         },
         "2025": {
           "wins": 7,

@@ -8,7 +8,7 @@
     "nflTeam": "SEA",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sea.png"
   },
-  "metadataGeneratedAt": "2026-12-15T01:54:31.086257+00:00",
+  "metadataGeneratedAt": "2026-12-15T21:51:36.795718+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -49,9 +49,9 @@
         "starterPoints": 113.0
       },
       "seasonStats": {
-        "gp": 11,
-        "points": 96.0,
-        "fppg": 8.73,
+        "gp": 12,
+        "points": 113.0,
+        "fppg": 9.42,
         "nflStats": {
           "sacks": 36.0,
           "defInterceptions": 13.0,
@@ -627,7 +627,7 @@
           },
           "season": 2026,
           "week": 14,
-          "fantasyStatus": "live",
+          "fantasyStatus": "final",
           "status": "final",
           "points": 17.0,
           "nflTeam": "SEA",
@@ -656,7 +656,19 @@
           "points": null,
           "nflTeam": "SEA",
           "nflOpponent": "PHI",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 5,
+                "name": "Mr. Playground",
+                "logo": "data/williams-multiverse/team-logos/1c4929a3c604bf3af64a7bb2428e77fb93c559b6cfb4cae2951f6ce8c73a3218.svg"
+              },
+              "slot": "D/ST",
+              "points": null,
+              "nflTeam": "SEA",
+              "nflOpponent": null
+            }
+          ]
         },
         {
           "gameState": "upcoming",
@@ -716,7 +728,8 @@
             11,
             12,
             13,
-            14
+            14,
+            15
           ],
           "evidence": [
             "current_roster",

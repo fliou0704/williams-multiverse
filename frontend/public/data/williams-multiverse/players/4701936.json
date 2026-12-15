@@ -22,7 +22,7 @@
       "team": "GB"
     }
   },
-  "metadataGeneratedAt": "2026-12-15T01:54:31.086257+00:00",
+  "metadataGeneratedAt": "2026-12-15T21:51:36.795718+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -59,9 +59,9 @@
         "starterPoints": 201.6
       },
       "seasonStats": {
-        "gp": 9,
-        "points": 176.2,
-        "fppg": 19.58,
+        "gp": 10,
+        "points": 201.6,
+        "fppg": 20.16,
         "nflStats": {
           "receptions": 69.0,
           "recYards": 1122.0,
@@ -636,7 +636,7 @@
           },
           "season": 2026,
           "week": 14,
-          "fantasyStatus": "live",
+          "fantasyStatus": "final",
           "status": "final",
           "points": 25.4,
           "nflTeam": "GB",
@@ -665,7 +665,19 @@
           "points": null,
           "nflTeam": "GB",
           "nflOpponent": "MIA",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 4,
+                "name": "Baby Just Said Bread",
+                "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+              },
+              "slot": "WR",
+              "points": null,
+              "nflTeam": "GB",
+              "nflOpponent": null
+            }
+          ]
         },
         {
           "gameState": "upcoming",
@@ -725,7 +737,8 @@
             11,
             12,
             13,
-            14
+            14,
+            15
           ],
           "evidence": [
             "current_roster",

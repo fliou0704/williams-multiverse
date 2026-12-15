@@ -237,12 +237,34 @@
       "teamAId": 4,
       "teamBId": 9,
       "summary": {
-        "wins": 27,
+        "wins": 28,
         "losses": 14,
         "ties": 0,
-        "total": 41
+        "total": 42
       },
       "rows": [
+        {
+          "season": 2026,
+          "week": 14,
+          "teamAId": 4,
+          "teamBId": 9,
+          "teamA": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamB": {
+            "teamId": 9,
+            "name": "Winding Way Up",
+            "logo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg"
+          },
+          "teamAScore": 153.14,
+          "teamBScore": 125.98,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
         {
           "season": 2026,
           "week": 13,
@@ -1153,10 +1175,10 @@
       ],
       "seasonSummaries": {
         "2026": {
-          "wins": 5,
+          "wins": 6,
           "losses": 8,
           "ties": 0,
-          "total": 13
+          "total": 14
         },
         "2025": {
           "wins": 10,
@@ -1177,11 +1199,33 @@
       "teamBId": 4,
       "summary": {
         "wins": 14,
-        "losses": 27,
+        "losses": 28,
         "ties": 0,
-        "total": 41
+        "total": 42
       },
       "rows": [
+        {
+          "season": 2026,
+          "week": 14,
+          "teamAId": 9,
+          "teamBId": 4,
+          "teamA": {
+            "teamId": 9,
+            "name": "Winding Way Up",
+            "logo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg"
+          },
+          "teamB": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamAScore": 125.98,
+          "teamBScore": 153.14,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
         {
           "season": 2026,
           "week": 13,
@@ -2093,9 +2137,9 @@
       "seasonSummaries": {
         "2026": {
           "wins": 8,
-          "losses": 5,
+          "losses": 6,
           "ties": 0,
-          "total": 13
+          "total": 14
         },
         "2025": {
           "wins": 4,

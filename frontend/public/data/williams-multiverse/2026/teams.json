@@ -284,18 +284,39 @@
           "week": 14,
           "opponentTeamId": 10,
           "opponentLogo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg",
-          "score": 101.64,
+          "score": 123.64,
           "opponentScore": 103.26,
-          "result": "—",
-          "status": "live",
+          "result": "W",
+          "status": "final",
           "phase": "regular",
           "bracket": "regular",
           "roundLabel": null,
           "isPlayoff": false,
           "isBye": false,
+          "cumulativeRecord": {
+            "wins": 10,
+            "losses": 4,
+            "ties": 0
+          },
+          "scoreRank": 6,
+          "displayRoundLabel": null
+        },
+        {
+          "week": 15,
+          "opponentTeamId": null,
+          "opponentLogo": null,
+          "score": null,
+          "opponentScore": null,
+          "result": "BYE",
+          "status": "bye",
+          "phase": "playoffs",
+          "bracket": "championship",
+          "roundLabel": "Playoff Bye — First Round",
+          "isPlayoff": true,
+          "isBye": true,
           "cumulativeRecord": null,
           "scoreRank": null,
-          "displayRoundLabel": null
+          "displayRoundLabel": "Playoff Bye — First Round"
         }
       ],
       "averageScore": 123.71,
@@ -327,8 +348,8 @@
           "name": "Javonte Williams",
           "nflTeam": "DAL",
           "position": "RB",
-          "slot": "BE",
-          "group": "bench",
+          "slot": "RB",
+          "group": "starter",
           "injuryStatus": "QUESTIONABLE",
           "seasonPoints": 232.3
         },
@@ -380,15 +401,15 @@
           "slot": "RB/WR/TE",
           "group": "starter",
           "injuryStatus": "ACTIVE",
-          "seasonPoints": 125.6
+          "seasonPoints": 147.6
         },
         {
           "playerId": 4429059,
           "name": "Woody Marks",
           "nflTeam": "HOU",
           "position": "RB",
-          "slot": "RB",
-          "group": "starter",
+          "slot": "BE",
+          "group": "bench",
           "injuryStatus": "ACTIVE",
           "seasonPoints": 103.6
         },
@@ -409,7 +430,7 @@
           "position": "RB",
           "slot": "BE",
           "group": "bench",
-          "injuryStatus": "OUT",
+          "injuryStatus": "DOUBTFUL",
           "seasonPoints": 127.7
         },
         {
@@ -427,8 +448,8 @@
           "name": "Sam Darnold",
           "nflTeam": "SEA",
           "position": "QB",
-          "slot": "BE",
-          "group": "bench",
+          "slot": "QB",
+          "group": "starter",
           "injuryStatus": "ACTIVE",
           "seasonPoints": 143.0
         },
@@ -447,8 +468,8 @@
           "name": "Fernando Mendoza",
           "nflTeam": "LV",
           "position": "QB",
-          "slot": "QB",
-          "group": "starter",
+          "slot": "BE",
+          "group": "bench",
           "injuryStatus": "ACTIVE",
           "seasonPoints": 61.32
         },
@@ -923,20 +944,41 @@
           "opponentTeamId": 7,
           "opponentLogo": "data/williams-multiverse/team-logos/61db5face7900d10a3ba4caffee75eb090ae36309720142fe58329ceab68599d.svg",
           "score": 103.26,
-          "opponentScore": 101.64,
-          "result": "—",
-          "status": "live",
+          "opponentScore": 123.64,
+          "result": "L",
+          "status": "final",
           "phase": "regular",
           "bracket": "regular",
           "roundLabel": null,
           "isPlayoff": false,
           "isBye": false,
+          "cumulativeRecord": {
+            "wins": 9,
+            "losses": 5,
+            "ties": 0
+          },
+          "scoreRank": 9,
+          "displayRoundLabel": null
+        },
+        {
+          "week": 15,
+          "opponentTeamId": null,
+          "opponentLogo": null,
+          "score": null,
+          "opponentScore": null,
+          "result": "BYE",
+          "status": "bye",
+          "phase": "playoffs",
+          "bracket": "championship",
+          "roundLabel": "Playoff Bye — First Round",
+          "isPlayoff": true,
+          "isBye": true,
           "cumulativeRecord": null,
           "scoreRank": null,
-          "displayRoundLabel": null
+          "displayRoundLabel": "Playoff Bye — First Round"
         }
       ],
-      "averageScore": 119.85,
+      "averageScore": 118.67,
       "highScore": 145.1,
       "lowScore": 87.74,
       "roster": [
@@ -1048,7 +1090,7 @@
           "slot": "BE",
           "group": "bench",
           "injuryStatus": "ACTIVE",
-          "seasonPoints": 85.9
+          "seasonPoints": 91.5
         },
         {
           "playerId": 4426338,
@@ -1078,7 +1120,7 @@
           "slot": "BE",
           "group": "bench",
           "injuryStatus": "ACTIVE",
-          "seasonPoints": 70.7
+          "seasonPoints": 80.6
         },
         {
           "playerId": -16027,
@@ -1291,641 +1333,6 @@
             3,
             4,
             5
-          ]
-        }
-      ]
-    },
-    "5": {
-      "teamId": 5,
-      "weeks": [
-        {
-          "week": 1,
-          "opponentTeamId": 11,
-          "opponentLogo": "data/williams-multiverse/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg",
-          "score": 123.76,
-          "opponentScore": 148.4,
-          "result": "L",
-          "status": "final",
-          "phase": "regular",
-          "bracket": "regular",
-          "roundLabel": null,
-          "isPlayoff": false,
-          "isBye": false,
-          "cumulativeRecord": {
-            "wins": 0,
-            "losses": 1,
-            "ties": 0
-          },
-          "scoreRank": 7,
-          "displayRoundLabel": null
-        },
-        {
-          "week": 2,
-          "opponentTeamId": 6,
-          "opponentLogo": "data/williams-multiverse/team-logos/372fb2c8406c3a4d2aab0263b58f6290fbe2aa569fc754db92526fd7d5a5ba01.webp",
-          "score": 142.28,
-          "opponentScore": 89.34,
-          "result": "W",
-          "status": "final",
-          "phase": "regular",
-          "bracket": "regular",
-          "roundLabel": null,
-          "isPlayoff": false,
-          "isBye": false,
-          "cumulativeRecord": {
-            "wins": 1,
-            "losses": 1,
-            "ties": 0
-          },
-          "scoreRank": 2,
-          "displayRoundLabel": null
-        },
-        {
-          "week": 3,
-          "opponentTeamId": 1,
-          "opponentLogo": "data/williams-multiverse/team-logos/9ea394434ced53bd31a924b50ee9d861410095ab1dcf973b7a0f311de529fec7.webp",
-          "score": 105.54,
-          "opponentScore": 79.98,
-          "result": "W",
-          "status": "final",
-          "phase": "regular",
-          "bracket": "regular",
-          "roundLabel": null,
-          "isPlayoff": false,
-          "isBye": false,
-          "cumulativeRecord": {
-            "wins": 2,
-            "losses": 1,
-            "ties": 0
-          },
-          "scoreRank": 8,
-          "displayRoundLabel": null
-        },
-        {
-          "week": 4,
-          "opponentTeamId": 4,
-          "opponentLogo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp",
-          "score": 184.9,
-          "opponentScore": 123.28,
-          "result": "W",
-          "status": "final",
-          "phase": "regular",
-          "bracket": "regular",
-          "roundLabel": null,
-          "isPlayoff": false,
-          "isBye": false,
-          "cumulativeRecord": {
-            "wins": 3,
-            "losses": 1,
-            "ties": 0
-          },
-          "scoreRank": 1,
-          "displayRoundLabel": null
-        },
-        {
-          "week": 5,
-          "opponentTeamId": 12,
-          "opponentLogo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg",
-          "score": 115.98,
-          "opponentScore": 110.2,
-          "result": "W",
-          "status": "final",
-          "phase": "regular",
-          "bracket": "regular",
-          "roundLabel": null,
-          "isPlayoff": false,
-          "isBye": false,
-          "cumulativeRecord": {
-            "wins": 4,
-            "losses": 1,
-            "ties": 0
-          },
-          "scoreRank": 7,
-          "displayRoundLabel": null
-        },
-        {
-          "week": 6,
-          "opponentTeamId": 9,
-          "opponentLogo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg",
-          "score": 93.38,
-          "opponentScore": 102.76,
-          "result": "L",
-          "status": "final",
-          "phase": "regular",
-          "bracket": "regular",
-          "roundLabel": null,
-          "isPlayoff": false,
-          "isBye": false,
-          "cumulativeRecord": {
-            "wins": 4,
-            "losses": 2,
-            "ties": 0
-          },
-          "scoreRank": 8,
-          "displayRoundLabel": null
-        },
-        {
-          "week": 7,
-          "opponentTeamId": 10,
-          "opponentLogo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg",
-          "score": 126.54,
-          "opponentScore": 133.52,
-          "result": "L",
-          "status": "final",
-          "phase": "regular",
-          "bracket": "regular",
-          "roundLabel": null,
-          "isPlayoff": false,
-          "isBye": false,
-          "cumulativeRecord": {
-            "wins": 4,
-            "losses": 3,
-            "ties": 0
-          },
-          "scoreRank": 4,
-          "displayRoundLabel": null
-        },
-        {
-          "week": 8,
-          "opponentTeamId": 7,
-          "opponentLogo": "data/williams-multiverse/team-logos/61db5face7900d10a3ba4caffee75eb090ae36309720142fe58329ceab68599d.svg",
-          "score": 65.96,
-          "opponentScore": 126.86,
-          "result": "L",
-          "status": "final",
-          "phase": "regular",
-          "bracket": "regular",
-          "roundLabel": null,
-          "isPlayoff": false,
-          "isBye": false,
-          "cumulativeRecord": {
-            "wins": 4,
-            "losses": 4,
-            "ties": 0
-          },
-          "scoreRank": 11,
-          "displayRoundLabel": null
-        },
-        {
-          "week": 9,
-          "opponentTeamId": 2,
-          "opponentLogo": "data/williams-multiverse/team-logos/ff5bc13f2cd80a1a738fe3c4be4b9611967a0f556300460c1f44ffa34a7fc6bb.svg",
-          "score": 122.48,
-          "opponentScore": 83.26,
-          "result": "W",
-          "status": "final",
-          "phase": "regular",
-          "bracket": "regular",
-          "roundLabel": null,
-          "isPlayoff": false,
-          "isBye": false,
-          "cumulativeRecord": {
-            "wins": 5,
-            "losses": 4,
-            "ties": 0
-          },
-          "scoreRank": 5,
-          "displayRoundLabel": null
-        },
-        {
-          "week": 10,
-          "opponentTeamId": 3,
-          "opponentLogo": "data/williams-multiverse/team-logos/7068d904106956c621f784a8a48f75baff5b84f2805d3870e29d16afe53d543f.webp",
-          "score": 139.52,
-          "opponentScore": 76.96,
-          "result": "W",
-          "status": "final",
-          "phase": "regular",
-          "bracket": "regular",
-          "roundLabel": null,
-          "isPlayoff": false,
-          "isBye": false,
-          "cumulativeRecord": {
-            "wins": 6,
-            "losses": 4,
-            "ties": 0
-          },
-          "scoreRank": 4,
-          "displayRoundLabel": null
-        },
-        {
-          "week": 11,
-          "opponentTeamId": 8,
-          "opponentLogo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp",
-          "score": 130.76,
-          "opponentScore": 69.1,
-          "result": "W",
-          "status": "final",
-          "phase": "regular",
-          "bracket": "regular",
-          "roundLabel": null,
-          "isPlayoff": false,
-          "isBye": false,
-          "cumulativeRecord": {
-            "wins": 7,
-            "losses": 4,
-            "ties": 0
-          },
-          "scoreRank": 1,
-          "displayRoundLabel": null
-        },
-        {
-          "week": 12,
-          "opponentTeamId": 11,
-          "opponentLogo": "data/williams-multiverse/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg",
-          "score": 125.86,
-          "opponentScore": 113.44,
-          "result": "W",
-          "status": "final",
-          "phase": "regular",
-          "bracket": "regular",
-          "roundLabel": null,
-          "isPlayoff": false,
-          "isBye": false,
-          "cumulativeRecord": {
-            "wins": 8,
-            "losses": 4,
-            "ties": 0
-          },
-          "scoreRank": 4,
-          "displayRoundLabel": null
-        },
-        {
-          "week": 13,
-          "opponentTeamId": 6,
-          "opponentLogo": "data/williams-multiverse/team-logos/372fb2c8406c3a4d2aab0263b58f6290fbe2aa569fc754db92526fd7d5a5ba01.webp",
-          "score": 77.1,
-          "opponentScore": 115.5,
-          "result": "L",
-          "status": "final",
-          "phase": "regular",
-          "bracket": "regular",
-          "roundLabel": null,
-          "isPlayoff": false,
-          "isBye": false,
-          "cumulativeRecord": {
-            "wins": 8,
-            "losses": 5,
-            "ties": 0
-          },
-          "scoreRank": 9,
-          "displayRoundLabel": null
-        },
-        {
-          "week": 14,
-          "opponentTeamId": 1,
-          "opponentLogo": "data/williams-multiverse/team-logos/9ea394434ced53bd31a924b50ee9d861410095ab1dcf973b7a0f311de529fec7.webp",
-          "score": 97.1,
-          "opponentScore": 87.26,
-          "result": "—",
-          "status": "live",
-          "phase": "regular",
-          "bracket": "regular",
-          "roundLabel": null,
-          "isPlayoff": false,
-          "isBye": false,
-          "cumulativeRecord": null,
-          "scoreRank": null,
-          "displayRoundLabel": null
-        }
-      ],
-      "averageScore": 119.54,
-      "highScore": 184.9,
-      "lowScore": 65.96,
-      "roster": [
-        {
-          "playerId": 4241389,
-          "name": "CeeDee Lamb",
-          "nflTeam": "DAL",
-          "position": "WR",
-          "slot": "BE",
-          "group": "bench",
-          "injuryStatus": "QUESTIONABLE",
-          "seasonPoints": 293.5
-        },
-        {
-          "playerId": 4685382,
-          "name": "Omarion Hampton",
-          "nflTeam": "LAC",
-          "position": "RB",
-          "slot": "RB",
-          "group": "starter",
-          "injuryStatus": "ACTIVE",
-          "seasonPoints": 133.7
-        },
-        {
-          "playerId": 4430737,
-          "name": "Kyren Williams",
-          "nflTeam": "LAR",
-          "position": "RB",
-          "slot": "BE",
-          "group": "bench",
-          "injuryStatus": "ACTIVE",
-          "seasonPoints": 186.8
-        },
-        {
-          "playerId": 4429615,
-          "name": "Zay Flowers",
-          "nflTeam": "BAL",
-          "position": "WR",
-          "slot": "WR",
-          "group": "starter",
-          "injuryStatus": "ACTIVE",
-          "seasonPoints": 196.1
-        },
-        {
-          "playerId": 4685278,
-          "name": "Luther Burden III",
-          "nflTeam": "CHI",
-          "position": "WR",
-          "slot": "WR",
-          "group": "starter",
-          "injuryStatus": "ACTIVE",
-          "seasonPoints": 169.7
-        },
-        {
-          "playerId": 4430027,
-          "name": "Sam LaPorta",
-          "nflTeam": "DET",
-          "position": "TE",
-          "slot": "TE",
-          "group": "starter",
-          "injuryStatus": "ACTIVE",
-          "seasonPoints": 130.4
-        },
-        {
-          "playerId": 3139477,
-          "name": "Patrick Mahomes",
-          "nflTeam": "KC",
-          "position": "QB",
-          "slot": "BE",
-          "group": "bench",
-          "injuryStatus": "QUESTIONABLE",
-          "seasonPoints": 236.64
-        },
-        {
-          "playerId": -16026,
-          "name": "Seahawks D/ST",
-          "nflTeam": "SEA",
-          "position": "D/ST",
-          "slot": "D/ST",
-          "group": "starter",
-          "injuryStatus": "NORMAL",
-          "seasonPoints": 122.0
-        },
-        {
-          "playerId": 4686361,
-          "name": "Cam Little",
-          "nflTeam": "JAX",
-          "position": "K",
-          "slot": "K",
-          "group": "starter",
-          "injuryStatus": "ACTIVE",
-          "seasonPoints": 132.0
-        },
-        {
-          "playerId": 5083754,
-          "name": "Ryan Flournoy",
-          "nflTeam": "DAL",
-          "position": "WR",
-          "slot": "BE",
-          "group": "bench",
-          "injuryStatus": "ACTIVE",
-          "seasonPoints": 112.3
-        },
-        {
-          "playerId": 4696044,
-          "name": "Kaelon Black",
-          "nflTeam": "SF",
-          "position": "RB",
-          "slot": "BE",
-          "group": "bench",
-          "injuryStatus": "ACTIVE",
-          "seasonPoints": 72.5
-        },
-        {
-          "playerId": 2991662,
-          "name": "Mack Hollins",
-          "nflTeam": "NE",
-          "position": "WR",
-          "slot": "RB/WR/TE",
-          "group": "starter",
-          "injuryStatus": "ACTIVE",
-          "seasonPoints": 83.1
-        },
-        {
-          "playerId": 4360698,
-          "name": "Joe Milton III",
-          "nflTeam": "PHI",
-          "position": "QB",
-          "slot": "BE",
-          "group": "bench",
-          "injuryStatus": "ACTIVE",
-          "seasonPoints": 62.0
-        },
-        {
-          "playerId": 4569682,
-          "name": "Audric Estime",
-          "nflTeam": "NO",
-          "position": "RB",
-          "slot": "BE",
-          "group": "bench",
-          "injuryStatus": "ACTIVE",
-          "seasonPoints": 38.2
-        },
-        {
-          "playerId": 4432762,
-          "name": "Shedeur Sanders",
-          "nflTeam": "CLE",
-          "position": "QB",
-          "slot": "QB",
-          "group": "starter",
-          "injuryStatus": "ACTIVE",
-          "seasonPoints": 60.32
-        },
-        {
-          "playerId": 4912274,
-          "name": "Sione Vaki",
-          "nflTeam": "DET",
-          "position": "RB",
-          "slot": "RB",
-          "group": "starter",
-          "injuryStatus": "QUESTIONABLE",
-          "seasonPoints": 50.3
-        }
-      ],
-      "rosterLabel": "Current Roster",
-      "formerPlayers": [
-        {
-          "playerId": 4241474,
-          "name": "Brian Robinson Jr.",
-          "weeks": [
-            1,
-            2,
-            3,
-            4,
-            5,
-            6,
-            7,
-            8,
-            9
-          ]
-        },
-        {
-          "playerId": 4363538,
-          "name": "Chad Ryland",
-          "weeks": [
-            7
-          ]
-        },
-        {
-          "playerId": -16012,
-          "name": "Chiefs D/ST",
-          "weeks": [
-            11,
-            12
-          ]
-        },
-        {
-          "playerId": 4431268,
-          "name": "Chimere Dike",
-          "weeks": [
-            13
-          ]
-        },
-        {
-          "playerId": 4869961,
-          "name": "Chris Bell",
-          "weeks": [
-            3,
-            4
-          ]
-        },
-        {
-          "playerId": 3116165,
-          "name": "Chris Godwin Jr.",
-          "weeks": [
-            1,
-            2,
-            3,
-            4,
-            5,
-            6,
-            7,
-            8,
-            9,
-            10
-          ]
-        },
-        {
-          "playerId": 4035538,
-          "name": "David Montgomery",
-          "weeks": [
-            1,
-            2,
-            3,
-            4,
-            5,
-            6,
-            7,
-            8,
-            9,
-            10,
-            11,
-            12,
-            13
-          ]
-        },
-        {
-          "playerId": 4241985,
-          "name": "J.K. Dobbins",
-          "weeks": [
-            1,
-            2,
-            3,
-            4,
-            5,
-            6,
-            7,
-            8,
-            9,
-            10,
-            11,
-            12
-          ]
-        },
-        {
-          "playerId": 2578570,
-          "name": "Jacoby Brissett",
-          "weeks": [
-            5,
-            6,
-            8
-          ]
-        },
-        {
-          "playerId": 4038941,
-          "name": "Justin Herbert",
-          "weeks": [
-            1,
-            2,
-            3,
-            4,
-            5
-          ]
-        },
-        {
-          "playerId": 3676833,
-          "name": "KaVontae Turpin",
-          "weeks": [
-            1,
-            2
-          ]
-        },
-        {
-          "playerId": 4596334,
-          "name": "Keaton Mitchell",
-          "weeks": [
-            1,
-            2,
-            3,
-            4,
-            5,
-            6
-          ]
-        },
-        {
-          "playerId": 4635008,
-          "name": "Keon Coleman",
-          "weeks": [
-            8,
-            9,
-            10,
-            11,
-            12,
-            13
-          ]
-        },
-        {
-          "playerId": 4361411,
-          "name": "Pat Freiermuth",
-          "weeks": [
-            6,
-            7
-          ]
-        },
-        {
-          "playerId": 4685201,
-          "name": "Tanner McKee",
-          "weeks": [
-            7
-          ]
-        },
-        {
-          "playerId": -16010,
-          "name": "Titans D/ST",
-          "weeks": [
-            7
           ]
         }
       ]
@@ -2211,20 +1618,41 @@
           "opponentTeamId": 8,
           "opponentLogo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp",
           "score": 153.14,
-          "opponentScore": 109.98,
-          "result": "—",
-          "status": "live",
+          "opponentScore": 118.68,
+          "result": "W",
+          "status": "final",
           "phase": "regular",
           "bracket": "regular",
           "roundLabel": null,
           "isPlayoff": false,
           "isBye": false,
+          "cumulativeRecord": {
+            "wins": 8,
+            "losses": 6,
+            "ties": 0
+          },
+          "scoreRank": 1,
+          "displayRoundLabel": null
+        },
+        {
+          "week": 15,
+          "opponentTeamId": 9,
+          "opponentLogo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg",
+          "score": null,
+          "opponentScore": null,
+          "result": "—",
+          "status": "upcoming",
+          "phase": "playoffs",
+          "bracket": "championship",
+          "roundLabel": "Championship",
+          "isPlayoff": true,
+          "isBye": false,
           "cumulativeRecord": null,
           "scoreRank": null,
-          "displayRoundLabel": null
+          "displayRoundLabel": "Championship"
         }
       ],
-      "averageScore": 118.47,
+      "averageScore": 120.94,
       "highScore": 174.6,
       "lowScore": 74.08,
       "roster": [
@@ -2516,6 +1944,1743 @@
         }
       ]
     },
+    "5": {
+      "teamId": 5,
+      "weeks": [
+        {
+          "week": 1,
+          "opponentTeamId": 11,
+          "opponentLogo": "data/williams-multiverse/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg",
+          "score": 123.76,
+          "opponentScore": 148.4,
+          "result": "L",
+          "status": "final",
+          "phase": "regular",
+          "bracket": "regular",
+          "roundLabel": null,
+          "isPlayoff": false,
+          "isBye": false,
+          "cumulativeRecord": {
+            "wins": 0,
+            "losses": 1,
+            "ties": 0
+          },
+          "scoreRank": 7,
+          "displayRoundLabel": null
+        },
+        {
+          "week": 2,
+          "opponentTeamId": 6,
+          "opponentLogo": "data/williams-multiverse/team-logos/372fb2c8406c3a4d2aab0263b58f6290fbe2aa569fc754db92526fd7d5a5ba01.webp",
+          "score": 142.28,
+          "opponentScore": 89.34,
+          "result": "W",
+          "status": "final",
+          "phase": "regular",
+          "bracket": "regular",
+          "roundLabel": null,
+          "isPlayoff": false,
+          "isBye": false,
+          "cumulativeRecord": {
+            "wins": 1,
+            "losses": 1,
+            "ties": 0
+          },
+          "scoreRank": 2,
+          "displayRoundLabel": null
+        },
+        {
+          "week": 3,
+          "opponentTeamId": 1,
+          "opponentLogo": "data/williams-multiverse/team-logos/9ea394434ced53bd31a924b50ee9d861410095ab1dcf973b7a0f311de529fec7.webp",
+          "score": 105.54,
+          "opponentScore": 79.98,
+          "result": "W",
+          "status": "final",
+          "phase": "regular",
+          "bracket": "regular",
+          "roundLabel": null,
+          "isPlayoff": false,
+          "isBye": false,
+          "cumulativeRecord": {
+            "wins": 2,
+            "losses": 1,
+            "ties": 0
+          },
+          "scoreRank": 8,
+          "displayRoundLabel": null
+        },
+        {
+          "week": 4,
+          "opponentTeamId": 4,
+          "opponentLogo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp",
+          "score": 184.9,
+          "opponentScore": 123.28,
+          "result": "W",
+          "status": "final",
+          "phase": "regular",
+          "bracket": "regular",
+          "roundLabel": null,
+          "isPlayoff": false,
+          "isBye": false,
+          "cumulativeRecord": {
+            "wins": 3,
+            "losses": 1,
+            "ties": 0
+          },
+          "scoreRank": 1,
+          "displayRoundLabel": null
+        },
+        {
+          "week": 5,
+          "opponentTeamId": 12,
+          "opponentLogo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg",
+          "score": 115.98,
+          "opponentScore": 110.2,
+          "result": "W",
+          "status": "final",
+          "phase": "regular",
+          "bracket": "regular",
+          "roundLabel": null,
+          "isPlayoff": false,
+          "isBye": false,
+          "cumulativeRecord": {
+            "wins": 4,
+            "losses": 1,
+            "ties": 0
+          },
+          "scoreRank": 7,
+          "displayRoundLabel": null
+        },
+        {
+          "week": 6,
+          "opponentTeamId": 9,
+          "opponentLogo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg",
+          "score": 93.38,
+          "opponentScore": 102.76,
+          "result": "L",
+          "status": "final",
+          "phase": "regular",
+          "bracket": "regular",
+          "roundLabel": null,
+          "isPlayoff": false,
+          "isBye": false,
+          "cumulativeRecord": {
+            "wins": 4,
+            "losses": 2,
+            "ties": 0
+          },
+          "scoreRank": 8,
+          "displayRoundLabel": null
+        },
+        {
+          "week": 7,
+          "opponentTeamId": 10,
+          "opponentLogo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg",
+          "score": 126.54,
+          "opponentScore": 133.52,
+          "result": "L",
+          "status": "final",
+          "phase": "regular",
+          "bracket": "regular",
+          "roundLabel": null,
+          "isPlayoff": false,
+          "isBye": false,
+          "cumulativeRecord": {
+            "wins": 4,
+            "losses": 3,
+            "ties": 0
+          },
+          "scoreRank": 4,
+          "displayRoundLabel": null
+        },
+        {
+          "week": 8,
+          "opponentTeamId": 7,
+          "opponentLogo": "data/williams-multiverse/team-logos/61db5face7900d10a3ba4caffee75eb090ae36309720142fe58329ceab68599d.svg",
+          "score": 65.96,
+          "opponentScore": 126.86,
+          "result": "L",
+          "status": "final",
+          "phase": "regular",
+          "bracket": "regular",
+          "roundLabel": null,
+          "isPlayoff": false,
+          "isBye": false,
+          "cumulativeRecord": {
+            "wins": 4,
+            "losses": 4,
+            "ties": 0
+          },
+          "scoreRank": 11,
+          "displayRoundLabel": null
+        },
+        {
+          "week": 9,
+          "opponentTeamId": 2,
+          "opponentLogo": "data/williams-multiverse/team-logos/ff5bc13f2cd80a1a738fe3c4be4b9611967a0f556300460c1f44ffa34a7fc6bb.svg",
+          "score": 122.48,
+          "opponentScore": 83.26,
+          "result": "W",
+          "status": "final",
+          "phase": "regular",
+          "bracket": "regular",
+          "roundLabel": null,
+          "isPlayoff": false,
+          "isBye": false,
+          "cumulativeRecord": {
+            "wins": 5,
+            "losses": 4,
+            "ties": 0
+          },
+          "scoreRank": 5,
+          "displayRoundLabel": null
+        },
+        {
+          "week": 10,
+          "opponentTeamId": 3,
+          "opponentLogo": "data/williams-multiverse/team-logos/7068d904106956c621f784a8a48f75baff5b84f2805d3870e29d16afe53d543f.webp",
+          "score": 139.52,
+          "opponentScore": 76.96,
+          "result": "W",
+          "status": "final",
+          "phase": "regular",
+          "bracket": "regular",
+          "roundLabel": null,
+          "isPlayoff": false,
+          "isBye": false,
+          "cumulativeRecord": {
+            "wins": 6,
+            "losses": 4,
+            "ties": 0
+          },
+          "scoreRank": 4,
+          "displayRoundLabel": null
+        },
+        {
+          "week": 11,
+          "opponentTeamId": 8,
+          "opponentLogo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp",
+          "score": 130.76,
+          "opponentScore": 69.1,
+          "result": "W",
+          "status": "final",
+          "phase": "regular",
+          "bracket": "regular",
+          "roundLabel": null,
+          "isPlayoff": false,
+          "isBye": false,
+          "cumulativeRecord": {
+            "wins": 7,
+            "losses": 4,
+            "ties": 0
+          },
+          "scoreRank": 1,
+          "displayRoundLabel": null
+        },
+        {
+          "week": 12,
+          "opponentTeamId": 11,
+          "opponentLogo": "data/williams-multiverse/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg",
+          "score": 125.86,
+          "opponentScore": 113.44,
+          "result": "W",
+          "status": "final",
+          "phase": "regular",
+          "bracket": "regular",
+          "roundLabel": null,
+          "isPlayoff": false,
+          "isBye": false,
+          "cumulativeRecord": {
+            "wins": 8,
+            "losses": 4,
+            "ties": 0
+          },
+          "scoreRank": 4,
+          "displayRoundLabel": null
+        },
+        {
+          "week": 13,
+          "opponentTeamId": 6,
+          "opponentLogo": "data/williams-multiverse/team-logos/372fb2c8406c3a4d2aab0263b58f6290fbe2aa569fc754db92526fd7d5a5ba01.webp",
+          "score": 77.1,
+          "opponentScore": 115.5,
+          "result": "L",
+          "status": "final",
+          "phase": "regular",
+          "bracket": "regular",
+          "roundLabel": null,
+          "isPlayoff": false,
+          "isBye": false,
+          "cumulativeRecord": {
+            "wins": 8,
+            "losses": 5,
+            "ties": 0
+          },
+          "scoreRank": 9,
+          "displayRoundLabel": null
+        },
+        {
+          "week": 14,
+          "opponentTeamId": 1,
+          "opponentLogo": "data/williams-multiverse/team-logos/9ea394434ced53bd31a924b50ee9d861410095ab1dcf973b7a0f311de529fec7.webp",
+          "score": 103.1,
+          "opponentScore": 103.7,
+          "result": "L",
+          "status": "final",
+          "phase": "regular",
+          "bracket": "regular",
+          "roundLabel": null,
+          "isPlayoff": false,
+          "isBye": false,
+          "cumulativeRecord": {
+            "wins": 8,
+            "losses": 6,
+            "ties": 0
+          },
+          "scoreRank": 10,
+          "displayRoundLabel": null
+        },
+        {
+          "week": 15,
+          "opponentTeamId": 11,
+          "opponentLogo": "data/williams-multiverse/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg",
+          "score": null,
+          "opponentScore": null,
+          "result": "—",
+          "status": "upcoming",
+          "phase": "playoffs",
+          "bracket": "championship",
+          "roundLabel": "Championship",
+          "isPlayoff": true,
+          "isBye": false,
+          "cumulativeRecord": null,
+          "scoreRank": null,
+          "displayRoundLabel": "Championship"
+        }
+      ],
+      "averageScore": 118.37,
+      "highScore": 184.9,
+      "lowScore": 65.96,
+      "roster": [
+        {
+          "playerId": 4241389,
+          "name": "CeeDee Lamb",
+          "nflTeam": "DAL",
+          "position": "WR",
+          "slot": "BE",
+          "group": "bench",
+          "injuryStatus": "QUESTIONABLE",
+          "seasonPoints": 293.5
+        },
+        {
+          "playerId": 4685382,
+          "name": "Omarion Hampton",
+          "nflTeam": "LAC",
+          "position": "RB",
+          "slot": "RB",
+          "group": "starter",
+          "injuryStatus": "ACTIVE",
+          "seasonPoints": 133.7
+        },
+        {
+          "playerId": 4430737,
+          "name": "Kyren Williams",
+          "nflTeam": "LAR",
+          "position": "RB",
+          "slot": "BE",
+          "group": "bench",
+          "injuryStatus": "ACTIVE",
+          "seasonPoints": 186.8
+        },
+        {
+          "playerId": 4429615,
+          "name": "Zay Flowers",
+          "nflTeam": "BAL",
+          "position": "WR",
+          "slot": "WR",
+          "group": "starter",
+          "injuryStatus": "ACTIVE",
+          "seasonPoints": 196.1
+        },
+        {
+          "playerId": 4685278,
+          "name": "Luther Burden III",
+          "nflTeam": "CHI",
+          "position": "WR",
+          "slot": "WR",
+          "group": "starter",
+          "injuryStatus": "ACTIVE",
+          "seasonPoints": 169.7
+        },
+        {
+          "playerId": 4430027,
+          "name": "Sam LaPorta",
+          "nflTeam": "DET",
+          "position": "TE",
+          "slot": "TE",
+          "group": "starter",
+          "injuryStatus": "ACTIVE",
+          "seasonPoints": 130.4
+        },
+        {
+          "playerId": 3139477,
+          "name": "Patrick Mahomes",
+          "nflTeam": "KC",
+          "position": "QB",
+          "slot": "BE",
+          "group": "bench",
+          "injuryStatus": "QUESTIONABLE",
+          "seasonPoints": 236.64
+        },
+        {
+          "playerId": -16026,
+          "name": "Seahawks D/ST",
+          "nflTeam": "SEA",
+          "position": "D/ST",
+          "slot": "D/ST",
+          "group": "starter",
+          "injuryStatus": "NORMAL",
+          "seasonPoints": 122.0
+        },
+        {
+          "playerId": 4686361,
+          "name": "Cam Little",
+          "nflTeam": "JAX",
+          "position": "K",
+          "slot": "K",
+          "group": "starter",
+          "injuryStatus": "ACTIVE",
+          "seasonPoints": 138.0
+        },
+        {
+          "playerId": 5083754,
+          "name": "Ryan Flournoy",
+          "nflTeam": "DAL",
+          "position": "WR",
+          "slot": "BE",
+          "group": "bench",
+          "injuryStatus": "ACTIVE",
+          "seasonPoints": 112.3
+        },
+        {
+          "playerId": 4696044,
+          "name": "Kaelon Black",
+          "nflTeam": "SF",
+          "position": "RB",
+          "slot": "BE",
+          "group": "bench",
+          "injuryStatus": "ACTIVE",
+          "seasonPoints": 72.5
+        },
+        {
+          "playerId": 2991662,
+          "name": "Mack Hollins",
+          "nflTeam": "NE",
+          "position": "WR",
+          "slot": "RB/WR/TE",
+          "group": "starter",
+          "injuryStatus": "ACTIVE",
+          "seasonPoints": 83.1
+        },
+        {
+          "playerId": 4360698,
+          "name": "Joe Milton III",
+          "nflTeam": "PHI",
+          "position": "QB",
+          "slot": "BE",
+          "group": "bench",
+          "injuryStatus": "ACTIVE",
+          "seasonPoints": 62.0
+        },
+        {
+          "playerId": 4569682,
+          "name": "Audric Estime",
+          "nflTeam": "NO",
+          "position": "RB",
+          "slot": "BE",
+          "group": "bench",
+          "injuryStatus": "ACTIVE",
+          "seasonPoints": 38.2
+        },
+        {
+          "playerId": 4432762,
+          "name": "Shedeur Sanders",
+          "nflTeam": "CLE",
+          "position": "QB",
+          "slot": "QB",
+          "group": "starter",
+          "injuryStatus": "ACTIVE",
+          "seasonPoints": 60.32
+        },
+        {
+          "playerId": 4912274,
+          "name": "Sione Vaki",
+          "nflTeam": "DET",
+          "position": "RB",
+          "slot": "RB",
+          "group": "starter",
+          "injuryStatus": "QUESTIONABLE",
+          "seasonPoints": 50.3
+        }
+      ],
+      "rosterLabel": "Current Roster",
+      "formerPlayers": [
+        {
+          "playerId": 4241474,
+          "name": "Brian Robinson Jr.",
+          "weeks": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "playerId": 4363538,
+          "name": "Chad Ryland",
+          "weeks": [
+            7
+          ]
+        },
+        {
+          "playerId": -16012,
+          "name": "Chiefs D/ST",
+          "weeks": [
+            11,
+            12
+          ]
+        },
+        {
+          "playerId": 4431268,
+          "name": "Chimere Dike",
+          "weeks": [
+            13
+          ]
+        },
+        {
+          "playerId": 4869961,
+          "name": "Chris Bell",
+          "weeks": [
+            3,
+            4
+          ]
+        },
+        {
+          "playerId": 3116165,
+          "name": "Chris Godwin Jr.",
+          "weeks": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        },
+        {
+          "playerId": 4035538,
+          "name": "David Montgomery",
+          "weeks": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "playerId": 4241985,
+          "name": "J.K. Dobbins",
+          "weeks": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
+        {
+          "playerId": 2578570,
+          "name": "Jacoby Brissett",
+          "weeks": [
+            5,
+            6,
+            8
+          ]
+        },
+        {
+          "playerId": 4038941,
+          "name": "Justin Herbert",
+          "weeks": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "playerId": 3676833,
+          "name": "KaVontae Turpin",
+          "weeks": [
+            1,
+            2
+          ]
+        },
+        {
+          "playerId": 4596334,
+          "name": "Keaton Mitchell",
+          "weeks": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "playerId": 4635008,
+          "name": "Keon Coleman",
+          "weeks": [
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "playerId": 4361411,
+          "name": "Pat Freiermuth",
+          "weeks": [
+            6,
+            7
+          ]
+        },
+        {
+          "playerId": 4685201,
+          "name": "Tanner McKee",
+          "weeks": [
+            7
+          ]
+        },
+        {
+          "playerId": -16010,
+          "name": "Titans D/ST",
+          "weeks": [
+            7
+          ]
+        }
+      ]
+    },
+    "11": {
+      "teamId": 11,
+      "weeks": [
+        {
+          "week": 1,
+          "opponentTeamId": 5,
+          "opponentLogo": "data/williams-multiverse/team-logos/1c4929a3c604bf3af64a7bb2428e77fb93c559b6cfb4cae2951f6ce8c73a3218.svg",
+          "score": 148.4,
+          "opponentScore": 123.76,
+          "result": "W",
+          "status": "final",
+          "phase": "regular",
+          "bracket": "regular",
+          "roundLabel": null,
+          "isPlayoff": false,
+          "isBye": false,
+          "cumulativeRecord": {
+            "wins": 1,
+            "losses": 0,
+            "ties": 0
+          },
+          "scoreRank": 2,
+          "displayRoundLabel": null
+        },
+        {
+          "week": 2,
+          "opponentTeamId": 10,
+          "opponentLogo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg",
+          "score": 116.86,
+          "opponentScore": 119.5,
+          "result": "L",
+          "status": "final",
+          "phase": "regular",
+          "bracket": "regular",
+          "roundLabel": null,
+          "isPlayoff": false,
+          "isBye": false,
+          "cumulativeRecord": {
+            "wins": 1,
+            "losses": 1,
+            "ties": 0
+          },
+          "scoreRank": 7,
+          "displayRoundLabel": null
+        },
+        {
+          "week": 3,
+          "opponentTeamId": 6,
+          "opponentLogo": "data/williams-multiverse/team-logos/372fb2c8406c3a4d2aab0263b58f6290fbe2aa569fc754db92526fd7d5a5ba01.webp",
+          "score": 152.24,
+          "opponentScore": 111.24,
+          "result": "W",
+          "status": "final",
+          "phase": "regular",
+          "bracket": "regular",
+          "roundLabel": null,
+          "isPlayoff": false,
+          "isBye": false,
+          "cumulativeRecord": {
+            "wins": 2,
+            "losses": 1,
+            "ties": 0
+          },
+          "scoreRank": 2,
+          "displayRoundLabel": null
+        },
+        {
+          "week": 4,
+          "opponentTeamId": 7,
+          "opponentLogo": "data/williams-multiverse/team-logos/61db5face7900d10a3ba4caffee75eb090ae36309720142fe58329ceab68599d.svg",
+          "score": 100.5,
+          "opponentScore": 151.14,
+          "result": "L",
+          "status": "final",
+          "phase": "regular",
+          "bracket": "regular",
+          "roundLabel": null,
+          "isPlayoff": false,
+          "isBye": false,
+          "cumulativeRecord": {
+            "wins": 2,
+            "losses": 2,
+            "ties": 0
+          },
+          "scoreRank": 8,
+          "displayRoundLabel": null
+        },
+        {
+          "week": 5,
+          "opponentTeamId": 1,
+          "opponentLogo": "data/williams-multiverse/team-logos/9ea394434ced53bd31a924b50ee9d861410095ab1dcf973b7a0f311de529fec7.webp",
+          "score": 78.74,
+          "opponentScore": 113.94,
+          "result": "L",
+          "status": "final",
+          "phase": "regular",
+          "bracket": "regular",
+          "roundLabel": null,
+          "isPlayoff": false,
+          "isBye": false,
+          "cumulativeRecord": {
+            "wins": 2,
+            "losses": 3,
+            "ties": 0
+          },
+          "scoreRank": 11,
+          "displayRoundLabel": null
+        },
+        {
+          "week": 6,
+          "opponentTeamId": 2,
+          "opponentLogo": "data/williams-multiverse/team-logos/ff5bc13f2cd80a1a738fe3c4be4b9611967a0f556300460c1f44ffa34a7fc6bb.svg",
+          "score": 85.42,
+          "opponentScore": 76.9,
+          "result": "W",
+          "status": "final",
+          "phase": "regular",
+          "bracket": "regular",
+          "roundLabel": null,
+          "isPlayoff": false,
+          "isBye": false,
+          "cumulativeRecord": {
+            "wins": 3,
+            "losses": 3,
+            "ties": 0
+          },
+          "scoreRank": 10,
+          "displayRoundLabel": null
+        },
+        {
+          "week": 7,
+          "opponentTeamId": 4,
+          "opponentLogo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp",
+          "score": 87.08,
+          "opponentScore": 74.08,
+          "result": "W",
+          "status": "final",
+          "phase": "regular",
+          "bracket": "regular",
+          "roundLabel": null,
+          "isPlayoff": false,
+          "isBye": false,
+          "cumulativeRecord": {
+            "wins": 4,
+            "losses": 3,
+            "ties": 0
+          },
+          "scoreRank": 10,
+          "displayRoundLabel": null
+        },
+        {
+          "week": 8,
+          "opponentTeamId": 3,
+          "opponentLogo": "data/williams-multiverse/team-logos/7068d904106956c621f784a8a48f75baff5b84f2805d3870e29d16afe53d543f.webp",
+          "score": 80.3,
+          "opponentScore": 59.38,
+          "result": "W",
+          "status": "final",
+          "phase": "regular",
+          "bracket": "regular",
+          "roundLabel": null,
+          "isPlayoff": false,
+          "isBye": false,
+          "cumulativeRecord": {
+            "wins": 5,
+            "losses": 3,
+            "ties": 0
+          },
+          "scoreRank": 10,
+          "displayRoundLabel": null
+        },
+        {
+          "week": 9,
+          "opponentTeamId": 12,
+          "opponentLogo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg",
+          "score": 112.4,
+          "opponentScore": 103.58,
+          "result": "W",
+          "status": "final",
+          "phase": "regular",
+          "bracket": "regular",
+          "roundLabel": null,
+          "isPlayoff": false,
+          "isBye": false,
+          "cumulativeRecord": {
+            "wins": 6,
+            "losses": 3,
+            "ties": 0
+          },
+          "scoreRank": 6,
+          "displayRoundLabel": null
+        },
+        {
+          "week": 10,
+          "opponentTeamId": 8,
+          "opponentLogo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp",
+          "score": 79.12,
+          "opponentScore": 117.96,
+          "result": "L",
+          "status": "final",
+          "phase": "regular",
+          "bracket": "regular",
+          "roundLabel": null,
+          "isPlayoff": false,
+          "isBye": false,
+          "cumulativeRecord": {
+            "wins": 6,
+            "losses": 4,
+            "ties": 0
+          },
+          "scoreRank": 10,
+          "displayRoundLabel": null
+        },
+        {
+          "week": 11,
+          "opponentTeamId": 9,
+          "opponentLogo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg",
+          "score": 129.1,
+          "opponentScore": 113.8,
+          "result": "W",
+          "status": "final",
+          "phase": "regular",
+          "bracket": "regular",
+          "roundLabel": null,
+          "isPlayoff": false,
+          "isBye": false,
+          "cumulativeRecord": {
+            "wins": 7,
+            "losses": 4,
+            "ties": 0
+          },
+          "scoreRank": 2,
+          "displayRoundLabel": null
+        },
+        {
+          "week": 12,
+          "opponentTeamId": 5,
+          "opponentLogo": "data/williams-multiverse/team-logos/1c4929a3c604bf3af64a7bb2428e77fb93c559b6cfb4cae2951f6ce8c73a3218.svg",
+          "score": 113.44,
+          "opponentScore": 125.86,
+          "result": "L",
+          "status": "final",
+          "phase": "regular",
+          "bracket": "regular",
+          "roundLabel": null,
+          "isPlayoff": false,
+          "isBye": false,
+          "cumulativeRecord": {
+            "wins": 7,
+            "losses": 5,
+            "ties": 0
+          },
+          "scoreRank": 9,
+          "displayRoundLabel": null
+        },
+        {
+          "week": 13,
+          "opponentTeamId": 10,
+          "opponentLogo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg",
+          "score": 53.12,
+          "opponentScore": 101.02,
+          "result": "L",
+          "status": "final",
+          "phase": "regular",
+          "bracket": "regular",
+          "roundLabel": null,
+          "isPlayoff": false,
+          "isBye": false,
+          "cumulativeRecord": {
+            "wins": 7,
+            "losses": 6,
+            "ties": 0
+          },
+          "scoreRank": 12,
+          "displayRoundLabel": null
+        },
+        {
+          "week": 14,
+          "opponentTeamId": 6,
+          "opponentLogo": "data/williams-multiverse/team-logos/372fb2c8406c3a4d2aab0263b58f6290fbe2aa569fc754db92526fd7d5a5ba01.webp",
+          "score": 125.08,
+          "opponentScore": 72.56,
+          "result": "W",
+          "status": "final",
+          "phase": "regular",
+          "bracket": "regular",
+          "roundLabel": null,
+          "isPlayoff": false,
+          "isBye": false,
+          "cumulativeRecord": {
+            "wins": 8,
+            "losses": 6,
+            "ties": 0
+          },
+          "scoreRank": 5,
+          "displayRoundLabel": null
+        },
+        {
+          "week": 15,
+          "opponentTeamId": 5,
+          "opponentLogo": "data/williams-multiverse/team-logos/1c4929a3c604bf3af64a7bb2428e77fb93c559b6cfb4cae2951f6ce8c73a3218.svg",
+          "score": null,
+          "opponentScore": null,
+          "result": "—",
+          "status": "upcoming",
+          "phase": "playoffs",
+          "bracket": "championship",
+          "roundLabel": "Championship",
+          "isPlayoff": true,
+          "isBye": false,
+          "cumulativeRecord": null,
+          "scoreRank": null,
+          "displayRoundLabel": "Championship"
+        }
+      ],
+      "averageScore": 104.41,
+      "highScore": 152.24,
+      "lowScore": 53.12,
+      "roster": [
+        {
+          "playerId": 4430807,
+          "name": "Bijan Robinson",
+          "nflTeam": "ATL",
+          "position": "RB",
+          "slot": "BE",
+          "group": "bench",
+          "injuryStatus": "ACTIVE",
+          "seasonPoints": 253.6
+        },
+        {
+          "playerId": 4870808,
+          "name": "Jeremiyah Love",
+          "nflTeam": "ARI",
+          "position": "RB",
+          "slot": "BE",
+          "group": "bench",
+          "injuryStatus": "INJURY_RESERVE",
+          "seasonPoints": 53.4
+        },
+        {
+          "playerId": 4361370,
+          "name": "Chris Olave",
+          "nflTeam": "NO",
+          "position": "WR",
+          "slot": "WR",
+          "group": "starter",
+          "injuryStatus": "ACTIVE",
+          "seasonPoints": 216.0
+        },
+        {
+          "playerId": 3915416,
+          "name": "DJ Moore",
+          "nflTeam": "BUF",
+          "position": "WR",
+          "slot": "RB/WR/TE",
+          "group": "starter",
+          "injuryStatus": "ACTIVE",
+          "seasonPoints": 133.0
+        },
+        {
+          "playerId": 4259545,
+          "name": "D'Andre Swift",
+          "nflTeam": "CHI",
+          "position": "RB",
+          "slot": "RB",
+          "group": "starter",
+          "injuryStatus": "QUESTIONABLE",
+          "seasonPoints": 198.4
+        },
+        {
+          "playerId": 4432708,
+          "name": "Marvin Harrison Jr.",
+          "nflTeam": "HOU",
+          "position": "WR",
+          "slot": "WR",
+          "group": "starter",
+          "injuryStatus": "ACTIVE",
+          "seasonPoints": 71.4
+        },
+        {
+          "playerId": 2577417,
+          "name": "Dak Prescott",
+          "nflTeam": "DAL",
+          "position": "QB",
+          "slot": "BE",
+          "group": "bench",
+          "injuryStatus": "ACTIVE",
+          "seasonPoints": 271.12
+        },
+        {
+          "playerId": 15847,
+          "name": "Travis Kelce",
+          "nflTeam": "KC",
+          "position": "TE",
+          "slot": "TE",
+          "group": "starter",
+          "injuryStatus": "ACTIVE",
+          "seasonPoints": 170.2
+        },
+        {
+          "playerId": 4432773,
+          "name": "Brian Thomas Jr.",
+          "nflTeam": "JAX",
+          "position": "WR",
+          "slot": "BE",
+          "group": "bench",
+          "injuryStatus": "ACTIVE",
+          "seasonPoints": 52.1
+        },
+        {
+          "playerId": 4362081,
+          "name": "Cameron Dicker",
+          "nflTeam": "LAC",
+          "position": "K",
+          "slot": "K",
+          "group": "starter",
+          "injuryStatus": "ACTIVE",
+          "seasonPoints": 103.0
+        },
+        {
+          "playerId": -16034,
+          "name": "Texans D/ST",
+          "nflTeam": "HOU",
+          "position": "D/ST",
+          "slot": "D/ST",
+          "group": "starter",
+          "injuryStatus": "NORMAL",
+          "seasonPoints": 71.0
+        },
+        {
+          "playerId": 4430834,
+          "name": "Jalen McMillan",
+          "nflTeam": "TB",
+          "position": "WR",
+          "slot": "BE",
+          "group": "bench",
+          "injuryStatus": "ACTIVE",
+          "seasonPoints": 11.2
+        },
+        {
+          "playerId": 4686658,
+          "name": "Mike Washington Jr.",
+          "nflTeam": "LV",
+          "position": "RB",
+          "slot": "BE",
+          "group": "bench",
+          "injuryStatus": "ACTIVE",
+          "seasonPoints": 53.2
+        },
+        {
+          "playerId": 3116389,
+          "name": "Samaje Perine",
+          "nflTeam": "CIN",
+          "position": "RB",
+          "slot": "RB",
+          "group": "starter",
+          "injuryStatus": "ACTIVE",
+          "seasonPoints": 87.7
+        },
+        {
+          "playerId": 4597500,
+          "name": "Adonai Mitchell",
+          "nflTeam": "NYJ",
+          "position": "WR",
+          "slot": "BE",
+          "group": "bench",
+          "injuryStatus": "ACTIVE",
+          "seasonPoints": 85.0
+        },
+        {
+          "playerId": 4038941,
+          "name": "Justin Herbert",
+          "nflTeam": "LAC",
+          "position": "QB",
+          "slot": "QB",
+          "group": "starter",
+          "injuryStatus": "ACTIVE",
+          "seasonPoints": 156.88
+        }
+      ],
+      "rosterLabel": "Current Roster",
+      "formerPlayers": [
+        {
+          "playerId": 3917315,
+          "name": "Kyler Murray",
+          "weeks": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "playerId": 4429086,
+          "name": "Michael Mayer",
+          "weeks": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ]
+        }
+      ]
+    },
+    "9": {
+      "teamId": 9,
+      "weeks": [
+        {
+          "week": 1,
+          "opponentTeamId": 10,
+          "opponentLogo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg",
+          "score": 150.9,
+          "opponentScore": 145.1,
+          "result": "W",
+          "status": "final",
+          "phase": "regular",
+          "bracket": "regular",
+          "roundLabel": null,
+          "isPlayoff": false,
+          "isBye": false,
+          "cumulativeRecord": {
+            "wins": 1,
+            "losses": 0,
+            "ties": 0
+          },
+          "scoreRank": 1,
+          "displayRoundLabel": null
+        },
+        {
+          "week": 2,
+          "opponentTeamId": 7,
+          "opponentLogo": "data/williams-multiverse/team-logos/61db5face7900d10a3ba4caffee75eb090ae36309720142fe58329ceab68599d.svg",
+          "score": 126.68,
+          "opponentScore": 142.62,
+          "result": "L",
+          "status": "final",
+          "phase": "regular",
+          "bracket": "regular",
+          "roundLabel": null,
+          "isPlayoff": false,
+          "isBye": false,
+          "cumulativeRecord": {
+            "wins": 1,
+            "losses": 1,
+            "ties": 0
+          },
+          "scoreRank": 4,
+          "displayRoundLabel": null
+        },
+        {
+          "week": 3,
+          "opponentTeamId": 2,
+          "opponentLogo": "data/williams-multiverse/team-logos/ff5bc13f2cd80a1a738fe3c4be4b9611967a0f556300460c1f44ffa34a7fc6bb.svg",
+          "score": 124.28,
+          "opponentScore": 135.96,
+          "result": "L",
+          "status": "final",
+          "phase": "regular",
+          "bracket": "regular",
+          "roundLabel": null,
+          "isPlayoff": false,
+          "isBye": false,
+          "cumulativeRecord": {
+            "wins": 1,
+            "losses": 2,
+            "ties": 0
+          },
+          "scoreRank": 4,
+          "displayRoundLabel": null
+        },
+        {
+          "week": 4,
+          "opponentTeamId": 3,
+          "opponentLogo": "data/williams-multiverse/team-logos/7068d904106956c621f784a8a48f75baff5b84f2805d3870e29d16afe53d543f.webp",
+          "score": 151.62,
+          "opponentScore": 102.18,
+          "result": "W",
+          "status": "final",
+          "phase": "regular",
+          "bracket": "regular",
+          "roundLabel": null,
+          "isPlayoff": false,
+          "isBye": false,
+          "cumulativeRecord": {
+            "wins": 2,
+            "losses": 2,
+            "ties": 0
+          },
+          "scoreRank": 2,
+          "displayRoundLabel": null
+        },
+        {
+          "week": 5,
+          "opponentTeamId": 8,
+          "opponentLogo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp",
+          "score": 116.46,
+          "opponentScore": 167.2,
+          "result": "L",
+          "status": "final",
+          "phase": "regular",
+          "bracket": "regular",
+          "roundLabel": null,
+          "isPlayoff": false,
+          "isBye": false,
+          "cumulativeRecord": {
+            "wins": 2,
+            "losses": 3,
+            "ties": 0
+          },
+          "scoreRank": 6,
+          "displayRoundLabel": null
+        },
+        {
+          "week": 6,
+          "opponentTeamId": 5,
+          "opponentLogo": "data/williams-multiverse/team-logos/1c4929a3c604bf3af64a7bb2428e77fb93c559b6cfb4cae2951f6ce8c73a3218.svg",
+          "score": 102.76,
+          "opponentScore": 93.38,
+          "result": "W",
+          "status": "final",
+          "phase": "regular",
+          "bracket": "regular",
+          "roundLabel": null,
+          "isPlayoff": false,
+          "isBye": false,
+          "cumulativeRecord": {
+            "wins": 3,
+            "losses": 3,
+            "ties": 0
+          },
+          "scoreRank": 6,
+          "displayRoundLabel": null
+        },
+        {
+          "week": 7,
+          "opponentTeamId": 6,
+          "opponentLogo": "data/williams-multiverse/team-logos/372fb2c8406c3a4d2aab0263b58f6290fbe2aa569fc754db92526fd7d5a5ba01.webp",
+          "score": 90.02,
+          "opponentScore": 109.8,
+          "result": "L",
+          "status": "final",
+          "phase": "regular",
+          "bracket": "regular",
+          "roundLabel": null,
+          "isPlayoff": false,
+          "isBye": false,
+          "cumulativeRecord": {
+            "wins": 3,
+            "losses": 4,
+            "ties": 0
+          },
+          "scoreRank": 9,
+          "displayRoundLabel": null
+        },
+        {
+          "week": 8,
+          "opponentTeamId": 1,
+          "opponentLogo": "data/williams-multiverse/team-logos/9ea394434ced53bd31a924b50ee9d861410095ab1dcf973b7a0f311de529fec7.webp",
+          "score": 100.6,
+          "opponentScore": 91.4,
+          "result": "W",
+          "status": "final",
+          "phase": "regular",
+          "bracket": "regular",
+          "roundLabel": null,
+          "isPlayoff": false,
+          "isBye": false,
+          "cumulativeRecord": {
+            "wins": 4,
+            "losses": 4,
+            "ties": 0
+          },
+          "scoreRank": 7,
+          "displayRoundLabel": null
+        },
+        {
+          "week": 9,
+          "opponentTeamId": 4,
+          "opponentLogo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp",
+          "score": 143.58,
+          "opponentScore": 102.76,
+          "result": "W",
+          "status": "final",
+          "phase": "regular",
+          "bracket": "regular",
+          "roundLabel": null,
+          "isPlayoff": false,
+          "isBye": false,
+          "cumulativeRecord": {
+            "wins": 5,
+            "losses": 4,
+            "ties": 0
+          },
+          "scoreRank": 1,
+          "displayRoundLabel": null
+        },
+        {
+          "week": 10,
+          "opponentTeamId": 12,
+          "opponentLogo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg",
+          "score": 103.36,
+          "opponentScore": 172.4,
+          "result": "L",
+          "status": "final",
+          "phase": "regular",
+          "bracket": "regular",
+          "roundLabel": null,
+          "isPlayoff": false,
+          "isBye": false,
+          "cumulativeRecord": {
+            "wins": 5,
+            "losses": 5,
+            "ties": 0
+          },
+          "scoreRank": 8,
+          "displayRoundLabel": null
+        },
+        {
+          "week": 11,
+          "opponentTeamId": 11,
+          "opponentLogo": "data/williams-multiverse/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg",
+          "score": 113.8,
+          "opponentScore": 129.1,
+          "result": "L",
+          "status": "final",
+          "phase": "regular",
+          "bracket": "regular",
+          "roundLabel": null,
+          "isPlayoff": false,
+          "isBye": false,
+          "cumulativeRecord": {
+            "wins": 5,
+            "losses": 6,
+            "ties": 0
+          },
+          "scoreRank": 6,
+          "displayRoundLabel": null
+        },
+        {
+          "week": 12,
+          "opponentTeamId": 10,
+          "opponentLogo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg",
+          "score": 113.9,
+          "opponentScore": 123.44,
+          "result": "L",
+          "status": "final",
+          "phase": "regular",
+          "bracket": "regular",
+          "roundLabel": null,
+          "isPlayoff": false,
+          "isBye": false,
+          "cumulativeRecord": {
+            "wins": 5,
+            "losses": 7,
+            "ties": 0
+          },
+          "scoreRank": 8,
+          "displayRoundLabel": null
+        },
+        {
+          "week": 13,
+          "opponentTeamId": 7,
+          "opponentLogo": "data/williams-multiverse/team-logos/61db5face7900d10a3ba4caffee75eb090ae36309720142fe58329ceab68599d.svg",
+          "score": 146.82,
+          "opponentScore": 62.48,
+          "result": "W",
+          "status": "final",
+          "phase": "regular",
+          "bracket": "regular",
+          "roundLabel": null,
+          "isPlayoff": false,
+          "isBye": false,
+          "cumulativeRecord": {
+            "wins": 6,
+            "losses": 7,
+            "ties": 0
+          },
+          "scoreRank": 2,
+          "displayRoundLabel": null
+        },
+        {
+          "week": 14,
+          "opponentTeamId": 2,
+          "opponentLogo": "data/williams-multiverse/team-logos/ff5bc13f2cd80a1a738fe3c4be4b9611967a0f556300460c1f44ffa34a7fc6bb.svg",
+          "score": 125.98,
+          "opponentScore": 93.54,
+          "result": "W",
+          "status": "final",
+          "phase": "regular",
+          "bracket": "regular",
+          "roundLabel": null,
+          "isPlayoff": false,
+          "isBye": false,
+          "cumulativeRecord": {
+            "wins": 7,
+            "losses": 7,
+            "ties": 0
+          },
+          "scoreRank": 4,
+          "displayRoundLabel": null
+        },
+        {
+          "week": 15,
+          "opponentTeamId": 4,
+          "opponentLogo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp",
+          "score": null,
+          "opponentScore": null,
+          "result": "—",
+          "status": "upcoming",
+          "phase": "playoffs",
+          "bracket": "championship",
+          "roundLabel": "Championship",
+          "isPlayoff": true,
+          "isBye": false,
+          "cumulativeRecord": null,
+          "scoreRank": null,
+          "displayRoundLabel": "Championship"
+        }
+      ],
+      "averageScore": 122.2,
+      "highScore": 151.62,
+      "lowScore": 90.02,
+      "roster": [
+        {
+          "playerId": 4242335,
+          "name": "Jonathan Taylor",
+          "nflTeam": "IND",
+          "position": "RB",
+          "slot": "RB",
+          "group": "starter",
+          "injuryStatus": "ACTIVE",
+          "seasonPoints": 229.0
+        },
+        {
+          "playerId": 4567048,
+          "name": "Kenneth Walker III",
+          "nflTeam": "KC",
+          "position": "RB",
+          "slot": "RB",
+          "group": "starter",
+          "injuryStatus": "ACTIVE",
+          "seasonPoints": 225.9
+        },
+        {
+          "playerId": 4685472,
+          "name": "Tetairoa McMillan",
+          "nflTeam": "CAR",
+          "position": "WR",
+          "slot": "WR",
+          "group": "starter",
+          "injuryStatus": "ACTIVE",
+          "seasonPoints": 204.3
+        },
+        {
+          "playerId": 4612826,
+          "name": "Ladd McConkey",
+          "nflTeam": "LAC",
+          "position": "WR",
+          "slot": "BE",
+          "group": "bench",
+          "injuryStatus": "ACTIVE",
+          "seasonPoints": 113.3
+        },
+        {
+          "playerId": 3916148,
+          "name": "Tony Pollard",
+          "nflTeam": "TEN",
+          "position": "RB",
+          "slot": "BE",
+          "group": "bench",
+          "injuryStatus": "ACTIVE",
+          "seasonPoints": 202.1
+        },
+        {
+          "playerId": 4248528,
+          "name": "Christian Watson",
+          "nflTeam": "GB",
+          "position": "WR",
+          "slot": "WR",
+          "group": "starter",
+          "injuryStatus": "ACTIVE",
+          "seasonPoints": 237.2
+        },
+        {
+          "playerId": 4572680,
+          "name": "Tucker Kraft",
+          "nflTeam": "GB",
+          "position": "TE",
+          "slot": "BE",
+          "group": "bench",
+          "injuryStatus": "OUT",
+          "seasonPoints": 109.1
+        },
+        {
+          "playerId": 4361741,
+          "name": "Brock Purdy",
+          "nflTeam": "SF",
+          "position": "QB",
+          "slot": "QB",
+          "group": "starter",
+          "injuryStatus": "ACTIVE",
+          "seasonPoints": 273.96
+        },
+        {
+          "playerId": 3121023,
+          "name": "Dallas Goedert",
+          "nflTeam": "PHI",
+          "position": "TE",
+          "slot": "TE",
+          "group": "starter",
+          "injuryStatus": "DOUBTFUL",
+          "seasonPoints": 80.7
+        },
+        {
+          "playerId": 4373678,
+          "name": "Khalil Shakir",
+          "nflTeam": "BUF",
+          "position": "WR",
+          "slot": "BE",
+          "group": "bench",
+          "injuryStatus": "ACTIVE",
+          "seasonPoints": 146.6
+        },
+        {
+          "playerId": 4426385,
+          "name": "Zach Charbonnet",
+          "nflTeam": "SEA",
+          "position": "RB",
+          "slot": "RB/WR/TE",
+          "group": "starter",
+          "injuryStatus": "ACTIVE",
+          "seasonPoints": 78.3
+        },
+        {
+          "playerId": 4697745,
+          "name": "Tyler Loop",
+          "nflTeam": "BAL",
+          "position": "K",
+          "slot": "IR",
+          "group": "ir",
+          "injuryStatus": "INJURY_RESERVE",
+          "seasonPoints": 66.0
+        },
+        {
+          "playerId": 5081432,
+          "name": "Antonio Williams",
+          "nflTeam": "WSH",
+          "position": "WR",
+          "slot": "BE",
+          "group": "bench",
+          "injuryStatus": "QUESTIONABLE",
+          "seasonPoints": 101.0
+        },
+        {
+          "playerId": -16008,
+          "name": "Lions D/ST",
+          "nflTeam": "DET",
+          "position": "D/ST",
+          "slot": "D/ST",
+          "group": "starter",
+          "injuryStatus": "NORMAL",
+          "seasonPoints": 71.0
+        },
+        {
+          "playerId": 4689936,
+          "name": "Jake Bates",
+          "nflTeam": "DET",
+          "position": "K",
+          "slot": "K",
+          "group": "starter",
+          "injuryStatus": "ACTIVE",
+          "seasonPoints": 118.0
+        },
+        {
+          "playerId": 4883647,
+          "name": "Elic Ayomanor",
+          "nflTeam": "TEN",
+          "position": "WR",
+          "slot": "BE",
+          "group": "bench",
+          "injuryStatus": "ACTIVE",
+          "seasonPoints": 87.8
+        },
+        {
+          "playerId": -16029,
+          "name": "Panthers D/ST",
+          "nflTeam": "CAR",
+          "position": "D/ST",
+          "slot": "BE",
+          "group": "bench",
+          "injuryStatus": "NORMAL",
+          "seasonPoints": 51.0
+        }
+      ],
+      "rosterLabel": "Current Roster",
+      "formerPlayers": [
+        {
+          "playerId": 3052587,
+          "name": "Baker Mayfield",
+          "weeks": [
+            8
+          ]
+        },
+        {
+          "playerId": -16012,
+          "name": "Chiefs D/ST",
+          "weeks": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "playerId": 3917792,
+          "name": "Daniel Jones",
+          "weeks": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ]
+        },
+        {
+          "playerId": 3122840,
+          "name": "Deshaun Watson",
+          "weeks": [
+            12
+          ]
+        },
+        {
+          "playerId": -16019,
+          "name": "Giants D/ST",
+          "weeks": [
+            10
+          ]
+        },
+        {
+          "playerId": -16030,
+          "name": "Jaguars D/ST",
+          "weeks": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "playerId": 3121422,
+          "name": "Terry McLaurin",
+          "weeks": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ]
+    },
     "12": {
       "teamId": 12,
       "weeks": [
@@ -2796,21 +3961,42 @@
           "week": 14,
           "opponentTeamId": 3,
           "opponentLogo": "data/williams-multiverse/team-logos/7068d904106956c621f784a8a48f75baff5b84f2805d3870e29d16afe53d543f.webp",
-          "score": 118.68,
+          "score": 130.78,
           "opponentScore": 131.68,
-          "result": "—",
-          "status": "live",
+          "result": "L",
+          "status": "final",
           "phase": "regular",
           "bracket": "regular",
           "roundLabel": null,
           "isPlayoff": false,
           "isBye": false,
+          "cumulativeRecord": {
+            "wins": 7,
+            "losses": 7,
+            "ties": 0
+          },
+          "scoreRank": 3,
+          "displayRoundLabel": null
+        },
+        {
+          "week": 15,
+          "opponentTeamId": 8,
+          "opponentLogo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp",
+          "score": null,
+          "opponentScore": null,
+          "result": "—",
+          "status": "upcoming",
+          "phase": "playoffs",
+          "bracket": "consolation",
+          "roundLabel": "Losers Consolation",
+          "isPlayoff": true,
+          "isBye": false,
           "cumulativeRecord": null,
           "scoreRank": null,
-          "displayRoundLabel": null
+          "displayRoundLabel": "Eliminated"
         }
       ],
-      "averageScore": 116.48,
+      "averageScore": 117.5,
       "highScore": 172.4,
       "lowScore": 85.92,
       "roster": [
@@ -2852,7 +4038,7 @@
           "slot": "BE",
           "group": "bench",
           "injuryStatus": "ACTIVE",
-          "seasonPoints": 158.4
+          "seasonPoints": 169.7
         },
         {
           "playerId": 4871023,
@@ -2882,7 +4068,7 @@
           "slot": "WR",
           "group": "starter",
           "injuryStatus": "ACTIVE",
-          "seasonPoints": 117.0
+          "seasonPoints": 129.1
         },
         {
           "playerId": 4429205,
@@ -3381,21 +4567,42 @@
           "week": 14,
           "opponentTeamId": 4,
           "opponentLogo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp",
-          "score": 109.98,
+          "score": 118.68,
           "opponentScore": 153.14,
-          "result": "—",
-          "status": "live",
+          "result": "L",
+          "status": "final",
           "phase": "regular",
           "bracket": "regular",
           "roundLabel": null,
           "isPlayoff": false,
           "isBye": false,
+          "cumulativeRecord": {
+            "wins": 7,
+            "losses": 7,
+            "ties": 0
+          },
+          "scoreRank": 7,
+          "displayRoundLabel": null
+        },
+        {
+          "week": 15,
+          "opponentTeamId": 12,
+          "opponentLogo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg",
+          "score": null,
+          "opponentScore": null,
+          "result": "—",
+          "status": "upcoming",
+          "phase": "playoffs",
+          "bracket": "consolation",
+          "roundLabel": "Losers Consolation",
+          "isPlayoff": true,
+          "isBye": false,
           "cumulativeRecord": null,
           "scoreRank": null,
-          "displayRoundLabel": null
+          "displayRoundLabel": "Eliminated"
         }
       ],
-      "averageScore": 113.85,
+      "averageScore": 114.2,
       "highScore": 167.2,
       "lowScore": 69.1,
       "roster": [
@@ -3447,7 +4654,7 @@
           "slot": "RB",
           "group": "starter",
           "injuryStatus": "ACTIVE",
-          "seasonPoints": 172.8
+          "seasonPoints": 181.5
         },
         {
           "playerId": 4710714,
@@ -3699,1045 +4906,6 @@
             9,
             10,
             11
-          ]
-        }
-      ]
-    },
-    "11": {
-      "teamId": 11,
-      "weeks": [
-        {
-          "week": 1,
-          "opponentTeamId": 5,
-          "opponentLogo": "data/williams-multiverse/team-logos/1c4929a3c604bf3af64a7bb2428e77fb93c559b6cfb4cae2951f6ce8c73a3218.svg",
-          "score": 148.4,
-          "opponentScore": 123.76,
-          "result": "W",
-          "status": "final",
-          "phase": "regular",
-          "bracket": "regular",
-          "roundLabel": null,
-          "isPlayoff": false,
-          "isBye": false,
-          "cumulativeRecord": {
-            "wins": 1,
-            "losses": 0,
-            "ties": 0
-          },
-          "scoreRank": 2,
-          "displayRoundLabel": null
-        },
-        {
-          "week": 2,
-          "opponentTeamId": 10,
-          "opponentLogo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg",
-          "score": 116.86,
-          "opponentScore": 119.5,
-          "result": "L",
-          "status": "final",
-          "phase": "regular",
-          "bracket": "regular",
-          "roundLabel": null,
-          "isPlayoff": false,
-          "isBye": false,
-          "cumulativeRecord": {
-            "wins": 1,
-            "losses": 1,
-            "ties": 0
-          },
-          "scoreRank": 7,
-          "displayRoundLabel": null
-        },
-        {
-          "week": 3,
-          "opponentTeamId": 6,
-          "opponentLogo": "data/williams-multiverse/team-logos/372fb2c8406c3a4d2aab0263b58f6290fbe2aa569fc754db92526fd7d5a5ba01.webp",
-          "score": 152.24,
-          "opponentScore": 111.24,
-          "result": "W",
-          "status": "final",
-          "phase": "regular",
-          "bracket": "regular",
-          "roundLabel": null,
-          "isPlayoff": false,
-          "isBye": false,
-          "cumulativeRecord": {
-            "wins": 2,
-            "losses": 1,
-            "ties": 0
-          },
-          "scoreRank": 2,
-          "displayRoundLabel": null
-        },
-        {
-          "week": 4,
-          "opponentTeamId": 7,
-          "opponentLogo": "data/williams-multiverse/team-logos/61db5face7900d10a3ba4caffee75eb090ae36309720142fe58329ceab68599d.svg",
-          "score": 100.5,
-          "opponentScore": 151.14,
-          "result": "L",
-          "status": "final",
-          "phase": "regular",
-          "bracket": "regular",
-          "roundLabel": null,
-          "isPlayoff": false,
-          "isBye": false,
-          "cumulativeRecord": {
-            "wins": 2,
-            "losses": 2,
-            "ties": 0
-          },
-          "scoreRank": 8,
-          "displayRoundLabel": null
-        },
-        {
-          "week": 5,
-          "opponentTeamId": 1,
-          "opponentLogo": "data/williams-multiverse/team-logos/9ea394434ced53bd31a924b50ee9d861410095ab1dcf973b7a0f311de529fec7.webp",
-          "score": 78.74,
-          "opponentScore": 113.94,
-          "result": "L",
-          "status": "final",
-          "phase": "regular",
-          "bracket": "regular",
-          "roundLabel": null,
-          "isPlayoff": false,
-          "isBye": false,
-          "cumulativeRecord": {
-            "wins": 2,
-            "losses": 3,
-            "ties": 0
-          },
-          "scoreRank": 11,
-          "displayRoundLabel": null
-        },
-        {
-          "week": 6,
-          "opponentTeamId": 2,
-          "opponentLogo": "data/williams-multiverse/team-logos/ff5bc13f2cd80a1a738fe3c4be4b9611967a0f556300460c1f44ffa34a7fc6bb.svg",
-          "score": 85.42,
-          "opponentScore": 76.9,
-          "result": "W",
-          "status": "final",
-          "phase": "regular",
-          "bracket": "regular",
-          "roundLabel": null,
-          "isPlayoff": false,
-          "isBye": false,
-          "cumulativeRecord": {
-            "wins": 3,
-            "losses": 3,
-            "ties": 0
-          },
-          "scoreRank": 10,
-          "displayRoundLabel": null
-        },
-        {
-          "week": 7,
-          "opponentTeamId": 4,
-          "opponentLogo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp",
-          "score": 87.08,
-          "opponentScore": 74.08,
-          "result": "W",
-          "status": "final",
-          "phase": "regular",
-          "bracket": "regular",
-          "roundLabel": null,
-          "isPlayoff": false,
-          "isBye": false,
-          "cumulativeRecord": {
-            "wins": 4,
-            "losses": 3,
-            "ties": 0
-          },
-          "scoreRank": 10,
-          "displayRoundLabel": null
-        },
-        {
-          "week": 8,
-          "opponentTeamId": 3,
-          "opponentLogo": "data/williams-multiverse/team-logos/7068d904106956c621f784a8a48f75baff5b84f2805d3870e29d16afe53d543f.webp",
-          "score": 80.3,
-          "opponentScore": 59.38,
-          "result": "W",
-          "status": "final",
-          "phase": "regular",
-          "bracket": "regular",
-          "roundLabel": null,
-          "isPlayoff": false,
-          "isBye": false,
-          "cumulativeRecord": {
-            "wins": 5,
-            "losses": 3,
-            "ties": 0
-          },
-          "scoreRank": 10,
-          "displayRoundLabel": null
-        },
-        {
-          "week": 9,
-          "opponentTeamId": 12,
-          "opponentLogo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg",
-          "score": 112.4,
-          "opponentScore": 103.58,
-          "result": "W",
-          "status": "final",
-          "phase": "regular",
-          "bracket": "regular",
-          "roundLabel": null,
-          "isPlayoff": false,
-          "isBye": false,
-          "cumulativeRecord": {
-            "wins": 6,
-            "losses": 3,
-            "ties": 0
-          },
-          "scoreRank": 6,
-          "displayRoundLabel": null
-        },
-        {
-          "week": 10,
-          "opponentTeamId": 8,
-          "opponentLogo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp",
-          "score": 79.12,
-          "opponentScore": 117.96,
-          "result": "L",
-          "status": "final",
-          "phase": "regular",
-          "bracket": "regular",
-          "roundLabel": null,
-          "isPlayoff": false,
-          "isBye": false,
-          "cumulativeRecord": {
-            "wins": 6,
-            "losses": 4,
-            "ties": 0
-          },
-          "scoreRank": 10,
-          "displayRoundLabel": null
-        },
-        {
-          "week": 11,
-          "opponentTeamId": 9,
-          "opponentLogo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg",
-          "score": 129.1,
-          "opponentScore": 113.8,
-          "result": "W",
-          "status": "final",
-          "phase": "regular",
-          "bracket": "regular",
-          "roundLabel": null,
-          "isPlayoff": false,
-          "isBye": false,
-          "cumulativeRecord": {
-            "wins": 7,
-            "losses": 4,
-            "ties": 0
-          },
-          "scoreRank": 2,
-          "displayRoundLabel": null
-        },
-        {
-          "week": 12,
-          "opponentTeamId": 5,
-          "opponentLogo": "data/williams-multiverse/team-logos/1c4929a3c604bf3af64a7bb2428e77fb93c559b6cfb4cae2951f6ce8c73a3218.svg",
-          "score": 113.44,
-          "opponentScore": 125.86,
-          "result": "L",
-          "status": "final",
-          "phase": "regular",
-          "bracket": "regular",
-          "roundLabel": null,
-          "isPlayoff": false,
-          "isBye": false,
-          "cumulativeRecord": {
-            "wins": 7,
-            "losses": 5,
-            "ties": 0
-          },
-          "scoreRank": 9,
-          "displayRoundLabel": null
-        },
-        {
-          "week": 13,
-          "opponentTeamId": 10,
-          "opponentLogo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg",
-          "score": 53.12,
-          "opponentScore": 101.02,
-          "result": "L",
-          "status": "final",
-          "phase": "regular",
-          "bracket": "regular",
-          "roundLabel": null,
-          "isPlayoff": false,
-          "isBye": false,
-          "cumulativeRecord": {
-            "wins": 7,
-            "losses": 6,
-            "ties": 0
-          },
-          "scoreRank": 12,
-          "displayRoundLabel": null
-        },
-        {
-          "week": 14,
-          "opponentTeamId": 6,
-          "opponentLogo": "data/williams-multiverse/team-logos/372fb2c8406c3a4d2aab0263b58f6290fbe2aa569fc754db92526fd7d5a5ba01.webp",
-          "score": 125.08,
-          "opponentScore": 79.56,
-          "result": "—",
-          "status": "live",
-          "phase": "regular",
-          "bracket": "regular",
-          "roundLabel": null,
-          "isPlayoff": false,
-          "isBye": false,
-          "cumulativeRecord": null,
-          "scoreRank": null,
-          "displayRoundLabel": null
-        }
-      ],
-      "averageScore": 102.82,
-      "highScore": 152.24,
-      "lowScore": 53.12,
-      "roster": [
-        {
-          "playerId": 4430807,
-          "name": "Bijan Robinson",
-          "nflTeam": "ATL",
-          "position": "RB",
-          "slot": "BE",
-          "group": "bench",
-          "injuryStatus": "ACTIVE",
-          "seasonPoints": 253.6
-        },
-        {
-          "playerId": 4870808,
-          "name": "Jeremiyah Love",
-          "nflTeam": "ARI",
-          "position": "RB",
-          "slot": "BE",
-          "group": "bench",
-          "injuryStatus": "INJURY_RESERVE",
-          "seasonPoints": 53.4
-        },
-        {
-          "playerId": 4361370,
-          "name": "Chris Olave",
-          "nflTeam": "NO",
-          "position": "WR",
-          "slot": "WR",
-          "group": "starter",
-          "injuryStatus": "ACTIVE",
-          "seasonPoints": 216.0
-        },
-        {
-          "playerId": 3915416,
-          "name": "DJ Moore",
-          "nflTeam": "BUF",
-          "position": "WR",
-          "slot": "RB/WR/TE",
-          "group": "starter",
-          "injuryStatus": "ACTIVE",
-          "seasonPoints": 133.0
-        },
-        {
-          "playerId": 4259545,
-          "name": "D'Andre Swift",
-          "nflTeam": "CHI",
-          "position": "RB",
-          "slot": "RB",
-          "group": "starter",
-          "injuryStatus": "OUT",
-          "seasonPoints": 198.4
-        },
-        {
-          "playerId": 4432708,
-          "name": "Marvin Harrison Jr.",
-          "nflTeam": "HOU",
-          "position": "WR",
-          "slot": "WR",
-          "group": "starter",
-          "injuryStatus": "ACTIVE",
-          "seasonPoints": 71.4
-        },
-        {
-          "playerId": 2577417,
-          "name": "Dak Prescott",
-          "nflTeam": "DAL",
-          "position": "QB",
-          "slot": "BE",
-          "group": "bench",
-          "injuryStatus": "ACTIVE",
-          "seasonPoints": 271.12
-        },
-        {
-          "playerId": 15847,
-          "name": "Travis Kelce",
-          "nflTeam": "KC",
-          "position": "TE",
-          "slot": "TE",
-          "group": "starter",
-          "injuryStatus": "ACTIVE",
-          "seasonPoints": 170.2
-        },
-        {
-          "playerId": 4432773,
-          "name": "Brian Thomas Jr.",
-          "nflTeam": "JAX",
-          "position": "WR",
-          "slot": "BE",
-          "group": "bench",
-          "injuryStatus": "ACTIVE",
-          "seasonPoints": 50.1
-        },
-        {
-          "playerId": 4362081,
-          "name": "Cameron Dicker",
-          "nflTeam": "LAC",
-          "position": "K",
-          "slot": "K",
-          "group": "starter",
-          "injuryStatus": "ACTIVE",
-          "seasonPoints": 103.0
-        },
-        {
-          "playerId": -16034,
-          "name": "Texans D/ST",
-          "nflTeam": "HOU",
-          "position": "D/ST",
-          "slot": "D/ST",
-          "group": "starter",
-          "injuryStatus": "NORMAL",
-          "seasonPoints": 71.0
-        },
-        {
-          "playerId": 4430834,
-          "name": "Jalen McMillan",
-          "nflTeam": "TB",
-          "position": "WR",
-          "slot": "BE",
-          "group": "bench",
-          "injuryStatus": "ACTIVE",
-          "seasonPoints": 11.2
-        },
-        {
-          "playerId": 4686658,
-          "name": "Mike Washington Jr.",
-          "nflTeam": "LV",
-          "position": "RB",
-          "slot": "BE",
-          "group": "bench",
-          "injuryStatus": "ACTIVE",
-          "seasonPoints": 53.2
-        },
-        {
-          "playerId": 3116389,
-          "name": "Samaje Perine",
-          "nflTeam": "CIN",
-          "position": "RB",
-          "slot": "RB",
-          "group": "starter",
-          "injuryStatus": "ACTIVE",
-          "seasonPoints": 87.7
-        },
-        {
-          "playerId": 4597500,
-          "name": "Adonai Mitchell",
-          "nflTeam": "NYJ",
-          "position": "WR",
-          "slot": "BE",
-          "group": "bench",
-          "injuryStatus": "ACTIVE",
-          "seasonPoints": 85.0
-        },
-        {
-          "playerId": 4038941,
-          "name": "Justin Herbert",
-          "nflTeam": "LAC",
-          "position": "QB",
-          "slot": "QB",
-          "group": "starter",
-          "injuryStatus": "ACTIVE",
-          "seasonPoints": 156.88
-        }
-      ],
-      "rosterLabel": "Current Roster",
-      "formerPlayers": [
-        {
-          "playerId": 3917315,
-          "name": "Kyler Murray",
-          "weeks": [
-            1,
-            2,
-            3,
-            4
-          ]
-        },
-        {
-          "playerId": 4429086,
-          "name": "Michael Mayer",
-          "weeks": [
-            5,
-            6,
-            7,
-            8,
-            9,
-            10,
-            11,
-            12,
-            13
-          ]
-        }
-      ]
-    },
-    "9": {
-      "teamId": 9,
-      "weeks": [
-        {
-          "week": 1,
-          "opponentTeamId": 10,
-          "opponentLogo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg",
-          "score": 150.9,
-          "opponentScore": 145.1,
-          "result": "W",
-          "status": "final",
-          "phase": "regular",
-          "bracket": "regular",
-          "roundLabel": null,
-          "isPlayoff": false,
-          "isBye": false,
-          "cumulativeRecord": {
-            "wins": 1,
-            "losses": 0,
-            "ties": 0
-          },
-          "scoreRank": 1,
-          "displayRoundLabel": null
-        },
-        {
-          "week": 2,
-          "opponentTeamId": 7,
-          "opponentLogo": "data/williams-multiverse/team-logos/61db5face7900d10a3ba4caffee75eb090ae36309720142fe58329ceab68599d.svg",
-          "score": 126.68,
-          "opponentScore": 142.62,
-          "result": "L",
-          "status": "final",
-          "phase": "regular",
-          "bracket": "regular",
-          "roundLabel": null,
-          "isPlayoff": false,
-          "isBye": false,
-          "cumulativeRecord": {
-            "wins": 1,
-            "losses": 1,
-            "ties": 0
-          },
-          "scoreRank": 4,
-          "displayRoundLabel": null
-        },
-        {
-          "week": 3,
-          "opponentTeamId": 2,
-          "opponentLogo": "data/williams-multiverse/team-logos/ff5bc13f2cd80a1a738fe3c4be4b9611967a0f556300460c1f44ffa34a7fc6bb.svg",
-          "score": 124.28,
-          "opponentScore": 135.96,
-          "result": "L",
-          "status": "final",
-          "phase": "regular",
-          "bracket": "regular",
-          "roundLabel": null,
-          "isPlayoff": false,
-          "isBye": false,
-          "cumulativeRecord": {
-            "wins": 1,
-            "losses": 2,
-            "ties": 0
-          },
-          "scoreRank": 4,
-          "displayRoundLabel": null
-        },
-        {
-          "week": 4,
-          "opponentTeamId": 3,
-          "opponentLogo": "data/williams-multiverse/team-logos/7068d904106956c621f784a8a48f75baff5b84f2805d3870e29d16afe53d543f.webp",
-          "score": 151.62,
-          "opponentScore": 102.18,
-          "result": "W",
-          "status": "final",
-          "phase": "regular",
-          "bracket": "regular",
-          "roundLabel": null,
-          "isPlayoff": false,
-          "isBye": false,
-          "cumulativeRecord": {
-            "wins": 2,
-            "losses": 2,
-            "ties": 0
-          },
-          "scoreRank": 2,
-          "displayRoundLabel": null
-        },
-        {
-          "week": 5,
-          "opponentTeamId": 8,
-          "opponentLogo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp",
-          "score": 116.46,
-          "opponentScore": 167.2,
-          "result": "L",
-          "status": "final",
-          "phase": "regular",
-          "bracket": "regular",
-          "roundLabel": null,
-          "isPlayoff": false,
-          "isBye": false,
-          "cumulativeRecord": {
-            "wins": 2,
-            "losses": 3,
-            "ties": 0
-          },
-          "scoreRank": 6,
-          "displayRoundLabel": null
-        },
-        {
-          "week": 6,
-          "opponentTeamId": 5,
-          "opponentLogo": "data/williams-multiverse/team-logos/1c4929a3c604bf3af64a7bb2428e77fb93c559b6cfb4cae2951f6ce8c73a3218.svg",
-          "score": 102.76,
-          "opponentScore": 93.38,
-          "result": "W",
-          "status": "final",
-          "phase": "regular",
-          "bracket": "regular",
-          "roundLabel": null,
-          "isPlayoff": false,
-          "isBye": false,
-          "cumulativeRecord": {
-            "wins": 3,
-            "losses": 3,
-            "ties": 0
-          },
-          "scoreRank": 6,
-          "displayRoundLabel": null
-        },
-        {
-          "week": 7,
-          "opponentTeamId": 6,
-          "opponentLogo": "data/williams-multiverse/team-logos/372fb2c8406c3a4d2aab0263b58f6290fbe2aa569fc754db92526fd7d5a5ba01.webp",
-          "score": 90.02,
-          "opponentScore": 109.8,
-          "result": "L",
-          "status": "final",
-          "phase": "regular",
-          "bracket": "regular",
-          "roundLabel": null,
-          "isPlayoff": false,
-          "isBye": false,
-          "cumulativeRecord": {
-            "wins": 3,
-            "losses": 4,
-            "ties": 0
-          },
-          "scoreRank": 9,
-          "displayRoundLabel": null
-        },
-        {
-          "week": 8,
-          "opponentTeamId": 1,
-          "opponentLogo": "data/williams-multiverse/team-logos/9ea394434ced53bd31a924b50ee9d861410095ab1dcf973b7a0f311de529fec7.webp",
-          "score": 100.6,
-          "opponentScore": 91.4,
-          "result": "W",
-          "status": "final",
-          "phase": "regular",
-          "bracket": "regular",
-          "roundLabel": null,
-          "isPlayoff": false,
-          "isBye": false,
-          "cumulativeRecord": {
-            "wins": 4,
-            "losses": 4,
-            "ties": 0
-          },
-          "scoreRank": 7,
-          "displayRoundLabel": null
-        },
-        {
-          "week": 9,
-          "opponentTeamId": 4,
-          "opponentLogo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp",
-          "score": 143.58,
-          "opponentScore": 102.76,
-          "result": "W",
-          "status": "final",
-          "phase": "regular",
-          "bracket": "regular",
-          "roundLabel": null,
-          "isPlayoff": false,
-          "isBye": false,
-          "cumulativeRecord": {
-            "wins": 5,
-            "losses": 4,
-            "ties": 0
-          },
-          "scoreRank": 1,
-          "displayRoundLabel": null
-        },
-        {
-          "week": 10,
-          "opponentTeamId": 12,
-          "opponentLogo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg",
-          "score": 103.36,
-          "opponentScore": 172.4,
-          "result": "L",
-          "status": "final",
-          "phase": "regular",
-          "bracket": "regular",
-          "roundLabel": null,
-          "isPlayoff": false,
-          "isBye": false,
-          "cumulativeRecord": {
-            "wins": 5,
-            "losses": 5,
-            "ties": 0
-          },
-          "scoreRank": 8,
-          "displayRoundLabel": null
-        },
-        {
-          "week": 11,
-          "opponentTeamId": 11,
-          "opponentLogo": "data/williams-multiverse/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg",
-          "score": 113.8,
-          "opponentScore": 129.1,
-          "result": "L",
-          "status": "final",
-          "phase": "regular",
-          "bracket": "regular",
-          "roundLabel": null,
-          "isPlayoff": false,
-          "isBye": false,
-          "cumulativeRecord": {
-            "wins": 5,
-            "losses": 6,
-            "ties": 0
-          },
-          "scoreRank": 6,
-          "displayRoundLabel": null
-        },
-        {
-          "week": 12,
-          "opponentTeamId": 10,
-          "opponentLogo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg",
-          "score": 113.9,
-          "opponentScore": 123.44,
-          "result": "L",
-          "status": "final",
-          "phase": "regular",
-          "bracket": "regular",
-          "roundLabel": null,
-          "isPlayoff": false,
-          "isBye": false,
-          "cumulativeRecord": {
-            "wins": 5,
-            "losses": 7,
-            "ties": 0
-          },
-          "scoreRank": 8,
-          "displayRoundLabel": null
-        },
-        {
-          "week": 13,
-          "opponentTeamId": 7,
-          "opponentLogo": "data/williams-multiverse/team-logos/61db5face7900d10a3ba4caffee75eb090ae36309720142fe58329ceab68599d.svg",
-          "score": 146.82,
-          "opponentScore": 62.48,
-          "result": "W",
-          "status": "final",
-          "phase": "regular",
-          "bracket": "regular",
-          "roundLabel": null,
-          "isPlayoff": false,
-          "isBye": false,
-          "cumulativeRecord": {
-            "wins": 6,
-            "losses": 7,
-            "ties": 0
-          },
-          "scoreRank": 2,
-          "displayRoundLabel": null
-        },
-        {
-          "week": 14,
-          "opponentTeamId": 2,
-          "opponentLogo": "data/williams-multiverse/team-logos/ff5bc13f2cd80a1a738fe3c4be4b9611967a0f556300460c1f44ffa34a7fc6bb.svg",
-          "score": 125.98,
-          "opponentScore": 93.54,
-          "result": "—",
-          "status": "live",
-          "phase": "regular",
-          "bracket": "regular",
-          "roundLabel": null,
-          "isPlayoff": false,
-          "isBye": false,
-          "cumulativeRecord": null,
-          "scoreRank": null,
-          "displayRoundLabel": null
-        }
-      ],
-      "averageScore": 121.91,
-      "highScore": 151.62,
-      "lowScore": 90.02,
-      "roster": [
-        {
-          "playerId": 4242335,
-          "name": "Jonathan Taylor",
-          "nflTeam": "IND",
-          "position": "RB",
-          "slot": "RB",
-          "group": "starter",
-          "injuryStatus": "ACTIVE",
-          "seasonPoints": 229.0
-        },
-        {
-          "playerId": 4567048,
-          "name": "Kenneth Walker III",
-          "nflTeam": "KC",
-          "position": "RB",
-          "slot": "RB",
-          "group": "starter",
-          "injuryStatus": "ACTIVE",
-          "seasonPoints": 225.9
-        },
-        {
-          "playerId": 4685472,
-          "name": "Tetairoa McMillan",
-          "nflTeam": "CAR",
-          "position": "WR",
-          "slot": "WR",
-          "group": "starter",
-          "injuryStatus": "ACTIVE",
-          "seasonPoints": 204.3
-        },
-        {
-          "playerId": 4612826,
-          "name": "Ladd McConkey",
-          "nflTeam": "LAC",
-          "position": "WR",
-          "slot": "BE",
-          "group": "bench",
-          "injuryStatus": "ACTIVE",
-          "seasonPoints": 113.3
-        },
-        {
-          "playerId": 3916148,
-          "name": "Tony Pollard",
-          "nflTeam": "TEN",
-          "position": "RB",
-          "slot": "BE",
-          "group": "bench",
-          "injuryStatus": "ACTIVE",
-          "seasonPoints": 202.1
-        },
-        {
-          "playerId": 4248528,
-          "name": "Christian Watson",
-          "nflTeam": "GB",
-          "position": "WR",
-          "slot": "WR",
-          "group": "starter",
-          "injuryStatus": "ACTIVE",
-          "seasonPoints": 237.2
-        },
-        {
-          "playerId": 4572680,
-          "name": "Tucker Kraft",
-          "nflTeam": "GB",
-          "position": "TE",
-          "slot": "TE",
-          "group": "starter",
-          "injuryStatus": "OUT",
-          "seasonPoints": 109.1
-        },
-        {
-          "playerId": 4361741,
-          "name": "Brock Purdy",
-          "nflTeam": "SF",
-          "position": "QB",
-          "slot": "QB",
-          "group": "starter",
-          "injuryStatus": "ACTIVE",
-          "seasonPoints": 273.96
-        },
-        {
-          "playerId": 3121023,
-          "name": "Dallas Goedert",
-          "nflTeam": "PHI",
-          "position": "TE",
-          "slot": "BE",
-          "group": "bench",
-          "injuryStatus": "OUT",
-          "seasonPoints": 80.7
-        },
-        {
-          "playerId": 4373678,
-          "name": "Khalil Shakir",
-          "nflTeam": "BUF",
-          "position": "WR",
-          "slot": "BE",
-          "group": "bench",
-          "injuryStatus": "ACTIVE",
-          "seasonPoints": 146.6
-        },
-        {
-          "playerId": 4426385,
-          "name": "Zach Charbonnet",
-          "nflTeam": "SEA",
-          "position": "RB",
-          "slot": "RB/WR/TE",
-          "group": "starter",
-          "injuryStatus": "ACTIVE",
-          "seasonPoints": 78.3
-        },
-        {
-          "playerId": 4697745,
-          "name": "Tyler Loop",
-          "nflTeam": "BAL",
-          "position": "K",
-          "slot": "IR",
-          "group": "ir",
-          "injuryStatus": "INJURY_RESERVE",
-          "seasonPoints": 66.0
-        },
-        {
-          "playerId": 5081432,
-          "name": "Antonio Williams",
-          "nflTeam": "WSH",
-          "position": "WR",
-          "slot": "BE",
-          "group": "bench",
-          "injuryStatus": "OUT",
-          "seasonPoints": 101.0
-        },
-        {
-          "playerId": -16008,
-          "name": "Lions D/ST",
-          "nflTeam": "DET",
-          "position": "D/ST",
-          "slot": "BE",
-          "group": "bench",
-          "injuryStatus": "NORMAL",
-          "seasonPoints": 71.0
-        },
-        {
-          "playerId": 4689936,
-          "name": "Jake Bates",
-          "nflTeam": "DET",
-          "position": "K",
-          "slot": "K",
-          "group": "starter",
-          "injuryStatus": "ACTIVE",
-          "seasonPoints": 118.0
-        },
-        {
-          "playerId": 4883647,
-          "name": "Elic Ayomanor",
-          "nflTeam": "TEN",
-          "position": "WR",
-          "slot": "BE",
-          "group": "bench",
-          "injuryStatus": "ACTIVE",
-          "seasonPoints": 87.8
-        },
-        {
-          "playerId": -16029,
-          "name": "Panthers D/ST",
-          "nflTeam": "CAR",
-          "position": "D/ST",
-          "slot": "D/ST",
-          "group": "starter",
-          "injuryStatus": "NORMAL",
-          "seasonPoints": 51.0
-        }
-      ],
-      "rosterLabel": "Current Roster",
-      "formerPlayers": [
-        {
-          "playerId": 3052587,
-          "name": "Baker Mayfield",
-          "weeks": [
-            8
-          ]
-        },
-        {
-          "playerId": -16012,
-          "name": "Chiefs D/ST",
-          "weeks": [
-            1,
-            2,
-            3,
-            4,
-            5,
-            6,
-            7,
-            8
-          ]
-        },
-        {
-          "playerId": 3917792,
-          "name": "Daniel Jones",
-          "weeks": [
-            1,
-            2,
-            3,
-            4,
-            5,
-            6,
-            7,
-            8,
-            9,
-            10,
-            11
-          ]
-        },
-        {
-          "playerId": 3122840,
-          "name": "Deshaun Watson",
-          "weeks": [
-            12
-          ]
-        },
-        {
-          "playerId": -16019,
-          "name": "Giants D/ST",
-          "weeks": [
-            10
-          ]
-        },
-        {
-          "playerId": -16030,
-          "name": "Jaguars D/ST",
-          "weeks": [
-            1,
-            2,
-            3,
-            4,
-            5,
-            6,
-            7
-          ]
-        },
-        {
-          "playerId": 3121422,
-          "name": "Terry McLaurin",
-          "weeks": [
-            1,
-            2,
-            3,
-            4,
-            5,
-            6,
-            7
           ]
         }
       ]
@@ -5022,21 +5190,42 @@
           "week": 14,
           "opponentTeamId": 5,
           "opponentLogo": "data/williams-multiverse/team-logos/1c4929a3c604bf3af64a7bb2428e77fb93c559b6cfb4cae2951f6ce8c73a3218.svg",
-          "score": 87.26,
-          "opponentScore": 97.1,
-          "result": "—",
-          "status": "live",
+          "score": 103.7,
+          "opponentScore": 103.1,
+          "result": "W",
+          "status": "final",
           "phase": "regular",
           "bracket": "regular",
           "roundLabel": null,
           "isPlayoff": false,
           "isBye": false,
+          "cumulativeRecord": {
+            "wins": 7,
+            "losses": 7,
+            "ties": 0
+          },
+          "scoreRank": 8,
+          "displayRoundLabel": null
+        },
+        {
+          "week": 15,
+          "opponentTeamId": 2,
+          "opponentLogo": "data/williams-multiverse/team-logos/ff5bc13f2cd80a1a738fe3c4be4b9611967a0f556300460c1f44ffa34a7fc6bb.svg",
+          "score": null,
+          "opponentScore": null,
+          "result": "—",
+          "status": "upcoming",
+          "phase": "playoffs",
+          "bracket": "consolation",
+          "roundLabel": "Losers Consolation",
+          "isPlayoff": true,
+          "isBye": false,
           "cumulativeRecord": null,
           "scoreRank": null,
-          "displayRoundLabel": null
+          "displayRoundLabel": "Eliminated"
         }
       ],
-      "averageScore": 99.0,
+      "averageScore": 99.33,
       "highScore": 147.48,
       "lowScore": 75.56,
       "roster": [
@@ -5087,7 +5276,7 @@
           "position": "WR",
           "slot": "IR",
           "group": "ir",
-          "injuryStatus": "OUT",
+          "injuryStatus": "QUESTIONABLE",
           "seasonPoints": 156.1
         },
         {
@@ -5097,8 +5286,8 @@
           "position": "QB",
           "slot": "QB",
           "group": "starter",
-          "injuryStatus": "ACTIVE",
-          "seasonPoints": 210.44
+          "injuryStatus": "QUESTIONABLE",
+          "seasonPoints": 220.88
         },
         {
           "playerId": 4429096,
@@ -5158,7 +5347,7 @@
           "slot": "TE",
           "group": "starter",
           "injuryStatus": "ACTIVE",
-          "seasonPoints": 116.6
+          "seasonPoints": 122.6
         },
         {
           "playerId": 4880281,
@@ -5710,19 +5899,40 @@
           "opponentLogo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg",
           "score": 93.54,
           "opponentScore": 125.98,
-          "result": "—",
-          "status": "live",
+          "result": "L",
+          "status": "final",
           "phase": "regular",
           "bracket": "regular",
           "roundLabel": null,
           "isPlayoff": false,
           "isBye": false,
+          "cumulativeRecord": {
+            "wins": 5,
+            "losses": 9,
+            "ties": 0
+          },
+          "scoreRank": 11,
+          "displayRoundLabel": null
+        },
+        {
+          "week": 15,
+          "opponentTeamId": 1,
+          "opponentLogo": "data/williams-multiverse/team-logos/9ea394434ced53bd31a924b50ee9d861410095ab1dcf973b7a0f311de529fec7.webp",
+          "score": null,
+          "opponentScore": null,
+          "result": "—",
+          "status": "upcoming",
+          "phase": "playoffs",
+          "bracket": "consolation",
+          "roundLabel": "Losers Consolation",
+          "isPlayoff": true,
+          "isBye": false,
           "cumulativeRecord": null,
           "scoreRank": null,
-          "displayRoundLabel": null
+          "displayRoundLabel": "Eliminated"
         }
       ],
-      "averageScore": 113.97,
+      "averageScore": 112.51,
       "highScore": 154.0,
       "lowScore": 76.9,
       "roster": [
@@ -5733,7 +5943,7 @@
           "position": "RB",
           "slot": "BE",
           "group": "bench",
-          "injuryStatus": "OUT",
+          "injuryStatus": "QUESTIONABLE",
           "seasonPoints": 352.9
         },
         {
@@ -5794,7 +6004,7 @@
           "slot": "BE",
           "group": "bench",
           "injuryStatus": "ACTIVE",
-          "seasonPoints": 63.9
+          "seasonPoints": 68.6
         },
         {
           "playerId": 4688813,
@@ -6284,20 +6494,41 @@
           "opponentTeamId": 12,
           "opponentLogo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg",
           "score": 131.68,
-          "opponentScore": 118.68,
-          "result": "—",
-          "status": "live",
+          "opponentScore": 130.78,
+          "result": "W",
+          "status": "final",
           "phase": "regular",
           "bracket": "regular",
           "roundLabel": null,
           "isPlayoff": false,
           "isBye": false,
+          "cumulativeRecord": {
+            "wins": 5,
+            "losses": 9,
+            "ties": 0
+          },
+          "scoreRank": 2,
+          "displayRoundLabel": null
+        },
+        {
+          "week": 15,
+          "opponentTeamId": 6,
+          "opponentLogo": "data/williams-multiverse/team-logos/372fb2c8406c3a4d2aab0263b58f6290fbe2aa569fc754db92526fd7d5a5ba01.webp",
+          "score": null,
+          "opponentScore": null,
+          "result": "—",
+          "status": "upcoming",
+          "phase": "playoffs",
+          "bracket": "consolation",
+          "roundLabel": "Losers Consolation",
+          "isPlayoff": true,
+          "isBye": false,
           "cumulativeRecord": null,
           "scoreRank": null,
-          "displayRoundLabel": null
+          "displayRoundLabel": "Eliminated"
         }
       ],
-      "averageScore": 94.59,
+      "averageScore": 97.24,
       "highScore": 138.8,
       "lowScore": 59.38,
       "roster": [
@@ -6458,7 +6689,7 @@
           "position": "RB",
           "slot": "BE",
           "group": "bench",
-          "injuryStatus": "OUT",
+          "injuryStatus": "ACTIVE",
           "seasonPoints": 85.0
         }
       ],
@@ -6840,21 +7071,42 @@
           "week": 14,
           "opponentTeamId": 11,
           "opponentLogo": "data/williams-multiverse/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg",
-          "score": 79.56,
+          "score": 72.56,
           "opponentScore": 125.08,
-          "result": "—",
-          "status": "live",
+          "result": "L",
+          "status": "final",
           "phase": "regular",
           "bracket": "regular",
           "roundLabel": null,
           "isPlayoff": false,
           "isBye": false,
+          "cumulativeRecord": {
+            "wins": 3,
+            "losses": 11,
+            "ties": 0
+          },
+          "scoreRank": 12,
+          "displayRoundLabel": null
+        },
+        {
+          "week": 15,
+          "opponentTeamId": 3,
+          "opponentLogo": "data/williams-multiverse/team-logos/7068d904106956c621f784a8a48f75baff5b84f2805d3870e29d16afe53d543f.webp",
+          "score": null,
+          "opponentScore": null,
+          "result": "—",
+          "status": "upcoming",
+          "phase": "playoffs",
+          "bracket": "consolation",
+          "roundLabel": "Losers Consolation",
+          "isPlayoff": true,
+          "isBye": false,
           "cumulativeRecord": null,
           "scoreRank": null,
-          "displayRoundLabel": null
+          "displayRoundLabel": "Eliminated"
         }
       ],
-      "averageScore": 95.12,
+      "averageScore": 93.51,
       "highScore": 115.5,
       "lowScore": 66.16,
       "roster": [
@@ -6895,7 +7147,7 @@
           "position": "RB",
           "slot": "RB",
           "group": "starter",
-          "injuryStatus": "OUT",
+          "injuryStatus": "QUESTIONABLE",
           "seasonPoints": 127.2
         },
         {
@@ -6966,7 +7218,7 @@
           "slot": "D/ST",
           "group": "starter",
           "injuryStatus": "NORMAL",
-          "seasonPoints": 118.0
+          "seasonPoints": 111.0
         },
         {
           "playerId": 4036133,
@@ -7005,7 +7257,7 @@
           "position": "RB",
           "slot": "BE",
           "group": "bench",
-          "injuryStatus": "OUT",
+          "injuryStatus": "DOUBTFUL",
           "seasonPoints": 61.5
         },
         {
@@ -8220,10 +8472,10 @@
       "week": 14,
       "homeTeamId": 1,
       "awayTeamId": 5,
-      "homeScore": 87.26,
-      "awayScore": 97.1,
-      "status": "live",
-      "winnerTeamId": null,
+      "homeScore": 103.7,
+      "awayScore": 103.1,
+      "status": "final",
+      "winnerTeamId": 1,
       "bracket": "regular",
       "phase": "regular",
       "roundLabel": null,
@@ -8236,8 +8488,8 @@
       "awayTeamId": 9,
       "homeScore": 93.54,
       "awayScore": 125.98,
-      "status": "live",
-      "winnerTeamId": null,
+      "status": "final",
+      "winnerTeamId": 9,
       "bracket": "regular",
       "phase": "regular",
       "roundLabel": null,
@@ -8249,9 +8501,9 @@
       "homeTeamId": 3,
       "awayTeamId": 12,
       "homeScore": 131.68,
-      "awayScore": 118.68,
-      "status": "live",
-      "winnerTeamId": null,
+      "awayScore": 130.78,
+      "status": "final",
+      "winnerTeamId": 3,
       "bracket": "regular",
       "phase": "regular",
       "roundLabel": null,
@@ -8263,9 +8515,9 @@
       "homeTeamId": 4,
       "awayTeamId": 8,
       "homeScore": 153.14,
-      "awayScore": 109.98,
-      "status": "live",
-      "winnerTeamId": null,
+      "awayScore": 118.68,
+      "status": "final",
+      "winnerTeamId": 4,
       "bracket": "regular",
       "phase": "regular",
       "roundLabel": null,
@@ -8276,10 +8528,10 @@
       "week": 14,
       "homeTeamId": 7,
       "awayTeamId": 10,
-      "homeScore": 101.64,
+      "homeScore": 123.64,
       "awayScore": 103.26,
-      "status": "live",
-      "winnerTeamId": null,
+      "status": "final",
+      "winnerTeamId": 7,
       "bracket": "regular",
       "phase": "regular",
       "roundLabel": null,
@@ -8291,13 +8543,111 @@
       "homeTeamId": 11,
       "awayTeamId": 6,
       "homeScore": 125.08,
-      "awayScore": 79.56,
-      "status": "live",
-      "winnerTeamId": null,
+      "awayScore": 72.56,
+      "status": "final",
+      "winnerTeamId": 11,
       "bracket": "regular",
       "phase": "regular",
       "roundLabel": null,
       "isPlayoff": false,
+      "isBye": false
+    },
+    {
+      "week": 15,
+      "homeTeamId": 1,
+      "awayTeamId": 2,
+      "homeScore": null,
+      "awayScore": null,
+      "status": "upcoming",
+      "winnerTeamId": null,
+      "bracket": "consolation",
+      "phase": "playoffs",
+      "roundLabel": "Losers Consolation",
+      "isPlayoff": true,
+      "isBye": false
+    },
+    {
+      "week": 15,
+      "homeTeamId": 3,
+      "awayTeamId": 6,
+      "homeScore": null,
+      "awayScore": null,
+      "status": "upcoming",
+      "winnerTeamId": null,
+      "bracket": "consolation",
+      "phase": "playoffs",
+      "roundLabel": "Losers Consolation",
+      "isPlayoff": true,
+      "isBye": false
+    },
+    {
+      "week": 15,
+      "homeTeamId": 4,
+      "awayTeamId": 9,
+      "homeScore": null,
+      "awayScore": null,
+      "status": "upcoming",
+      "winnerTeamId": null,
+      "bracket": "championship",
+      "phase": "playoffs",
+      "roundLabel": "Championship",
+      "isPlayoff": true,
+      "isBye": false
+    },
+    {
+      "week": 15,
+      "homeTeamId": 5,
+      "awayTeamId": 11,
+      "homeScore": null,
+      "awayScore": null,
+      "status": "upcoming",
+      "winnerTeamId": null,
+      "bracket": "championship",
+      "phase": "playoffs",
+      "roundLabel": "Championship",
+      "isPlayoff": true,
+      "isBye": false
+    },
+    {
+      "week": 15,
+      "homeTeamId": 7,
+      "awayTeamId": null,
+      "homeScore": null,
+      "awayScore": null,
+      "status": "bye",
+      "winnerTeamId": null,
+      "bracket": "championship",
+      "phase": "playoffs",
+      "roundLabel": "Playoff Bye — First Round",
+      "isPlayoff": true,
+      "isBye": true
+    },
+    {
+      "week": 15,
+      "homeTeamId": 10,
+      "awayTeamId": null,
+      "homeScore": null,
+      "awayScore": null,
+      "status": "bye",
+      "winnerTeamId": null,
+      "bracket": "championship",
+      "phase": "playoffs",
+      "roundLabel": "Playoff Bye — First Round",
+      "isPlayoff": true,
+      "isBye": true
+    },
+    {
+      "week": 15,
+      "homeTeamId": 12,
+      "awayTeamId": 8,
+      "homeScore": null,
+      "awayScore": null,
+      "status": "upcoming",
+      "winnerTeamId": null,
+      "bracket": "consolation",
+      "phase": "playoffs",
+      "roundLabel": "Losers Consolation",
+      "isPlayoff": true,
       "isBye": false
     }
   ],

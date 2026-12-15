@@ -22,7 +22,7 @@
       "team": "BAL"
     }
   },
-  "metadataGeneratedAt": "2026-12-15T01:54:31.086257+00:00",
+  "metadataGeneratedAt": "2026-12-15T21:51:36.795718+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -55,9 +55,9 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 11,
-        "points": 62.5,
-        "average": 5.68,
+        "weeks": 12,
+        "points": 73.2,
+        "average": 6.1,
         "high": {
           "season": 2026,
           "week": 5,
@@ -71,9 +71,9 @@
         "points": 11.5,
         "fppg": 5.75,
         "nflStats": {
-          "rushAttempts": 99.0,
-          "rushYards": 324.0,
-          "rushTD": 3.0,
+          "rushAttempts": 108.0,
+          "rushYards": 371.0,
+          "rushTD": 4.0,
           "receptions": 9.0,
           "recYards": 31.0,
           "recTD": 0
@@ -598,9 +598,9 @@
             "passYards": 0,
             "passTD": 0,
             "interceptions": 0,
-            "rushAttempts": 3.0,
-            "rushYards": 25.0,
-            "rushTD": 0,
+            "rushAttempts": 9.0,
+            "rushYards": 47.0,
+            "rushTD": 1.0,
             "receptions": 0,
             "recYards": 0,
             "recTD": 0,
@@ -615,9 +615,9 @@
           },
           "season": 2026,
           "week": 14,
-          "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": 2.5,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 10.7,
           "nflTeam": "JAX",
           "nflOpponent": "PIT",
           "rosters": []
@@ -2436,9 +2436,9 @@
     }
   ],
   "career": {
-    "weeks": 45,
-    "points": 370.2,
-    "average": 8.23,
+    "weeks": 46,
+    "points": 380.9,
+    "average": 8.28,
     "high": {
       "season": 2024,
       "week": 9,

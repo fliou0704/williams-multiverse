@@ -22,7 +22,7 @@
       "team": null
     }
   },
-  "metadataGeneratedAt": "2026-12-15T01:54:31.086257+00:00",
+  "metadataGeneratedAt": "2026-12-15T21:51:36.795718+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -55,9 +55,9 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 12,
-        "points": 64.1,
-        "average": 5.34,
+        "weeks": 13,
+        "points": 68.6,
+        "average": 5.28,
         "high": {
           "season": 2026,
           "week": 7,
@@ -71,11 +71,11 @@
         "points": 64.1,
         "fppg": 7.12,
         "nflStats": {
-          "rushAttempts": 69.0,
-          "rushYards": 286.0,
+          "rushAttempts": 75.0,
+          "rushYards": 294.0,
           "rushTD": 1.0,
-          "receptions": 21.0,
-          "recYards": 105.0,
+          "receptions": 24.0,
+          "recYards": 112.0,
           "recTD": 0
         },
         "participationComplete": true,
@@ -629,11 +629,11 @@
             "passYards": 0,
             "passTD": 0,
             "interceptions": 0,
-            "rushAttempts": 1.0,
-            "rushYards": -2.0,
+            "rushAttempts": 6.0,
+            "rushYards": 8.0,
             "rushTD": 0,
-            "receptions": 0,
-            "recYards": 0,
+            "receptions": 3.0,
+            "recYards": 7.0,
             "recTD": 0,
             "fgMade": 0,
             "fgAttempts": 0,
@@ -646,9 +646,9 @@
           },
           "season": 2026,
           "week": 14,
-          "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": -0.2,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 4.5,
           "nflTeam": "PIT",
           "nflOpponent": "JAX",
           "rosters": [
@@ -659,7 +659,7 @@
                 "logo": "data/williams-multiverse/team-logos/ff5bc13f2cd80a1a738fe3c4be4b9611967a0f556300460c1f44ffa34a7fc6bb.svg"
               },
               "slot": "BE",
-              "points": -0.2,
+              "points": 4.5,
               "nflTeam": "PIT",
               "nflOpponent": "JAX"
             }
@@ -675,7 +675,19 @@
           "points": null,
           "nflTeam": "PIT",
           "nflOpponent": "BAL",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 2,
+                "name": "Big Reputation ",
+                "logo": "data/williams-multiverse/team-logos/ff5bc13f2cd80a1a738fe3c4be4b9611967a0f556300460c1f44ffa34a7fc6bb.svg"
+              },
+              "slot": "BE",
+              "points": null,
+              "nflTeam": "PIT",
+              "nflOpponent": null
+            }
+          ]
         },
         {
           "gameState": "upcoming",
@@ -735,7 +747,8 @@
             11,
             12,
             13,
-            14
+            14,
+            15
           ],
           "evidence": [
             "current_roster",
@@ -2455,9 +2468,9 @@
     }
   ],
   "career": {
-    "weeks": 46,
-    "points": 478.2,
-    "average": 10.4,
+    "weeks": 47,
+    "points": 482.7,
+    "average": 10.27,
     "high": {
       "season": 2025,
       "week": 6,

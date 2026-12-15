@@ -6,11 +6,33 @@
       "teamBId": 11,
       "summary": {
         "wins": 1,
-        "losses": 2,
+        "losses": 3,
         "ties": 0,
-        "total": 3
+        "total": 4
       },
       "rows": [
+        {
+          "season": 2026,
+          "week": 14,
+          "teamAId": 6,
+          "teamBId": 11,
+          "teamA": {
+            "teamId": 6,
+            "name": "Chicago Crew",
+            "logo": "data/williams-multiverse/team-logos/372fb2c8406c3a4d2aab0263b58f6290fbe2aa569fc754db92526fd7d5a5ba01.webp"
+          },
+          "teamB": {
+            "teamId": 11,
+            "name": "Noodles",
+            "logo": "data/williams-multiverse/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+          },
+          "teamAScore": 72.56,
+          "teamBScore": 125.08,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
         {
           "season": 2026,
           "week": 3,
@@ -85,9 +107,9 @@
       "seasonSummaries": {
         "2026": {
           "wins": 0,
-          "losses": 1,
+          "losses": 2,
           "ties": 0,
-          "total": 1
+          "total": 2
         },
         "2025": {
           "wins": 1,
@@ -98,9 +120,9 @@
       },
       "regularSummary": {
         "wins": 1,
-        "losses": 2,
+        "losses": 3,
         "ties": 0,
-        "total": 3
+        "total": 4
       },
       "playoffSummary": {
         "wins": 0,
@@ -113,12 +135,34 @@
       "teamAId": 11,
       "teamBId": 6,
       "summary": {
-        "wins": 2,
+        "wins": 3,
         "losses": 1,
         "ties": 0,
-        "total": 3
+        "total": 4
       },
       "rows": [
+        {
+          "season": 2026,
+          "week": 14,
+          "teamAId": 11,
+          "teamBId": 6,
+          "teamA": {
+            "teamId": 11,
+            "name": "Noodles",
+            "logo": "data/williams-multiverse/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+          },
+          "teamB": {
+            "teamId": 6,
+            "name": "Chicago Crew",
+            "logo": "data/williams-multiverse/team-logos/372fb2c8406c3a4d2aab0263b58f6290fbe2aa569fc754db92526fd7d5a5ba01.webp"
+          },
+          "teamAScore": 125.08,
+          "teamBScore": 72.56,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
         {
           "season": 2026,
           "week": 3,
@@ -192,10 +236,10 @@
       ],
       "seasonSummaries": {
         "2026": {
-          "wins": 1,
+          "wins": 2,
           "losses": 0,
           "ties": 0,
-          "total": 1
+          "total": 2
         },
         "2025": {
           "wins": 1,
@@ -205,10 +249,10 @@
         }
       },
       "regularSummary": {
-        "wins": 2,
+        "wins": 3,
         "losses": 1,
         "ties": 0,
-        "total": 3
+        "total": 4
       },
       "playoffSummary": {
         "wins": 0,
@@ -224,11 +268,33 @@
       "teamBId": 11,
       "summary": {
         "wins": 13,
-        "losses": 14,
+        "losses": 15,
         "ties": 0,
-        "total": 27
+        "total": 28
       },
       "rows": [
+        {
+          "season": 2026,
+          "week": 14,
+          "teamAId": 6,
+          "teamBId": 11,
+          "teamA": {
+            "teamId": 6,
+            "name": "Chicago Crew",
+            "logo": "data/williams-multiverse/team-logos/372fb2c8406c3a4d2aab0263b58f6290fbe2aa569fc754db92526fd7d5a5ba01.webp"
+          },
+          "teamB": {
+            "teamId": 11,
+            "name": "Noodles",
+            "logo": "data/williams-multiverse/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+          },
+          "teamAScore": 72.56,
+          "teamBScore": 125.08,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
         {
           "season": 2026,
           "week": 13,
@@ -831,9 +897,9 @@
       "seasonSummaries": {
         "2026": {
           "wins": 5,
-          "losses": 8,
+          "losses": 9,
           "ties": 0,
-          "total": 13
+          "total": 14
         },
         "2025": {
           "wins": 8,
@@ -847,12 +913,34 @@
       "teamAId": 11,
       "teamBId": 6,
       "summary": {
-        "wins": 14,
+        "wins": 15,
         "losses": 13,
         "ties": 0,
-        "total": 27
+        "total": 28
       },
       "rows": [
+        {
+          "season": 2026,
+          "week": 14,
+          "teamAId": 11,
+          "teamBId": 6,
+          "teamA": {
+            "teamId": 11,
+            "name": "Noodles",
+            "logo": "data/williams-multiverse/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+          },
+          "teamB": {
+            "teamId": 6,
+            "name": "Chicago Crew",
+            "logo": "data/williams-multiverse/team-logos/372fb2c8406c3a4d2aab0263b58f6290fbe2aa569fc754db92526fd7d5a5ba01.webp"
+          },
+          "teamAScore": 125.08,
+          "teamBScore": 72.56,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
         {
           "season": 2026,
           "week": 13,
@@ -1454,10 +1542,10 @@
       ],
       "seasonSummaries": {
         "2026": {
-          "wins": 8,
+          "wins": 9,
           "losses": 5,
           "ties": 0,
-          "total": 13
+          "total": 14
         },
         "2025": {
           "wins": 6,

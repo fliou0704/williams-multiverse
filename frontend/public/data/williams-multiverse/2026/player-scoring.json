@@ -15,7 +15,8 @@
     11,
     12,
     13,
-    14
+    14,
+    15
   ],
   "source": "kona_playercard actual statSplitTypeId=1, statSourceId=0",
   "coverage": {
@@ -36,7 +37,7 @@
       "position": "WR",
       "nflTeam": "PIT",
       "pointsByWeek": {
-        "14": 0.0,
+        "14": 5.6,
         "13": 1.3,
         "12": 6.8,
         "11": 10.0,
@@ -4790,7 +4791,7 @@
       "position": "RB",
       "nflTeam": "JAX",
       "pointsByWeek": {
-        "14": 2.6,
+        "14": 13.9,
         "13": 0.0,
         "12": 0.0,
         "11": 8.3,
@@ -8268,7 +8269,7 @@
       "position": "QB",
       "nflTeam": "JAX",
       "pointsByWeek": {
-        "14": -3.24,
+        "14": 7.2,
         "13": 10.56,
         "12": 16.42,
         "11": 12.74,
@@ -10252,7 +10253,7 @@
       "position": "RB",
       "nflTeam": "PIT",
       "pointsByWeek": {
-        "14": -0.2,
+        "14": 4.5,
         "13": 0.3,
         "12": 6.4,
         "11": 7.4,
@@ -13978,7 +13979,7 @@
       "position": "D/ST",
       "nflTeam": "PIT",
       "pointsByWeek": {
-        "14": 11.0,
+        "14": 4.0,
         "13": 8.0,
         "12": 26.0,
         "11": 7.0,
@@ -14942,7 +14943,7 @@
       "position": "TE",
       "nflTeam": "JAX",
       "pointsByWeek": {
-        "14": 0.0,
+        "14": 2.7,
         "13": 3.0,
         "12": 1.3,
         "11": 0.0,
@@ -16442,7 +16443,7 @@
       "position": "K",
       "nflTeam": "JAX",
       "pointsByWeek": {
-        "14": 3.0,
+        "14": 9.0,
         "13": 3.0,
         "12": 15.0,
         "11": 13.0,
@@ -17024,7 +17025,7 @@
       "position": "RB",
       "nflTeam": "DEN / JAX",
       "pointsByWeek": {
-        "14": 2.5,
+        "14": 10.7,
         "12": 0.0,
         "11": 0.0,
         "9": 3.2,
@@ -17716,7 +17717,7 @@
       "position": "WR",
       "nflTeam": "JAX",
       "pointsByWeek": {
-        "14": 1.8,
+        "14": 23.8,
         "13": 17.3,
         "12": 12.0,
         "11": 12.5,
@@ -18520,7 +18521,7 @@
       "position": "WR",
       "nflTeam": "JAX",
       "pointsByWeek": {
-        "14": 0.0,
+        "14": 9.9,
         "13": 3.5,
         "12": 10.8,
         "11": 7.4,
@@ -18988,7 +18989,7 @@
       "position": "WR",
       "nflTeam": "PIT",
       "pointsByWeek": {
-        "14": 0.0,
+        "14": 12.1,
         "13": 9.9,
         "12": 12.6,
         "11": 1.2,
@@ -19264,7 +19265,7 @@
       "position": "WR",
       "nflTeam": "JAX",
       "pointsByWeek": {
-        "14": 0.0,
+        "14": 2.0,
         "13": 0.0,
         "12": 1.7,
         "11": 8.8,
@@ -19368,7 +19369,7 @@
       "position": "RB",
       "nflTeam": "PIT",
       "pointsByWeek": {
-        "14": 0.7,
+        "14": 9.4,
         "13": 11.7,
         "12": 5.6,
         "11": 4.9,
@@ -20464,7 +20465,7 @@
       "position": "TE",
       "nflTeam": "PIT",
       "pointsByWeek": {
-        "14": 0.0,
+        "14": 1.6,
         "13": 6.4,
         "12": 0.0,
         "11": 5.2,
@@ -21640,7 +21641,7 @@
       "position": "K",
       "nflTeam": "PIT",
       "pointsByWeek": {
-        "14": 3.0,
+        "14": 11.0,
         "13": 7.0,
         "12": 10.0,
         "11": 13.0,
@@ -23320,7 +23321,7 @@
       "position": "WR",
       "nflTeam": "PIT",
       "pointsByWeek": {
-        "14": 0.0,
+        "14": 1.7,
         "13": 4.9,
         "12": 1.7,
         "11": 0.0,
@@ -24878,7 +24879,7 @@
       "position": "TE",
       "nflTeam": "PIT",
       "pointsByWeek": {
-        "14": 3.2,
+        "14": 9.2,
         "13": 12.8,
         "12": 1.1,
         "11": 9.0,
@@ -25544,7 +25545,7 @@
       "position": "QB",
       "nflTeam": "PIT",
       "pointsByWeek": {
-        "14": 1.28,
+        "14": 7.84,
         "13": 13.64,
         "12": 9.68,
         "11": 0.0,
@@ -26599,6 +26600,12 @@
       "away": "IND"
     },
     {
+      "week": 15,
+      "kickoff": 1797789600000,
+      "home": "TEN",
+      "away": "IND"
+    },
+    {
       "week": 1,
       "kickoff": 1789431300000,
       "home": "KC",
@@ -26669,6 +26676,12 @@
       "kickoff": 1797184800000,
       "home": "CIN",
       "away": "KC"
+    },
+    {
+      "week": 15,
+      "kickoff": 1797902100000,
+      "home": "KC",
+      "away": "NE"
     },
     {
       "week": 1,
@@ -26743,6 +26756,12 @@
       "away": "LAC"
     },
     {
+      "week": 15,
+      "kickoff": 1797801900000,
+      "home": "LV",
+      "away": "DEN"
+    },
+    {
       "week": 1,
       "kickoff": 1789086900000,
       "home": "LAR",
@@ -26809,6 +26828,12 @@
       "away": "LAR"
     },
     {
+      "week": 15,
+      "kickoff": 1797801900000,
+      "home": "LAR",
+      "away": "DAL"
+    },
+    {
       "week": 2,
       "kickoff": 1789935900000,
       "home": "SF",
@@ -26867,6 +26892,12 @@
       "kickoff": 1797184800000,
       "home": "MIA",
       "away": "CHI"
+    },
+    {
+      "week": 15,
+      "kickoff": 1797789600000,
+      "home": "GB",
+      "away": "MIA"
     },
     {
       "week": 1,
@@ -26933,6 +26964,12 @@
       "kickoff": 1796951700000,
       "home": "NE",
       "away": "MIN"
+    },
+    {
+      "week": 15,
+      "kickoff": 1797816000000,
+      "home": "MIN",
+      "away": "DET"
     },
     {
       "week": 1,
@@ -27061,6 +27098,12 @@
       "away": "NO"
     },
     {
+      "week": 15,
+      "kickoff": 1797789600000,
+      "home": "TB",
+      "away": "NO"
+    },
+    {
       "week": 1,
       "kickoff": 1789345200000,
       "home": "NYG",
@@ -27121,6 +27164,12 @@
       "away": "NYG"
     },
     {
+      "week": 15,
+      "kickoff": 1797789600000,
+      "home": "NYG",
+      "away": "CLE"
+    },
+    {
       "week": 1,
       "kickoff": 1789318800000,
       "home": "TEN",
@@ -27167,6 +27216,12 @@
       "kickoff": 1797184800000,
       "home": "NYJ",
       "away": "DEN"
+    },
+    {
+      "week": 15,
+      "kickoff": 1797800700000,
+      "home": "ARI",
+      "away": "NYJ"
     },
     {
       "week": 1,
@@ -27227,6 +27282,12 @@
       "kickoff": 1796591100000,
       "home": "ARI",
       "away": "PHI"
+    },
+    {
+      "week": 15,
+      "kickoff": 1797717600000,
+      "home": "PHI",
+      "away": "SEA"
     },
     {
       "week": 1,
@@ -27331,6 +27392,12 @@
       "away": "PIT"
     },
     {
+      "week": 15,
+      "kickoff": 1797789600000,
+      "home": "PIT",
+      "away": "BAL"
+    },
+    {
       "week": 3,
       "kickoff": 1790528400000,
       "home": "BUF",
@@ -27365,6 +27432,12 @@
       "kickoff": 1796580000000,
       "home": "TB",
       "away": "LAC"
+    },
+    {
+      "week": 15,
+      "kickoff": 1797556500000,
+      "home": "LAC",
+      "away": "SF"
     },
     {
       "week": 4,
@@ -27511,6 +27584,12 @@
       "away": "HOU"
     },
     {
+      "week": 15,
+      "kickoff": 1797789600000,
+      "home": "WSH",
+      "away": "ATL"
+    },
+    {
       "week": 1,
       "kickoff": 1789318800000,
       "home": "CAR",
@@ -27551,6 +27630,12 @@
       "kickoff": 1795370400000,
       "home": "CAR",
       "away": "BAL"
+    },
+    {
+      "week": 15,
+      "kickoff": 1797789600000,
+      "home": "CAR",
+      "away": "CIN"
     },
     {
       "week": 1,
@@ -27598,6 +27683,12 @@
       "week": 13,
       "kickoff": 1796580000000,
       "home": "CHI",
+      "away": "JAX"
+    },
+    {
+      "week": 15,
+      "kickoff": 1797789600000,
+      "home": "HOU",
       "away": "JAX"
     },
     {
@@ -27713,6 +27804,12 @@
       "kickoff": 1797211200000,
       "home": "GB",
       "away": "BUF"
+    },
+    {
+      "week": 15,
+      "kickoff": 1797729600000,
+      "home": "BUF",
+      "away": "CHI"
     },
     {
       "week": 5,

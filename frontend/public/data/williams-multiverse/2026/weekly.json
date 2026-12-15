@@ -3,69 +3,67 @@
   "season": 2026,
   "allPlay": {
     "1": {
-      "wins": 45,
-      "losses": 98,
+      "wins": 49,
+      "losses": 105,
       "ties": 0
     },
     "2": {
-      "wins": 70,
-      "losses": 73,
+      "wins": 71,
+      "losses": 83,
       "ties": 0
     },
     "3": {
-      "wins": 49,
-      "losses": 94,
+      "wins": 59,
+      "losses": 95,
       "ties": 0
     },
     "4": {
-      "wins": 77,
+      "wins": 88,
       "losses": 66,
       "ties": 0
     },
     "5": {
-      "wins": 85,
-      "losses": 58,
+      "wins": 87,
+      "losses": 67,
       "ties": 0
     },
     "6": {
       "wins": 44,
-      "losses": 99,
+      "losses": 110,
       "ties": 0
     },
     "7": {
-      "wins": 94,
-      "losses": 49,
+      "wins": 100,
+      "losses": 54,
       "ties": 0
     },
     "8": {
-      "wins": 78,
-      "losses": 65,
+      "wins": 83,
+      "losses": 71,
       "ties": 0
     },
     "9": {
-      "wins": 92,
-      "losses": 51,
+      "wins": 100,
+      "losses": 54,
       "ties": 0
     },
     "10": {
-      "wins": 90,
-      "losses": 53,
+      "wins": 93,
+      "losses": 61,
       "ties": 0
     },
     "11": {
-      "wins": 57,
-      "losses": 86,
+      "wins": 64,
+      "losses": 90,
       "ties": 0
     },
     "12": {
-      "wins": 77,
-      "losses": 66,
+      "wins": 86,
+      "losses": 68,
       "ties": 0
     }
   },
-  "excludedAllPlayWeeks": [
-    14
-  ],
+  "excludedAllPlayWeeks": [],
   "weeks": {
     "1": {
       "week": 1,
@@ -2199,6 +2197,163 @@
           "count": 3
         }
       ]
+    },
+    "14": {
+      "week": 14,
+      "phase": "regular",
+      "topTeam": {
+        "teamId": 4,
+        "points": 153.14,
+        "rank": 1
+      },
+      "leaderboard": [
+        {
+          "teamId": 4,
+          "points": 153.14,
+          "rank": 1
+        },
+        {
+          "teamId": 3,
+          "points": 131.68,
+          "rank": 2
+        },
+        {
+          "teamId": 12,
+          "points": 130.78,
+          "rank": 3
+        },
+        {
+          "teamId": 9,
+          "points": 125.98,
+          "rank": 4
+        },
+        {
+          "teamId": 11,
+          "points": 125.08,
+          "rank": 5
+        },
+        {
+          "teamId": 7,
+          "points": 123.64,
+          "rank": 6
+        },
+        {
+          "teamId": 8,
+          "points": 118.68,
+          "rank": 7
+        },
+        {
+          "teamId": 1,
+          "points": 103.7,
+          "rank": 8
+        },
+        {
+          "teamId": 10,
+          "points": 103.26,
+          "rank": 9
+        },
+        {
+          "teamId": 5,
+          "points": 103.1,
+          "rank": 10
+        },
+        {
+          "teamId": 2,
+          "points": 93.54,
+          "rank": 11
+        },
+        {
+          "teamId": 6,
+          "points": 72.56,
+          "rank": 12
+        }
+      ],
+      "topPlayers": [
+        {
+          "playerId": 4430878,
+          "name": "Jaxon Smith-Njigba",
+          "slot": "WR",
+          "nflTeam": "SEA",
+          "position": "WR",
+          "points": 42.1,
+          "nflOpponent": "NYG",
+          "teamId": 7,
+          "bench": false
+        },
+        {
+          "playerId": 4241416,
+          "name": "Chuba Hubbard",
+          "slot": "RB",
+          "nflTeam": "CAR",
+          "position": "RB",
+          "points": 39.5,
+          "nflOpponent": "NO",
+          "teamId": 4,
+          "bench": false
+        },
+        {
+          "playerId": 3918298,
+          "name": "Josh Allen",
+          "slot": "QB",
+          "nflTeam": "BUF",
+          "position": "QB",
+          "points": 35.14,
+          "nflOpponent": "GB",
+          "teamId": 2,
+          "bench": false
+        },
+        {
+          "playerId": 4038941,
+          "name": "Justin Herbert",
+          "slot": "QB",
+          "nflTeam": "LAC",
+          "position": "QB",
+          "points": 32.58,
+          "nflOpponent": "LV",
+          "teamId": 11,
+          "bench": false
+        },
+        {
+          "playerId": 4426388,
+          "name": "Jameson Williams",
+          "slot": "WR",
+          "nflTeam": "DET",
+          "position": "WR",
+          "points": 31.5,
+          "nflOpponent": "TEN",
+          "teamId": 3,
+          "bench": false
+        }
+      ],
+      "awards": [
+        {
+          "id": "2026-14-1-5",
+          "match": {
+            "week": 14,
+            "homeTeamId": 1,
+            "awayTeamId": 5,
+            "homeScore": 103.7,
+            "awayScore": 103.1,
+            "status": "final",
+            "winnerTeamId": 1,
+            "bracket": "regular",
+            "phase": "regular",
+            "roundLabel": null,
+            "isPlayoff": false,
+            "isBye": false
+          },
+          "labels": [
+            "Closest Matchup"
+          ]
+        }
+      ],
+      "stories": [
+        {
+          "teamId": 4,
+          "kind": "streak",
+          "count": 5
+        }
+      ]
     }
   },
   "previews": {
@@ -2215,11 +2370,8 @@
     "11": {},
     "12": {},
     "13": {},
-    "14": {
-      "2026-14-7-10": [
-        "Top Two Showdown"
-      ]
-    }
+    "14": {},
+    "15": {}
   },
   "rules": {
     "topTwo": "Requires unique first and second scores; ambiguous ties omitted.",

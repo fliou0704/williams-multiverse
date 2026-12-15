@@ -22,7 +22,7 @@
       "team": "JAX"
     }
   },
-  "metadataGeneratedAt": "2026-12-15T01:54:31.086257+00:00",
+  "metadataGeneratedAt": "2026-12-15T21:51:36.795718+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -47,9 +47,9 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 12,
+        "weeks": 13,
         "points": 156.1,
-        "average": 13.01,
+        "average": 12.01,
         "high": {
           "season": 2026,
           "week": 5,
@@ -613,7 +613,7 @@
           ]
         },
         {
-          "gameState": "upcoming",
+          "gameState": "did_not_play",
           "nflStats": {
             "passAttempts": null,
             "passYards": null,
@@ -636,8 +636,8 @@
           },
           "season": 2026,
           "week": 14,
-          "fantasyStatus": "live",
-          "status": "upcoming",
+          "fantasyStatus": "final",
+          "status": "final",
           "points": 0.0,
           "nflTeam": "JAX",
           "nflOpponent": "PIT",
@@ -665,7 +665,19 @@
           "points": null,
           "nflTeam": "JAX",
           "nflOpponent": "HOU",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 1,
+                "name": "Cyclocorum",
+                "logo": "data/williams-multiverse/team-logos/9ea394434ced53bd31a924b50ee9d861410095ab1dcf973b7a0f311de529fec7.webp"
+              },
+              "slot": "IR",
+              "points": null,
+              "nflTeam": "JAX",
+              "nflOpponent": null
+            }
+          ]
         },
         {
           "gameState": "upcoming",
@@ -725,7 +737,8 @@
             11,
             12,
             13,
-            14
+            14,
+            15
           ],
           "evidence": [
             "current_roster",
@@ -1451,9 +1464,9 @@
     }
   ],
   "career": {
-    "weeks": 29,
+    "weeks": 30,
     "points": 340.8,
-    "average": 11.75,
+    "average": 11.36,
     "high": {
       "season": 2026,
       "week": 5,

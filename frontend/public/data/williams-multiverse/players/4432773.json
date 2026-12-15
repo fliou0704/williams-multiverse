@@ -22,7 +22,7 @@
       "team": "JAX"
     }
   },
-  "metadataGeneratedAt": "2026-12-15T01:54:31.086257+00:00",
+  "metadataGeneratedAt": "2026-12-15T21:51:36.795718+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -47,9 +47,9 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 12,
-        "points": 50.1,
-        "average": 4.18,
+        "weeks": 13,
+        "points": 52.1,
+        "average": 4.01,
         "high": {
           "season": 2026,
           "week": 4,
@@ -63,8 +63,8 @@
         "points": 0,
         "fppg": null,
         "nflStats": {
-          "receptions": 15.0,
-          "recYards": 171.0,
+          "receptions": 16.0,
+          "recYards": 181.0,
           "recTD": 3.0,
           "rushYards": 0
         },
@@ -622,8 +622,8 @@
             "rushAttempts": 0,
             "rushYards": 0,
             "rushTD": 0,
-            "receptions": 0,
-            "recYards": 0,
+            "receptions": 1.0,
+            "recYards": 10.0,
             "recTD": 0,
             "fgMade": 0,
             "fgAttempts": 0,
@@ -636,9 +636,9 @@
           },
           "season": 2026,
           "week": 14,
-          "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": 0.0,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 2.0,
           "nflTeam": "JAX",
           "nflOpponent": "PIT",
           "rosters": [
@@ -649,7 +649,7 @@
                 "logo": "data/williams-multiverse/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
               },
               "slot": "BE",
-              "points": 0.0,
+              "points": 2.0,
               "nflTeam": "JAX",
               "nflOpponent": "PIT"
             }
@@ -665,7 +665,19 @@
           "points": null,
           "nflTeam": "JAX",
           "nflOpponent": "HOU",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 11,
+                "name": "Noodles",
+                "logo": "data/williams-multiverse/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+              },
+              "slot": "BE",
+              "points": null,
+              "nflTeam": "JAX",
+              "nflOpponent": null
+            }
+          ]
         },
         {
           "gameState": "upcoming",
@@ -725,7 +737,8 @@
             11,
             12,
             13,
-            14
+            14,
+            15
           ],
           "evidence": [
             "current_roster",
@@ -2488,9 +2501,9 @@
     }
   ],
   "career": {
-    "weeks": 46,
-    "points": 472.9,
-    "average": 10.28,
+    "weeks": 47,
+    "points": 474.9,
+    "average": 10.1,
     "high": {
       "season": 2024,
       "week": 15,

@@ -5,12 +5,34 @@
       "teamAId": 4,
       "teamBId": 8,
       "summary": {
-        "wins": 2,
+        "wins": 3,
         "losses": 3,
         "ties": 0,
-        "total": 5
+        "total": 6
       },
       "rows": [
+        {
+          "season": 2026,
+          "week": 14,
+          "teamAId": 4,
+          "teamBId": 8,
+          "teamA": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamB": {
+            "teamId": 8,
+            "name": "It's a Loaf Story",
+            "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+          },
+          "teamAScore": 153.14,
+          "teamBScore": 118.68,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
         {
           "season": 2026,
           "week": 3,
@@ -129,10 +151,10 @@
       ],
       "seasonSummaries": {
         "2026": {
-          "wins": 1,
+          "wins": 2,
           "losses": 0,
           "ties": 0,
-          "total": 1
+          "total": 2
         },
         "2025": {
           "wins": 1,
@@ -148,10 +170,10 @@
         }
       },
       "regularSummary": {
-        "wins": 2,
+        "wins": 3,
         "losses": 3,
         "ties": 0,
-        "total": 5
+        "total": 6
       },
       "playoffSummary": {
         "wins": 0,
@@ -165,11 +187,33 @@
       "teamBId": 4,
       "summary": {
         "wins": 3,
-        "losses": 2,
+        "losses": 3,
         "ties": 0,
-        "total": 5
+        "total": 6
       },
       "rows": [
+        {
+          "season": 2026,
+          "week": 14,
+          "teamAId": 8,
+          "teamBId": 4,
+          "teamA": {
+            "teamId": 8,
+            "name": "It's a Loaf Story",
+            "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+          },
+          "teamB": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamAScore": 118.68,
+          "teamBScore": 153.14,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
         {
           "season": 2026,
           "week": 3,
@@ -289,9 +333,9 @@
       "seasonSummaries": {
         "2026": {
           "wins": 0,
-          "losses": 1,
+          "losses": 2,
           "ties": 0,
-          "total": 1
+          "total": 2
         },
         "2025": {
           "wins": 1,
@@ -308,9 +352,9 @@
       },
       "regularSummary": {
         "wins": 3,
-        "losses": 2,
+        "losses": 3,
         "ties": 0,
-        "total": 5
+        "total": 6
       },
       "playoffSummary": {
         "wins": 0,
@@ -325,12 +369,34 @@
       "teamAId": 4,
       "teamBId": 8,
       "summary": {
-        "wins": 22,
+        "wins": 23,
         "losses": 19,
         "ties": 0,
-        "total": 41
+        "total": 42
       },
       "rows": [
+        {
+          "season": 2026,
+          "week": 14,
+          "teamAId": 4,
+          "teamBId": 8,
+          "teamA": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamB": {
+            "teamId": 8,
+            "name": "It's a Loaf Story",
+            "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+          },
+          "teamAScore": 153.14,
+          "teamBScore": 118.68,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
         {
           "season": 2026,
           "week": 13,
@@ -1241,10 +1307,10 @@
       ],
       "seasonSummaries": {
         "2026": {
-          "wins": 8,
+          "wins": 9,
           "losses": 5,
           "ties": 0,
-          "total": 13
+          "total": 14
         },
         "2025": {
           "wins": 6,
@@ -1265,11 +1331,33 @@
       "teamBId": 4,
       "summary": {
         "wins": 19,
-        "losses": 22,
+        "losses": 23,
         "ties": 0,
-        "total": 41
+        "total": 42
       },
       "rows": [
+        {
+          "season": 2026,
+          "week": 14,
+          "teamAId": 8,
+          "teamBId": 4,
+          "teamA": {
+            "teamId": 8,
+            "name": "It's a Loaf Story",
+            "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+          },
+          "teamB": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamAScore": 118.68,
+          "teamBScore": 153.14,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
         {
           "season": 2026,
           "week": 13,
@@ -2181,9 +2269,9 @@
       "seasonSummaries": {
         "2026": {
           "wins": 5,
-          "losses": 8,
+          "losses": 9,
           "ties": 0,
-          "total": 13
+          "total": 14
         },
         "2025": {
           "wins": 8,

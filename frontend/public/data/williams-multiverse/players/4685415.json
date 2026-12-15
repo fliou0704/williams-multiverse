@@ -22,7 +22,7 @@
       "team": "JAX"
     }
   },
-  "metadataGeneratedAt": "2026-12-15T01:54:31.086257+00:00",
+  "metadataGeneratedAt": "2026-12-15T21:51:36.795718+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -47,9 +47,9 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 12,
+        "weeks": 13,
         "points": 31.2,
-        "average": 2.6,
+        "average": 2.4,
         "high": {
           "season": 2026,
           "week": 6,
@@ -497,15 +497,15 @@
             "fgAttempts": 0,
             "extraPoints": 0,
             "sacks": 0,
-            "defInterceptions": 0,
+            "defInterceptions": 1.0,
             "fumbleRecoveries": 0,
             "defTD": 0,
             "pointsAllowed": 0
           },
           "season": 2026,
           "week": 14,
-          "fantasyStatus": "live",
-          "status": "upcoming",
+          "fantasyStatus": "final",
+          "status": "final",
           "points": 0.0,
           "nflTeam": "JAX",
           "nflOpponent": "PIT",
@@ -1369,9 +1369,9 @@
     }
   ],
   "career": {
-    "weeks": 29,
+    "weeks": 30,
     "points": 95.0,
-    "average": 3.28,
+    "average": 3.17,
     "high": {
       "season": 2025,
       "week": 7,

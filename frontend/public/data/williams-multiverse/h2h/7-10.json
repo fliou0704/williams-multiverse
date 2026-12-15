@@ -5,12 +5,34 @@
       "teamAId": 7,
       "teamBId": 10,
       "summary": {
-        "wins": 4,
+        "wins": 5,
         "losses": 0,
         "ties": 0,
-        "total": 4
+        "total": 5
       },
       "rows": [
+        {
+          "season": 2026,
+          "week": 14,
+          "teamAId": 7,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 7,
+            "name": "Danny Dime Bags",
+            "logo": "data/williams-multiverse/team-logos/61db5face7900d10a3ba4caffee75eb090ae36309720142fe58329ceab68599d.svg"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 123.64,
+          "teamBScore": 103.26,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
         {
           "season": 2026,
           "week": 3,
@@ -107,10 +129,10 @@
       ],
       "seasonSummaries": {
         "2026": {
-          "wins": 1,
+          "wins": 2,
           "losses": 0,
           "ties": 0,
-          "total": 1
+          "total": 2
         },
         "2025": {
           "wins": 2,
@@ -126,10 +148,10 @@
         }
       },
       "regularSummary": {
-        "wins": 4,
+        "wins": 5,
         "losses": 0,
         "ties": 0,
-        "total": 4
+        "total": 5
       },
       "playoffSummary": {
         "wins": 0,
@@ -143,11 +165,33 @@
       "teamBId": 7,
       "summary": {
         "wins": 0,
-        "losses": 4,
+        "losses": 5,
         "ties": 0,
-        "total": 4
+        "total": 5
       },
       "rows": [
+        {
+          "season": 2026,
+          "week": 14,
+          "teamAId": 10,
+          "teamBId": 7,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 7,
+            "name": "Danny Dime Bags",
+            "logo": "data/williams-multiverse/team-logos/61db5face7900d10a3ba4caffee75eb090ae36309720142fe58329ceab68599d.svg"
+          },
+          "teamAScore": 103.26,
+          "teamBScore": 123.64,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
         {
           "season": 2026,
           "week": 3,
@@ -245,9 +289,9 @@
       "seasonSummaries": {
         "2026": {
           "wins": 0,
-          "losses": 1,
+          "losses": 2,
           "ties": 0,
-          "total": 1
+          "total": 2
         },
         "2025": {
           "wins": 0,
@@ -264,9 +308,9 @@
       },
       "regularSummary": {
         "wins": 0,
-        "losses": 4,
+        "losses": 5,
         "ties": 0,
-        "total": 4
+        "total": 5
       },
       "playoffSummary": {
         "wins": 0,
@@ -281,12 +325,34 @@
       "teamAId": 7,
       "teamBId": 10,
       "summary": {
-        "wins": 22,
+        "wins": 23,
         "losses": 19,
         "ties": 0,
-        "total": 41
+        "total": 42
       },
       "rows": [
+        {
+          "season": 2026,
+          "week": 14,
+          "teamAId": 7,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 7,
+            "name": "Danny Dime Bags",
+            "logo": "data/williams-multiverse/team-logos/61db5face7900d10a3ba4caffee75eb090ae36309720142fe58329ceab68599d.svg"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 123.64,
+          "teamBScore": 103.26,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
         {
           "season": 2026,
           "week": 13,
@@ -1197,10 +1263,10 @@
       ],
       "seasonSummaries": {
         "2026": {
-          "wins": 6,
+          "wins": 7,
           "losses": 7,
           "ties": 0,
-          "total": 13
+          "total": 14
         },
         "2025": {
           "wins": 9,
@@ -1221,11 +1287,33 @@
       "teamBId": 7,
       "summary": {
         "wins": 19,
-        "losses": 22,
+        "losses": 23,
         "ties": 0,
-        "total": 41
+        "total": 42
       },
       "rows": [
+        {
+          "season": 2026,
+          "week": 14,
+          "teamAId": 10,
+          "teamBId": 7,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 7,
+            "name": "Danny Dime Bags",
+            "logo": "data/williams-multiverse/team-logos/61db5face7900d10a3ba4caffee75eb090ae36309720142fe58329ceab68599d.svg"
+          },
+          "teamAScore": 103.26,
+          "teamBScore": 123.64,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
         {
           "season": 2026,
           "week": 13,
@@ -2137,9 +2225,9 @@
       "seasonSummaries": {
         "2026": {
           "wins": 7,
-          "losses": 6,
+          "losses": 7,
           "ties": 0,
-          "total": 13
+          "total": 14
         },
         "2025": {
           "wins": 5,

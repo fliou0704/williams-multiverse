@@ -22,7 +22,7 @@
       "team": "JAX"
     }
   },
-  "metadataGeneratedAt": "2026-12-15T01:54:31.086257+00:00",
+  "metadataGeneratedAt": "2026-12-15T21:51:36.795718+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -51,26 +51,26 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 12,
-        "points": 213.68,
-        "average": 17.81,
+        "weeks": 13,
+        "points": 220.88,
+        "average": 16.99,
         "high": {
           "season": 2026,
           "week": 6,
           "points": 27.34
         },
-        "starts": 12,
-        "starterPoints": 213.68
+        "starts": 13,
+        "starterPoints": 220.88
       },
       "seasonStats": {
-        "gp": 12,
-        "points": 213.68,
-        "fppg": 17.81,
+        "gp": 13,
+        "points": 220.88,
+        "fppg": 16.99,
         "nflStats": {
-          "passYards": 2992.0,
-          "passTD": 22.0,
-          "interceptions": 10.0,
-          "rushYards": 160.0,
+          "passYards": 3167.0,
+          "passTD": 23.0,
+          "interceptions": 11.0,
+          "rushYards": 162.0,
           "rushTD": 2.0
         },
         "participationComplete": true,
@@ -620,12 +620,12 @@
         {
           "gameState": "played",
           "nflStats": {
-            "passAttempts": 8.0,
-            "passYards": 19.0,
-            "passTD": 0,
-            "interceptions": 0,
-            "rushAttempts": 1.0,
-            "rushYards": -20.0,
+            "passAttempts": 28.0,
+            "passYards": 175.0,
+            "passTD": 1.0,
+            "interceptions": 1.0,
+            "rushAttempts": 7.0,
+            "rushYards": 2.0,
             "rushTD": 0,
             "receptions": 0,
             "recYards": 0,
@@ -641,9 +641,9 @@
           },
           "season": 2026,
           "week": 14,
-          "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": -3.24,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 7.2,
           "nflTeam": "JAX",
           "nflOpponent": "PIT",
           "rosters": [
@@ -654,7 +654,7 @@
                 "logo": "data/williams-multiverse/team-logos/9ea394434ced53bd31a924b50ee9d861410095ab1dcf973b7a0f311de529fec7.webp"
               },
               "slot": "QB",
-              "points": -3.24,
+              "points": 7.2,
               "nflTeam": "JAX",
               "nflOpponent": "PIT"
             }
@@ -670,7 +670,19 @@
           "points": null,
           "nflTeam": "JAX",
           "nflOpponent": "HOU",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 1,
+                "name": "Cyclocorum",
+                "logo": "data/williams-multiverse/team-logos/9ea394434ced53bd31a924b50ee9d861410095ab1dcf973b7a0f311de529fec7.webp"
+              },
+              "slot": "QB",
+              "points": null,
+              "nflTeam": "JAX",
+              "nflOpponent": null
+            }
+          ]
         },
         {
           "gameState": "upcoming",
@@ -730,7 +742,8 @@
             11,
             12,
             13,
-            14
+            14,
+            15
           ],
           "evidence": [
             "current_roster",
@@ -2445,15 +2458,15 @@
     }
   ],
   "career": {
-    "weeks": 46,
-    "points": 697.06,
-    "average": 15.15,
+    "weeks": 47,
+    "points": 704.26,
+    "average": 14.98,
     "high": {
       "season": 2025,
       "week": 15,
       "points": 44.3
     },
-    "starts": 13,
-    "starterPoints": 234.92
+    "starts": 14,
+    "starterPoints": 242.12
   }
 }
