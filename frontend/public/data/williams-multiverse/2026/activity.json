@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "season": 2026,
-  "generatedAt": "2026-12-15T21:51:27.342430+00:00",
+  "generatedAt": "2026-12-16T06:53:01.187799+00:00",
   "coverage": {
     "complete": false,
     "status": "likely_complete",
@@ -61,19 +61,19 @@
     "missingPlayerCount": 0,
     "failedCardPlayerCount": 0,
     "unknownPlayerNames": 0,
-    "sourceEventCount": 882,
+    "sourceEventCount": 886,
     "sourceUniqueCounts": {
-      "period": 882,
+      "period": 886,
       "playercard": 381
     },
-    "sourceAppearances": 1416,
-    "repeatedSourceIdAppearancesMerged": 534,
+    "sourceAppearances": 1428,
+    "repeatedSourceIdAppearancesMerged": 542,
     "overlappingSourceIds": 381,
     "playercardOnlyExecutedCounts": {},
     "executedPayloadConflictCount": 0,
     "excludedSourceCounts": {
       "FUTURE_ROSTER:EXECUTED": 56,
-      "ROSTER:EXECUTED": 422,
+      "ROSTER:EXECUTED": 426,
       "TRADE_DECLINE:EXECUTED": 1,
       "TRADE_PROPOSAL:CANCELED": 4,
       "TRADE_PROPOSAL:PENDING": 4,
