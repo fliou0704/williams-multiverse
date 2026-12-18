@@ -22,7 +22,7 @@
       "team": "GB"
     }
   },
-  "metadataGeneratedAt": "2026-12-16T06:53:13.035325+00:00",
+  "metadataGeneratedAt": "2026-12-18T14:57:19.932425+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -655,24 +655,12 @@
           "nflStats": {},
           "season": 2026,
           "week": 15,
-          "fantasyStatus": "upcoming",
+          "fantasyStatus": "live",
           "status": "upcoming",
           "points": null,
           "nflTeam": "GB",
           "nflOpponent": "MIA",
-          "rosters": [
-            {
-              "team": {
-                "teamId": 9,
-                "name": "Winding Way Up",
-                "logo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg"
-              },
-              "slot": "BE",
-              "points": null,
-              "nflTeam": "GB",
-              "nflOpponent": null
-            }
-          ]
+          "rosters": []
         },
         {
           "gameState": "upcoming",
@@ -732,23 +720,16 @@
             11,
             12,
             13,
-            14,
-            15
+            14
           ],
           "evidence": [
-            "current_roster",
             "draft",
+            "transaction",
             "weekly_roster"
           ]
         }
       ],
-      "rosterSnapshot": [
-        {
-          "teamId": 9,
-          "name": "Winding Way Up",
-          "logo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg"
-        }
-      ],
+      "rosterSnapshot": [],
       "rosterSnapshotLabel": "Current roster",
       "draft": [
         {
@@ -764,7 +745,22 @@
           "keeper": false
         }
       ],
-      "transactions": [],
+      "transactions": [
+        {
+          "type": "drop",
+          "timestamp": "2026-12-17T20:59:21.901000+00:00",
+          "timestampKind": "proposed",
+          "week": 15,
+          "fromTeams": [
+            {
+              "teamId": 9,
+              "name": "Winding Way Up",
+              "logo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg"
+            }
+          ],
+          "toTeams": []
+        }
+      ],
       "activityCoverage": {
         "status": "likely_complete",
         "limitation": "Counts verify quantities, not every historical detail. Historical acquisition counters differ for some boundary-period moves; discrepancies remain explicit. No failed claims, private member IDs, or inferred historical waiver priority are published."

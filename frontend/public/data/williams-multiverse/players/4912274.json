@@ -22,7 +22,7 @@
       "team": "DET"
     }
   },
-  "metadataGeneratedAt": "2026-12-16T06:53:13.035325+00:00",
+  "metadataGeneratedAt": "2026-12-18T14:57:19.932425+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -514,24 +514,12 @@
           "nflStats": {},
           "season": 2026,
           "week": 15,
-          "fantasyStatus": "upcoming",
+          "fantasyStatus": "live",
           "status": "upcoming",
           "points": null,
           "nflTeam": "DET",
           "nflOpponent": "MIN",
-          "rosters": [
-            {
-              "team": {
-                "teamId": 5,
-                "name": "Mr. Playground",
-                "logo": "data/williams-multiverse/team-logos/1c4929a3c604bf3af64a7bb2428e77fb93c559b6cfb4cae2951f6ce8c73a3218.svg"
-              },
-              "slot": "BE",
-              "points": null,
-              "nflTeam": "DET",
-              "nflOpponent": null
-            }
-          ]
+          "rosters": []
         },
         {
           "gameState": "upcoming",
@@ -578,26 +566,32 @@
             "logo": "data/williams-multiverse/team-logos/1c4929a3c604bf3af64a7bb2428e77fb93c559b6cfb4cae2951f6ce8c73a3218.svg"
           },
           "weeks": [
-            14,
-            15
+            14
           ],
           "evidence": [
-            "current_roster",
             "transaction",
             "weekly_roster"
           ]
         }
       ],
-      "rosterSnapshot": [
-        {
-          "teamId": 5,
-          "name": "Mr. Playground",
-          "logo": "data/williams-multiverse/team-logos/1c4929a3c604bf3af64a7bb2428e77fb93c559b6cfb4cae2951f6ce8c73a3218.svg"
-        }
-      ],
+      "rosterSnapshot": [],
       "rosterSnapshotLabel": "Current roster",
       "draft": [],
       "transactions": [
+        {
+          "type": "drop",
+          "timestamp": "2026-12-16T12:37:58.599000+00:00",
+          "timestampKind": "proposed",
+          "week": 15,
+          "fromTeams": [
+            {
+              "teamId": 5,
+              "name": "Mr. Playground",
+              "logo": "data/williams-multiverse/team-logos/1c4929a3c604bf3af64a7bb2428e77fb93c559b6cfb4cae2951f6ce8c73a3218.svg"
+            }
+          ],
+          "toTeams": []
+        },
         {
           "type": "free_agent_add",
           "timestamp": "2026-12-13T12:52:01.955000+00:00",

@@ -22,7 +22,7 @@
       "team": "LA"
     }
   },
-  "metadataGeneratedAt": "2026-12-16T06:53:13.035325+00:00",
+  "metadataGeneratedAt": "2026-12-18T14:57:19.932425+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -499,12 +499,24 @@
           "nflStats": {},
           "season": 2026,
           "week": 15,
-          "fantasyStatus": "upcoming",
+          "fantasyStatus": "live",
           "status": "upcoming",
           "points": null,
           "nflTeam": "LAR",
           "nflOpponent": "DAL",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 9,
+                "name": "Winding Way Up",
+                "logo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg"
+              },
+              "slot": "TE",
+              "points": null,
+              "nflTeam": "LAR",
+              "nflOpponent": null
+            }
+          ]
         },
         {
           "gameState": "upcoming",
@@ -557,12 +569,47 @@
             "transaction",
             "weekly_roster"
           ]
+        },
+        {
+          "team": {
+            "teamId": 9,
+            "name": "Winding Way Up",
+            "logo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg"
+          },
+          "weeks": [
+            15
+          ],
+          "evidence": [
+            "current_roster",
+            "transaction",
+            "weekly_roster"
+          ]
         }
       ],
-      "rosterSnapshot": [],
+      "rosterSnapshot": [
+        {
+          "teamId": 9,
+          "name": "Winding Way Up",
+          "logo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg"
+        }
+      ],
       "rosterSnapshotLabel": "Current roster",
       "draft": [],
       "transactions": [
+        {
+          "type": "waiver_add",
+          "timestamp": "2026-12-16T08:12:49.754000+00:00",
+          "timestampKind": "processed",
+          "week": 15,
+          "fromTeams": [],
+          "toTeams": [
+            {
+              "teamId": 9,
+              "name": "Winding Way Up",
+              "logo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg"
+            }
+          ]
+        },
         {
           "type": "drop",
           "timestamp": "2026-11-11T19:32:51.858000+00:00",

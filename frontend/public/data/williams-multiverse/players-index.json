@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "metadataGeneratedAt": "2026-12-16T06:53:13.035325+00:00",
+  "metadataGeneratedAt": "2026-12-18T14:57:19.932425+00:00",
   "players": [
     {
       "espnId": -16025,
@@ -231,12 +231,13 @@
     {
       "espnId": 4429084,
       "entityType": "player",
-      "name": "Anthony Richardson",
+      "name": "Anthony Richardson Sr.",
       "position": "QB",
       "nflTeam": "IND",
       "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/wrddeyklfcgk9qybgofq",
       "logo": null,
       "seasons": [
+        2026,
         2024
       ],
       "path": "williams-multiverse/players/4429084.json"
@@ -2847,7 +2848,7 @@
       "entityType": "player",
       "name": "Jaydon Blue",
       "position": "RB",
-      "nflTeam": "PHI",
+      "nflTeam": "NO",
       "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/unb7f3lnt0ggohvovjpw",
       "logo": null,
       "seasons": [
@@ -4461,6 +4462,19 @@
       "path": "williams-multiverse/players/2576414.json"
     },
     {
+      "espnId": 4601080,
+      "entityType": "player",
+      "name": "Raheim Sanders",
+      "position": "RB",
+      "nflTeam": "CLE",
+      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ctackzywfc6vahyqwo4f",
+      "logo": null,
+      "seasons": [
+        2026
+      ],
+      "path": "williams-multiverse/players/4601080.json"
+    },
+    {
       "espnId": -16013,
       "entityType": "team_defense",
       "name": "Raiders D/ST",
@@ -4770,6 +4784,7 @@
       "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/wiarwjvy8p6bojlratp4",
       "logo": null,
       "seasons": [
+        2026,
         2025
       ],
       "path": "williams-multiverse/players/4430871.json"

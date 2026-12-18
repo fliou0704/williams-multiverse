@@ -22,7 +22,7 @@
       "team": "DEN"
     }
   },
-  "metadataGeneratedAt": "2026-12-16T06:53:13.035325+00:00",
+  "metadataGeneratedAt": "2026-12-18T14:57:19.932425+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -648,24 +648,12 @@
           "nflStats": {},
           "season": 2026,
           "week": 15,
-          "fantasyStatus": "upcoming",
+          "fantasyStatus": "live",
           "status": "upcoming",
           "points": null,
           "nflTeam": "NO",
           "nflOpponent": "TB",
-          "rosters": [
-            {
-              "team": {
-                "teamId": 7,
-                "name": "Danny Dime Bags",
-                "logo": "data/williams-multiverse/team-logos/61db5face7900d10a3ba4caffee75eb090ae36309720142fe58329ceab68599d.svg"
-              },
-              "slot": "BE",
-              "points": null,
-              "nflTeam": "NO",
-              "nflOpponent": null
-            }
-          ]
+          "rosters": []
         },
         {
           "gameState": "upcoming",
@@ -724,26 +712,32 @@
             11,
             12,
             13,
-            14,
-            15
+            14
           ],
           "evidence": [
-            "current_roster",
             "transaction",
             "weekly_roster"
           ]
         }
       ],
-      "rosterSnapshot": [
-        {
-          "teamId": 7,
-          "name": "Danny Dime Bags",
-          "logo": "data/williams-multiverse/team-logos/61db5face7900d10a3ba4caffee75eb090ae36309720142fe58329ceab68599d.svg"
-        }
-      ],
+      "rosterSnapshot": [],
       "rosterSnapshotLabel": "Current roster",
       "draft": [],
       "transactions": [
+        {
+          "type": "drop",
+          "timestamp": "2026-12-16T08:12:49.756000+00:00",
+          "timestampKind": "processed",
+          "week": 15,
+          "fromTeams": [
+            {
+              "teamId": 7,
+              "name": "Danny Dime Bags",
+              "logo": "data/williams-multiverse/team-logos/61db5face7900d10a3ba4caffee75eb090ae36309720142fe58329ceab68599d.svg"
+            }
+          ],
+          "toTeams": []
+        },
         {
           "type": "waiver_add",
           "timestamp": "2026-09-16T07:17:35.345000+00:00",

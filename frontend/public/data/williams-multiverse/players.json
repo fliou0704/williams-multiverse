@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T06:53:13.035325+00:00",
+  "generatedAt": "2026-12-18T14:57:19.932425+00:00",
   "seasons": [
     2024,
     2025,
@@ -10,8 +10,8 @@
   "sources": {
     "nflverse": {
       "url": "https://github.com/nflverse/nflverse-data/releases/download/players/players.csv",
-      "sha256": "06f371132c68ea65dd5d1111a0af458fe2a383e18f1942d6783b3ee68ff6ebf4",
-      "cachedAt": "2026-12-16T06:53:07.694659+00:00"
+      "sha256": "e069d58b7af4a5f510f9294e22bc8a916cbacfb8be977277a840ee59d2544c50",
+      "cachedAt": "2026-12-18T14:57:19.098660+00:00"
     }
   },
   "players": [
@@ -204,7 +204,6 @@
       "observedIn": [
         "2026/activity.json",
         "2026/lineups/14.json",
-        "2026/lineups/15.json",
         "2026/teams.json"
       ],
       "position": "D/ST",
@@ -3223,6 +3222,7 @@
         "2026/lineups/10.json",
         "2026/lineups/11.json",
         "2026/lineups/12.json",
+        "2026/lineups/15.json",
         "2026/lineups/8.json",
         "2026/lineups/9.json",
         "2026/teams.json"
@@ -3612,6 +3612,7 @@
       ],
       "observedIn": [
         "2026/activity.json",
+        "2026/lineups/15.json",
         "2026/lineups/9.json",
         "2026/teams.json"
       ],
@@ -4688,7 +4689,6 @@
         "2026/lineups/12.json",
         "2026/lineups/13.json",
         "2026/lineups/14.json",
-        "2026/lineups/15.json",
         "2026/lineups/2.json",
         "2026/lineups/3.json",
         "2026/lineups/4.json",
@@ -5991,6 +5991,7 @@
         "2026/activity.json",
         "2026/draft.json",
         "2026/lineups/1.json",
+        "2026/lineups/15.json",
         "2026/lineups/2.json",
         "2026/lineups/3.json",
         "2026/lineups/8.json",
@@ -21086,9 +21087,10 @@
     {
       "espnId": 4429084,
       "entityType": "player",
-      "name": "Anthony Richardson",
+      "name": "Anthony Richardson Sr.",
       "seasons": [
-        2024
+        2024,
+        2026
       ],
       "observedIn": [
         "2024/activity.json",
@@ -21098,7 +21100,10 @@
         "2024/lineups/2.json",
         "2024/lineups/3.json",
         "2024/lineups/4.json",
-        "2024/teams.json"
+        "2024/teams.json",
+        "2026/activity.json",
+        "2026/lineups/15.json",
+        "2026/teams.json"
       ],
       "match": {
         "method": "nflverse_espn_id",
@@ -22691,7 +22696,8 @@
       "entityType": "player",
       "name": "Sean Tucker",
       "seasons": [
-        2025
+        2025,
+        2026
       ],
       "observedIn": [
         "2025/activity.json",
@@ -22703,7 +22709,10 @@
         "2025/lineups/16.json",
         "2025/lineups/17.json",
         "2025/lineups/18.json",
-        "2025/teams.json"
+        "2025/teams.json",
+        "2026/activity.json",
+        "2026/lineups/15.json",
+        "2026/teams.json"
       ],
       "match": {
         "method": "nflverse_espn_id",
@@ -25056,7 +25065,6 @@
         "2026/lineups/12.json",
         "2026/lineups/13.json",
         "2026/lineups/14.json",
-        "2026/lineups/15.json",
         "2026/lineups/2.json",
         "2026/lineups/3.json",
         "2026/lineups/4.json",
@@ -25421,7 +25429,6 @@
         "2026/lineups/10.json",
         "2026/lineups/11.json",
         "2026/lineups/14.json",
-        "2026/lineups/15.json",
         "2026/teams.json"
       ],
       "match": {
@@ -25812,7 +25819,6 @@
         "2026/lineups/12.json",
         "2026/lineups/13.json",
         "2026/lineups/14.json",
-        "2026/lineups/15.json",
         "2026/lineups/2.json",
         "2026/lineups/3.json",
         "2026/lineups/4.json",
@@ -26738,6 +26744,61 @@
         "team": "DEN"
       },
       "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/n91hznzkfpftxhqt1qd9",
+      "headshotValidation": "valid",
+      "fieldSources": {
+        "name": "espn",
+        "position": "espn",
+        "positionGroup": "nflverse",
+        "heightInches": "nflverse",
+        "weightPounds": "nflverse",
+        "birthDate": "nflverse",
+        "college": "nflverse",
+        "jerseyNumber": "nflverse",
+        "nflTeam": "nflverse",
+        "rookieSeason": "nflverse",
+        "lastSeason": "nflverse",
+        "headshot": "nflverse"
+      }
+    },
+    {
+      "espnId": 4601080,
+      "entityType": "player",
+      "name": "Raheim Sanders",
+      "seasons": [
+        2026
+      ],
+      "observedIn": [
+        "2026/activity.json",
+        "2026/lineups/15.json",
+        "2026/teams.json"
+      ],
+      "match": {
+        "method": "nflverse_espn_id",
+        "sleeperEspnIdMatch": false,
+        "nflverseIdCollision": false
+      },
+      "position": "RB",
+      "positionGroup": "RB",
+      "heightInches": 72,
+      "weightPounds": 230,
+      "birthDate": "2002-06-08",
+      "college": "South Carolina; Arkansas",
+      "jerseyNumber": "23",
+      "nflTeam": "CLE",
+      "rookieSeason": 2025,
+      "lastSeason": 2026,
+      "ids": {
+        "gsis": "00-0040466",
+        "nfl": "58911",
+        "pfr": "SandRa00"
+      },
+      "nflDraft": {
+        "year": null,
+        "round": null,
+        "overallPick": null,
+        "team": null
+      },
+      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ctackzywfc6vahyqwo4f",
       "headshotValidation": "valid",
       "fieldSources": {
         "name": "espn",
@@ -27874,7 +27935,7 @@
       "birthDate": "2004-01-08",
       "college": "Texas",
       "jerseyNumber": null,
-      "nflTeam": "PHI",
+      "nflTeam": "NO",
       "rookieSeason": 2025,
       "lastSeason": 2026,
       "ids": {
@@ -30404,7 +30465,6 @@
         "2026/lineups/11.json",
         "2026/lineups/13.json",
         "2026/lineups/14.json",
-        "2026/lineups/15.json",
         "2026/teams.json"
       ],
       "match": {
@@ -31269,6 +31329,7 @@
         "2025/lineups/13.json",
         "2025/teams.json",
         "2026/activity.json",
+        "2026/lineups/15.json",
         "2026/lineups/3.json",
         "2026/lineups/4.json",
         "2026/lineups/5.json",
@@ -31422,7 +31483,6 @@
       "observedIn": [
         "2026/activity.json",
         "2026/lineups/14.json",
-        "2026/lineups/15.json",
         "2026/teams.json"
       ],
       "match": {
@@ -31672,7 +31732,6 @@
         "2026/lineups/10.json",
         "2026/lineups/13.json",
         "2026/lineups/14.json",
-        "2026/lineups/15.json",
         "2026/lineups/6.json",
         "2026/lineups/7.json",
         "2026/teams.json"

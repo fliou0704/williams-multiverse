@@ -22,7 +22,7 @@
       "team": "SF"
     }
   },
-  "metadataGeneratedAt": "2026-12-16T06:53:13.035325+00:00",
+  "metadataGeneratedAt": "2026-12-18T14:57:19.932425+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -467,12 +467,12 @@
           ]
         },
         {
-          "gameState": "upcoming",
+          "gameState": "did_not_play",
           "nflStats": {},
           "season": 2026,
           "week": 15,
-          "fantasyStatus": "upcoming",
-          "status": "upcoming",
+          "fantasyStatus": "live",
+          "status": "final",
           "points": null,
           "nflTeam": "SF",
           "nflOpponent": "LAC",

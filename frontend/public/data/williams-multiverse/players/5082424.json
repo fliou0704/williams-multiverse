@@ -22,7 +22,7 @@
       "team": null
     }
   },
-  "metadataGeneratedAt": "2026-12-16T06:53:13.035325+00:00",
+  "metadataGeneratedAt": "2026-12-18T14:57:19.932425+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -547,24 +547,12 @@
           "nflStats": {},
           "season": 2026,
           "week": 15,
-          "fantasyStatus": "upcoming",
+          "fantasyStatus": "live",
           "status": "upcoming",
           "points": null,
           "nflTeam": "NYG",
           "nflOpponent": "CLE",
-          "rosters": [
-            {
-              "team": {
-                "teamId": 4,
-                "name": "Baby Just Said Bread",
-                "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
-              },
-              "slot": "K",
-              "points": null,
-              "nflTeam": "NYG",
-              "nflOpponent": null
-            }
-          ]
+          "rosters": []
         },
         {
           "gameState": "upcoming",
@@ -612,11 +600,9 @@
           },
           "weeks": [
             13,
-            14,
-            15
+            14
           ],
           "evidence": [
-            "current_roster",
             "transaction",
             "weekly_roster"
           ]
@@ -651,16 +637,24 @@
           ]
         }
       ],
-      "rosterSnapshot": [
-        {
-          "teamId": 4,
-          "name": "Baby Just Said Bread",
-          "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
-        }
-      ],
+      "rosterSnapshot": [],
       "rosterSnapshotLabel": "Current roster",
       "draft": [],
       "transactions": [
+        {
+          "type": "drop",
+          "timestamp": "2026-12-16T08:12:49.756000+00:00",
+          "timestampKind": "processed",
+          "week": 15,
+          "fromTeams": [
+            {
+              "teamId": 4,
+              "name": "Baby Just Said Bread",
+              "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+            }
+          ],
+          "toTeams": []
+        },
         {
           "type": "free_agent_add",
           "timestamp": "2026-12-06T16:02:30.749000+00:00",

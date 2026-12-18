@@ -77,14 +77,6 @@
         "points": null
       },
       {
-        "playerId": 4569559,
-        "name": "Devaughn Vele",
-        "slot": "BE",
-        "nflTeam": "NO",
-        "position": "WR",
-        "points": null
-      },
-      {
         "playerId": 4711533,
         "name": "Ollie Gordon II",
         "slot": "BE",
@@ -117,14 +109,6 @@
         "points": null
       },
       {
-        "playerId": 4837248,
-        "name": "Fernando Mendoza",
-        "slot": "BE",
-        "nflTeam": "LV",
-        "position": "QB",
-        "points": null
-      },
-      {
         "playerId": -16003,
         "name": "Bears D/ST",
         "slot": "D/ST",
@@ -138,6 +122,22 @@
         "slot": "WR",
         "nflTeam": "DEN",
         "position": "WR",
+        "points": null
+      },
+      {
+        "playerId": 3052587,
+        "name": "Baker Mayfield",
+        "slot": "BE",
+        "nflTeam": "TB",
+        "position": "QB",
+        "points": null
+      },
+      {
+        "playerId": 4430871,
+        "name": "Sean Tucker",
+        "slot": "BE",
+        "nflTeam": "TB",
+        "position": "RB",
         "points": null
       }
     ],
@@ -156,7 +156,8 @@
         "slot": "RB",
         "nflTeam": "LAC",
         "position": "RB",
-        "points": null
+        "points": 8.6,
+        "nflOpponent": "SF"
       },
       {
         "playerId": 4430737,
@@ -228,15 +229,8 @@
         "slot": "BE",
         "nflTeam": "SF",
         "position": "RB",
-        "points": null
-      },
-      {
-        "playerId": 2991662,
-        "name": "Mack Hollins",
-        "slot": "BE",
-        "nflTeam": "NE",
-        "position": "WR",
-        "points": null
+        "points": 9.1,
+        "nflOpponent": "LAC"
       },
       {
         "playerId": 4360698,
@@ -244,14 +238,6 @@
         "slot": "BE",
         "nflTeam": "PHI",
         "position": "QB",
-        "points": null
-      },
-      {
-        "playerId": 4569682,
-        "name": "Audric Estime",
-        "slot": "BE",
-        "nflTeam": "NO",
-        "position": "RB",
         "points": null
       },
       {
@@ -263,10 +249,26 @@
         "points": null
       },
       {
-        "playerId": 4912274,
-        "name": "Sione Vaki",
+        "playerId": 4429084,
+        "name": "Anthony Richardson Sr.",
         "slot": "BE",
-        "nflTeam": "DET",
+        "nflTeam": "IND",
+        "position": "QB",
+        "points": null
+      },
+      {
+        "playerId": 4887558,
+        "name": "Emanuel Wilson",
+        "slot": "BE",
+        "nflTeam": "SEA",
+        "position": "RB",
+        "points": null
+      },
+      {
+        "playerId": 4601080,
+        "name": "Raheim Sanders",
+        "slot": "BE",
+        "nflTeam": "CLE",
         "position": "RB",
         "points": null
       }
@@ -350,7 +352,8 @@
         "slot": "K",
         "nflTeam": "LAC",
         "position": "K",
-        "points": null
+        "points": 0.0,
+        "nflOpponent": "SF"
       },
       {
         "playerId": -16034,
@@ -398,7 +401,8 @@
         "slot": "QB",
         "nflTeam": "LAC",
         "position": "QB",
-        "points": null
+        "points": 22.44,
+        "nflOpponent": "SF"
       }
     ],
     "4": [
@@ -531,10 +535,10 @@
         "points": null
       },
       {
-        "playerId": 5082424,
-        "name": "Dominic Zvada",
+        "playerId": 17372,
+        "name": "Chris Boswell",
         "slot": "K",
-        "nflTeam": "NYG",
+        "nflTeam": "PIT",
         "position": "K",
         "points": null
       }
@@ -570,7 +574,8 @@
         "slot": "BE",
         "nflTeam": "LAC",
         "position": "WR",
-        "points": null
+        "points": 4.3,
+        "nflOpponent": "SF"
       },
       {
         "playerId": 3916148,
@@ -589,25 +594,18 @@
         "points": null
       },
       {
-        "playerId": 4572680,
-        "name": "Tucker Kraft",
-        "slot": "BE",
-        "nflTeam": "GB",
-        "position": "TE",
-        "points": null
-      },
-      {
         "playerId": 4361741,
         "name": "Brock Purdy",
         "slot": "QB",
         "nflTeam": "SF",
         "position": "QB",
-        "points": null
+        "points": 22.58,
+        "nflOpponent": "LAC"
       },
       {
         "playerId": 3121023,
         "name": "Dallas Goedert",
-        "slot": "TE",
+        "slot": "BE",
         "nflTeam": "PHI",
         "position": "TE",
         "points": null
@@ -669,11 +667,11 @@
         "points": null
       },
       {
-        "playerId": -16029,
-        "name": "Panthers D/ST",
-        "slot": "BE",
-        "nflTeam": "CAR",
-        "position": "D/ST",
+        "playerId": 2573401,
+        "name": "Tyler Higbee",
+        "slot": "TE",
+        "nflTeam": "LAR",
+        "position": "TE",
         "points": null
       }
     ],
@@ -713,7 +711,7 @@
       {
         "playerId": 4596448,
         "name": "Bucky Irving",
-        "slot": "RB",
+        "slot": "BE",
         "nflTeam": "TB",
         "position": "RB",
         "points": null
@@ -729,7 +727,7 @@
       {
         "playerId": 4608686,
         "name": "Kyle Monangai",
-        "slot": "BE",
+        "slot": "RB",
         "nflTeam": "CHI",
         "position": "RB",
         "points": null
@@ -822,7 +820,8 @@
         "slot": "RB",
         "nflTeam": "SF",
         "position": "RB",
-        "points": null
+        "points": 28.2,
+        "nflOpponent": "LAC"
       },
       {
         "playerId": 4047646,
@@ -835,7 +834,7 @@
       {
         "playerId": 4426354,
         "name": "George Pickens",
-        "slot": "BE",
+        "slot": "WR",
         "nflTeam": "DAL",
         "position": "WR",
         "points": null
@@ -843,7 +842,7 @@
       {
         "playerId": 4882093,
         "name": "Bhayshul Tuten",
-        "slot": "BE",
+        "slot": "RB",
         "nflTeam": "JAX",
         "position": "RB",
         "points": null
@@ -862,12 +861,13 @@
         "slot": "TE",
         "nflTeam": "SF",
         "position": "TE",
-        "points": null
+        "points": 13.8,
+        "nflOpponent": "LAC"
       },
       {
         "playerId": 4047650,
         "name": "DK Metcalf",
-        "slot": "WR",
+        "slot": "BE",
         "nflTeam": "PIT",
         "position": "WR",
         "points": null
@@ -899,7 +899,7 @@
       {
         "playerId": 4685247,
         "name": "Braelon Allen",
-        "slot": "BE",
+        "slot": "FLEX",
         "nflTeam": "NYJ",
         "position": "RB",
         "points": null
@@ -923,7 +923,7 @@
       {
         "playerId": 4686422,
         "name": "Xavier Hutchinson",
-        "slot": "FLEX",
+        "slot": "BE",
         "nflTeam": "HOU",
         "position": "WR",
         "points": null
@@ -931,7 +931,7 @@
       {
         "playerId": 4038441,
         "name": "Justice Hill",
-        "slot": "RB",
+        "slot": "BE",
         "nflTeam": "BAL",
         "position": "RB",
         "points": null
@@ -949,7 +949,7 @@
       {
         "playerId": 4361307,
         "name": "Trey McBride",
-        "slot": "BE",
+        "slot": "TE",
         "nflTeam": "ARI",
         "position": "TE",
         "points": null
@@ -957,7 +957,7 @@
       {
         "playerId": 4696981,
         "name": "Cam Skattebo",
-        "slot": "BE",
+        "slot": "FLEX",
         "nflTeam": "NYG",
         "position": "RB",
         "points": null
@@ -992,7 +992,8 @@
         "slot": "BE",
         "nflTeam": "SF",
         "position": "WR",
-        "points": null
+        "points": 0.0,
+        "nflOpponent": "LAC"
       },
       {
         "playerId": 4575131,
@@ -1037,7 +1038,7 @@
       {
         "playerId": 5081397,
         "name": "Dylan Sampson",
-        "slot": "FLEX",
+        "slot": "BE",
         "nflTeam": "CLE",
         "position": "RB",
         "points": null
@@ -1048,12 +1049,13 @@
         "slot": "D/ST",
         "nflTeam": "SF",
         "position": "D/ST",
-        "points": null
+        "points": 8.0,
+        "nflOpponent": "LAC"
       },
       {
         "playerId": 4360635,
         "name": "Chig Okonkwo",
-        "slot": "TE",
+        "slot": "BE",
         "nflTeam": "WSH",
         "position": "TE",
         "points": null
@@ -1252,7 +1254,8 @@
         "slot": "FLEX",
         "nflTeam": "SF",
         "position": "WR",
-        "points": null
+        "points": 15.6,
+        "nflOpponent": "LAC"
       },
       {
         "playerId": 4431611,
@@ -1292,7 +1295,8 @@
         "slot": "BE",
         "nflTeam": "SF",
         "position": "WR",
-        "points": null
+        "points": 3.3,
+        "nflOpponent": "LAC"
       },
       {
         "playerId": 3117256,
@@ -1332,7 +1336,8 @@
         "slot": "RB",
         "nflTeam": "LAC",
         "position": "RB",
-        "points": null
+        "points": 1.9,
+        "nflOpponent": "SF"
       },
       {
         "playerId": 4430539,
@@ -1398,7 +1403,8 @@
         "slot": "WR",
         "nflTeam": "SF",
         "position": "WR",
-        "points": null
+        "points": 9.5,
+        "nflOpponent": "LAC"
       },
       {
         "playerId": 3046439,
@@ -1485,7 +1491,7 @@
       {
         "playerId": 4426502,
         "name": "Drake London",
-        "slot": "BE",
+        "slot": "WR",
         "nflTeam": "ATL",
         "position": "WR",
         "points": null
@@ -1493,7 +1499,7 @@
       {
         "playerId": 4428331,
         "name": "Rashee Rice",
-        "slot": "WR",
+        "slot": "BE",
         "nflTeam": "KC",
         "position": "WR",
         "points": null
@@ -1501,7 +1507,7 @@
       {
         "playerId": 4685702,
         "name": "Quinshon Judkins",
-        "slot": "RB",
+        "slot": "BE",
         "nflTeam": "CLE",
         "position": "RB",
         "points": null
@@ -1525,7 +1531,7 @@
       {
         "playerId": 4047365,
         "name": "Josh Jacobs",
-        "slot": "BE",
+        "slot": "RB",
         "nflTeam": "GB",
         "position": "RB",
         "points": null
@@ -1592,7 +1598,8 @@
         "slot": "BE",
         "nflTeam": "LAC",
         "position": "RB",
-        "points": null
+        "points": 0.0,
+        "nflOpponent": "SF"
       },
       {
         "playerId": 3924327,

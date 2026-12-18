@@ -22,7 +22,7 @@
       "team": "LAC"
     }
   },
-  "metadataGeneratedAt": "2026-12-16T06:53:13.035325+00:00",
+  "metadataGeneratedAt": "2026-12-18T14:57:19.932425+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -51,26 +51,26 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 13,
-        "points": 156.88,
-        "average": 12.07,
+        "weeks": 14,
+        "points": 179.32,
+        "average": 12.81,
         "high": {
           "season": 2026,
           "week": 14,
           "points": 32.58
         },
-        "starts": 2,
-        "starterPoints": 45.84
+        "starts": 3,
+        "starterPoints": 68.28
       },
       "seasonStats": {
         "gp": 2,
         "points": 45.84,
         "fppg": 22.92,
         "nflStats": {
-          "passYards": 2312.0,
-          "passTD": 11.0,
+          "passYards": 2603.0,
+          "passTD": 13.0,
           "interceptions": 14.0,
-          "rushYards": 344.0,
+          "rushYards": 352.0,
           "rushTD": 3.0
         },
         "participationComplete": true,
@@ -565,13 +565,32 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 45.0,
+            "passYards": 291.0,
+            "passTD": 2.0,
+            "interceptions": 0,
+            "rushAttempts": 3.0,
+            "rushYards": 8.0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 15,
-          "fantasyStatus": "upcoming",
-          "status": "upcoming",
-          "points": null,
+          "fantasyStatus": "live",
+          "status": "final",
+          "points": 22.44,
           "nflTeam": "LAC",
           "nflOpponent": "SF",
           "rosters": [
@@ -582,9 +601,9 @@
                 "logo": "data/williams-multiverse/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
               },
               "slot": "QB",
-              "points": null,
+              "points": 22.44,
               "nflTeam": "LAC",
-              "nflOpponent": null
+              "nflOpponent": "SF"
             }
           ]
         },
@@ -2395,15 +2414,15 @@
     }
   ],
   "career": {
-    "weeks": 47,
-    "points": 729.16,
-    "average": 15.51,
+    "weeks": 48,
+    "points": 751.6,
+    "average": 15.66,
     "high": {
       "season": 2026,
       "week": 14,
       "points": 32.58
     },
-    "starts": 10,
-    "starterPoints": 165.86
+    "starts": 11,
+    "starterPoints": 188.3
   }
 }

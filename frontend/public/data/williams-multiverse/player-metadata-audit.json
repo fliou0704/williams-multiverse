@@ -1,8 +1,8 @@
 {
-  "totalEntities": 404,
-  "humanPlayers": 372,
+  "totalEntities": 405,
+  "humanPlayers": 373,
   "teamDefenses": 32,
-  "nflverseMatches": 372,
+  "nflverseMatches": 373,
   "sleeperFallbackMatches": 0,
   "espnOnlyPlayers": 0,
   "unresolvedIdentityPlayers": [],
@@ -482,6 +482,12 @@
       "reason": "no_draft_fields_in_source; may be undrafted, not inferred"
     },
     {
+      "espnId": 4601080,
+      "name": "Raheim Sanders",
+      "position": "RB",
+      "reason": "no_draft_fields_in_source; may be undrafted, not inferred"
+    },
+    {
       "espnId": 4689936,
       "name": "Jake Bates",
       "position": "K",
@@ -529,44 +535,44 @@
   "sleeperIdCollisions": [],
   "coverage": {
     "headshot": {
-      "count": 372,
+      "count": 373,
       "percent": 100.0
     },
     "heightInches": {
-      "count": 372,
+      "count": 373,
       "percent": 100.0
     },
     "weightPounds": {
-      "count": 372,
+      "count": 373,
       "percent": 100.0
     },
     "birthDate": {
-      "count": 372,
+      "count": 373,
       "percent": 100.0
     },
     "college": {
-      "count": 372,
+      "count": 373,
       "percent": 100.0
     },
     "position": {
-      "count": 372,
+      "count": 373,
       "percent": 100.0
     },
     "nflTeam": {
-      "count": 372,
+      "count": 373,
       "percent": 100.0
     },
     "jerseyNumber": {
-      "count": 343,
-      "percent": 92.2
+      "count": 344,
+      "percent": 92.23
     },
     "nflDraftAny": {
       "count": 317,
-      "percent": 85.22
+      "percent": 84.99
     },
     "nflDraftComplete": {
       "count": 317,
-      "percent": 85.22
+      "percent": 84.99
     }
   },
   "imageChecks": {
@@ -605,6 +611,7 @@
     "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/cmrfup2mfx13pjb0qznw": "valid",
     "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/cna09aiskasxuieh9k8g": "valid",
     "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/cokassoz2z7hb4wk2krh": "valid",
+    "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ctackzywfc6vahyqwo4f": "valid",
     "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/cursejnmmp1i9hnxihkj": "valid",
     "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/cuuyog0lpxfaj0y0huvp": "valid",
     "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/cwwy3gtrin5tvvaf6ect": "valid",
@@ -944,12 +951,12 @@
     "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/zz4imen7bzozyeicm1mn": "valid"
   },
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T06:53:13.035325+00:00",
+  "generatedAt": "2026-12-18T14:57:19.932425+00:00",
   "sources": {
     "nflverse": {
       "url": "https://github.com/nflverse/nflverse-data/releases/download/players/players.csv",
-      "sha256": "06f371132c68ea65dd5d1111a0af458fe2a383e18f1942d6783b3ee68ff6ebf4",
-      "cachedAt": "2026-12-16T06:53:07.694659+00:00"
+      "sha256": "e069d58b7af4a5f510f9294e22bc8a916cbacfb8be977277a840ee59d2544c50",
+      "cachedAt": "2026-12-18T14:57:19.098660+00:00"
     }
   },
   "universeFiles": [
