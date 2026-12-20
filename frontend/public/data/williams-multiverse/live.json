@@ -9,7 +9,7 @@
       "homeTeamId": 1,
       "awayTeamId": 2,
       "homeScore": 0.0,
-      "awayScore": 17.5,
+      "awayScore": 50.04,
       "status": "live",
       "winnerTeamId": null,
       "bracket": "consolation",
@@ -22,8 +22,8 @@
       "week": 15,
       "homeTeamId": 3,
       "awayTeamId": 6,
-      "homeScore": 27.2,
-      "awayScore": 0.0,
+      "homeScore": 40.9,
+      "awayScore": 9.0,
       "status": "live",
       "winnerTeamId": null,
       "bracket": "consolation",
@@ -36,7 +36,7 @@
       "week": 15,
       "homeTeamId": 4,
       "awayTeamId": 9,
-      "homeScore": 0.0,
+      "homeScore": 18.2,
       "awayScore": 30.28,
       "status": "live",
       "winnerTeamId": null,
@@ -50,8 +50,8 @@
       "week": 15,
       "homeTeamId": 5,
       "awayTeamId": 11,
-      "homeScore": 14.6,
-      "awayScore": 22.44,
+      "homeScore": 35.8,
+      "awayScore": 68.24,
       "status": "live",
       "winnerTeamId": null,
       "bracket": "championship",
@@ -64,7 +64,7 @@
       "week": 15,
       "homeTeamId": 7,
       "awayTeamId": null,
-      "homeScore": 17.5,
+      "homeScore": 18.5,
       "awayScore": null,
       "status": "bye",
       "winnerTeamId": null,
@@ -78,7 +78,7 @@
       "week": 15,
       "homeTeamId": 10,
       "awayTeamId": null,
-      "homeScore": 6.3,
+      "homeScore": 20.9,
       "awayScore": null,
       "status": "bye",
       "winnerTeamId": null,
@@ -92,7 +92,7 @@
       "week": 15,
       "homeTeamId": 12,
       "awayTeamId": 8,
-      "homeScore": 42.0,
+      "homeScore": 41.0,
       "awayScore": 8.0,
       "status": "live",
       "winnerTeamId": null,
@@ -116,7 +116,7 @@
           "position": "D/ST",
           "nflTeam": "CHI",
           "injuryStatus": null,
-          "points": 0.0
+          "points": 1.0
         },
         {
           "playerId": 16800,
@@ -152,7 +152,7 @@
           "position": "QB",
           "nflTeam": "SEA",
           "injuryStatus": "ACTIVE",
-          "points": 10.4
+          "points": 16.74
         },
         {
           "playerId": 3916433,
@@ -297,8 +297,8 @@
           "slot": "BE",
           "position": "QB",
           "nflTeam": "PHI",
-          "injuryStatus": "ACTIVE",
-          "points": 21.64
+          "injuryStatus": "QUESTIONABLE",
+          "points": 22.8
         },
         {
           "playerId": 4429084,
@@ -361,7 +361,7 @@
           "position": "WR",
           "nflTeam": "CHI",
           "injuryStatus": "ACTIVE",
-          "points": 0.0
+          "points": 21.2
         },
         {
           "playerId": 4685382,
@@ -397,7 +397,7 @@
           "position": "RB",
           "nflTeam": "SEA",
           "injuryStatus": "ACTIVE",
-          "points": 0.3
+          "points": 11.6
         },
         {
           "playerId": 5083754,
@@ -453,7 +453,7 @@
           "position": "WR",
           "nflTeam": "BUF",
           "injuryStatus": "ACTIVE",
-          "points": 0.0
+          "points": 29.3
         },
         {
           "playerId": 4038941,
@@ -471,7 +471,7 @@
           "position": "RB",
           "nflTeam": "CHI",
           "injuryStatus": "ACTIVE",
-          "points": 0.0
+          "points": 16.5
         },
         {
           "playerId": 4361370,
@@ -566,13 +566,13 @@
           "points": 0.0
         },
         {
-          "playerId": 17372,
-          "name": "Chris Boswell",
+          "playerId": 17427,
+          "name": "Cairo Santos",
           "slot": "K",
           "position": "K",
-          "nflTeam": "PIT",
-          "injuryStatus": "QUESTIONABLE",
-          "points": 0.0
+          "nflTeam": "CHI",
+          "injuryStatus": "ACTIVE",
+          "points": 3.0
         },
         {
           "playerId": 3042519,
@@ -626,7 +626,7 @@
           "position": "TE",
           "nflTeam": "BUF",
           "injuryStatus": "ACTIVE",
-          "points": 0.0
+          "points": 1.6
         },
         {
           "playerId": 4427366,
@@ -644,7 +644,7 @@
           "position": "WR",
           "nflTeam": "CHI",
           "injuryStatus": "ACTIVE",
-          "points": 0.0
+          "points": 15.2
         },
         {
           "playerId": 4431459,
@@ -781,7 +781,7 @@
           "position": "WR",
           "nflTeam": "BUF",
           "injuryStatus": "ACTIVE",
-          "points": 0.0
+          "points": 25.0
         },
         {
           "playerId": 4426385,
@@ -789,7 +789,7 @@
           "slot": "FLEX",
           "position": "RB",
           "nflTeam": "SEA",
-          "injuryStatus": "ACTIVE",
+          "injuryStatus": "QUESTIONABLE",
           "points": 7.7
         },
         {
@@ -936,7 +936,7 @@
           "position": "TE",
           "nflTeam": "SEA",
           "injuryStatus": "ACTIVE",
-          "points": 6.3
+          "points": 8.0
         },
         {
           "playerId": 4596448,
@@ -954,7 +954,7 @@
           "position": "RB",
           "nflTeam": "CHI",
           "injuryStatus": "ACTIVE",
-          "points": 0.0
+          "points": 12.9
         },
         {
           "playerId": 4685261,
@@ -1019,7 +1019,7 @@
           "position": "D/ST",
           "nflTeam": "BUF",
           "injuryStatus": null,
-          "points": 0.0
+          "points": -1.0
         },
         {
           "playerId": 3040151,
@@ -1319,7 +1319,7 @@
           "slot": "BE",
           "position": "RB",
           "nflTeam": "PHI",
-          "injuryStatus": "OUT",
+          "injuryStatus": "QUESTIONABLE",
           "points": 7.6
         },
         {
@@ -1437,7 +1437,7 @@
           "position": "WR",
           "nflTeam": "PHI",
           "injuryStatus": "ACTIVE",
-          "points": 6.5
+          "points": 10.4
         },
         {
           "playerId": 4880281,
@@ -1520,7 +1520,7 @@
           "position": "QB",
           "nflTeam": "BUF",
           "injuryStatus": "ACTIVE",
-          "points": 0.0
+          "points": 32.54
         },
         {
           "playerId": 4038815,
@@ -1574,7 +1574,7 @@
           "position": "QB",
           "nflTeam": "CHI",
           "injuryStatus": "ACTIVE",
-          "points": 0.0
+          "points": 32.54
         },
         {
           "playerId": 4596334,
@@ -1657,7 +1657,7 @@
           "position": "WR",
           "nflTeam": "PHI",
           "injuryStatus": "ACTIVE",
-          "points": 17.7
+          "points": 19.9
         },
         {
           "playerId": 4362478,
@@ -1693,7 +1693,7 @@
           "position": "RB",
           "nflTeam": "BUF",
           "injuryStatus": "ACTIVE",
-          "points": 0.0
+          "points": 11.5
         },
         {
           "playerId": 4426388,
@@ -1776,7 +1776,7 @@
           "position": "K",
           "nflTeam": "BUF",
           "injuryStatus": "ACTIVE",
-          "points": 0.0
+          "points": 9.0
         },
         {
           "playerId": 3924327,
@@ -1928,6 +1928,6 @@
     "williams-multiverse/2026/home.json": "98eb2b0091369ecfb12e60758aa899282f92561b052ec71de4b0eae653c7c694",
     "williams-multiverse/2026/teams.json": "f0098a75534809ba9791d66664ec34d09201e25eec57abceb8592dc06e0924a3"
   },
-  "snapshotId": "566461b8d85411831fb820e94386f0501d070c8e2e9eb3a48312cbb67a4af7d8",
-  "fetchedAt": "2026-12-20T00:08:50.435458+00:00"
+  "snapshotId": "ae17988ee21fe64063858af8880648c65604f6d8c6d5b85dcc4060073e2b6671",
+  "fetchedAt": "2026-12-20T05:17:46.316200+00:00"
 }
