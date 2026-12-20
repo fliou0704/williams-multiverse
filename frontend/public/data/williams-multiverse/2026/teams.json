@@ -331,7 +331,7 @@
           "slot": "WR",
           "group": "starter",
           "injuryStatus": "ACTIVE",
-          "seasonPoints": 337.26
+          "seasonPoints": 354.76
         },
         {
           "playerId": 4432665,
@@ -340,7 +340,7 @@
           "position": "TE",
           "slot": "TE",
           "group": "starter",
-          "injuryStatus": "QUESTIONABLE",
+          "injuryStatus": "ACTIVE",
           "seasonPoints": 158.3
         },
         {
@@ -380,7 +380,7 @@
           "position": "RB",
           "slot": "RB",
           "group": "starter",
-          "injuryStatus": "QUESTIONABLE",
+          "injuryStatus": "ACTIVE",
           "seasonPoints": 180.3
         },
         {
@@ -438,10 +438,10 @@
           "name": "Sam Darnold",
           "nflTeam": "SEA",
           "position": "QB",
-          "slot": "QB",
-          "group": "starter",
+          "slot": "BE",
+          "group": "bench",
           "injuryStatus": "ACTIVE",
-          "seasonPoints": 143.0
+          "seasonPoints": 159.74
         },
         {
           "playerId": 4567104,
@@ -461,7 +461,7 @@
           "slot": "D/ST",
           "group": "starter",
           "injuryStatus": "NORMAL",
-          "seasonPoints": 94.0
+          "seasonPoints": 95.0
         },
         {
           "playerId": 4600981,
@@ -478,8 +478,8 @@
           "name": "Baker Mayfield",
           "nflTeam": "TB",
           "position": "QB",
-          "slot": "BE",
-          "group": "bench",
+          "slot": "QB",
+          "group": "starter",
           "injuryStatus": "ACTIVE",
           "seasonPoints": 132.48
         },
@@ -1044,7 +1044,7 @@
           "name": "Travis Etienne Jr.",
           "nflTeam": "NO",
           "position": "RB",
-          "slot": "RB/WR/TE",
+          "slot": "RB",
           "group": "starter",
           "injuryStatus": "ACTIVE",
           "seasonPoints": 85.1
@@ -1074,10 +1074,10 @@
           "name": "Kyle Monangai",
           "nflTeam": "CHI",
           "position": "RB",
-          "slot": "RB",
+          "slot": "RB/WR/TE",
           "group": "starter",
           "injuryStatus": "ACTIVE",
-          "seasonPoints": 101.0
+          "seasonPoints": 113.9
         },
         {
           "playerId": 4869645,
@@ -1137,7 +1137,7 @@
           "slot": "TE",
           "group": "starter",
           "injuryStatus": "ACTIVE",
-          "seasonPoints": 91.9
+          "seasonPoints": 99.9
         },
         {
           "playerId": 4879194,
@@ -1665,8 +1665,8 @@
           "week": 15,
           "opponentTeamId": 9,
           "opponentLogo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg",
-          "score": 0.0,
-          "opponentScore": 22.58,
+          "score": 18.2,
+          "opponentScore": 30.28,
           "result": "—",
           "status": "live",
           "phase": "playoffs",
@@ -1731,7 +1731,7 @@
           "slot": "RB/WR/TE",
           "group": "starter",
           "injuryStatus": "ACTIVE",
-          "seasonPoints": 164.2
+          "seasonPoints": 179.4
         },
         {
           "playerId": 4431459,
@@ -1781,7 +1781,7 @@
           "slot": "BE",
           "group": "bench",
           "injuryStatus": "ACTIVE",
-          "seasonPoints": 117.9
+          "seasonPoints": 119.5
         },
         {
           "playerId": 4832800,
@@ -1820,7 +1820,7 @@
           "position": "TE",
           "slot": "TE",
           "group": "starter",
-          "injuryStatus": "QUESTIONABLE",
+          "injuryStatus": "ACTIVE",
           "seasonPoints": 156.9
         },
         {
@@ -1844,14 +1844,14 @@
           "seasonPoints": 95.9
         },
         {
-          "playerId": 17372,
-          "name": "Chris Boswell",
-          "nflTeam": "PIT",
+          "playerId": 17427,
+          "name": "Cairo Santos",
+          "nflTeam": "CHI",
           "position": "K",
           "slot": "K",
           "group": "starter",
-          "injuryStatus": "QUESTIONABLE",
-          "seasonPoints": 123.0
+          "injuryStatus": "ACTIVE",
+          "seasonPoints": 121.0
         }
       ],
       "rosterLabel": "Current Roster",
@@ -1887,11 +1887,14 @@
           ]
         },
         {
-          "playerId": 17427,
-          "name": "Cairo Santos",
+          "playerId": 17372,
+          "name": "Chris Boswell",
           "weeks": [
+            8,
             9,
-            10
+            10,
+            11,
+            12
           ]
         },
         {
@@ -2269,8 +2272,8 @@
           "week": 15,
           "opponentTeamId": 11,
           "opponentLogo": "data/williams-multiverse/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg",
-          "score": 8.6,
-          "opponentScore": 22.44,
+          "score": 35.8,
+          "opponentScore": 68.24,
           "result": "—",
           "status": "live",
           "phase": "playoffs",
@@ -2324,7 +2327,7 @@
           "position": "WR",
           "slot": "WR",
           "group": "starter",
-          "injuryStatus": "QUESTIONABLE",
+          "injuryStatus": "ACTIVE",
           "seasonPoints": 196.1
         },
         {
@@ -2335,7 +2338,7 @@
           "slot": "WR",
           "group": "starter",
           "injuryStatus": "ACTIVE",
-          "seasonPoints": 169.7
+          "seasonPoints": 190.9
         },
         {
           "playerId": 4430027,
@@ -2365,7 +2368,7 @@
           "slot": "D/ST",
           "group": "starter",
           "injuryStatus": "NORMAL",
-          "seasonPoints": 122.0
+          "seasonPoints": 128.0
         },
         {
           "playerId": 4686361,
@@ -2404,8 +2407,8 @@
           "position": "QB",
           "slot": "BE",
           "group": "bench",
-          "injuryStatus": "ACTIVE",
-          "seasonPoints": 62.0
+          "injuryStatus": "QUESTIONABLE",
+          "seasonPoints": 84.8
         },
         {
           "playerId": 4432762,
@@ -2435,7 +2438,7 @@
           "slot": "BE",
           "group": "bench",
           "injuryStatus": "ACTIVE",
-          "seasonPoints": 93.2
+          "seasonPoints": 104.8
         },
         {
           "playerId": 4601080,
@@ -2950,8 +2953,8 @@
           "week": 15,
           "opponentTeamId": 5,
           "opponentLogo": "data/williams-multiverse/team-logos/1c4929a3c604bf3af64a7bb2428e77fb93c559b6cfb4cae2951f6ce8c73a3218.svg",
-          "score": 22.44,
-          "opponentScore": 8.6,
+          "score": 68.24,
+          "opponentScore": 35.8,
           "result": "—",
           "status": "live",
           "phase": "playoffs",
@@ -3006,7 +3009,7 @@
           "slot": "RB/WR/TE",
           "group": "starter",
           "injuryStatus": "ACTIVE",
-          "seasonPoints": 133.0
+          "seasonPoints": 162.3
         },
         {
           "playerId": 4259545,
@@ -3016,7 +3019,7 @@
           "slot": "RB",
           "group": "starter",
           "injuryStatus": "ACTIVE",
-          "seasonPoints": 198.4
+          "seasonPoints": 214.9
         },
         {
           "playerId": 4432708,
@@ -3459,8 +3462,8 @@
           "week": 15,
           "opponentTeamId": 4,
           "opponentLogo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp",
-          "score": 22.58,
-          "opponentScore": 0.0,
+          "score": 30.28,
+          "opponentScore": 18.2,
           "result": "—",
           "status": "live",
           "phase": "playoffs",
@@ -3565,7 +3568,7 @@
           "slot": "BE",
           "group": "bench",
           "injuryStatus": "ACTIVE",
-          "seasonPoints": 146.6
+          "seasonPoints": 171.6
         },
         {
           "playerId": 4426385,
@@ -3575,7 +3578,7 @@
           "slot": "RB/WR/TE",
           "group": "starter",
           "injuryStatus": "QUESTIONABLE",
-          "seasonPoints": 78.3
+          "seasonPoints": 86.0
         },
         {
           "playerId": 4697745,
@@ -3584,7 +3587,7 @@
           "position": "K",
           "slot": "IR",
           "group": "ir",
-          "injuryStatus": "INJURY_RESERVE",
+          "injuryStatus": "QUESTIONABLE",
           "seasonPoints": 66.0
         },
         {
@@ -4048,7 +4051,7 @@
           "week": 15,
           "opponentTeamId": 8,
           "opponentLogo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp",
-          "score": 42.0,
+          "score": 41.0,
           "opponentScore": 8.0,
           "result": "—",
           "status": "live",
@@ -4103,7 +4106,7 @@
           "position": "RB",
           "slot": "RB",
           "group": "starter",
-          "injuryStatus": "QUESTIONABLE",
+          "injuryStatus": "ACTIVE",
           "seasonPoints": 169.7
         },
         {
@@ -4183,7 +4186,7 @@
           "position": "RB",
           "slot": "BE",
           "group": "bench",
-          "injuryStatus": "QUESTIONABLE",
+          "injuryStatus": "ACTIVE",
           "seasonPoints": 102.6
         },
         {
@@ -4194,7 +4197,7 @@
           "slot": "D/ST",
           "group": "starter",
           "injuryStatus": "NORMAL",
-          "seasonPoints": 66.0
+          "seasonPoints": 65.0
         },
         {
           "playerId": 4686422,
@@ -4203,7 +4206,7 @@
           "position": "WR",
           "slot": "BE",
           "group": "bench",
-          "injuryStatus": "QUESTIONABLE",
+          "injuryStatus": "ACTIVE",
           "seasonPoints": 116.5
         },
         {
@@ -4655,7 +4658,7 @@
           "opponentTeamId": 12,
           "opponentLogo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg",
           "score": 8.0,
-          "opponentScore": 42.0,
+          "opponentScore": 41.0,
           "result": "—",
           "status": "live",
           "phase": "playoffs",
@@ -5278,7 +5281,7 @@
           "opponentTeamId": 2,
           "opponentLogo": "data/williams-multiverse/team-logos/ff5bc13f2cd80a1a738fe3c4be4b9611967a0f556300460c1f44ffa34a7fc6bb.svg",
           "score": 0.0,
-          "opponentScore": 17.5,
+          "opponentScore": 50.04,
           "result": "—",
           "status": "live",
           "phase": "playoffs",
@@ -5302,8 +5305,8 @@
           "position": "RB",
           "slot": "BE",
           "group": "bench",
-          "injuryStatus": "ACTIVE",
-          "seasonPoints": 102.8
+          "injuryStatus": "QUESTIONABLE",
+          "seasonPoints": 110.4
         },
         {
           "playerId": 4362238,
@@ -5403,7 +5406,7 @@
           "slot": "BE",
           "group": "bench",
           "injuryStatus": "ACTIVE",
-          "seasonPoints": 104.9
+          "seasonPoints": 115.3
         },
         {
           "playerId": 4361411,
@@ -5462,7 +5465,7 @@
           "position": "RB",
           "slot": "BE",
           "group": "bench",
-          "injuryStatus": "QUESTIONABLE",
+          "injuryStatus": "OUT",
           "seasonPoints": 8.7
         }
       ],
@@ -5984,7 +5987,7 @@
           "week": 15,
           "opponentTeamId": 1,
           "opponentLogo": "data/williams-multiverse/team-logos/9ea394434ced53bd31a924b50ee9d861410095ab1dcf973b7a0f311de529fec7.webp",
-          "score": 17.5,
+          "score": 50.04,
           "opponentScore": 0.0,
           "result": "—",
           "status": "live",
@@ -6009,7 +6012,7 @@
           "position": "RB",
           "slot": "BE",
           "group": "bench",
-          "injuryStatus": "QUESTIONABLE",
+          "injuryStatus": "ACTIVE",
           "seasonPoints": 352.9
         },
         {
@@ -6030,7 +6033,7 @@
           "slot": "QB",
           "group": "starter",
           "injuryStatus": "ACTIVE",
-          "seasonPoints": 295.54
+          "seasonPoints": 328.08
         },
         {
           "playerId": 4239993,
@@ -6060,7 +6063,7 @@
           "slot": "BE",
           "group": "bench",
           "injuryStatus": "ACTIVE",
-          "seasonPoints": 188.02
+          "seasonPoints": 220.56
         },
         {
           "playerId": 4038815,
@@ -6580,8 +6583,8 @@
           "week": 15,
           "opponentTeamId": 6,
           "opponentLogo": "data/williams-multiverse/team-logos/372fb2c8406c3a4d2aab0263b58f6290fbe2aa569fc754db92526fd7d5a5ba01.webp",
-          "score": 9.5,
-          "opponentScore": 0.0,
+          "score": 40.9,
+          "opponentScore": 9.0,
           "result": "—",
           "status": "live",
           "phase": "playoffs",
@@ -6606,7 +6609,7 @@
           "slot": "RB",
           "group": "starter",
           "injuryStatus": "ACTIVE",
-          "seasonPoints": 247.8
+          "seasonPoints": 259.3
         },
         {
           "playerId": 4241478,
@@ -6616,7 +6619,7 @@
           "slot": "RB/WR/TE",
           "group": "starter",
           "injuryStatus": "ACTIVE",
-          "seasonPoints": 137.1
+          "seasonPoints": 157.0
         },
         {
           "playerId": 4567750,
@@ -6725,7 +6728,7 @@
           "position": "WR",
           "slot": "BE",
           "group": "bench",
-          "injuryStatus": "QUESTIONABLE",
+          "injuryStatus": "ACTIVE",
           "seasonPoints": 59.7
         },
         {
@@ -7158,8 +7161,8 @@
           "week": 15,
           "opponentTeamId": 3,
           "opponentLogo": "data/williams-multiverse/team-logos/7068d904106956c621f784a8a48f75baff5b84f2805d3870e29d16afe53d543f.webp",
-          "score": 0.0,
-          "opponentScore": 9.5,
+          "score": 9.0,
+          "opponentScore": 40.9,
           "result": "—",
           "status": "live",
           "phase": "playoffs",
@@ -7243,7 +7246,7 @@
           "position": "RB",
           "slot": "RB",
           "group": "starter",
-          "injuryStatus": "QUESTIONABLE",
+          "injuryStatus": "ACTIVE",
           "seasonPoints": 72.6
         },
         {
@@ -7314,7 +7317,7 @@
           "slot": "K",
           "group": "starter",
           "injuryStatus": "ACTIVE",
-          "seasonPoints": 137.0
+          "seasonPoints": 146.0
         },
         {
           "playerId": 4430968,
@@ -8623,7 +8626,7 @@
       "homeTeamId": 1,
       "awayTeamId": 2,
       "homeScore": 0.0,
-      "awayScore": 17.5,
+      "awayScore": 50.04,
       "status": "live",
       "winnerTeamId": null,
       "bracket": "consolation",
@@ -8636,8 +8639,8 @@
       "week": 15,
       "homeTeamId": 3,
       "awayTeamId": 6,
-      "homeScore": 9.5,
-      "awayScore": 0.0,
+      "homeScore": 40.9,
+      "awayScore": 9.0,
       "status": "live",
       "winnerTeamId": null,
       "bracket": "consolation",
@@ -8650,8 +8653,8 @@
       "week": 15,
       "homeTeamId": 4,
       "awayTeamId": 9,
-      "homeScore": 0.0,
-      "awayScore": 22.58,
+      "homeScore": 18.2,
+      "awayScore": 30.28,
       "status": "live",
       "winnerTeamId": null,
       "bracket": "championship",
@@ -8664,8 +8667,8 @@
       "week": 15,
       "homeTeamId": 5,
       "awayTeamId": 11,
-      "homeScore": 8.6,
-      "awayScore": 22.44,
+      "homeScore": 35.8,
+      "awayScore": 68.24,
       "status": "live",
       "winnerTeamId": null,
       "bracket": "championship",
@@ -8706,7 +8709,7 @@
       "week": 15,
       "homeTeamId": 12,
       "awayTeamId": 8,
-      "homeScore": 42.0,
+      "homeScore": 41.0,
       "awayScore": 8.0,
       "status": "live",
       "winnerTeamId": null,

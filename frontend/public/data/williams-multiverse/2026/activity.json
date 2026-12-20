@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "season": 2026,
-  "generatedAt": "2026-12-18T18:33:27.204454+00:00",
+  "generatedAt": "2026-12-20T10:56:34.776313+00:00",
   "coverage": {
     "complete": false,
     "status": "likely_complete",
@@ -61,19 +61,19 @@
     "missingPlayerCount": 0,
     "failedCardPlayerCount": 0,
     "unknownPlayerNames": 0,
-    "sourceEventCount": 906,
+    "sourceEventCount": 909,
     "sourceUniqueCounts": {
-      "period": 906,
-      "playercard": 389
+      "period": 909,
+      "playercard": 390
     },
-    "sourceAppearances": 1503,
-    "repeatedSourceIdAppearancesMerged": 597,
-    "overlappingSourceIds": 389,
+    "sourceAppearances": 1514,
+    "repeatedSourceIdAppearancesMerged": 605,
+    "overlappingSourceIds": 390,
     "playercardOnlyExecutedCounts": {},
     "executedPayloadConflictCount": 0,
     "excludedSourceCounts": {
       "FUTURE_ROSTER:EXECUTED": 56,
-      "ROSTER:EXECUTED": 438,
+      "ROSTER:EXECUTED": 440,
       "TRADE_DECLINE:EXECUTED": 1,
       "TRADE_PROPOSAL:CANCELED": 4,
       "TRADE_PROPOSAL:PENDING": 4,
@@ -81,9 +81,9 @@
       "WAIVER:FAILED_INVALIDPLAYERSOURCE": 6,
       "WAIVER:PENDING": 6
     },
-    "executedMovementCount": 389,
+    "executedMovementCount": 390,
     "firstTimestamp": "2026-09-03T00:20:49.522000+00:00",
-    "lastTimestamp": "2026-12-18T01:00:11.975000+00:00",
+    "lastTimestamp": "2026-12-20T00:38:47.322000+00:00",
     "usesFaab": false,
     "independentCounters": {
       "available": true,
@@ -141,13 +141,13 @@
         {
           "teamId": 4,
           "source": {
-            "acquisitions": 13,
-            "drops": 12,
+            "acquisitions": 14,
+            "drops": 13,
             "trades": 0
           },
           "observed": {
-            "acquisitions": 13,
-            "drops": 12,
+            "acquisitions": 14,
+            "drops": 13,
             "trades": 0
           },
           "acquisitionPeriodDifferences": []
@@ -299,7 +299,7 @@
     "limitation": "Counts verify quantities, not every historical detail. Historical acquisition counters differ for some boundary-period moves; discrepancies remain explicit. No failed claims, private member IDs, or inferred historical waiver priority are published.",
     "communicationFeed": {
       "status": "returned",
-      "topicCount": 197,
+      "topicCount": 198,
       "usedForExecutedMovements": false
     },
     "draft": {
@@ -323,9 +323,9 @@
     "semanticDuplicateGroups": [],
     "issues": [],
     "ownership": {
-      "arrivalsChecked": 368,
-      "departuresChecked": 171,
-      "reAcquisitionsChecked": 78,
+      "arrivalsChecked": 369,
+      "departuresChecked": 172,
+      "reAcquisitionsChecked": 79,
       "anomalies": [],
       "scope": "Executed movement chain including drafts; internal sanity check, not an independent roster reconstruction."
     },
@@ -10048,6 +10048,34 @@
             {
               "playerId": 2991662,
               "name": "Mack Hollins"
+            }
+          ]
+        }
+      ],
+      "faab": null,
+      "waiverType": null
+    },
+    {
+      "id": "event-e5066f782adfd3b6653d",
+      "season": 2026,
+      "timestamp": "2026-12-20T00:38:47.322000+00:00",
+      "timestampKind": "proposed",
+      "type": "free_agent_add",
+      "week": 15,
+      "status": "executed",
+      "teams": [
+        {
+          "teamId": 4,
+          "playersAdded": [
+            {
+              "playerId": 17427,
+              "name": "Cairo Santos"
+            }
+          ],
+          "playersDropped": [
+            {
+              "playerId": 17372,
+              "name": "Chris Boswell"
             }
           ]
         }

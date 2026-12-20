@@ -22,7 +22,7 @@
       "team": "PHI"
     }
   },
-  "metadataGeneratedAt": "2026-12-18T18:33:54.640145+00:00",
+  "metadataGeneratedAt": "2026-12-20T10:56:39.527141+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -51,9 +51,9 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 13,
-        "points": 32.0,
-        "average": 2.46,
+        "weeks": 14,
+        "points": 32.76,
+        "average": 2.34,
         "high": {
           "season": 2026,
           "week": 6,
@@ -67,10 +67,10 @@
         "points": 10.54,
         "fppg": 10.54,
         "nflStats": {
-          "passYards": 685.0,
+          "passYards": 704.0,
           "passTD": 2.0,
-          "interceptions": 2.0,
-          "rushYards": 26.0,
+          "interceptions": 3.0,
+          "rushYards": 46.0,
           "rushTD": 0
         },
         "participationComplete": true,
@@ -505,13 +505,32 @@
           "rosters": []
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 6.0,
+            "passYards": 19.0,
+            "passTD": 0,
+            "interceptions": 1.0,
+            "rushAttempts": 2.0,
+            "rushYards": 20.0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 15,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "status": "final",
+          "points": 0.76,
           "nflTeam": "PHI",
           "nflOpponent": "SEA",
           "rosters": []
@@ -609,9 +628,9 @@
     }
   ],
   "career": {
-    "weeks": 13,
-    "points": 32.0,
-    "average": 2.46,
+    "weeks": 14,
+    "points": 32.76,
+    "average": 2.34,
     "high": {
       "season": 2026,
       "week": 6,

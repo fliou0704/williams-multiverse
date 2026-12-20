@@ -22,7 +22,7 @@
       "team": null
     }
   },
-  "metadataGeneratedAt": "2026-12-18T18:33:54.640145+00:00",
+  "metadataGeneratedAt": "2026-12-20T10:56:39.527141+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -552,19 +552,7 @@
           "points": null,
           "nflTeam": "PIT",
           "nflOpponent": "BAL",
-          "rosters": [
-            {
-              "team": {
-                "teamId": 4,
-                "name": "Baby Just Said Bread",
-                "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
-              },
-              "slot": "K",
-              "points": null,
-              "nflTeam": "PIT",
-              "nflOpponent": null
-            }
-          ]
+          "rosters": []
         },
         {
           "gameState": "upcoming",
@@ -615,11 +603,9 @@
             9,
             10,
             11,
-            12,
-            15
+            12
           ],
           "evidence": [
-            "current_roster",
             "transaction",
             "weekly_roster"
           ]
@@ -636,16 +622,24 @@
           ]
         }
       ],
-      "rosterSnapshot": [
-        {
-          "teamId": 4,
-          "name": "Baby Just Said Bread",
-          "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
-        }
-      ],
+      "rosterSnapshot": [],
       "rosterSnapshotLabel": "Current roster",
       "draft": [],
       "transactions": [
+        {
+          "type": "drop",
+          "timestamp": "2026-12-20T00:38:47.322000+00:00",
+          "timestampKind": "proposed",
+          "week": 15,
+          "fromTeams": [
+            {
+              "teamId": 4,
+              "name": "Baby Just Said Bread",
+              "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+            }
+          ],
+          "toTeams": []
+        },
         {
           "type": "waiver_add",
           "timestamp": "2026-12-16T08:12:49.756000+00:00",

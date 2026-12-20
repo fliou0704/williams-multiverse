@@ -22,7 +22,7 @@
       "team": null
     }
   },
-  "metadataGeneratedAt": "2026-12-18T18:33:54.640145+00:00",
+  "metadataGeneratedAt": "2026-12-20T10:56:39.527141+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -43,16 +43,16 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 13,
-        "points": 118.0,
-        "average": 9.08,
+        "weeks": 14,
+        "points": 121.0,
+        "average": 8.64,
         "high": {
           "season": 2026,
           "week": 7,
           "points": 14.0
         },
-        "starts": 1,
-        "starterPoints": 9.0
+        "starts": 2,
+        "starterPoints": 12.0
       },
       "seasonStats": {
         "gp": 1,
@@ -60,8 +60,8 @@
         "fppg": 9.0,
         "nflStats": {
           "fgMade": 23.0,
-          "fgAttempts": 28.0,
-          "extraPoints": 38.0
+          "fgAttempts": 29.0,
+          "extraPoints": 42.0
         },
         "participationComplete": true,
         "scope": "Fantasy totals: completed active-slot starts; NFL stats: full regular season"
@@ -507,16 +507,47 @@
           "rosters": []
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 1.0,
+            "extraPoints": 4.0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 15,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "status": "final",
+          "points": 3.0,
           "nflTeam": "CHI",
           "nflOpponent": "BUF",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 4,
+                "name": "Baby Just Said Bread",
+                "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+              },
+              "slot": "K",
+              "points": 3.0,
+              "nflTeam": "CHI",
+              "nflOpponent": "BUF"
+            }
+          ]
         },
         {
           "gameState": "upcoming",
@@ -564,18 +595,40 @@
           },
           "weeks": [
             9,
-            10
+            10,
+            15
           ],
           "evidence": [
+            "current_roster",
             "transaction",
             "weekly_roster"
           ]
         }
       ],
-      "rosterSnapshot": [],
+      "rosterSnapshot": [
+        {
+          "teamId": 4,
+          "name": "Baby Just Said Bread",
+          "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+        }
+      ],
       "rosterSnapshotLabel": "Current roster",
       "draft": [],
       "transactions": [
+        {
+          "type": "free_agent_add",
+          "timestamp": "2026-12-20T00:38:47.322000+00:00",
+          "timestampKind": "proposed",
+          "week": 15,
+          "fromTeams": [],
+          "toTeams": [
+            {
+              "teamId": 4,
+              "name": "Baby Just Said Bread",
+              "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+            }
+          ]
+        },
         {
           "type": "drop",
           "timestamp": "2026-11-20T00:18:04.760000+00:00",
@@ -2096,15 +2149,15 @@
     }
   ],
   "career": {
-    "weeks": 47,
-    "points": 350.0,
-    "average": 7.45,
+    "weeks": 48,
+    "points": 353.0,
+    "average": 7.35,
     "high": {
       "season": 2025,
       "week": 4,
       "points": 19.0
     },
-    "starts": 17,
-    "starterPoints": 139.0
+    "starts": 18,
+    "starterPoints": 142.0
   }
 }

@@ -59,6 +59,12 @@
         "lastSeason": 2026
       },
       {
+        "espnId": 3123052,
+        "name": "Michael Badgley",
+        "position": "K",
+        "lastSeason": 2026
+      },
+      {
         "espnId": 3916945,
         "name": "Darius Slayton",
         "position": "WR",
@@ -563,8 +569,8 @@
       "percent": 100.0
     },
     "jerseyNumber": {
-      "count": 344,
-      "percent": 92.23
+      "count": 343,
+      "percent": 91.96
     },
     "nflDraftAny": {
       "count": 317,
@@ -951,12 +957,12 @@
     "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/zz4imen7bzozyeicm1mn": "valid"
   },
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T18:33:54.640145+00:00",
+  "generatedAt": "2026-12-20T10:56:39.527141+00:00",
   "sources": {
     "nflverse": {
       "url": "https://github.com/nflverse/nflverse-data/releases/download/players/players.csv",
-      "sha256": "e069d58b7af4a5f510f9294e22bc8a916cbacfb8be977277a840ee59d2544c50",
-      "cachedAt": "2026-12-18T18:33:53.942966+00:00"
+      "sha256": "7c442c83dde6d10102d07dd4ec154b90a73ea95a9d542958f2626ba842ffc0d2",
+      "cachedAt": "2026-12-20T10:56:39.089334+00:00"
     }
   },
   "universeFiles": [

@@ -22,7 +22,7 @@
       "team": "NYG"
     }
   },
-  "metadataGeneratedAt": "2026-12-18T18:33:54.640145+00:00",
+  "metadataGeneratedAt": "2026-12-20T10:56:39.527141+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -55,9 +55,9 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 13,
-        "points": 102.8,
-        "average": 7.91,
+        "weeks": 14,
+        "points": 110.4,
+        "average": 7.89,
         "high": {
           "season": 2026,
           "week": 13,
@@ -71,11 +71,11 @@
         "points": 43.6,
         "fppg": 6.23,
         "nflStats": {
-          "rushAttempts": 114.0,
-          "rushYards": 521.0,
+          "rushAttempts": 125.0,
+          "rushYards": 558.0,
           "rushTD": 6.0,
-          "receptions": 9.0,
-          "recYards": 57.0,
+          "receptions": 11.0,
+          "recYards": 76.0,
           "recTD": 0
         },
         "participationComplete": true,
@@ -666,13 +666,32 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 11.0,
+            "rushYards": 37.0,
+            "rushTD": 0,
+            "receptions": 2.0,
+            "recYards": 19.0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 15,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "status": "final",
+          "points": 7.6,
           "nflTeam": "PHI",
           "nflOpponent": "SEA",
           "rosters": [
@@ -683,9 +702,9 @@
                 "logo": "data/williams-multiverse/team-logos/9ea394434ced53bd31a924b50ee9d861410095ab1dcf973b7a0f311de529fec7.webp"
               },
               "slot": "BE",
-              "points": null,
+              "points": 7.6,
               "nflTeam": "PHI",
-              "nflOpponent": null
+              "nflOpponent": "SEA"
             }
           ]
         },
@@ -2485,9 +2504,9 @@
     }
   ],
   "career": {
-    "weeks": 47,
-    "points": 690.4,
-    "average": 14.69,
+    "weeks": 48,
+    "points": 698.0,
+    "average": 14.54,
     "high": {
       "season": 2024,
       "week": 12,

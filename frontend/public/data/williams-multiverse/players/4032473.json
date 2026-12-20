@@ -22,7 +22,7 @@
       "team": null
     }
   },
-  "metadataGeneratedAt": "2026-12-18T18:33:54.640145+00:00",
+  "metadataGeneratedAt": "2026-12-20T10:56:39.527141+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -47,9 +47,9 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 13,
-        "points": 51.9,
-        "average": 3.99,
+        "weeks": 14,
+        "points": 53.7,
+        "average": 3.84,
         "high": {
           "season": 2026,
           "week": 4,
@@ -66,7 +66,7 @@
           "receptions": 21.0,
           "recYards": 210.0,
           "recTD": 0,
-          "rushYards": 39.0
+          "rushYards": 57.0
         },
         "participationComplete": true,
         "scope": "Fantasy totals: completed active-slot starts; NFL stats: full regular season"
@@ -560,13 +560,32 @@
           "rosters": []
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 1.0,
+            "rushYards": 18.0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 15,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "status": "final",
+          "points": 1.8,
           "nflTeam": "SEA",
           "nflOpponent": "PHI",
           "rosters": []
@@ -2274,9 +2293,9 @@
     }
   ],
   "career": {
-    "weeks": 48,
-    "points": 288.3,
-    "average": 6.01,
+    "weeks": 49,
+    "points": 290.1,
+    "average": 5.92,
     "high": {
       "season": 2025,
       "week": 5,
