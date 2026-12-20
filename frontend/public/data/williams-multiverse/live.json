@@ -22,7 +22,7 @@
       "week": 15,
       "homeTeamId": 3,
       "awayTeamId": 6,
-      "homeScore": 9.5,
+      "homeScore": 27.2,
       "awayScore": 0.0,
       "status": "live",
       "winnerTeamId": null,
@@ -37,7 +37,7 @@
       "homeTeamId": 4,
       "awayTeamId": 9,
       "homeScore": 0.0,
-      "awayScore": 22.58,
+      "awayScore": 30.28,
       "status": "live",
       "winnerTeamId": null,
       "bracket": "championship",
@@ -50,7 +50,7 @@
       "week": 15,
       "homeTeamId": 5,
       "awayTeamId": 11,
-      "homeScore": 8.6,
+      "homeScore": 14.6,
       "awayScore": 22.44,
       "status": "live",
       "winnerTeamId": null,
@@ -64,7 +64,7 @@
       "week": 15,
       "homeTeamId": 7,
       "awayTeamId": null,
-      "homeScore": 0.0,
+      "homeScore": 17.5,
       "awayScore": null,
       "status": "bye",
       "winnerTeamId": null,
@@ -78,7 +78,7 @@
       "week": 15,
       "homeTeamId": 10,
       "awayTeamId": null,
-      "homeScore": 0.0,
+      "homeScore": 6.3,
       "awayScore": null,
       "status": "bye",
       "winnerTeamId": null,
@@ -152,7 +152,7 @@
           "position": "QB",
           "nflTeam": "SEA",
           "injuryStatus": "ACTIVE",
-          "points": 0.0
+          "points": 10.4
         },
         {
           "playerId": 3916433,
@@ -197,7 +197,7 @@
           "position": "WR",
           "nflTeam": "SEA",
           "injuryStatus": "ACTIVE",
-          "points": 0.0
+          "points": 17.5
         },
         {
           "playerId": 4431452,
@@ -271,7 +271,7 @@
           "position": "D/ST",
           "nflTeam": "SEA",
           "injuryStatus": null,
-          "points": 0.0
+          "points": 6.0
         },
         {
           "playerId": 3139477,
@@ -298,7 +298,7 @@
           "position": "QB",
           "nflTeam": "PHI",
           "injuryStatus": "ACTIVE",
-          "points": 0.0
+          "points": 21.64
         },
         {
           "playerId": 4429084,
@@ -397,7 +397,7 @@
           "position": "RB",
           "nflTeam": "SEA",
           "injuryStatus": "ACTIVE",
-          "points": 0.0
+          "points": 0.3
         },
         {
           "playerId": 5083754,
@@ -790,7 +790,7 @@
           "position": "RB",
           "nflTeam": "SEA",
           "injuryStatus": "ACTIVE",
-          "points": 0.0
+          "points": 7.7
         },
         {
           "playerId": 4567048,
@@ -834,7 +834,7 @@
           "slot": "IR",
           "position": "K",
           "nflTeam": "BAL",
-          "injuryStatus": "ACTIVE",
+          "injuryStatus": "QUESTIONABLE",
           "points": 0.0
         },
         {
@@ -936,7 +936,7 @@
           "position": "TE",
           "nflTeam": "SEA",
           "injuryStatus": "ACTIVE",
-          "points": 0.0
+          "points": 6.3
         },
         {
           "playerId": 4596448,
@@ -1319,8 +1319,8 @@
           "slot": "BE",
           "position": "RB",
           "nflTeam": "PHI",
-          "injuryStatus": "ACTIVE",
-          "points": 0.0
+          "injuryStatus": "OUT",
+          "points": 7.6
         },
         {
           "playerId": 4360310,
@@ -1437,7 +1437,7 @@
           "position": "WR",
           "nflTeam": "PHI",
           "injuryStatus": "ACTIVE",
-          "points": 0.0
+          "points": 6.5
         },
         {
           "playerId": 4880281,
@@ -1657,7 +1657,7 @@
           "position": "WR",
           "nflTeam": "PHI",
           "injuryStatus": "ACTIVE",
-          "points": 0.0
+          "points": 17.7
         },
         {
           "playerId": 4362478,
@@ -1928,6 +1928,6 @@
     "williams-multiverse/2026/home.json": "98eb2b0091369ecfb12e60758aa899282f92561b052ec71de4b0eae653c7c694",
     "williams-multiverse/2026/teams.json": "f0098a75534809ba9791d66664ec34d09201e25eec57abceb8592dc06e0924a3"
   },
-  "snapshotId": "0a21166578a8a59602d02a976f67be1aa263dad674a15af95e75888a9b10fd00",
-  "fetchedAt": "2026-12-19T21:40:12.889715+00:00"
+  "snapshotId": "566461b8d85411831fb820e94386f0501d070c8e2e9eb3a48312cbb67a4af7d8",
+  "fetchedAt": "2026-12-20T00:08:50.435458+00:00"
 }
