@@ -22,7 +22,7 @@
       "team": "BAL"
     }
   },
-  "metadataGeneratedAt": "2026-12-20T10:56:39.527141+00:00",
+  "metadataGeneratedAt": "2026-12-21T19:25:03.606585+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -43,24 +43,24 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 13,
-        "points": 203.3,
-        "average": 15.64,
+        "weeks": 14,
+        "points": 207.3,
+        "average": 14.81,
         "high": {
           "season": 2026,
           "week": 5,
           "points": 32.4
         },
-        "starts": 6,
-        "starterPoints": 73.9
+        "starts": 7,
+        "starterPoints": 77.9
       },
       "seasonStats": {
         "gp": 6,
         "points": 73.9,
         "fppg": 12.32,
         "nflStats": {
-          "receptions": 71.0,
-          "recYards": 763.0,
+          "receptions": 73.0,
+          "recYards": 783.0,
           "recTD": 9.0
         },
         "participationComplete": true,
@@ -651,13 +651,32 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 2.0,
+            "recYards": 20.0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 15,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "status": "final",
+          "points": 4.0,
           "nflTeam": "NYG",
           "nflOpponent": "CLE",
           "rosters": [
@@ -668,9 +687,9 @@
                 "logo": "data/williams-multiverse/team-logos/372fb2c8406c3a4d2aab0263b58f6290fbe2aa569fc754db92526fd7d5a5ba01.webp"
               },
               "slot": "FLEX",
-              "points": null,
+              "points": 4.0,
               "nflTeam": "NYG",
-              "nflOpponent": null
+              "nflOpponent": "CLE"
             }
           ]
         },
@@ -2176,15 +2195,15 @@
     }
   ],
   "career": {
-    "weeks": 47,
-    "points": 388.7,
-    "average": 8.27,
+    "weeks": 48,
+    "points": 392.7,
+    "average": 8.18,
     "high": {
       "season": 2026,
       "week": 5,
       "points": 32.4
     },
-    "starts": 12,
-    "starterPoints": 93.1
+    "starts": 13,
+    "starterPoints": 97.1
   }
 }

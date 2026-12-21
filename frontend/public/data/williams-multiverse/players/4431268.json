@@ -22,7 +22,7 @@
       "team": "TEN"
     }
   },
-  "metadataGeneratedAt": "2026-12-20T10:56:39.527141+00:00",
+  "metadataGeneratedAt": "2026-12-21T19:25:03.606585+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -47,9 +47,9 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 13,
+        "weeks": 14,
         "points": 51.7,
-        "average": 3.98,
+        "average": 3.69,
         "high": {
           "season": 2026,
           "week": 8,
@@ -500,13 +500,32 @@
           "rosters": []
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "did_not_play",
+          "nflStats": {
+            "passAttempts": null,
+            "passYards": null,
+            "passTD": null,
+            "interceptions": null,
+            "rushAttempts": null,
+            "rushYards": null,
+            "rushTD": null,
+            "receptions": null,
+            "recYards": null,
+            "recTD": null,
+            "fgMade": null,
+            "fgAttempts": null,
+            "extraPoints": null,
+            "sacks": null,
+            "defInterceptions": null,
+            "fumbleRecoveries": null,
+            "defTD": null,
+            "pointsAllowed": null
+          },
           "season": 2026,
           "week": 15,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "status": "final",
+          "points": 0.0,
           "nflTeam": "TEN",
           "nflOpponent": "IND",
           "rosters": []
@@ -1310,9 +1329,9 @@
     }
   ],
   "career": {
-    "weeks": 30,
+    "weeks": 31,
     "points": 177.8,
-    "average": 5.93,
+    "average": 5.74,
     "high": {
       "season": 2025,
       "week": 12,

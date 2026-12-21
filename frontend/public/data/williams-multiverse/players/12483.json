@@ -22,7 +22,7 @@
       "team": "DET"
     }
   },
-  "metadataGeneratedAt": "2026-12-20T10:56:39.527141+00:00",
+  "metadataGeneratedAt": "2026-12-21T19:25:03.606585+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -51,9 +51,9 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 13,
-        "points": 181.5,
-        "average": 13.96,
+        "weeks": 14,
+        "points": 196.5,
+        "average": 14.04,
         "high": {
           "season": 2026,
           "week": 5,
@@ -67,10 +67,10 @@
         "points": 176.46,
         "fppg": 14.71,
         "nflStats": {
-          "passYards": 3125.0,
-          "passTD": 20.0,
+          "passYards": 3305.0,
+          "passTD": 22.0,
           "interceptions": 13.0,
-          "rushYards": 25.0,
+          "rushYards": 23.0,
           "rushTD": 0
         },
         "participationComplete": true,
@@ -661,13 +661,32 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 28.0,
+            "passYards": 180.0,
+            "passTD": 2.0,
+            "interceptions": 0,
+            "rushAttempts": 2.0,
+            "rushYards": -2.0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 15,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "status": "final",
+          "points": 15.0,
           "nflTeam": "LAR",
           "nflOpponent": "DAL",
           "rosters": [
@@ -678,9 +697,9 @@
                 "logo": "data/williams-multiverse/team-logos/7068d904106956c621f784a8a48f75baff5b84f2805d3870e29d16afe53d543f.webp"
               },
               "slot": "BE",
-              "points": null,
+              "points": 15.0,
               "nflTeam": "LAR",
-              "nflOpponent": null
+              "nflOpponent": "DAL"
             }
           ]
         },
@@ -1630,9 +1649,9 @@
     }
   ],
   "career": {
-    "weeks": 30,
-    "points": 531.88,
-    "average": 17.73,
+    "weeks": 31,
+    "points": 546.88,
+    "average": 17.64,
     "high": {
       "season": 2025,
       "week": 16,

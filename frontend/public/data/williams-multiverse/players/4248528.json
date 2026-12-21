@@ -22,7 +22,7 @@
       "team": "GB"
     }
   },
-  "metadataGeneratedAt": "2026-12-20T10:56:39.527141+00:00",
+  "metadataGeneratedAt": "2026-12-21T19:25:03.606585+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -47,25 +47,25 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 13,
-        "points": 237.2,
-        "average": 18.25,
+        "weeks": 14,
+        "points": 254.8,
+        "average": 18.2,
         "high": {
           "season": 2026,
           "week": 1,
           "points": 32.7
         },
-        "starts": 11,
-        "starterPoints": 184.2
+        "starts": 12,
+        "starterPoints": 201.8
       },
       "seasonStats": {
         "gp": 11,
         "points": 184.2,
         "fppg": 16.75,
         "nflStats": {
-          "receptions": 66.0,
-          "recYards": 1132.0,
-          "recTD": 10.0,
+          "receptions": 72.0,
+          "recYards": 1188.0,
+          "recTD": 11.0,
           "rushYards": 0
         },
         "participationComplete": true,
@@ -656,13 +656,32 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 6.0,
+            "recYards": 56.0,
+            "recTD": 1.0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 15,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "status": "final",
+          "points": 17.6,
           "nflTeam": "GB",
           "nflOpponent": "MIA",
           "rosters": [
@@ -673,9 +692,9 @@
                 "logo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg"
               },
               "slot": "WR",
-              "points": null,
+              "points": 17.6,
               "nflTeam": "GB",
-              "nflOpponent": null
+              "nflOpponent": "MIA"
             }
           ]
         },
@@ -2369,15 +2388,15 @@
     }
   ],
   "career": {
-    "weeks": 47,
-    "points": 474.9,
-    "average": 10.1,
+    "weeks": 48,
+    "points": 492.5,
+    "average": 10.26,
     "high": {
       "season": 2026,
       "week": 1,
       "points": 32.7
     },
-    "starts": 18,
-    "starterPoints": 269.2
+    "starts": 19,
+    "starterPoints": 286.8
   }
 }

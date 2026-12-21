@@ -21,11 +21,11 @@
   "source": "kona_playercard actual statSplitTypeId=1, statSourceId=0",
   "coverage": {
     "returnedPlayerCount": 1069,
-    "playersWithWeeklyScores": 794,
+    "playersWithWeeklyScores": 797,
     "conflicts": [],
     "retainedObservedWeeks": [],
     "lineupComparison": {
-      "lineupScoresChecked": 2619,
+      "lineupScoresChecked": 2761,
       "scoreConflicts": [],
       "historicalNflTeamsCorrected": 70
     }
@@ -37,6 +37,7 @@
       "position": "WR",
       "nflTeam": "PIT",
       "pointsByWeek": {
+        "15": 10.6,
         "14": 5.6,
         "13": 1.3,
         "12": 6.8,
@@ -52,6 +53,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "PIT",
         "14": "PIT",
         "13": "PIT",
         "12": "PIT",
@@ -73,12 +75,14 @@
       "position": "WR",
       "nflTeam": "IND",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 11.1,
         "12": 0.0,
         "11": 3.6,
         "10": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "IND",
         "14": "IND",
         "12": "IND",
         "11": "IND",
@@ -129,6 +133,7 @@
       "position": "WR",
       "nflTeam": "ATL",
       "pointsByWeek": {
+        "15": 5.3,
         "14": 0.0,
         "13": 3.9,
         "12": 0.0,
@@ -144,6 +149,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "ATL",
         "14": "ATL",
         "13": "ATL",
         "12": "ATL",
@@ -165,6 +171,7 @@
       "position": "QB",
       "nflTeam": "CLE",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -180,6 +187,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "CLE",
         "14": "CLE",
         "13": "CLE",
         "12": "CLE",
@@ -201,6 +209,7 @@
       "position": "K",
       "nflTeam": "NYJ",
       "pointsByWeek": {
+        "15": 9.0,
         "14": 18.0,
         "12": 11.0,
         "11": 11.0,
@@ -216,6 +225,7 @@
         "1": 14.0
       },
       "nflTeamsByWeek": {
+        "15": "NYJ",
         "14": "NYJ",
         "12": "NYJ",
         "11": "NYJ",
@@ -237,6 +247,7 @@
       "position": "RB",
       "nflTeam": "ARI",
       "pointsByWeek": {
+        "15": 0.0,
         "13": 0.0,
         "12": 0.0,
         "11": 0.0,
@@ -252,6 +263,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "ARI",
         "13": "ARI",
         "12": "ARI",
         "11": "ARI",
@@ -331,6 +343,7 @@
       "position": "QB",
       "nflTeam": "CLE",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -346,6 +359,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "CLE",
         "14": "CLE",
         "13": "CLE",
         "12": "CLE",
@@ -405,6 +419,7 @@
       "position": "WR",
       "nflTeam": "GB",
       "pointsByWeek": {
+        "15": 1.5,
         "14": 2.5,
         "13": 8.5,
         "12": 4.3,
@@ -420,6 +435,7 @@
         "1": 2.0
       },
       "nflTeamsByWeek": {
+        "15": "GB",
         "14": "GB",
         "13": "GB",
         "12": "GB",
@@ -441,12 +457,14 @@
       "position": "WR",
       "nflTeam": "LAR",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
         "10": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "LAR",
         "14": "LAR",
         "13": "LAR",
         "12": "LAR",
@@ -459,6 +477,7 @@
       "position": "TE",
       "nflTeam": "GB",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 2.2,
         "13": 0.0,
         "12": 0.0,
@@ -474,6 +493,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "GB",
         "14": "GB",
         "13": "GB",
         "12": "GB",
@@ -495,6 +515,7 @@
       "position": "TE",
       "nflTeam": "CAR",
       "pointsByWeek": {
+        "15": 4.9,
         "14": 1.9,
         "13": 4.7,
         "12": 10.9,
@@ -510,6 +531,7 @@
         "1": 1.9
       },
       "nflTeamsByWeek": {
+        "15": "CAR",
         "14": "CAR",
         "13": "CAR",
         "12": "CAR",
@@ -531,6 +553,7 @@
       "position": "RB",
       "nflTeam": "CIN",
       "pointsByWeek": {
+        "15": 0.3,
         "14": 0.0,
         "13": 1.8,
         "12": 0.0,
@@ -546,6 +569,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "CIN",
         "14": "CIN",
         "13": "CIN",
         "12": "CIN",
@@ -567,6 +591,7 @@
       "position": "WR",
       "nflTeam": "TEN",
       "pointsByWeek": {
+        "15": 14.6,
         "14": 5.9,
         "13": 11.9,
         "12": 1.7,
@@ -575,6 +600,7 @@
         "8": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "TEN",
         "14": "TEN",
         "13": "TEN",
         "12": "TEN",
@@ -589,6 +615,7 @@
       "position": "K",
       "nflTeam": "LV",
       "pointsByWeek": {
+        "15": 14.0,
         "14": 13.0,
         "12": 13.0,
         "11": 6.0,
@@ -604,6 +631,7 @@
         "1": 10.0
       },
       "nflTeamsByWeek": {
+        "15": "LV",
         "14": "LV",
         "12": "LV",
         "11": "LV",
@@ -719,6 +747,7 @@
       "position": "WR",
       "nflTeam": "MIA",
       "pointsByWeek": {
+        "15": 12.3,
         "14": 11.1,
         "13": 3.9,
         "12": 1.1,
@@ -734,6 +763,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "MIA",
         "14": "MIA",
         "13": "MIA",
         "12": "MIA",
@@ -755,6 +785,7 @@
       "position": "TE",
       "nflTeam": "GB",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 8.7,
         "13": 3.7,
         "12": 3.4,
@@ -770,6 +801,7 @@
         "1": 9.5
       },
       "nflTeamsByWeek": {
+        "15": "GB",
         "14": "GB",
         "13": "GB",
         "12": "GB",
@@ -941,6 +973,7 @@
       "position": "QB",
       "nflTeam": "MIN",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -956,6 +989,7 @@
         "1": -0.38
       },
       "nflTeamsByWeek": {
+        "15": "MIN",
         "14": "MIN",
         "13": "MIN",
         "12": "MIN",
@@ -977,6 +1011,7 @@
       "position": "WR",
       "nflTeam": "IND",
       "pointsByWeek": {
+        "15": 1.5,
         "14": 0.3,
         "12": 2.7,
         "11": 0.0,
@@ -992,6 +1027,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "IND",
         "14": "IND",
         "12": "IND",
         "11": "IND",
@@ -1013,6 +1049,7 @@
       "position": "RB",
       "nflTeam": "DAL",
       "pointsByWeek": {
+        "15": 0.0,
         "13": 0.0,
         "12": 0.0,
         "11": 0.0,
@@ -1020,6 +1057,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "DAL",
         "13": "DAL",
         "12": "DAL",
         "11": "DAL",
@@ -1033,6 +1071,7 @@
       "position": "WR",
       "nflTeam": "MIN",
       "pointsByWeek": {
+        "15": 23.6,
         "14": 10.0,
         "13": 6.1,
         "12": 0.0,
@@ -1048,6 +1087,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "MIN",
         "14": "MIN",
         "13": "MIN",
         "12": "MIN",
@@ -1069,6 +1109,7 @@
       "position": "WR",
       "nflTeam": "HOU",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -1083,6 +1124,7 @@
         "2": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "HOU",
         "14": "HOU",
         "13": "HOU",
         "12": "HOU",
@@ -1159,6 +1201,7 @@
       "position": "WR",
       "nflTeam": "TEN",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 8.9,
@@ -1174,6 +1217,7 @@
         "1": -0.3
       },
       "nflTeamsByWeek": {
+        "15": "TEN",
         "14": "TEN",
         "13": "TEN",
         "12": "TEN",
@@ -1195,6 +1239,7 @@
       "position": "RB",
       "nflTeam": "DEN",
       "pointsByWeek": {
+        "15": 11.7,
         "14": 15.1,
         "13": 17.6,
         "12": 0.0,
@@ -1210,6 +1255,7 @@
         "1": 8.1
       },
       "nflTeamsByWeek": {
+        "15": "DEN",
         "14": "DEN",
         "13": "DEN",
         "12": "DEN",
@@ -1267,6 +1313,7 @@
       "position": "WR",
       "nflTeam": "DEN",
       "pointsByWeek": {
+        "15": 14.6,
         "14": 4.7,
         "13": 2.4,
         "12": 1.1,
@@ -1282,6 +1329,7 @@
         "1": 0.5
       },
       "nflTeamsByWeek": {
+        "15": "DEN",
         "14": "DEN",
         "13": "DEN",
         "12": "DEN",
@@ -1303,6 +1351,7 @@
       "position": "QB",
       "nflTeam": "TB",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -1315,6 +1364,7 @@
         "4": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "TB",
         "14": "TB",
         "13": "TB",
         "12": "TB",
@@ -1345,6 +1395,7 @@
       "position": "QB",
       "nflTeam": "NYJ",
       "pointsByWeek": {
+        "15": 12.34,
         "14": 13.44,
         "12": 13.52,
         "11": 19.44,
@@ -1360,6 +1411,7 @@
         "1": 9.3
       },
       "nflTeamsByWeek": {
+        "15": "NYJ",
         "14": "NYJ",
         "12": "NYJ",
         "11": "NYJ",
@@ -1381,6 +1433,7 @@
       "position": "RB",
       "nflTeam": "NYJ",
       "pointsByWeek": {
+        "15": 20.6,
         "14": 8.3,
         "12": 8.4,
         "11": 9.4,
@@ -1396,6 +1449,7 @@
         "1": 4.0
       },
       "nflTeamsByWeek": {
+        "15": "NYJ",
         "14": "NYJ",
         "12": "NYJ",
         "11": "NYJ",
@@ -1417,6 +1471,7 @@
       "position": "RB",
       "nflTeam": "MIA / WSH",
       "pointsByWeek": {
+        "15": 0.7,
         "14": 7.5,
         "13": 3.1,
         "12": 0.0,
@@ -1432,6 +1487,7 @@
         "1": 1.6
       },
       "nflTeamsByWeek": {
+        "15": "MIA",
         "14": "MIA",
         "13": "MIA",
         "12": "MIA",
@@ -1453,6 +1509,7 @@
       "position": "WR",
       "nflTeam": "IND",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "12": 0.0,
         "11": 0.0,
@@ -1468,6 +1525,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "IND",
         "14": "IND",
         "12": "IND",
         "11": "IND",
@@ -1527,6 +1585,7 @@
       "position": "WR",
       "nflTeam": "NO",
       "pointsByWeek": {
+        "15": 1.2,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -1538,6 +1597,7 @@
         "5": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "NO",
         "14": "NO",
         "13": "NO",
         "12": "NO",
@@ -1585,6 +1645,7 @@
       "position": "RB",
       "nflTeam": "MIN",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -1600,6 +1661,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "MIN",
         "14": "MIN",
         "13": "MIN",
         "12": "MIN",
@@ -1621,6 +1683,7 @@
       "position": "WR",
       "nflTeam": "DET",
       "pointsByWeek": {
+        "15": 1.8,
         "14": 1.2,
         "13": 10.8,
         "12": 0.0,
@@ -1636,6 +1699,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "DET",
         "14": "DET",
         "13": "DET",
         "12": "DET",
@@ -1731,6 +1795,7 @@
       "position": "WR",
       "nflTeam": "DAL",
       "pointsByWeek": {
+        "15": 0.0,
         "13": 0.0,
         "12": 0.0,
         "11": 0.0,
@@ -1738,6 +1803,7 @@
         "9": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "DAL",
         "13": "DAL",
         "12": "DAL",
         "11": "DAL",
@@ -1787,6 +1853,7 @@
       "position": "K",
       "nflTeam": "ATL / BAL",
       "pointsByWeek": {
+        "15": 2.0,
         "14": 0.0,
         "13": 5.0,
         "12": 2.0,
@@ -1794,6 +1861,7 @@
         "9": 6.0
       },
       "nflTeamsByWeek": {
+        "15": "ATL",
         "14": "ATL",
         "13": "ATL",
         "12": "ATL",
@@ -1807,6 +1875,7 @@
       "position": "RB",
       "nflTeam": "NYJ",
       "pointsByWeek": {
+        "15": 5.9,
         "14": 8.6,
         "12": 2.3,
         "11": 19.0,
@@ -1822,6 +1891,7 @@
         "1": 19.8
       },
       "nflTeamsByWeek": {
+        "15": "NYJ",
         "14": "NYJ",
         "12": "NYJ",
         "11": "NYJ",
@@ -1843,6 +1913,7 @@
       "position": "TE",
       "nflTeam": "NO",
       "pointsByWeek": {
+        "15": 11.5,
         "14": 13.0,
         "13": 1.3,
         "12": 0.0,
@@ -1858,6 +1929,7 @@
         "1": 14.4
       },
       "nflTeamsByWeek": {
+        "15": "NO",
         "14": "NO",
         "13": "NO",
         "12": "NO",
@@ -1915,6 +1987,7 @@
       "position": "TE",
       "nflTeam": "IND",
       "pointsByWeek": {
+        "15": 12.5,
         "14": 6.4,
         "12": 12.3,
         "11": 3.2,
@@ -1930,6 +2003,7 @@
         "1": 10.3
       },
       "nflTeamsByWeek": {
+        "15": "IND",
         "14": "IND",
         "12": "IND",
         "11": "IND",
@@ -1951,6 +2025,7 @@
       "position": "WR",
       "nflTeam": "JAX",
       "pointsByWeek": {
+        "15": 1.6,
         "14": 0.0,
         "13": 0.0,
         "12": 5.8,
@@ -1966,6 +2041,7 @@
         "1": 2.1
       },
       "nflTeamsByWeek": {
+        "15": "JAX",
         "14": "JAX",
         "13": "JAX",
         "12": "JAX",
@@ -2061,6 +2137,7 @@
       "position": "QB",
       "nflTeam": "NYJ",
       "pointsByWeek": {
+        "15": 5.68,
         "14": 0.0,
         "12": 0.0,
         "11": 0.0,
@@ -2076,6 +2153,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "NYJ",
         "14": "NYJ",
         "12": "NYJ",
         "11": "NYJ",
@@ -2097,9 +2175,11 @@
       "position": "RB",
       "nflTeam": "CLE",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "CLE",
         "14": "CLE"
       }
     },
@@ -2147,12 +2227,14 @@
       "position": "WR",
       "nflTeam": "ARI / CIN",
       "pointsByWeek": {
+        "15": 0.0,
         "13": 0.0,
         "3": -2.0,
         "2": 0.0,
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "ARI",
         "13": "ARI",
         "3": "CIN",
         "2": "CIN",
@@ -2165,6 +2247,7 @@
       "position": "WR",
       "nflTeam": "TB",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -2180,6 +2263,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "TB",
         "14": "TB",
         "13": "TB",
         "12": "TB",
@@ -2239,6 +2323,7 @@
       "position": "TE",
       "nflTeam": "NO",
       "pointsByWeek": {
+        "15": 2.7,
         "14": 0.0,
         "13": 11.0,
         "12": 1.9,
@@ -2254,6 +2339,7 @@
         "1": 13.3
       },
       "nflTeamsByWeek": {
+        "15": "NO",
         "14": "NO",
         "13": "NO",
         "12": "NO",
@@ -2275,6 +2361,7 @@
       "position": "QB",
       "nflTeam": "DEN",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.36,
         "12": 0.0,
@@ -2290,6 +2377,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "DEN",
         "14": "DEN",
         "13": "DEN",
         "12": "DEN",
@@ -2311,6 +2399,7 @@
       "position": "TE",
       "nflTeam": "MIN",
       "pointsByWeek": {
+        "15": 15.2,
         "14": 9.8,
         "13": 10.8,
         "12": 18.3,
@@ -2326,6 +2415,7 @@
         "1": 13.6
       },
       "nflTeamsByWeek": {
+        "15": "MIN",
         "14": "MIN",
         "13": "MIN",
         "12": "MIN",
@@ -2385,6 +2475,7 @@
       "position": "WR",
       "nflTeam": "DET",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -2400,6 +2491,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "DET",
         "14": "DET",
         "13": "DET",
         "12": "DET",
@@ -2421,6 +2513,7 @@
       "position": "QB",
       "nflTeam": "MIA",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -2432,6 +2525,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "MIA",
         "14": "MIA",
         "13": "MIA",
         "12": "MIA",
@@ -2449,6 +2543,7 @@
       "position": "TE",
       "nflTeam": "DAL",
       "pointsByWeek": {
+        "15": 0.0,
         "13": 2.9,
         "12": 0.0,
         "11": 1.6,
@@ -2464,6 +2559,7 @@
         "1": 2.2
       },
       "nflTeamsByWeek": {
+        "15": "DAL",
         "13": "DAL",
         "12": "DAL",
         "11": "DAL",
@@ -2485,6 +2581,7 @@
       "position": "WR",
       "nflTeam": "GB",
       "pointsByWeek": {
+        "15": 11.2,
         "14": 9.2,
         "13": 3.1,
         "12": 3.1,
@@ -2500,6 +2597,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "GB",
         "14": "GB",
         "13": "GB",
         "12": "GB",
@@ -2521,6 +2619,7 @@
       "position": "WR",
       "nflTeam": "CIN",
       "pointsByWeek": {
+        "15": 2.2,
         "14": 0.0,
         "13": 7.5,
         "12": 7.1,
@@ -2536,6 +2635,7 @@
         "1": 3.2
       },
       "nflTeamsByWeek": {
+        "15": "CIN",
         "14": "CIN",
         "13": "CIN",
         "12": "CIN",
@@ -2557,6 +2657,7 @@
       "position": "WR",
       "nflTeam": "PIT",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 3.0,
         "13": 4.1,
         "12": 4.7,
@@ -2572,6 +2673,7 @@
         "1": 5.6
       },
       "nflTeamsByWeek": {
+        "15": "PIT",
         "14": "PIT",
         "13": "PIT",
         "12": "PIT",
@@ -2631,12 +2733,14 @@
       "position": "WR",
       "nflTeam": "NYG",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 3.1,
         "13": 2.2,
         "12": 16.9,
         "11": 1.6
       },
       "nflTeamsByWeek": {
+        "15": "NYG",
         "14": "NYG",
         "13": "NYG",
         "12": "NYG",
@@ -2649,6 +2753,7 @@
       "position": "WR",
       "nflTeam": "MIA",
       "pointsByWeek": {
+        "15": 3.6,
         "14": 12.4,
         "13": 11.0,
         "12": 7.9,
@@ -2664,6 +2769,7 @@
         "1": 14.4
       },
       "nflTeamsByWeek": {
+        "15": "MIA",
         "14": "MIA",
         "13": "MIA",
         "12": "MIA",
@@ -2685,6 +2791,7 @@
       "position": "TE",
       "nflTeam": "ARI",
       "pointsByWeek": {
+        "15": 0.0,
         "13": 0.0,
         "12": 0.0,
         "11": 0.0,
@@ -2696,6 +2803,7 @@
         "5": 15.5
       },
       "nflTeamsByWeek": {
+        "15": "ARI",
         "13": "ARI",
         "12": "ARI",
         "11": "ARI",
@@ -2713,6 +2821,7 @@
       "position": "WR",
       "nflTeam": "LV",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "12": 0.0,
         "11": 0.0,
@@ -2728,6 +2837,7 @@
         "1": 0.8
       },
       "nflTeamsByWeek": {
+        "15": "LV",
         "14": "LV",
         "12": "LV",
         "11": "LV",
@@ -2749,6 +2859,7 @@
       "position": "QB",
       "nflTeam": "ATL",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -2764,6 +2875,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "ATL",
         "14": "ATL",
         "13": "ATL",
         "12": "ATL",
@@ -2785,6 +2897,7 @@
       "position": "RB",
       "nflTeam": "CAR",
       "pointsByWeek": {
+        "15": 0.1,
         "14": 0.0,
         "13": 0.0,
         "12": -2.3,
@@ -2800,6 +2913,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "CAR",
         "14": "CAR",
         "13": "CAR",
         "12": "CAR",
@@ -2821,6 +2935,7 @@
       "position": "WR",
       "nflTeam": "CLE",
       "pointsByWeek": {
+        "15": 2.6,
         "14": 3.2,
         "13": 2.9,
         "12": 0.0,
@@ -2836,6 +2951,7 @@
         "1": 13.9
       },
       "nflTeamsByWeek": {
+        "15": "CLE",
         "14": "CLE",
         "13": "CLE",
         "12": "CLE",
@@ -2857,6 +2973,7 @@
       "position": "RB",
       "nflTeam": "NO",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -2865,6 +2982,7 @@
         "9": 0.5
       },
       "nflTeamsByWeek": {
+        "15": "NO",
         "14": "NO",
         "13": "NO",
         "12": "NO",
@@ -2877,8 +2995,9 @@
       "playerId": 4683308,
       "name": "Tanner Arkin",
       "position": "TE",
-      "nflTeam": "NE",
+      "nflTeam": "GB / NE",
       "pointsByWeek": {
+        "15": 0.0,
         "9": 0.0,
         "8": 0.0,
         "7": 0.0,
@@ -2890,6 +3009,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "GB",
         "9": "NE",
         "8": "NE",
         "7": "NE",
@@ -2931,6 +3051,7 @@
       "position": "WR",
       "nflTeam": "DEN",
       "pointsByWeek": {
+        "15": 10.4,
         "14": 9.7,
         "13": 10.6,
         "12": 10.3,
@@ -2946,6 +3067,7 @@
         "1": 1.2
       },
       "nflTeamsByWeek": {
+        "15": "DEN",
         "14": "DEN",
         "13": "DEN",
         "12": "DEN",
@@ -2967,6 +3089,7 @@
       "position": "RB",
       "nflTeam": "ARI",
       "pointsByWeek": {
+        "15": 0.0,
         "13": 0.9,
         "12": 0.0,
         "11": 0.0,
@@ -2974,6 +3097,7 @@
         "9": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "ARI",
         "13": "ARI",
         "12": "ARI",
         "11": "ARI",
@@ -3023,6 +3147,7 @@
       "position": "RB",
       "nflTeam": "LAR",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -3038,6 +3163,7 @@
         "1": 3.4
       },
       "nflTeamsByWeek": {
+        "15": "LAR",
         "14": "LAR",
         "13": "LAR",
         "12": "LAR",
@@ -3171,6 +3297,7 @@
       "position": "QB",
       "nflTeam": "LAR",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -3186,6 +3313,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "LAR",
         "14": "LAR",
         "13": "LAR",
         "12": "LAR",
@@ -3207,6 +3335,7 @@
       "position": "TE",
       "nflTeam": "MIN",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 1.0,
         "12": 0.0,
@@ -3222,6 +3351,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "MIN",
         "14": "MIN",
         "13": "MIN",
         "12": "MIN",
@@ -3243,6 +3373,7 @@
       "position": "RB",
       "nflTeam": "NYG",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 1.5,
         "12": 1.5,
@@ -3258,6 +3389,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "NYG",
         "14": "NYG",
         "13": "NYG",
         "12": "NYG",
@@ -3279,6 +3411,7 @@
       "position": "WR",
       "nflTeam": "HOU",
       "pointsByWeek": {
+        "15": 11.8,
         "14": 6.0,
         "13": 6.5,
         "12": 10.4,
@@ -3294,6 +3427,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "HOU",
         "14": "HOU",
         "13": "HOU",
         "12": "HOU",
@@ -3353,6 +3487,7 @@
       "position": "RB",
       "nflTeam": "WSH",
       "pointsByWeek": {
+        "15": 5.4,
         "14": 3.5,
         "13": 0.0,
         "12": 2.6,
@@ -3368,6 +3503,7 @@
         "1": 4.7
       },
       "nflTeamsByWeek": {
+        "15": "WSH",
         "14": "WSH",
         "13": "WSH",
         "12": "WSH",
@@ -3389,6 +3525,7 @@
       "position": "RB",
       "nflTeam": "BAL",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "12": 0.0,
         "11": 0.0,
@@ -3404,6 +3541,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "BAL",
         "14": "BAL",
         "12": "BAL",
         "11": "BAL",
@@ -3463,12 +3601,14 @@
       "position": "TE",
       "nflTeam": "CLE",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
         "10": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "CLE",
         "14": "CLE",
         "13": "CLE",
         "12": "CLE",
@@ -3511,6 +3651,7 @@
       "position": "TE",
       "nflTeam": "IND",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "12": 0.0,
         "11": 0.0,
@@ -3526,6 +3667,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "IND",
         "14": "IND",
         "12": "IND",
         "11": "IND",
@@ -3547,6 +3689,7 @@
       "position": "QB",
       "nflTeam": "LAR",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -3562,6 +3705,7 @@
         "1": 1.42
       },
       "nflTeamsByWeek": {
+        "15": "LAR",
         "14": "LAR",
         "13": "LAR",
         "12": "LAR",
@@ -3583,6 +3727,7 @@
       "position": "TE",
       "nflTeam": "CAR",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -3598,6 +3743,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "CAR",
         "14": "CAR",
         "13": "CAR",
         "12": "CAR",
@@ -3657,6 +3803,7 @@
       "position": "K",
       "nflTeam": "DEN",
       "pointsByWeek": {
+        "15": 9.0,
         "14": 10.0,
         "13": 14.0,
         "12": 3.0,
@@ -3672,6 +3819,7 @@
         "1": 4.0
       },
       "nflTeamsByWeek": {
+        "15": "DEN",
         "14": "DEN",
         "13": "DEN",
         "12": "DEN",
@@ -3731,6 +3879,7 @@
       "position": "TE",
       "nflTeam": "CLE",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 2.8,
         "13": 0.0,
         "12": 0.0,
@@ -3746,6 +3895,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "CLE",
         "14": "CLE",
         "13": "CLE",
         "12": "CLE",
@@ -3805,6 +3955,7 @@
       "position": "QB",
       "nflTeam": "CLE",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 17.4,
@@ -3820,6 +3971,7 @@
         "1": 14.0
       },
       "nflTeamsByWeek": {
+        "15": "CLE",
         "14": "CLE",
         "13": "CLE",
         "12": "CLE",
@@ -3841,6 +3993,7 @@
       "position": "WR",
       "nflTeam": "GB",
       "pointsByWeek": {
+        "15": 8.4,
         "14": 25.4,
         "13": 25.6,
         "12": 4.9,
@@ -3856,6 +4009,7 @@
         "1": 15.5
       },
       "nflTeamsByWeek": {
+        "15": "GB",
         "14": "GB",
         "13": "GB",
         "12": "GB",
@@ -3877,6 +4031,7 @@
       "position": "WR",
       "nflTeam": "LAR",
       "pointsByWeek": {
+        "15": 7.8,
         "14": 3.2,
         "13": 0.3,
         "12": 2.5,
@@ -3886,6 +4041,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "LAR",
         "14": "LAR",
         "13": "LAR",
         "12": "LAR",
@@ -3901,6 +4057,7 @@
       "position": "TE",
       "nflTeam": "IND",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "12": 0.0,
         "11": 0.0,
@@ -3911,6 +4068,7 @@
         "6": 1.7
       },
       "nflTeamsByWeek": {
+        "15": "IND",
         "14": "IND",
         "12": "IND",
         "11": "IND",
@@ -3927,6 +4085,7 @@
       "position": "RB",
       "nflTeam": "TEN",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 1.5,
         "13": 0.4,
         "12": 0.3,
@@ -3942,6 +4101,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "TEN",
         "14": "TEN",
         "13": "TEN",
         "12": "TEN",
@@ -3983,6 +4143,7 @@
       "position": "TE",
       "nflTeam": "TB",
       "pointsByWeek": {
+        "15": 1.4,
         "14": 4.8,
         "13": 2.5,
         "12": 6.6,
@@ -3998,6 +4159,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "TB",
         "14": "TB",
         "13": "TB",
         "12": "TB",
@@ -4019,6 +4181,7 @@
       "position": "QB",
       "nflTeam": "ATL / PHI",
       "pointsByWeek": {
+        "15": 24.26,
         "14": 18.0,
         "13": 10.42,
         "12": 0.0,
@@ -4032,6 +4195,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "ATL",
         "14": "ATL",
         "13": "ATL",
         "12": "ATL",
@@ -4127,6 +4291,7 @@
       "position": "TE",
       "nflTeam": "LAR",
       "pointsByWeek": {
+        "15": 4.5,
         "14": 2.1,
         "13": 8.6,
         "12": 0.0,
@@ -4142,6 +4307,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "LAR",
         "14": "LAR",
         "13": "LAR",
         "12": "LAR",
@@ -4163,6 +4329,7 @@
       "position": "WR",
       "nflTeam": "LV",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 1.7,
         "12": 0.0,
         "11": 2.6,
@@ -4178,6 +4345,7 @@
         "1": 5.7
       },
       "nflTeamsByWeek": {
+        "15": "LV",
         "14": "LV",
         "12": "LV",
         "11": "LV",
@@ -4237,6 +4405,7 @@
       "position": "WR",
       "nflTeam": "NYJ",
       "pointsByWeek": {
+        "15": 6.9,
         "14": 7.1,
         "12": 15.5,
         "11": 5.0,
@@ -4252,6 +4421,7 @@
         "1": 9.0
       },
       "nflTeamsByWeek": {
+        "15": "NYJ",
         "14": "NYJ",
         "12": "NYJ",
         "11": "NYJ",
@@ -4273,6 +4443,7 @@
       "position": "TE",
       "nflTeam": "DAL",
       "pointsByWeek": {
+        "15": 0.0,
         "13": 0.0,
         "12": 0.0,
         "11": 6.0,
@@ -4281,6 +4452,7 @@
         "8": 6.0
       },
       "nflTeamsByWeek": {
+        "15": "DAL",
         "13": "DAL",
         "12": "DAL",
         "11": "DAL",
@@ -4295,10 +4467,12 @@
       "position": "QB",
       "nflTeam": "CIN",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "CIN",
         "14": "CIN",
         "13": "CIN"
       }
@@ -4309,6 +4483,7 @@
       "position": "K",
       "nflTeam": "BAL",
       "pointsByWeek": {
+        "15": 9.0,
         "14": 0.0,
         "12": 0.0,
         "11": 0.0,
@@ -4324,6 +4499,7 @@
         "1": 14.0
       },
       "nflTeamsByWeek": {
+        "15": "BAL",
         "14": "BAL",
         "12": "BAL",
         "11": "BAL",
@@ -4383,6 +4559,7 @@
       "position": "TE",
       "nflTeam": "HOU",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 2.3,
         "13": 9.2,
         "12": 3.9,
@@ -4398,6 +4575,7 @@
         "1": 2.6
       },
       "nflTeamsByWeek": {
+        "15": "HOU",
         "14": "HOU",
         "13": "HOU",
         "12": "HOU",
@@ -4419,6 +4597,7 @@
       "position": "WR",
       "nflTeam": "DET",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -4429,6 +4608,7 @@
         "7": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "DET",
         "14": "DET",
         "13": "DET",
         "12": "DET",
@@ -4469,6 +4649,7 @@
       "position": "TE",
       "nflTeam": "GB",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -4476,6 +4657,7 @@
         "9": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "GB",
         "14": "GB",
         "13": "GB",
         "12": "GB",
@@ -4489,6 +4671,7 @@
       "position": "WR",
       "nflTeam": "DET",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 2.0,
         "13": 0.0,
         "12": 0.0,
@@ -4504,6 +4687,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "DET",
         "14": "DET",
         "13": "DET",
         "12": "DET",
@@ -4525,6 +4709,7 @@
       "position": "WR",
       "nflTeam": "NYG",
       "pointsByWeek": {
+        "15": 21.4,
         "14": 13.6,
         "13": 4.7,
         "12": 11.7,
@@ -4540,6 +4725,7 @@
         "1": 12.9
       },
       "nflTeamsByWeek": {
+        "15": "NYG",
         "14": "NYG",
         "13": "NYG",
         "12": "NYG",
@@ -4561,6 +4747,7 @@
       "position": "WR",
       "nflTeam": "CAR",
       "pointsByWeek": {
+        "15": 34.1,
         "14": 18.1,
         "13": 22.4,
         "12": 13.7,
@@ -4576,6 +4763,7 @@
         "1": 10.5
       },
       "nflTeamsByWeek": {
+        "15": "CAR",
         "14": "CAR",
         "13": "CAR",
         "12": "CAR",
@@ -4597,6 +4785,7 @@
       "position": "QB",
       "nflTeam": "IND",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "12": 0.0,
         "11": 0.0,
@@ -4612,6 +4801,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "IND",
         "14": "IND",
         "12": "IND",
         "11": "IND",
@@ -4633,6 +4823,7 @@
       "position": "RB",
       "nflTeam": "BAL",
       "pointsByWeek": {
+        "15": 13.4,
         "14": 8.6,
         "12": 9.6,
         "11": 19.1,
@@ -4648,6 +4839,7 @@
         "1": 35.3
       },
       "nflTeamsByWeek": {
+        "15": "BAL",
         "14": "BAL",
         "12": "BAL",
         "11": "BAL",
@@ -4669,6 +4861,7 @@
       "position": "QB",
       "nflTeam": "CIN",
       "pointsByWeek": {
+        "15": 16.18,
         "14": 14.68,
         "13": 10.24,
         "12": 19.14,
@@ -4684,6 +4877,7 @@
         "1": 14.16
       },
       "nflTeamsByWeek": {
+        "15": "CIN",
         "14": "CIN",
         "13": "CIN",
         "12": "CIN",
@@ -4700,16 +4894,30 @@
       }
     },
     {
+      "playerId": 4036335,
+      "name": "Cedrick Wilson Jr.",
+      "position": "WR",
+      "nflTeam": "DET",
+      "pointsByWeek": {
+        "15": 0.0
+      },
+      "nflTeamsByWeek": {
+        "15": "DET"
+      }
+    },
+    {
       "playerId": 4685477,
       "name": "Jam Miller",
       "position": "RB",
       "nflTeam": "ATL",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 1.8,
         "12": 1.8
       },
       "nflTeamsByWeek": {
+        "15": "ATL",
         "14": "ATL",
         "13": "ATL",
         "12": "ATL"
@@ -4747,6 +4955,7 @@
       "position": "WR",
       "nflTeam": "LV",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 4.3,
         "12": 0.0,
         "11": 0.0,
@@ -4758,6 +4967,7 @@
         "5": 1.8
       },
       "nflTeamsByWeek": {
+        "15": "LV",
         "14": "LV",
         "12": "LV",
         "11": "LV",
@@ -4775,6 +4985,7 @@
       "position": "WR",
       "nflTeam": "DET",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -4790,6 +5001,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "DET",
         "14": "DET",
         "13": "DET",
         "12": "DET",
@@ -4811,6 +5023,7 @@
       "position": "TE",
       "nflTeam": "DET",
       "pointsByWeek": {
+        "15": 2.5,
         "14": 0.0,
         "13": 2.1,
         "12": 1.9,
@@ -4826,6 +5039,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "DET",
         "14": "DET",
         "13": "DET",
         "12": "DET",
@@ -4847,6 +5061,7 @@
       "position": "RB",
       "nflTeam": "JAX",
       "pointsByWeek": {
+        "15": 13.9,
         "14": 13.9,
         "13": 0.0,
         "12": 0.0,
@@ -4862,6 +5077,7 @@
         "1": 9.8
       },
       "nflTeamsByWeek": {
+        "15": "JAX",
         "14": "JAX",
         "13": "JAX",
         "12": "JAX",
@@ -5089,6 +5305,7 @@
       "position": "RB",
       "nflTeam": "NYG",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 2.1,
         "12": 0.0,
@@ -5097,6 +5314,7 @@
         "9": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "NYG",
         "14": "NYG",
         "13": "NYG",
         "12": "NYG",
@@ -5149,6 +5367,7 @@
       "position": "QB",
       "nflTeam": "BAL",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "12": 0.0,
         "11": 0.0,
@@ -5164,6 +5383,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "BAL",
         "14": "BAL",
         "12": "BAL",
         "11": "BAL",
@@ -5185,6 +5405,7 @@
       "position": "WR",
       "nflTeam": "CAR",
       "pointsByWeek": {
+        "15": 4.8,
         "14": 17.0,
         "13": 2.0,
         "12": 28.2,
@@ -5200,6 +5421,7 @@
         "1": 33.8
       },
       "nflTeamsByWeek": {
+        "15": "CAR",
         "14": "CAR",
         "13": "CAR",
         "12": "CAR",
@@ -5287,6 +5509,7 @@
       "position": "TE",
       "nflTeam": "BAL",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 18.5,
         "12": 0.0,
         "11": 1.8,
@@ -5302,6 +5525,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "BAL",
         "14": "BAL",
         "12": "BAL",
         "11": "BAL",
@@ -5323,6 +5547,7 @@
       "position": "RB",
       "nflTeam": "DEN",
       "pointsByWeek": {
+        "15": 0.6,
         "14": 0.0,
         "13": 0.3,
         "12": 0.4,
@@ -5338,6 +5563,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "DEN",
         "14": "DEN",
         "13": "DEN",
         "12": "DEN",
@@ -5397,6 +5623,7 @@
       "position": "WR",
       "nflTeam": "JAX",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 2.1,
@@ -5412,6 +5639,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "JAX",
         "14": "JAX",
         "13": "JAX",
         "12": "JAX",
@@ -5433,6 +5661,7 @@
       "position": "RB",
       "nflTeam": "DAL",
       "pointsByWeek": {
+        "15": 0.0,
         "13": 0.0,
         "12": 0.0,
         "11": 0.0,
@@ -5447,6 +5676,7 @@
         "2": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "DAL",
         "13": "DAL",
         "12": "DAL",
         "11": "DAL",
@@ -5467,6 +5697,7 @@
       "position": "RB",
       "nflTeam": "BAL",
       "pointsByWeek": {
+        "15": 13.0,
         "14": 12.9,
         "12": 14.5,
         "11": 17.6,
@@ -5482,6 +5713,7 @@
         "1": 3.8
       },
       "nflTeamsByWeek": {
+        "15": "BAL",
         "14": "BAL",
         "12": "BAL",
         "11": "BAL",
@@ -5601,6 +5833,7 @@
       "position": "WR",
       "nflTeam": "IND",
       "pointsByWeek": {
+        "15": 5.0,
         "14": 11.4,
         "12": 7.1,
         "11": 6.8,
@@ -5615,6 +5848,7 @@
         "2": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "IND",
         "14": "IND",
         "12": "IND",
         "11": "IND",
@@ -5635,6 +5869,7 @@
       "position": "TE",
       "nflTeam": "MIA",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 3.6,
         "13": 0.0,
         "12": 2.7,
@@ -5650,6 +5885,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "MIA",
         "14": "MIA",
         "13": "MIA",
         "12": "MIA",
@@ -5671,6 +5907,7 @@
       "position": "QB",
       "nflTeam": "NYG",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "7": 0.0,
@@ -5680,6 +5917,7 @@
         "3": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "NYG",
         "14": "NYG",
         "13": "NYG",
         "7": "NYG",
@@ -5695,6 +5933,7 @@
       "position": "QB",
       "nflTeam": "GB",
       "pointsByWeek": {
+        "15": 27.3,
         "14": 29.28,
         "13": 23.76,
         "12": 8.62,
@@ -5710,6 +5949,7 @@
         "1": 19.48
       },
       "nflTeamsByWeek": {
+        "15": "GB",
         "14": "GB",
         "13": "GB",
         "12": "GB",
@@ -5731,6 +5971,7 @@
       "position": "TE",
       "nflTeam": "MIN",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -5746,6 +5987,7 @@
         "1": 4.2
       },
       "nflTeamsByWeek": {
+        "15": "MIN",
         "14": "MIN",
         "13": "MIN",
         "12": "MIN",
@@ -5781,6 +6023,7 @@
       "position": "TE",
       "nflTeam": "TB",
       "pointsByWeek": {
+        "15": 5.2,
         "14": 21.5,
         "13": 9.8,
         "12": 11.0,
@@ -5796,6 +6039,7 @@
         "1": 5.6
       },
       "nflTeamsByWeek": {
+        "15": "TB",
         "14": "TB",
         "13": "TB",
         "12": "TB",
@@ -5817,6 +6061,7 @@
       "position": "RB",
       "nflTeam": "CLE",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 10.4,
         "12": 8.6,
@@ -5832,6 +6077,7 @@
         "1": 7.0
       },
       "nflTeamsByWeek": {
+        "15": "CLE",
         "14": "CLE",
         "13": "CLE",
         "12": "CLE",
@@ -5853,6 +6099,7 @@
       "position": "QB",
       "nflTeam": "LV",
       "pointsByWeek": {
+        "15": 27.96,
         "14": 10.34,
         "12": 11.96,
         "11": 22.88,
@@ -5868,6 +6115,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "LV",
         "14": "LV",
         "12": "LV",
         "11": "LV",
@@ -5889,6 +6137,7 @@
       "position": "RB",
       "nflTeam": "ARI",
       "pointsByWeek": {
+        "15": 0.0,
         "13": 0.0,
         "12": 0.0,
         "11": 0.0,
@@ -5904,6 +6153,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "ARI",
         "13": "ARI",
         "12": "ARI",
         "11": "ARI",
@@ -5925,6 +6175,7 @@
       "position": "QB",
       "nflTeam": "BAL",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "12": 0.0,
         "11": 0.0,
@@ -5940,6 +6191,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "BAL",
         "14": "BAL",
         "12": "BAL",
         "11": "BAL",
@@ -5961,6 +6213,7 @@
       "position": "RB",
       "nflTeam": "NYJ",
       "pointsByWeek": {
+        "15": 0.2,
         "14": 0.0,
         "12": 6.3,
         "11": 0.0,
@@ -5976,6 +6229,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "NYJ",
         "14": "NYJ",
         "12": "NYJ",
         "11": "NYJ",
@@ -5997,6 +6251,7 @@
       "position": "QB",
       "nflTeam": "GB",
       "pointsByWeek": {
+        "15": 0.44,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -6012,6 +6267,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "GB",
         "14": "GB",
         "13": "GB",
         "12": "GB",
@@ -6033,6 +6289,7 @@
       "position": "QB",
       "nflTeam": "ARI",
       "pointsByWeek": {
+        "15": 0.0,
         "13": 0.0,
         "12": 0.0,
         "11": 0.0,
@@ -6048,6 +6305,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "ARI",
         "13": "ARI",
         "12": "ARI",
         "11": "ARI",
@@ -6064,11 +6322,24 @@
       }
     },
     {
+      "playerId": 3123052,
+      "name": "Michael Badgley",
+      "position": "K",
+      "nflTeam": "PIT",
+      "pointsByWeek": {
+        "15": 7.0
+      },
+      "nflTeamsByWeek": {
+        "15": "PIT"
+      }
+    },
+    {
       "playerId": 4374302,
       "name": "Amon-Ra St. Brown",
       "position": "WR",
       "nflTeam": "DET",
       "pointsByWeek": {
+        "15": 6.4,
         "14": 25.2,
         "13": 12.1,
         "12": 21.6,
@@ -6084,6 +6355,7 @@
         "1": 28.7
       },
       "nflTeamsByWeek": {
+        "15": "DET",
         "14": "DET",
         "13": "DET",
         "12": "DET",
@@ -6105,6 +6377,7 @@
       "position": "TE",
       "nflTeam": "CLE",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -6120,6 +6393,7 @@
         "1": 2.4
       },
       "nflTeamsByWeek": {
+        "15": "CLE",
         "14": "CLE",
         "13": "CLE",
         "12": "CLE",
@@ -6179,6 +6453,7 @@
       "position": "WR",
       "nflTeam": "NYG",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -6194,6 +6469,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "NYG",
         "14": "NYG",
         "13": "NYG",
         "12": "NYG",
@@ -6215,6 +6491,7 @@
       "position": "K",
       "nflTeam": "LAR / NYJ",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -6228,6 +6505,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "LAR",
         "14": "LAR",
         "13": "LAR",
         "12": "LAR",
@@ -6285,6 +6563,7 @@
       "position": "RB",
       "nflTeam": "GB",
       "pointsByWeek": {
+        "15": 14.4,
         "14": 4.8,
         "13": 4.6,
         "12": 6.6,
@@ -6300,6 +6579,7 @@
         "1": 2.9
       },
       "nflTeamsByWeek": {
+        "15": "GB",
         "14": "GB",
         "13": "GB",
         "12": "GB",
@@ -6359,6 +6639,7 @@
       "position": "TE",
       "nflTeam": "HOU",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -6374,6 +6655,7 @@
         "1": 3.5
       },
       "nflTeamsByWeek": {
+        "15": "HOU",
         "14": "HOU",
         "13": "HOU",
         "12": "HOU",
@@ -6395,6 +6677,7 @@
       "position": "WR",
       "nflTeam": "BAL",
       "pointsByWeek": {
+        "15": 10.4,
         "14": 18.8,
         "12": 22.0,
         "11": 16.4,
@@ -6410,6 +6693,7 @@
         "1": 26.0
       },
       "nflTeamsByWeek": {
+        "15": "BAL",
         "14": "BAL",
         "12": "BAL",
         "11": "BAL",
@@ -6431,6 +6715,7 @@
       "position": "WR",
       "nflTeam": "MIA",
       "pointsByWeek": {
+        "15": 4.9,
         "14": 6.1,
         "13": 9.9,
         "12": 5.4,
@@ -6446,6 +6731,7 @@
         "1": 3.5
       },
       "nflTeamsByWeek": {
+        "15": "MIA",
         "14": "MIA",
         "13": "MIA",
         "12": "MIA",
@@ -6491,6 +6777,7 @@
       "position": "WR",
       "nflTeam": "MIA",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 9.6,
         "13": 2.2,
         "12": 0.0,
@@ -6506,6 +6793,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "MIA",
         "14": "MIA",
         "13": "MIA",
         "12": "MIA",
@@ -6527,6 +6815,7 @@
       "position": "TE",
       "nflTeam": "PIT",
       "pointsByWeek": {
+        "15": 1.4,
         "14": 0.0,
         "13": 1.5,
         "12": 0.0,
@@ -6542,6 +6831,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "PIT",
         "14": "PIT",
         "13": "PIT",
         "12": "PIT",
@@ -6563,6 +6853,7 @@
       "position": "RB",
       "nflTeam": "ARI",
       "pointsByWeek": {
+        "15": 3.4,
         "13": 0.0,
         "12": 5.4,
         "11": 5.5,
@@ -6578,6 +6869,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "ARI",
         "13": "ARI",
         "12": "ARI",
         "11": "ARI",
@@ -6599,6 +6891,7 @@
       "position": "K",
       "nflTeam": "HOU",
       "pointsByWeek": {
+        "15": 6.0,
         "14": 15.0,
         "13": 3.0,
         "12": 17.0,
@@ -6614,6 +6907,7 @@
         "1": 9.0
       },
       "nflTeamsByWeek": {
+        "15": "HOU",
         "14": "HOU",
         "13": "HOU",
         "12": "HOU",
@@ -6701,6 +6995,7 @@
       "position": "RB",
       "nflTeam": "DET",
       "pointsByWeek": {
+        "15": 30.2,
         "14": 0.0,
         "13": 23.5,
         "12": 48.2,
@@ -6716,6 +7011,7 @@
         "1": 33.6
       },
       "nflTeamsByWeek": {
+        "15": "DET",
         "14": "DET",
         "13": "DET",
         "12": "DET",
@@ -6775,6 +7071,7 @@
       "position": "WR",
       "nflTeam": "DAL",
       "pointsByWeek": {
+        "15": 4.1,
         "13": 20.9,
         "12": 20.4,
         "11": 30.2,
@@ -6790,6 +7087,7 @@
         "1": 15.4
       },
       "nflTeamsByWeek": {
+        "15": "DAL",
         "13": "DAL",
         "12": "DAL",
         "11": "DAL",
@@ -6957,6 +7255,7 @@
       "position": "RB",
       "nflTeam": "ATL",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -6972,6 +7271,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "ATL",
         "14": "ATL",
         "13": "ATL",
         "12": "ATL",
@@ -6993,6 +7293,7 @@
       "position": "RB",
       "nflTeam": "CIN",
       "pointsByWeek": {
+        "15": 11.1,
         "14": 21.0,
         "13": 10.3,
         "12": 4.0,
@@ -7008,6 +7309,7 @@
         "1": 18.8
       },
       "nflTeamsByWeek": {
+        "15": "CIN",
         "14": "CIN",
         "13": "CIN",
         "12": "CIN",
@@ -7029,6 +7331,7 @@
       "position": "WR",
       "nflTeam": "LAR",
       "pointsByWeek": {
+        "15": 2.2,
         "14": 3.0,
         "13": 0.0,
         "12": 0.0,
@@ -7044,6 +7347,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "LAR",
         "14": "LAR",
         "13": "LAR",
         "12": "LAR",
@@ -7065,6 +7369,7 @@
       "position": "TE",
       "nflTeam": "NYJ",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "12": 0.0,
         "11": 0.0,
@@ -7080,6 +7385,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "NYJ",
         "14": "NYJ",
         "12": "NYJ",
         "11": "NYJ",
@@ -7101,6 +7407,7 @@
       "position": "TE",
       "nflTeam": "CIN",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 3.4,
         "13": 1.4,
         "12": 7.5,
@@ -7116,6 +7423,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "CIN",
         "14": "CIN",
         "13": "CIN",
         "12": "CIN",
@@ -7191,6 +7499,7 @@
       "position": "WR",
       "nflTeam": "GB",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -7206,6 +7515,7 @@
         "1": 5.0
       },
       "nflTeamsByWeek": {
+        "15": "GB",
         "14": "GB",
         "13": "GB",
         "12": "GB",
@@ -7227,6 +7537,7 @@
       "position": "RB",
       "nflTeam": "CAR",
       "pointsByWeek": {
+        "15": 26.0,
         "14": 39.5,
         "13": 13.2,
         "12": 44.0,
@@ -7242,6 +7553,7 @@
         "1": 23.7
       },
       "nflTeamsByWeek": {
+        "15": "CAR",
         "14": "CAR",
         "13": "CAR",
         "12": "CAR",
@@ -7283,6 +7595,7 @@
       "position": "WR",
       "nflTeam": "IND",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "12": 0.0,
         "11": 0.0,
@@ -7298,6 +7611,7 @@
         "1": 10.1
       },
       "nflTeamsByWeek": {
+        "15": "IND",
         "14": "IND",
         "12": "IND",
         "11": "IND",
@@ -7319,6 +7633,7 @@
       "position": "WR",
       "nflTeam": "NO",
       "pointsByWeek": {
+        "15": 7.8,
         "14": 11.6,
         "13": 5.8,
         "12": 6.8,
@@ -7334,6 +7649,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "NO",
         "14": "NO",
         "13": "NO",
         "12": "NO",
@@ -7355,6 +7671,7 @@
       "position": "TE",
       "nflTeam": "MIA",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -7370,6 +7687,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "MIA",
         "14": "MIA",
         "13": "MIA",
         "12": "MIA",
@@ -7391,6 +7709,7 @@
       "position": "K",
       "nflTeam": "LAR",
       "pointsByWeek": {
+        "15": 6.0,
         "14": 13.0,
         "13": 3.0,
         "12": 17.0,
@@ -7400,6 +7719,7 @@
         "7": 5.0
       },
       "nflTeamsByWeek": {
+        "15": "LAR",
         "14": "LAR",
         "13": "LAR",
         "12": "LAR",
@@ -7415,6 +7735,7 @@
       "position": "TE",
       "nflTeam": "GB",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -7430,6 +7751,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "GB",
         "14": "GB",
         "13": "GB",
         "12": "GB",
@@ -7451,6 +7773,7 @@
       "position": "QB",
       "nflTeam": "CAR",
       "pointsByWeek": {
+        "15": 30.5,
         "14": 28.18,
         "13": 20.2,
         "12": 20.16,
@@ -7466,6 +7789,7 @@
         "1": 31.44
       },
       "nflTeamsByWeek": {
+        "15": "CAR",
         "14": "CAR",
         "13": "CAR",
         "12": "CAR",
@@ -7499,6 +7823,7 @@
       "position": "WR",
       "nflTeam": "ARI",
       "pointsByWeek": {
+        "15": 0.0,
         "13": 0.0,
         "12": 1.6,
         "11": 2.8,
@@ -7507,6 +7832,7 @@
         "8": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "ARI",
         "13": "ARI",
         "12": "ARI",
         "11": "ARI",
@@ -7521,6 +7847,7 @@
       "position": "RB",
       "nflTeam": "WSH",
       "pointsByWeek": {
+        "15": 1.4,
         "14": 14.4,
         "13": 11.9,
         "12": 15.7,
@@ -7536,6 +7863,7 @@
         "1": 12.6
       },
       "nflTeamsByWeek": {
+        "15": "WSH",
         "14": "WSH",
         "13": "WSH",
         "12": "WSH",
@@ -7673,6 +8001,7 @@
       "position": "RB",
       "nflTeam": "JAX",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 8.9,
         "12": 8.5,
@@ -7688,6 +8017,7 @@
         "1": 4.2
       },
       "nflTeamsByWeek": {
+        "15": "JAX",
         "14": "JAX",
         "13": "JAX",
         "12": "JAX",
@@ -7709,6 +8039,7 @@
       "position": "TE",
       "nflTeam": "ATL",
       "pointsByWeek": {
+        "15": 1.4,
         "14": 0.0,
         "13": 1.6,
         "12": 0.0,
@@ -7724,6 +8055,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "ATL",
         "14": "ATL",
         "13": "ATL",
         "12": "ATL",
@@ -7745,6 +8077,7 @@
       "position": "QB",
       "nflTeam": "ATL / IND",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "11": 4.06,
@@ -7760,6 +8093,7 @@
         "1": 9.04
       },
       "nflTeamsByWeek": {
+        "15": "ATL",
         "14": "ATL",
         "13": "ATL",
         "11": "IND",
@@ -7819,6 +8153,7 @@
       "position": "WR",
       "nflTeam": "NYG",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -7834,6 +8169,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "NYG",
         "14": "NYG",
         "13": "NYG",
         "12": "NYG",
@@ -7893,6 +8229,7 @@
       "position": "TE",
       "nflTeam": "CLE",
       "pointsByWeek": {
+        "15": 18.4,
         "14": 16.5,
         "13": 11.1,
         "12": 10.9,
@@ -7908,6 +8245,7 @@
         "1": 4.1
       },
       "nflTeamsByWeek": {
+        "15": "CLE",
         "14": "CLE",
         "13": "CLE",
         "12": "CLE",
@@ -7941,6 +8279,7 @@
       "position": "RB",
       "nflTeam": "DAL / NO",
       "pointsByWeek": {
+        "15": 0.0,
         "13": 1.8,
         "7": 5.8,
         "6": 9.0,
@@ -7951,6 +8290,7 @@
         "1": 9.0
       },
       "nflTeamsByWeek": {
+        "15": "DAL",
         "13": "DAL",
         "7": "NO",
         "6": "NO",
@@ -7967,6 +8307,7 @@
       "position": "WR",
       "nflTeam": "NYG",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 13.6,
         "12": 1.2,
@@ -7982,6 +8323,7 @@
         "1": 4.7
       },
       "nflTeamsByWeek": {
+        "15": "NYG",
         "14": "NYG",
         "13": "NYG",
         "12": "NYG",
@@ -8041,6 +8383,7 @@
       "position": "WR",
       "nflTeam": "WSH",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 1.4,
         "13": 3.7,
         "12": 0.0,
@@ -8052,6 +8395,7 @@
         "5": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "WSH",
         "14": "WSH",
         "13": "WSH",
         "12": "WSH",
@@ -8147,9 +8491,11 @@
       "position": "TE",
       "nflTeam": "IND",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "IND",
         "14": "IND"
       }
     },
@@ -8159,6 +8505,7 @@
       "position": "WR",
       "nflTeam": "TB",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -8174,6 +8521,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "TB",
         "14": "TB",
         "13": "TB",
         "12": "TB",
@@ -8195,6 +8543,7 @@
       "position": "WR",
       "nflTeam": "CIN",
       "pointsByWeek": {
+        "15": 2.1,
         "14": 1.6,
         "13": 2.4,
         "12": 2.3,
@@ -8210,6 +8559,7 @@
         "1": 3.8
       },
       "nflTeamsByWeek": {
+        "15": "CIN",
         "14": "CIN",
         "13": "CIN",
         "12": "CIN",
@@ -8267,6 +8617,7 @@
       "position": "RB",
       "nflTeam": "NYG",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 1.3,
         "13": 11.2,
         "12": 2.9,
@@ -8282,6 +8633,7 @@
         "1": 13.8
       },
       "nflTeamsByWeek": {
+        "15": "NYG",
         "14": "NYG",
         "13": "NYG",
         "12": "NYG",
@@ -8339,6 +8691,7 @@
       "position": "RB",
       "nflTeam": "BAL",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "12": 0.0,
         "11": 0.0,
@@ -8354,6 +8707,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "BAL",
         "14": "BAL",
         "12": "BAL",
         "11": "BAL",
@@ -8375,6 +8729,7 @@
       "position": "TE",
       "nflTeam": "BAL",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "12": 0.0,
         "11": 0.0,
@@ -8386,6 +8741,7 @@
         "5": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "BAL",
         "14": "BAL",
         "12": "BAL",
         "11": "BAL",
@@ -8403,6 +8759,7 @@
       "position": "QB",
       "nflTeam": "JAX",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 7.2,
         "13": 10.56,
         "12": 16.42,
@@ -8418,6 +8775,7 @@
         "1": 26.1
       },
       "nflTeamsByWeek": {
+        "15": "JAX",
         "14": "JAX",
         "13": "JAX",
         "12": "JAX",
@@ -8439,6 +8797,7 @@
       "position": "RB",
       "nflTeam": "HOU",
       "pointsByWeek": {
+        "15": 2.0,
         "14": 6.6,
         "13": 0.0,
         "12": 0.0,
@@ -8449,6 +8808,7 @@
         "6": 12.0
       },
       "nflTeamsByWeek": {
+        "15": "HOU",
         "14": "HOU",
         "13": "HOU",
         "12": "HOU",
@@ -8465,6 +8825,7 @@
       "position": "TE",
       "nflTeam": "CIN",
       "pointsByWeek": {
+        "15": 1.4,
         "14": 0.0,
         "13": 4.2,
         "12": 1.2,
@@ -8480,6 +8841,7 @@
         "1": 4.9
       },
       "nflTeamsByWeek": {
+        "15": "CIN",
         "14": "CIN",
         "13": "CIN",
         "12": "CIN",
@@ -8501,6 +8863,7 @@
       "position": "WR",
       "nflTeam": "WSH",
       "pointsByWeek": {
+        "15": 13.4,
         "14": 0.0,
         "13": 9.6,
         "12": 2.8,
@@ -8516,6 +8879,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "WSH",
         "14": "WSH",
         "13": "WSH",
         "12": "WSH",
@@ -8537,6 +8901,7 @@
       "position": "TE",
       "nflTeam": "NYG",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -8552,6 +8917,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "NYG",
         "14": "NYG",
         "13": "NYG",
         "12": "NYG",
@@ -8573,6 +8939,7 @@
       "position": "WR",
       "nflTeam": "CLE",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -8588,6 +8955,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "CLE",
         "14": "CLE",
         "13": "CLE",
         "12": "CLE",
@@ -8609,6 +8977,7 @@
       "position": "QB",
       "nflTeam": "PIT",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -8624,6 +8993,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "PIT",
         "14": "PIT",
         "13": "PIT",
         "12": "PIT",
@@ -8645,11 +9015,13 @@
       "position": "WR",
       "nflTeam": "CAR / CLE",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "1": -2.0
       },
       "nflTeamsByWeek": {
+        "15": "CLE",
         "14": "CLE",
         "13": "CLE",
         "1": "CAR"
@@ -8699,6 +9071,7 @@
       "position": "WR",
       "nflTeam": "CLE / MIN",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -8713,6 +9086,7 @@
         "2": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "CLE",
         "14": "CLE",
         "13": "CLE",
         "12": "MIN",
@@ -8733,6 +9107,7 @@
       "position": "WR",
       "nflTeam": "PIT",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -8748,6 +9123,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "PIT",
         "14": "PIT",
         "13": "PIT",
         "12": "PIT",
@@ -8807,6 +9183,7 @@
       "position": "K",
       "nflTeam": "DET",
       "pointsByWeek": {
+        "15": 11.0,
         "14": 9.0,
         "13": 7.0,
         "12": 10.0,
@@ -8822,6 +9199,7 @@
         "1": 7.0
       },
       "nflTeamsByWeek": {
+        "15": "DET",
         "14": "DET",
         "13": "DET",
         "12": "DET",
@@ -8881,6 +9259,7 @@
       "position": "WR",
       "nflTeam": "CLE",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 1.5,
         "13": 0.0,
         "12": 7.2,
@@ -8896,6 +9275,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "CLE",
         "14": "CLE",
         "13": "CLE",
         "12": "CLE",
@@ -8917,6 +9297,7 @@
       "position": "TE",
       "nflTeam": "TB",
       "pointsByWeek": {
+        "15": 1.5,
         "14": 1.6,
         "13": 0.0,
         "12": 0.0,
@@ -8932,6 +9313,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "TB",
         "14": "TB",
         "13": "TB",
         "12": "TB",
@@ -8953,6 +9335,7 @@
       "position": "TE",
       "nflTeam": "ATL",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -8968,6 +9351,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "ATL",
         "14": "ATL",
         "13": "ATL",
         "12": "ATL",
@@ -8989,6 +9373,7 @@
       "position": "QB",
       "nflTeam": "ARI / BAL",
       "pointsByWeek": {
+        "15": 5.34,
         "14": 21.52,
         "12": 14.44,
         "11": 13.74,
@@ -9003,6 +9388,7 @@
         "1": 16.48
       },
       "nflTeamsByWeek": {
+        "15": "BAL",
         "14": "BAL",
         "12": "BAL",
         "11": "BAL",
@@ -9023,6 +9409,7 @@
       "position": "K",
       "nflTeam": "CIN",
       "pointsByWeek": {
+        "15": 10.0,
         "14": 16.0,
         "13": 4.0,
         "12": 9.0,
@@ -9038,6 +9425,7 @@
         "1": 19.0
       },
       "nflTeamsByWeek": {
+        "15": "CIN",
         "14": "CIN",
         "13": "CIN",
         "12": "CIN",
@@ -9059,11 +9447,13 @@
       "position": "RB",
       "nflTeam": "DAL",
       "pointsByWeek": {
+        "15": 0.0,
         "13": 0.0,
         "12": 2.1,
         "11": 4.7
       },
       "nflTeamsByWeek": {
+        "15": "DAL",
         "13": "DAL",
         "12": "DAL",
         "11": "DAL"
@@ -9075,6 +9465,7 @@
       "position": "TE",
       "nflTeam": "MIN",
       "pointsByWeek": {
+        "15": 3.0,
         "14": 5.8,
         "13": 0.0,
         "12": 2.2,
@@ -9090,6 +9481,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "MIN",
         "14": "MIN",
         "13": "MIN",
         "12": "MIN",
@@ -9141,6 +9533,7 @@
       "position": "QB",
       "nflTeam": "MIN / NYG",
       "pointsByWeek": {
+        "15": 8.52,
         "14": 12.14,
         "13": 14.02,
         "12": 12.62,
@@ -9156,6 +9549,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "NYG",
         "14": "NYG",
         "13": "NYG",
         "12": "NYG",
@@ -9177,6 +9571,7 @@
       "position": "WR",
       "nflTeam": "DAL",
       "pointsByWeek": {
+        "15": 0.0,
         "13": 0.0,
         "12": 2.9,
         "11": 0.0,
@@ -9192,6 +9587,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "DAL",
         "13": "DAL",
         "12": "DAL",
         "11": "DAL",
@@ -9235,6 +9631,7 @@
       "position": "WR",
       "nflTeam": "CAR",
       "pointsByWeek": {
+        "15": 17.3,
         "14": 0.0,
         "13": 2.8,
         "12": 1.5,
@@ -9250,6 +9647,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "CAR",
         "14": "CAR",
         "13": "CAR",
         "12": "CAR",
@@ -9271,6 +9669,7 @@
       "position": "QB",
       "nflTeam": "MIA",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 18.1,
         "13": 10.78,
         "12": 9.82,
@@ -9286,6 +9685,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "MIA",
         "14": "MIA",
         "13": "MIA",
         "12": "MIA",
@@ -9307,6 +9707,7 @@
       "position": "WR",
       "nflTeam": "CLE",
       "pointsByWeek": {
+        "15": 2.4,
         "14": 3.5,
         "13": 9.2,
         "12": 18.0,
@@ -9322,6 +9723,7 @@
         "1": 4.6
       },
       "nflTeamsByWeek": {
+        "15": "CLE",
         "14": "CLE",
         "13": "CLE",
         "12": "CLE",
@@ -9343,6 +9745,7 @@
       "position": "TE",
       "nflTeam": "CIN",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -9358,6 +9761,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "CIN",
         "14": "CIN",
         "13": "CIN",
         "12": "CIN",
@@ -9417,6 +9821,7 @@
       "position": "TE",
       "nflTeam": "ATL",
       "pointsByWeek": {
+        "15": 17.7,
         "14": 6.8,
         "13": 7.4,
         "12": 4.9,
@@ -9432,6 +9837,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "ATL",
         "14": "ATL",
         "13": "ATL",
         "12": "ATL",
@@ -9453,6 +9859,7 @@
       "position": "K",
       "nflTeam": "MIN",
       "pointsByWeek": {
+        "15": 7.0,
         "14": 6.0,
         "13": 13.0,
         "12": 4.0,
@@ -9468,6 +9875,7 @@
         "1": 7.0
       },
       "nflTeamsByWeek": {
+        "15": "MIN",
         "14": "MIN",
         "13": "MIN",
         "12": "MIN",
@@ -9489,6 +9897,7 @@
       "position": "WR",
       "nflTeam": "ATL",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -9504,6 +9913,7 @@
         "1": 1.5
       },
       "nflTeamsByWeek": {
+        "15": "ATL",
         "14": "ATL",
         "13": "ATL",
         "12": "ATL",
@@ -9525,6 +9935,7 @@
       "position": "RB",
       "nflTeam": "ATL",
       "pointsByWeek": {
+        "15": 6.8,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -9539,6 +9950,7 @@
         "1": 3.1
       },
       "nflTeamsByWeek": {
+        "15": "ATL",
         "14": "ATL",
         "13": "ATL",
         "12": "ATL",
@@ -9597,6 +10009,7 @@
       "position": "TE",
       "nflTeam": "NYJ",
       "pointsByWeek": {
+        "15": 13.7,
         "14": 9.4,
         "12": 8.0,
         "11": 4.5,
@@ -9612,6 +10025,7 @@
         "1": 1.8
       },
       "nflTeamsByWeek": {
+        "15": "NYJ",
         "14": "NYJ",
         "12": "NYJ",
         "11": "NYJ",
@@ -9701,6 +10115,7 @@
       "position": "TE",
       "nflTeam": "DET",
       "pointsByWeek": {
+        "15": 6.3,
         "14": 5.8,
         "13": 5.3,
         "12": 14.4,
@@ -9716,6 +10131,7 @@
         "1": 9.8
       },
       "nflTeamsByWeek": {
+        "15": "DET",
         "14": "DET",
         "13": "DET",
         "12": "DET",
@@ -9737,6 +10153,7 @@
       "position": "WR",
       "nflTeam": "CAR",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -9752,6 +10169,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "CAR",
         "14": "CAR",
         "13": "CAR",
         "12": "CAR",
@@ -9843,6 +10261,7 @@
       "position": "QB",
       "nflTeam": "MIN",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -9855,6 +10274,7 @@
         "4": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "MIN",
         "14": "MIN",
         "13": "MIN",
         "12": "MIN",
@@ -9873,6 +10293,7 @@
       "position": "TE",
       "nflTeam": "HOU",
       "pointsByWeek": {
+        "15": 8.6,
         "14": 6.1,
         "13": 1.5,
         "12": 11.6,
@@ -9888,6 +10309,7 @@
         "1": 7.5
       },
       "nflTeamsByWeek": {
+        "15": "HOU",
         "14": "HOU",
         "13": "HOU",
         "12": "HOU",
@@ -9941,12 +10363,14 @@
       "position": "WR",
       "nflTeam": "PIT",
       "pointsByWeek": {
+        "15": 0.1,
         "14": 0.0,
         "13": 7.6,
         "12": 0.0,
         "11": 18.1
       },
       "nflTeamsByWeek": {
+        "15": "PIT",
         "14": "PIT",
         "13": "PIT",
         "12": "PIT",
@@ -9997,6 +10421,7 @@
       "position": "TE",
       "nflTeam": "DEN",
       "pointsByWeek": {
+        "15": 8.3,
         "14": 5.9,
         "13": 0.0,
         "12": 3.7,
@@ -10012,6 +10437,7 @@
         "1": 3.0
       },
       "nflTeamsByWeek": {
+        "15": "DEN",
         "14": "DEN",
         "13": "DEN",
         "12": "DEN",
@@ -10033,6 +10459,7 @@
       "position": "TE",
       "nflTeam": "IND",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "12": 0.0,
         "11": 0.0,
@@ -10048,6 +10475,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "IND",
         "14": "IND",
         "12": "IND",
         "11": "IND",
@@ -10069,6 +10497,7 @@
       "position": "WR",
       "nflTeam": "BAL",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "12": 0.0,
         "11": 0.0,
@@ -10080,6 +10509,7 @@
         "1": 6.3
       },
       "nflTeamsByWeek": {
+        "15": "BAL",
         "14": "BAL",
         "12": "BAL",
         "11": "BAL",
@@ -10135,6 +10565,7 @@
       "position": "QB",
       "nflTeam": "ATL",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 6.7,
@@ -10150,6 +10581,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "ATL",
         "14": "ATL",
         "13": "ATL",
         "12": "ATL",
@@ -10231,6 +10663,7 @@
       "position": "RB",
       "nflTeam": "DAL / HOU",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -10245,6 +10678,7 @@
         "1": 0.7
       },
       "nflTeamsByWeek": {
+        "15": "HOU",
         "14": "HOU",
         "13": "HOU",
         "12": "HOU",
@@ -10265,6 +10699,7 @@
       "position": "K",
       "nflTeam": "WSH",
       "pointsByWeek": {
+        "15": 2.0,
         "14": 10.0,
         "13": 10.0,
         "12": 12.0,
@@ -10280,6 +10715,7 @@
         "1": 5.0
       },
       "nflTeamsByWeek": {
+        "15": "WSH",
         "14": "WSH",
         "13": "WSH",
         "12": "WSH",
@@ -10301,6 +10737,7 @@
       "position": "WR",
       "nflTeam": "PIT",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -10316,6 +10753,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "PIT",
         "14": "PIT",
         "13": "PIT",
         "12": "PIT",
@@ -10337,6 +10775,7 @@
       "position": "WR",
       "nflTeam": "HOU / KC",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 1.2,
@@ -10352,6 +10791,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "HOU",
         "14": "HOU",
         "13": "HOU",
         "12": "HOU",
@@ -10373,6 +10813,7 @@
       "position": "WR",
       "nflTeam": "ARI",
       "pointsByWeek": {
+        "15": 0.0,
         "13": 0.0,
         "12": 0.0,
         "11": 0.0,
@@ -10388,6 +10829,7 @@
         "1": 15.5
       },
       "nflTeamsByWeek": {
+        "15": "ARI",
         "13": "ARI",
         "12": "ARI",
         "11": "ARI",
@@ -10409,6 +10851,7 @@
       "position": "RB",
       "nflTeam": "PIT",
       "pointsByWeek": {
+        "15": 6.8,
         "14": 4.5,
         "13": 0.3,
         "12": 6.4,
@@ -10424,6 +10867,7 @@
         "1": 4.1
       },
       "nflTeamsByWeek": {
+        "15": "PIT",
         "14": "PIT",
         "13": "PIT",
         "12": "PIT",
@@ -10475,6 +10919,7 @@
       "position": "QB",
       "nflTeam": "LAR",
       "pointsByWeek": {
+        "15": 15.0,
         "14": 5.04,
         "13": 10.24,
         "12": 3.6,
@@ -10490,6 +10935,7 @@
         "1": 4.1
       },
       "nflTeamsByWeek": {
+        "15": "LAR",
         "14": "LAR",
         "13": "LAR",
         "12": "LAR",
@@ -10511,6 +10957,7 @@
       "position": "TE",
       "nflTeam": "HOU",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -10526,6 +10973,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "HOU",
         "14": "HOU",
         "13": "HOU",
         "12": "HOU",
@@ -10603,6 +11051,7 @@
       "position": "WR",
       "nflTeam": "CIN",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -10615,6 +11064,7 @@
         "4": 7.9
       },
       "nflTeamsByWeek": {
+        "15": "CIN",
         "14": "CIN",
         "13": "CIN",
         "12": "CIN",
@@ -10633,6 +11083,7 @@
       "position": "WR",
       "nflTeam": "DAL",
       "pointsByWeek": {
+        "15": 0.0,
         "13": 0.0,
         "12": 0.0,
         "11": 0.0,
@@ -10648,6 +11099,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "DAL",
         "13": "DAL",
         "12": "DAL",
         "11": "DAL",
@@ -10669,6 +11121,7 @@
       "position": "WR",
       "nflTeam": "WSH",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -10684,6 +11137,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "WSH",
         "14": "WSH",
         "13": "WSH",
         "12": "WSH",
@@ -10705,12 +11159,14 @@
       "position": "WR",
       "nflTeam": "DAL / LAC",
       "pointsByWeek": {
+        "15": 0.0,
         "13": 0.0,
         "5": 4.2,
         "4": 0.0,
         "3": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "DAL",
         "13": "DAL",
         "5": "LAC",
         "4": "LAC",
@@ -10723,6 +11179,7 @@
       "position": "WR",
       "nflTeam": "CAR",
       "pointsByWeek": {
+        "15": 0.0,
         "9": 0.0,
         "8": 0.0,
         "7": -2.0,
@@ -10731,6 +11188,7 @@
         "3": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "CAR",
         "9": "CAR",
         "8": "CAR",
         "7": "CAR",
@@ -10745,6 +11203,7 @@
       "position": "TE",
       "nflTeam": "JAX",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 3.8,
         "12": 0.0,
@@ -10760,6 +11219,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "JAX",
         "14": "JAX",
         "13": "JAX",
         "12": "JAX",
@@ -10781,6 +11241,7 @@
       "position": "TE",
       "nflTeam": "NYJ",
       "pointsByWeek": {
+        "15": 14.8,
         "14": 4.4,
         "12": 2.9,
         "11": 6.0,
@@ -10796,6 +11257,7 @@
         "1": 11.4
       },
       "nflTeamsByWeek": {
+        "15": "NYJ",
         "14": "NYJ",
         "12": "NYJ",
         "11": "NYJ",
@@ -10847,6 +11309,7 @@
       "position": "TE",
       "nflTeam": "TB",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -10862,6 +11325,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "TB",
         "14": "TB",
         "13": "TB",
         "12": "TB",
@@ -10883,6 +11347,7 @@
       "position": "WR",
       "nflTeam": "MIN",
       "pointsByWeek": {
+        "15": 1.6,
         "14": 0.0,
         "13": 8.5,
         "12": 1.1,
@@ -10898,6 +11363,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "MIN",
         "14": "MIN",
         "13": "MIN",
         "12": "MIN",
@@ -10957,6 +11423,7 @@
       "position": "WR",
       "nflTeam": "WSH",
       "pointsByWeek": {
+        "15": 14.6,
         "14": 0.0,
         "13": 0.0,
         "12": 7.2,
@@ -10972,6 +11439,7 @@
         "1": 16.4
       },
       "nflTeamsByWeek": {
+        "15": "WSH",
         "14": "WSH",
         "13": "WSH",
         "12": "WSH",
@@ -10993,6 +11461,7 @@
       "position": "TE",
       "nflTeam": "DEN",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -11008,6 +11477,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "DEN",
         "14": "DEN",
         "13": "DEN",
         "12": "DEN",
@@ -11029,6 +11499,7 @@
       "position": "RB",
       "nflTeam": "PIT",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.3,
         "12": 0.0,
@@ -11042,6 +11513,7 @@
         "3": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "PIT",
         "14": "PIT",
         "13": "PIT",
         "12": "PIT",
@@ -11061,6 +11533,7 @@
       "position": "TE",
       "nflTeam": "NO",
       "pointsByWeek": {
+        "15": 2.0,
         "14": 2.2,
         "13": 0.0,
         "12": 0.0,
@@ -11076,6 +11549,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "NO",
         "14": "NO",
         "13": "NO",
         "12": "NO",
@@ -11097,6 +11571,7 @@
       "position": "RB",
       "nflTeam": "MIN",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -11112,6 +11587,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "MIN",
         "14": "MIN",
         "13": "MIN",
         "12": "MIN",
@@ -11133,6 +11609,7 @@
       "position": "RB",
       "nflTeam": "DEN",
       "pointsByWeek": {
+        "15": 18.2,
         "14": 10.9,
         "13": 16.3,
         "12": 15.2,
@@ -11148,6 +11625,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "DEN",
         "14": "DEN",
         "13": "DEN",
         "12": "DEN",
@@ -11169,6 +11647,7 @@
       "position": "RB",
       "nflTeam": "LV",
       "pointsByWeek": {
+        "15": 22.5,
         "14": 12.5,
         "12": 13.8,
         "11": 27.9,
@@ -11184,6 +11663,7 @@
         "1": 32.7
       },
       "nflTeamsByWeek": {
+        "15": "LV",
         "14": "LV",
         "12": "LV",
         "11": "LV",
@@ -11205,6 +11685,7 @@
       "position": "RB",
       "nflTeam": "CLE",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -11220,6 +11701,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "CLE",
         "14": "CLE",
         "13": "CLE",
         "12": "CLE",
@@ -11241,6 +11723,7 @@
       "position": "TE",
       "nflTeam": "LAR / SF",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "11": 0.0,
@@ -11251,6 +11734,7 @@
         "5": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "LAR",
         "14": "LAR",
         "13": "LAR",
         "11": "SF",
@@ -11317,6 +11801,7 @@
       "position": "WR",
       "nflTeam": "GB",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 2.7,
         "12": 0.0,
@@ -11332,6 +11817,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "GB",
         "14": "GB",
         "13": "GB",
         "12": "GB",
@@ -11353,6 +11839,7 @@
       "position": "RB",
       "nflTeam": "CAR",
       "pointsByWeek": {
+        "15": 4.5,
         "14": 14.9,
         "13": 2.8,
         "12": 0.0,
@@ -11368,6 +11855,7 @@
         "1": 7.2
       },
       "nflTeamsByWeek": {
+        "15": "CAR",
         "14": "CAR",
         "13": "CAR",
         "12": "CAR",
@@ -11389,6 +11877,7 @@
       "position": "WR",
       "nflTeam": "WSH",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -11404,6 +11893,7 @@
         "1": 3.4
       },
       "nflTeamsByWeek": {
+        "15": "WSH",
         "14": "WSH",
         "13": "WSH",
         "12": "WSH",
@@ -11425,6 +11915,7 @@
       "position": "RB",
       "nflTeam": "MIN",
       "pointsByWeek": {
+        "15": 3.8,
         "14": 11.0,
         "13": 11.5,
         "12": 13.5,
@@ -11440,6 +11931,7 @@
         "1": 11.9
       },
       "nflTeamsByWeek": {
+        "15": "MIN",
         "14": "MIN",
         "13": "MIN",
         "12": "MIN",
@@ -11557,6 +12049,7 @@
       "position": "WR",
       "nflTeam": "GB",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -11572,6 +12065,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "GB",
         "14": "GB",
         "13": "GB",
         "12": "GB",
@@ -11593,6 +12087,7 @@
       "position": "WR",
       "nflTeam": "HOU",
       "pointsByWeek": {
+        "15": 8.7,
         "14": 15.3,
         "13": 4.5,
         "12": 16.2,
@@ -11608,6 +12103,7 @@
         "1": 21.2
       },
       "nflTeamsByWeek": {
+        "15": "HOU",
         "14": "HOU",
         "13": "HOU",
         "12": "HOU",
@@ -11629,6 +12125,7 @@
       "position": "RB",
       "nflTeam": "JAX",
       "pointsByWeek": {
+        "15": 1.5,
         "14": 0.0,
         "13": 3.2,
         "12": 21.8,
@@ -11644,6 +12141,7 @@
         "1": 2.3
       },
       "nflTeamsByWeek": {
+        "15": "JAX",
         "14": "JAX",
         "13": "JAX",
         "12": "JAX",
@@ -11703,6 +12201,7 @@
       "position": "TE",
       "nflTeam": "IND",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "12": 0.0,
         "11": 0.0,
@@ -11718,6 +12217,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "IND",
         "14": "IND",
         "12": "IND",
         "11": "IND",
@@ -11739,6 +12239,7 @@
       "position": "RB",
       "nflTeam": "WSH",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -11754,6 +12255,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "WSH",
         "14": "WSH",
         "13": "WSH",
         "12": "WSH",
@@ -11775,6 +12277,7 @@
       "position": "TE",
       "nflTeam": "BAL",
       "pointsByWeek": {
+        "15": 1.8,
         "14": 6.7,
         "12": 5.7,
         "11": 3.2,
@@ -11790,6 +12293,7 @@
         "1": 2.3
       },
       "nflTeamsByWeek": {
+        "15": "BAL",
         "14": "BAL",
         "12": "BAL",
         "11": "BAL",
@@ -11811,6 +12315,7 @@
       "position": "WR",
       "nflTeam": "CIN",
       "pointsByWeek": {
+        "15": 27.1,
         "14": 15.0,
         "13": 29.2,
         "12": 2.5,
@@ -11826,6 +12331,7 @@
         "1": 3.2
       },
       "nflTeamsByWeek": {
+        "15": "CIN",
         "14": "CIN",
         "13": "CIN",
         "12": "CIN",
@@ -11921,6 +12427,7 @@
       "position": "WR",
       "nflTeam": "MIA",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 1.6,
         "13": 0.0,
         "12": 0.0,
@@ -11928,6 +12435,7 @@
         "10": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "MIA",
         "14": "MIA",
         "13": "MIA",
         "12": "MIA",
@@ -11939,8 +12447,9 @@
       "playerId": 4039050,
       "name": "Devin Duvernay",
       "position": "WR",
-      "nflTeam": "ARI",
+      "nflTeam": "ARI / BAL",
       "pointsByWeek": {
+        "15": 0.0,
         "12": -2.0,
         "11": 0.0,
         "10": 5.5,
@@ -11955,6 +12464,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "BAL",
         "12": "ARI",
         "11": "ARI",
         "10": "ARI",
@@ -11975,6 +12485,7 @@
       "position": "TE",
       "nflTeam": "CAR",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -11990,6 +12501,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "CAR",
         "14": "CAR",
         "13": "CAR",
         "12": "CAR",
@@ -12049,6 +12561,7 @@
       "position": "WR",
       "nflTeam": "IND",
       "pointsByWeek": {
+        "15": 2.2,
         "14": 10.6,
         "12": 2.2,
         "11": 0.0,
@@ -12064,6 +12577,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "IND",
         "14": "IND",
         "12": "IND",
         "11": "IND",
@@ -12113,6 +12627,7 @@
       "position": "RB",
       "nflTeam": "IND",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 1.8,
         "12": 0.2,
         "11": 2.6,
@@ -12128,6 +12643,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "IND",
         "14": "IND",
         "12": "IND",
         "11": "IND",
@@ -12205,6 +12721,7 @@
       "position": "QB",
       "nflTeam": "DET",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -12220,6 +12737,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "DET",
         "14": "DET",
         "13": "DET",
         "12": "DET",
@@ -12241,6 +12759,7 @@
       "position": "RB",
       "nflTeam": "WSH",
       "pointsByWeek": {
+        "15": 2.5,
         "14": 9.8,
         "13": 5.2,
         "12": 5.9,
@@ -12253,6 +12772,7 @@
         "4": 5.0
       },
       "nflTeamsByWeek": {
+        "15": "WSH",
         "14": "WSH",
         "13": "WSH",
         "12": "WSH",
@@ -12271,6 +12791,7 @@
       "position": "QB",
       "nflTeam": "PIT",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -12286,6 +12807,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "PIT",
         "14": "PIT",
         "13": "PIT",
         "12": "PIT",
@@ -12333,6 +12855,7 @@
       "position": "WR",
       "nflTeam": "MIN / NYG",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -12348,6 +12871,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "MIN",
         "14": "MIN",
         "13": "MIN",
         "12": "MIN",
@@ -12369,6 +12893,7 @@
       "position": "RB",
       "nflTeam": "TEN",
       "pointsByWeek": {
+        "15": 17.8,
         "14": 24.8,
         "13": 11.7,
         "12": 14.2,
@@ -12384,6 +12909,7 @@
         "1": 4.4
       },
       "nflTeamsByWeek": {
+        "15": "TEN",
         "14": "TEN",
         "13": "TEN",
         "12": "TEN",
@@ -12405,12 +12931,14 @@
       "position": "QB",
       "nflTeam": "BUF / IND",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "12": 0.0,
         "11": 0.0,
         "10": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "IND",
         "14": "IND",
         "12": "IND",
         "11": "BUF",
@@ -12423,6 +12951,7 @@
       "position": "TE",
       "nflTeam": "IND",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "12": 0.0,
         "11": 0.0,
@@ -12438,6 +12967,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "IND",
         "14": "IND",
         "12": "IND",
         "11": "IND",
@@ -12459,6 +12989,7 @@
       "position": "K",
       "nflTeam": "MIA / NO",
       "pointsByWeek": {
+        "15": 1.0,
         "14": 13.0,
         "13": 5.0,
         "12": 6.0,
@@ -12472,6 +13003,7 @@
         "1": 5.0
       },
       "nflTeamsByWeek": {
+        "15": "MIA",
         "14": "MIA",
         "13": "MIA",
         "12": "MIA",
@@ -12529,6 +13061,7 @@
       "position": "WR",
       "nflTeam": "NYJ",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "12": 1.2,
         "11": 0.0,
@@ -12544,6 +13077,7 @@
         "1": 1.7
       },
       "nflTeamsByWeek": {
+        "15": "NYJ",
         "14": "NYJ",
         "12": "NYJ",
         "11": "NYJ",
@@ -12603,6 +13137,7 @@
       "position": "RB",
       "nflTeam": "GB",
       "pointsByWeek": {
+        "15": 0.3,
         "14": 0.0,
         "13": 1.2,
         "12": 4.2,
@@ -12618,6 +13153,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "GB",
         "14": "GB",
         "13": "GB",
         "12": "GB",
@@ -12639,6 +13175,7 @@
       "position": "WR",
       "nflTeam": "LAR",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -12654,6 +13191,7 @@
         "1": 1.8
       },
       "nflTeamsByWeek": {
+        "15": "LAR",
         "14": "LAR",
         "13": "LAR",
         "12": "LAR",
@@ -12675,6 +13213,7 @@
       "position": "TE",
       "nflTeam": "CAR",
       "pointsByWeek": {
+        "15": 17.0,
         "14": 25.7,
         "13": 8.0,
         "12": 1.5,
@@ -12690,6 +13229,7 @@
         "1": 5.5
       },
       "nflTeamsByWeek": {
+        "15": "CAR",
         "14": "CAR",
         "13": "CAR",
         "12": "CAR",
@@ -12711,6 +13251,7 @@
       "position": "QB",
       "nflTeam": "NYG",
       "pointsByWeek": {
+        "15": 0.2,
         "14": -1.9,
         "13": 6.3,
         "12": 6.2,
@@ -12726,6 +13267,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "NYG",
         "14": "NYG",
         "13": "NYG",
         "12": "NYG",
@@ -12785,6 +13327,7 @@
       "position": "RB",
       "nflTeam": "CLE",
       "pointsByWeek": {
+        "15": 8.2,
         "14": 16.1,
         "13": 10.1,
         "12": 6.1,
@@ -12800,6 +13343,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "CLE",
         "14": "CLE",
         "13": "CLE",
         "12": "CLE",
@@ -12859,6 +13403,7 @@
       "position": "TE",
       "nflTeam": "GB",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -12874,6 +13419,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "GB",
         "14": "GB",
         "13": "GB",
         "12": "GB",
@@ -12895,6 +13441,7 @@
       "position": "QB",
       "nflTeam": "NO",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -12910,6 +13457,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "NO",
         "14": "NO",
         "13": "NO",
         "12": "NO",
@@ -12973,6 +13521,7 @@
       "position": "WR",
       "nflTeam": "TB",
       "pointsByWeek": {
+        "15": 3.9,
         "14": 25.5,
         "13": 5.7,
         "12": 7.6,
@@ -12988,6 +13537,7 @@
         "1": 6.6
       },
       "nflTeamsByWeek": {
+        "15": "TB",
         "14": "TB",
         "13": "TB",
         "12": "TB",
@@ -13009,6 +13559,7 @@
       "position": "TE",
       "nflTeam": "DEN",
       "pointsByWeek": {
+        "15": 5.0,
         "14": 3.7,
         "13": 6.1,
         "12": 0.0,
@@ -13024,6 +13575,7 @@
         "1": 14.3
       },
       "nflTeamsByWeek": {
+        "15": "DEN",
         "14": "DEN",
         "13": "DEN",
         "12": "DEN",
@@ -13045,6 +13597,7 @@
       "position": "RB",
       "nflTeam": "NYG",
       "pointsByWeek": {
+        "15": 13.1,
         "14": 2.2,
         "13": 0.0,
         "12": 0.0,
@@ -13060,6 +13613,7 @@
         "1": -0.6
       },
       "nflTeamsByWeek": {
+        "15": "NYG",
         "14": "NYG",
         "13": "NYG",
         "12": "NYG",
@@ -13081,10 +13635,12 @@
       "position": "WR",
       "nflTeam": "HOU",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 1.7
       },
       "nflTeamsByWeek": {
+        "15": "HOU",
         "14": "HOU",
         "13": "HOU"
       }
@@ -13095,6 +13651,7 @@
       "position": "WR",
       "nflTeam": "ATL",
       "pointsByWeek": {
+        "15": 17.1,
         "14": 5.2,
         "13": 4.2,
         "12": 0.0,
@@ -13110,6 +13667,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "ATL",
         "14": "ATL",
         "13": "ATL",
         "12": "ATL",
@@ -13131,6 +13689,7 @@
       "position": "TE",
       "nflTeam": "GB",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -13146,6 +13705,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "GB",
         "14": "GB",
         "13": "GB",
         "12": "GB",
@@ -13205,6 +13765,7 @@
       "position": "WR",
       "nflTeam": "NO",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 6.1,
         "13": 12.0,
         "12": 11.7,
@@ -13220,6 +13781,7 @@
         "1": 19.9
       },
       "nflTeamsByWeek": {
+        "15": "NO",
         "14": "NO",
         "13": "NO",
         "12": "NO",
@@ -13241,6 +13803,7 @@
       "position": "D/ST",
       "nflTeam": "ATL",
       "pointsByWeek": {
+        "15": 11.0,
         "14": 0.0,
         "13": 4.0,
         "12": 4.0,
@@ -13256,6 +13819,7 @@
         "1": 7.0
       },
       "nflTeamsByWeek": {
+        "15": "ATL",
         "14": "ATL",
         "13": "ATL",
         "12": "ATL",
@@ -13353,6 +13917,7 @@
       "position": "D/ST",
       "nflTeam": "CIN",
       "pointsByWeek": {
+        "15": -8.0,
         "14": 14.0,
         "13": 3.0,
         "12": 7.0,
@@ -13368,6 +13933,7 @@
         "1": 20.0
       },
       "nflTeamsByWeek": {
+        "15": "CIN",
         "14": "CIN",
         "13": "CIN",
         "12": "CIN",
@@ -13389,6 +13955,7 @@
       "position": "D/ST",
       "nflTeam": "CLE",
       "pointsByWeek": {
+        "15": 5.0,
         "14": 8.0,
         "13": 11.0,
         "12": 9.0,
@@ -13404,6 +13971,7 @@
         "1": -1.0
       },
       "nflTeamsByWeek": {
+        "15": "CLE",
         "14": "CLE",
         "13": "CLE",
         "12": "CLE",
@@ -13425,6 +13993,7 @@
       "position": "D/ST",
       "nflTeam": "DAL",
       "pointsByWeek": {
+        "15": -2.0,
         "13": -2.0,
         "12": 3.0,
         "11": 6.0,
@@ -13440,6 +14009,7 @@
         "1": 2.0
       },
       "nflTeamsByWeek": {
+        "15": "DAL",
         "13": "DAL",
         "12": "DAL",
         "11": "DAL",
@@ -13461,6 +14031,7 @@
       "position": "D/ST",
       "nflTeam": "DEN",
       "pointsByWeek": {
+        "15": 5.0,
         "14": 3.0,
         "13": 10.0,
         "12": 8.0,
@@ -13476,6 +14047,7 @@
         "1": 2.0
       },
       "nflTeamsByWeek": {
+        "15": "DEN",
         "14": "DEN",
         "13": "DEN",
         "12": "DEN",
@@ -13497,6 +14069,7 @@
       "position": "D/ST",
       "nflTeam": "DET",
       "pointsByWeek": {
+        "15": 19.0,
         "14": 4.0,
         "13": 10.0,
         "12": 0.0,
@@ -13512,6 +14085,7 @@
         "1": 5.0
       },
       "nflTeamsByWeek": {
+        "15": "DET",
         "14": "DET",
         "13": "DET",
         "12": "DET",
@@ -13533,6 +14107,7 @@
       "position": "D/ST",
       "nflTeam": "GB",
       "pointsByWeek": {
+        "15": 10.0,
         "14": 0.0,
         "13": 10.0,
         "12": 2.0,
@@ -13548,6 +14123,7 @@
         "1": 4.0
       },
       "nflTeamsByWeek": {
+        "15": "GB",
         "14": "GB",
         "13": "GB",
         "12": "GB",
@@ -13569,6 +14145,7 @@
       "position": "D/ST",
       "nflTeam": "TEN",
       "pointsByWeek": {
+        "15": 7.0,
         "14": -1.0,
         "13": 5.0,
         "12": -2.0,
@@ -13584,6 +14161,7 @@
         "1": -1.0
       },
       "nflTeamsByWeek": {
+        "15": "TEN",
         "14": "TEN",
         "13": "TEN",
         "12": "TEN",
@@ -13605,6 +14183,7 @@
       "position": "WR",
       "nflTeam": "DET",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -13617,6 +14196,7 @@
         "4": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "DET",
         "14": "DET",
         "13": "DET",
         "12": "DET",
@@ -13635,6 +14215,7 @@
       "position": "D/ST",
       "nflTeam": "IND",
       "pointsByWeek": {
+        "15": 3.0,
         "14": 16.0,
         "12": 4.0,
         "11": 2.0,
@@ -13650,6 +14231,7 @@
         "1": -5.0
       },
       "nflTeamsByWeek": {
+        "15": "IND",
         "14": "IND",
         "12": "IND",
         "11": "IND",
@@ -13671,6 +14253,7 @@
       "position": "WR",
       "nflTeam": "LAR",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -13686,6 +14269,7 @@
         "1": 5.6
       },
       "nflTeamsByWeek": {
+        "15": "LAR",
         "14": "LAR",
         "13": "LAR",
         "12": "LAR",
@@ -13743,6 +14327,7 @@
       "position": "D/ST",
       "nflTeam": "LV",
       "pointsByWeek": {
+        "15": 2.0,
         "14": 1.0,
         "12": 8.0,
         "11": 1.0,
@@ -13758,6 +14343,7 @@
         "1": 14.0
       },
       "nflTeamsByWeek": {
+        "15": "LV",
         "14": "LV",
         "12": "LV",
         "11": "LV",
@@ -13809,6 +14395,7 @@
       "position": "D/ST",
       "nflTeam": "LAR",
       "pointsByWeek": {
+        "15": 7.0,
         "14": 0.0,
         "13": 4.0,
         "12": 12.0,
@@ -13824,6 +14411,7 @@
         "1": 1.0
       },
       "nflTeamsByWeek": {
+        "15": "LAR",
         "14": "LAR",
         "13": "LAR",
         "12": "LAR",
@@ -13845,6 +14433,7 @@
       "position": "D/ST",
       "nflTeam": "MIA",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 2.0,
         "13": -3.0,
         "12": 4.0,
@@ -13860,6 +14449,7 @@
         "1": 6.0
       },
       "nflTeamsByWeek": {
+        "15": "MIA",
         "14": "MIA",
         "13": "MIA",
         "12": "MIA",
@@ -13881,6 +14471,7 @@
       "position": "D/ST",
       "nflTeam": "MIN",
       "pointsByWeek": {
+        "15": 3.0,
         "14": 13.0,
         "13": 6.0,
         "12": 17.0,
@@ -13896,6 +14487,7 @@
         "1": 5.0
       },
       "nflTeamsByWeek": {
+        "15": "MIN",
         "14": "MIN",
         "13": "MIN",
         "12": "MIN",
@@ -13953,6 +14545,7 @@
       "position": "D/ST",
       "nflTeam": "NO",
       "pointsByWeek": {
+        "15": 15.0,
         "14": -8.0,
         "13": 0.0,
         "12": 4.0,
@@ -13968,6 +14561,7 @@
         "1": 1.0
       },
       "nflTeamsByWeek": {
+        "15": "NO",
         "14": "NO",
         "13": "NO",
         "12": "NO",
@@ -13989,6 +14583,7 @@
       "position": "D/ST",
       "nflTeam": "NYG",
       "pointsByWeek": {
+        "15": 13.0,
         "14": -2.0,
         "13": -1.0,
         "12": 6.0,
@@ -14004,6 +14599,7 @@
         "1": 4.0
       },
       "nflTeamsByWeek": {
+        "15": "NYG",
         "14": "NYG",
         "13": "NYG",
         "12": "NYG",
@@ -14025,6 +14621,7 @@
       "position": "WR",
       "nflTeam": "NO",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.2,
@@ -14040,6 +14637,7 @@
         "1": 0.3
       },
       "nflTeamsByWeek": {
+        "15": "NO",
         "14": "NO",
         "13": "NO",
         "12": "NO",
@@ -14061,6 +14659,7 @@
       "position": "D/ST",
       "nflTeam": "NYJ",
       "pointsByWeek": {
+        "15": 10.0,
         "14": 4.0,
         "12": 14.0,
         "11": 8.0,
@@ -14076,6 +14675,7 @@
         "1": 11.0
       },
       "nflTeamsByWeek": {
+        "15": "NYJ",
         "14": "NYJ",
         "12": "NYJ",
         "11": "NYJ",
@@ -14135,6 +14735,7 @@
       "position": "D/ST",
       "nflTeam": "ARI",
       "pointsByWeek": {
+        "15": 2.0,
         "13": 6.0,
         "12": 7.0,
         "11": -3.0,
@@ -14150,6 +14751,7 @@
         "1": 12.0
       },
       "nflTeamsByWeek": {
+        "15": "ARI",
         "13": "ARI",
         "12": "ARI",
         "11": "ARI",
@@ -14171,6 +14773,7 @@
       "position": "D/ST",
       "nflTeam": "PIT",
       "pointsByWeek": {
+        "15": 10.0,
         "14": 4.0,
         "13": 8.0,
         "12": 26.0,
@@ -14186,6 +14789,7 @@
         "1": 19.0
       },
       "nflTeamsByWeek": {
+        "15": "PIT",
         "14": "PIT",
         "13": "PIT",
         "12": "PIT",
@@ -14321,6 +14925,7 @@
       "position": "QB",
       "nflTeam": "NO",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 13.22,
@@ -14336,6 +14941,7 @@
         "1": 23.2
       },
       "nflTeamsByWeek": {
+        "15": "NO",
         "14": "NO",
         "13": "NO",
         "12": "NO",
@@ -14357,6 +14963,7 @@
       "position": "D/ST",
       "nflTeam": "TB",
       "pointsByWeek": {
+        "15": 5.0,
         "14": 9.0,
         "13": 11.0,
         "12": -4.0,
@@ -14372,6 +14979,7 @@
         "1": 8.0
       },
       "nflTeamsByWeek": {
+        "15": "TB",
         "14": "TB",
         "13": "TB",
         "12": "TB",
@@ -14393,6 +15001,7 @@
       "position": "D/ST",
       "nflTeam": "WSH",
       "pointsByWeek": {
+        "15": 9.0,
         "14": 3.0,
         "13": 0.0,
         "12": 20.0,
@@ -14408,6 +15017,7 @@
         "1": 3.0
       },
       "nflTeamsByWeek": {
+        "15": "WSH",
         "14": "WSH",
         "13": "WSH",
         "12": "WSH",
@@ -14429,6 +15039,7 @@
       "position": "D/ST",
       "nflTeam": "CAR",
       "pointsByWeek": {
+        "15": 2.0,
         "14": 3.0,
         "13": -2.0,
         "12": 7.0,
@@ -14444,6 +15055,7 @@
         "1": -8.0
       },
       "nflTeamsByWeek": {
+        "15": "CAR",
         "14": "CAR",
         "13": "CAR",
         "12": "CAR",
@@ -14481,6 +15093,7 @@
       "position": "D/ST",
       "nflTeam": "JAX",
       "pointsByWeek": {
+        "15": 13.0,
         "14": 10.0,
         "13": 1.0,
         "12": 2.0,
@@ -14496,6 +15109,7 @@
         "1": 14.0
       },
       "nflTeamsByWeek": {
+        "15": "JAX",
         "14": "JAX",
         "13": "JAX",
         "12": "JAX",
@@ -14517,6 +15131,7 @@
       "position": "D/ST",
       "nflTeam": "BAL",
       "pointsByWeek": {
+        "15": 10.0,
         "14": 12.0,
         "12": 7.0,
         "11": 9.0,
@@ -14532,6 +15147,7 @@
         "1": 8.0
       },
       "nflTeamsByWeek": {
+        "15": "BAL",
         "14": "BAL",
         "12": "BAL",
         "11": "BAL",
@@ -14553,6 +15169,7 @@
       "position": "D/ST",
       "nflTeam": "HOU",
       "pointsByWeek": {
+        "15": 6.0,
         "14": 5.0,
         "13": 4.0,
         "12": 1.0,
@@ -14568,6 +15185,7 @@
         "1": -4.0
       },
       "nflTeamsByWeek": {
+        "15": "HOU",
         "14": "HOU",
         "13": "HOU",
         "12": "HOU",
@@ -14617,6 +15235,7 @@
       "position": "WR",
       "nflTeam": "TEN",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -14632,6 +15251,7 @@
         "1": 8.8
       },
       "nflTeamsByWeek": {
+        "15": "TEN",
         "14": "TEN",
         "13": "TEN",
         "12": "TEN",
@@ -14653,6 +15273,7 @@
       "position": "RB",
       "nflTeam": "DEN",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 2.4,
         "12": 1.1,
@@ -14668,6 +15289,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "DEN",
         "14": "DEN",
         "13": "DEN",
         "12": "DEN",
@@ -14689,6 +15311,7 @@
       "position": "WR",
       "nflTeam": "NO",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -14704,6 +15327,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "NO",
         "14": "NO",
         "13": "NO",
         "12": "NO",
@@ -14725,6 +15349,7 @@
       "position": "QB",
       "nflTeam": "TEN",
       "pointsByWeek": {
+        "15": 18.76,
         "14": 21.54,
         "13": 26.1,
         "12": 24.42,
@@ -14740,6 +15365,7 @@
         "1": 11.7
       },
       "nflTeamsByWeek": {
+        "15": "TEN",
         "14": "TEN",
         "13": "TEN",
         "12": "TEN",
@@ -14761,6 +15387,7 @@
       "position": "WR",
       "nflTeam": "CLE",
       "pointsByWeek": {
+        "15": 5.6,
         "14": 16.9,
         "13": 17.4,
         "12": 11.3,
@@ -14776,6 +15403,7 @@
         "1": 7.8
       },
       "nflTeamsByWeek": {
+        "15": "CLE",
         "14": "CLE",
         "13": "CLE",
         "12": "CLE",
@@ -14797,6 +15425,7 @@
       "position": "WR",
       "nflTeam": "DEN",
       "pointsByWeek": {
+        "15": 0.0,
         "13": 0.0,
         "12": 0.0,
         "11": 0.0,
@@ -14810,6 +15439,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "DEN",
         "13": "DEN",
         "12": "DEN",
         "11": "DEN",
@@ -14829,6 +15459,7 @@
       "position": "RB",
       "nflTeam": "ARI",
       "pointsByWeek": {
+        "15": 0.4,
         "13": 1.4,
         "12": 0.3,
         "11": 0.0,
@@ -14839,6 +15470,7 @@
         "6": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "ARI",
         "13": "ARI",
         "12": "ARI",
         "11": "ARI",
@@ -14855,6 +15487,7 @@
       "position": "WR",
       "nflTeam": "MIA",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 3.3,
@@ -14870,6 +15503,7 @@
         "1": 6.3
       },
       "nflTeamsByWeek": {
+        "15": "MIA",
         "14": "MIA",
         "13": "MIA",
         "12": "MIA",
@@ -14929,6 +15563,7 @@
       "position": "RB",
       "nflTeam": "GB",
       "pointsByWeek": {
+        "15": 17.5,
         "14": 18.1,
         "13": 10.7,
         "12": 0.0,
@@ -14944,6 +15579,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "GB",
         "14": "GB",
         "13": "GB",
         "12": "GB",
@@ -15003,6 +15639,7 @@
       "position": "TE",
       "nflTeam": "TEN",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -15018,6 +15655,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "TEN",
         "14": "TEN",
         "13": "TEN",
         "12": "TEN",
@@ -15039,6 +15677,7 @@
       "position": "QB",
       "nflTeam": "DEN",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -15054,6 +15693,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "DEN",
         "14": "DEN",
         "13": "DEN",
         "12": "DEN",
@@ -15075,6 +15715,7 @@
       "position": "TE",
       "nflTeam": "LV",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 3.3,
         "12": 0.0,
         "11": 8.9,
@@ -15090,6 +15731,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "LV",
         "14": "LV",
         "12": "LV",
         "11": "LV",
@@ -15111,6 +15753,7 @@
       "position": "RB",
       "nflTeam": "PIT",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -15126,6 +15769,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "PIT",
         "14": "PIT",
         "13": "PIT",
         "12": "PIT",
@@ -15147,6 +15791,7 @@
       "position": "TE",
       "nflTeam": "JAX",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 2.7,
         "13": 3.0,
         "12": 1.3,
@@ -15162,6 +15807,7 @@
         "1": 1.9
       },
       "nflTeamsByWeek": {
+        "15": "JAX",
         "14": "JAX",
         "13": "JAX",
         "12": "JAX",
@@ -15183,6 +15829,7 @@
       "position": "WR",
       "nflTeam": "NYG",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -15198,6 +15845,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "NYG",
         "14": "NYG",
         "13": "NYG",
         "12": "NYG",
@@ -15219,6 +15867,7 @@
       "position": "WR",
       "nflTeam": "CAR",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -15234,6 +15883,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "CAR",
         "14": "CAR",
         "13": "CAR",
         "12": "CAR",
@@ -15255,6 +15905,7 @@
       "position": "K",
       "nflTeam": "IND",
       "pointsByWeek": {
+        "15": 2.0,
         "14": 7.0,
         "12": 14.0,
         "11": 1.0,
@@ -15270,6 +15921,7 @@
         "1": 7.0
       },
       "nflTeamsByWeek": {
+        "15": "IND",
         "14": "IND",
         "12": "IND",
         "11": "IND",
@@ -15329,6 +15981,7 @@
       "position": "WR",
       "nflTeam": "WSH",
       "pointsByWeek": {
+        "15": 12.4,
         "14": 8.8,
         "13": 6.0,
         "12": 13.6,
@@ -15344,6 +15997,7 @@
         "1": 15.5
       },
       "nflTeamsByWeek": {
+        "15": "WSH",
         "14": "WSH",
         "13": "WSH",
         "12": "WSH",
@@ -15403,6 +16057,7 @@
       "position": "WR",
       "nflTeam": "MIN",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -15418,6 +16073,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "MIN",
         "14": "MIN",
         "13": "MIN",
         "12": "MIN",
@@ -15439,6 +16095,7 @@
       "position": "TE",
       "nflTeam": "WSH",
       "pointsByWeek": {
+        "15": 1.9,
         "14": 4.2,
         "13": 3.2,
         "12": 6.8,
@@ -15454,6 +16111,7 @@
         "1": 3.6
       },
       "nflTeamsByWeek": {
+        "15": "WSH",
         "14": "WSH",
         "13": "WSH",
         "12": "WSH",
@@ -15513,6 +16171,7 @@
       "position": "K",
       "nflTeam": "NO",
       "pointsByWeek": {
+        "15": 7.0,
         "14": 5.0,
         "13": 8.0,
         "12": 3.0,
@@ -15521,6 +16180,7 @@
         "9": 11.0
       },
       "nflTeamsByWeek": {
+        "15": "NO",
         "14": "NO",
         "13": "NO",
         "12": "NO",
@@ -15535,6 +16195,7 @@
       "position": "WR",
       "nflTeam": "LAR",
       "pointsByWeek": {
+        "15": 16.9,
         "14": 9.7,
         "13": 6.3,
         "12": 10.9,
@@ -15550,6 +16211,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "LAR",
         "14": "LAR",
         "13": "LAR",
         "12": "LAR",
@@ -15571,6 +16233,7 @@
       "position": "TE",
       "nflTeam": "ATL",
       "pointsByWeek": {
+        "15": 1.6,
         "14": 2.5,
         "13": 0.0,
         "12": 4.1,
@@ -15586,6 +16249,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "ATL",
         "14": "ATL",
         "13": "ATL",
         "12": "ATL",
@@ -15607,6 +16271,7 @@
       "position": "QB",
       "nflTeam": "TEN",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -15622,6 +16287,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "TEN",
         "14": "TEN",
         "13": "TEN",
         "12": "TEN",
@@ -15643,6 +16309,7 @@
       "position": "RB",
       "nflTeam": "CLE / NO",
       "pointsByWeek": {
+        "15": 21.3,
         "14": 0.8,
         "13": 10.6,
         "12": 2.1,
@@ -15656,6 +16323,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "NO",
         "14": "NO",
         "13": "NO",
         "12": "NO",
@@ -15675,6 +16343,7 @@
       "position": "RB",
       "nflTeam": "SEA / WSH",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -15687,6 +16356,7 @@
         "5": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "WSH",
         "14": "WSH",
         "13": "WSH",
         "12": "WSH",
@@ -15705,6 +16375,7 @@
       "position": "TE",
       "nflTeam": "JAX",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -15720,6 +16391,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "JAX",
         "14": "JAX",
         "13": "JAX",
         "12": "JAX",
@@ -15741,6 +16413,7 @@
       "position": "WR",
       "nflTeam": "HOU",
       "pointsByWeek": {
+        "15": 6.4,
         "14": 16.7,
         "13": 12.3,
         "12": 2.1,
@@ -15756,6 +16429,7 @@
         "1": 6.2
       },
       "nflTeamsByWeek": {
+        "15": "HOU",
         "14": "HOU",
         "13": "HOU",
         "12": "HOU",
@@ -15777,6 +16451,7 @@
       "position": "WR",
       "nflTeam": "LAR",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 7.8,
         "13": 2.1,
         "12": 0.0,
@@ -15792,6 +16467,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "LAR",
         "14": "LAR",
         "13": "LAR",
         "12": "LAR",
@@ -15813,6 +16489,7 @@
       "position": "WR",
       "nflTeam": "DAL",
       "pointsByWeek": {
+        "15": 8.2,
         "13": 7.3,
         "12": 0.0,
         "11": 2.1,
@@ -15828,6 +16505,7 @@
         "1": 4.2
       },
       "nflTeamsByWeek": {
+        "15": "DAL",
         "13": "DAL",
         "12": "DAL",
         "11": "DAL",
@@ -15849,6 +16527,7 @@
       "position": "QB",
       "nflTeam": "DEN",
       "pointsByWeek": {
+        "15": 21.04,
         "14": 17.16,
         "13": 22.42,
         "12": 1.46,
@@ -15864,6 +16543,7 @@
         "1": 5.44
       },
       "nflTeamsByWeek": {
+        "15": "DEN",
         "14": "DEN",
         "13": "DEN",
         "12": "DEN",
@@ -15885,6 +16565,7 @@
       "position": "QB",
       "nflTeam": "LV / MIN",
       "pointsByWeek": {
+        "15": 18.78,
         "14": 4.54,
         "13": 21.68,
         "12": 9.24,
@@ -15901,6 +16582,7 @@
         "1": 13.8
       },
       "nflTeamsByWeek": {
+        "15": "MIN",
         "14": "MIN",
         "13": "MIN",
         "12": "MIN",
@@ -15923,6 +16605,7 @@
       "position": "QB",
       "nflTeam": "HOU",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -15938,6 +16621,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "HOU",
         "14": "HOU",
         "13": "HOU",
         "12": "HOU",
@@ -16035,6 +16719,7 @@
       "position": "QB",
       "nflTeam": "NO",
       "pointsByWeek": {
+        "15": 13.84,
         "14": 30.88,
         "13": 13.06,
         "12": 0.0,
@@ -16050,6 +16735,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "NO",
         "14": "NO",
         "13": "NO",
         "12": "NO",
@@ -16109,6 +16795,7 @@
       "position": "QB",
       "nflTeam": "WSH",
       "pointsByWeek": {
+        "15": 13.78,
         "14": 14.66,
         "13": 0.4,
         "12": 7.1,
@@ -16124,6 +16811,7 @@
         "1": 17.66
       },
       "nflTeamsByWeek": {
+        "15": "WSH",
         "14": "WSH",
         "13": "WSH",
         "12": "WSH",
@@ -16167,6 +16855,7 @@
       "position": "WR",
       "nflTeam": "DAL",
       "pointsByWeek": {
+        "15": 14.0,
         "13": 5.3,
         "12": 11.7,
         "11": 23.8,
@@ -16182,6 +16871,7 @@
         "1": 5.8
       },
       "nflTeamsByWeek": {
+        "15": "DAL",
         "13": "DAL",
         "12": "DAL",
         "11": "DAL",
@@ -16203,6 +16893,7 @@
       "position": "WR",
       "nflTeam": "NYG",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -16212,6 +16903,7 @@
         "7": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "NYG",
         "14": "NYG",
         "13": "NYG",
         "12": "NYG",
@@ -16265,6 +16957,7 @@
       "position": "RB",
       "nflTeam": "LV",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 1.8,
         "12": 0.0,
         "11": 0.0,
@@ -16280,6 +16973,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "LV",
         "14": "LV",
         "12": "LV",
         "11": "LV",
@@ -16301,6 +16995,7 @@
       "position": "WR",
       "nflTeam": "CIN",
       "pointsByWeek": {
+        "15": 21.6,
         "14": 7.6,
         "13": 0.0,
         "12": 0.0,
@@ -16316,6 +17011,7 @@
         "1": 8.9
       },
       "nflTeamsByWeek": {
+        "15": "CIN",
         "14": "CIN",
         "13": "CIN",
         "12": "CIN",
@@ -16375,6 +17071,7 @@
       "position": "RB",
       "nflTeam": "NO",
       "pointsByWeek": {
+        "15": 14.4,
         "14": 14.9,
         "13": 13.4,
         "12": 11.9,
@@ -16390,6 +17087,7 @@
         "1": 14.8
       },
       "nflTeamsByWeek": {
+        "15": "NO",
         "14": "NO",
         "13": "NO",
         "12": "NO",
@@ -16411,6 +17109,7 @@
       "position": "TE",
       "nflTeam": "CAR",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 12.1,
         "12": 2.4,
@@ -16426,6 +17125,7 @@
         "1": 4.8
       },
       "nflTeamsByWeek": {
+        "15": "CAR",
         "14": "CAR",
         "13": "CAR",
         "12": "CAR",
@@ -16447,6 +17147,7 @@
       "position": "TE",
       "nflTeam": "ARI",
       "pointsByWeek": {
+        "15": 0.0,
         "13": 0.0,
         "12": 0.0,
         "11": 0.0,
@@ -16462,6 +17163,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "ARI",
         "13": "ARI",
         "12": "ARI",
         "11": "ARI",
@@ -16483,6 +17185,7 @@
       "position": "WR",
       "nflTeam": "DEN",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 5.8,
         "12": -0.2,
@@ -16498,6 +17201,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "DEN",
         "14": "DEN",
         "13": "DEN",
         "12": "DEN",
@@ -16519,6 +17223,7 @@
       "position": "RB",
       "nflTeam": "MIN",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -16534,6 +17239,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "MIN",
         "14": "MIN",
         "13": "MIN",
         "12": "MIN",
@@ -16591,6 +17297,7 @@
       "position": "RB",
       "nflTeam": "IND",
       "pointsByWeek": {
+        "15": 11.5,
         "14": 0.0,
         "12": 0.0,
         "11": 1.8,
@@ -16606,6 +17313,7 @@
         "1": 1.0
       },
       "nflTeamsByWeek": {
+        "15": "IND",
         "14": "IND",
         "12": "IND",
         "11": "IND",
@@ -16627,6 +17335,7 @@
       "position": "WR",
       "nflTeam": "NYJ",
       "pointsByWeek": {
+        "15": 17.7,
         "14": 9.6,
         "12": 11.4,
         "11": 6.9,
@@ -16642,6 +17351,7 @@
         "1": 13.9
       },
       "nflTeamsByWeek": {
+        "15": "NYJ",
         "14": "NYJ",
         "12": "NYJ",
         "11": "NYJ",
@@ -16663,6 +17373,7 @@
       "position": "K",
       "nflTeam": "JAX",
       "pointsByWeek": {
+        "15": 12.0,
         "14": 9.0,
         "13": 3.0,
         "12": 15.0,
@@ -16678,6 +17389,7 @@
         "1": 12.0
       },
       "nflTeamsByWeek": {
+        "15": "JAX",
         "14": "JAX",
         "13": "JAX",
         "12": "JAX",
@@ -16699,6 +17411,7 @@
       "position": "WR",
       "nflTeam": "PIT",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -16709,6 +17422,7 @@
         "6": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "PIT",
         "14": "PIT",
         "13": "PIT",
         "12": "PIT",
@@ -16791,6 +17505,7 @@
       "position": "TE",
       "nflTeam": "GB",
       "pointsByWeek": {
+        "15": 3.3,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -16806,6 +17521,7 @@
         "1": 7.0
       },
       "nflTeamsByWeek": {
+        "15": "GB",
         "14": "GB",
         "13": "GB",
         "12": "GB",
@@ -16843,6 +17559,7 @@
       "position": "WR",
       "nflTeam": "ARI",
       "pointsByWeek": {
+        "15": 4.2,
         "13": 1.6,
         "12": 8.9,
         "11": 7.9,
@@ -16858,6 +17575,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "ARI",
         "13": "ARI",
         "12": "ARI",
         "11": "ARI",
@@ -16879,6 +17597,7 @@
       "position": "TE",
       "nflTeam": "CIN",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -16888,6 +17607,7 @@
         "8": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "CIN",
         "14": "CIN",
         "13": "CIN",
         "12": "CIN",
@@ -16903,6 +17623,7 @@
       "position": "RB",
       "nflTeam": "LV",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 1.7,
         "12": 2.0,
         "11": 0.0,
@@ -16918,6 +17639,7 @@
         "1": 0.1
       },
       "nflTeamsByWeek": {
+        "15": "LV",
         "14": "LV",
         "12": "LV",
         "11": "LV",
@@ -16939,6 +17661,7 @@
       "position": "QB",
       "nflTeam": "LV",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 7.68,
         "12": 0.0,
         "11": 0.0,
@@ -16954,6 +17677,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "LV",
         "14": "LV",
         "12": "LV",
         "11": "LV",
@@ -16975,6 +17699,7 @@
       "position": "QB",
       "nflTeam": "BAL",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "12": 0.0,
         "11": 0.0,
@@ -16990,6 +17715,7 @@
         "1": 24.96
       },
       "nflTeamsByWeek": {
+        "15": "BAL",
         "14": "BAL",
         "12": "BAL",
         "11": "BAL",
@@ -17047,6 +17773,7 @@
       "position": "WR",
       "nflTeam": "ARI",
       "pointsByWeek": {
+        "15": 0.0,
         "13": 0.0,
         "12": 0.0,
         "11": 0.0,
@@ -17062,6 +17789,7 @@
         "1": 10.6
       },
       "nflTeamsByWeek": {
+        "15": "ARI",
         "13": "ARI",
         "12": "ARI",
         "11": "ARI",
@@ -17083,6 +17811,7 @@
       "position": "QB",
       "nflTeam": "WSH",
       "pointsByWeek": {
+        "15": 0.92,
         "14": 0.0,
         "13": 19.5,
         "12": -0.3,
@@ -17098,6 +17827,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "WSH",
         "14": "WSH",
         "13": "WSH",
         "12": "WSH",
@@ -17119,6 +17849,7 @@
       "position": "TE",
       "nflTeam": "ARI",
       "pointsByWeek": {
+        "15": 0.0,
         "13": 0.0,
         "12": 0.0,
         "11": 0.0,
@@ -17127,6 +17858,7 @@
         "6": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "ARI",
         "13": "ARI",
         "12": "ARI",
         "11": "ARI",
@@ -17141,6 +17873,7 @@
       "position": "WR",
       "nflTeam": "CAR",
       "pointsByWeek": {
+        "15": 1.6,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -17156,6 +17889,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "CAR",
         "14": "CAR",
         "13": "CAR",
         "12": "CAR",
@@ -17213,6 +17947,7 @@
       "position": "WR",
       "nflTeam": "LV / MIN",
       "pointsByWeek": {
+        "15": 3.6,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -17229,6 +17964,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "MIN",
         "14": "MIN",
         "13": "MIN",
         "12": "LV",
@@ -17251,6 +17987,7 @@
       "position": "RB",
       "nflTeam": "DEN / JAX",
       "pointsByWeek": {
+        "15": 6.6,
         "14": 10.7,
         "12": 0.0,
         "11": 0.0,
@@ -17265,6 +18002,7 @@
         "1": 3.6
       },
       "nflTeamsByWeek": {
+        "15": "JAX",
         "14": "JAX",
         "12": "DEN",
         "11": "DEN",
@@ -17285,6 +18023,7 @@
       "position": "TE",
       "nflTeam": "ARI",
       "pointsByWeek": {
+        "15": 0.0,
         "13": 2.0,
         "12": 0.0,
         "11": 2.1,
@@ -17300,6 +18039,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "ARI",
         "13": "ARI",
         "12": "ARI",
         "11": "ARI",
@@ -17321,6 +18061,7 @@
       "position": "TE",
       "nflTeam": "JAX",
       "pointsByWeek": {
+        "15": 4.0,
         "14": 0.0,
         "13": 0.0,
         "12": 10.8,
@@ -17336,6 +18077,7 @@
         "1": 10.3
       },
       "nflTeamsByWeek": {
+        "15": "JAX",
         "14": "JAX",
         "13": "JAX",
         "12": "JAX",
@@ -17393,6 +18135,7 @@
       "position": "TE",
       "nflTeam": "DEN",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 1.4,
         "13": 1.6,
         "12": 1.6,
@@ -17408,6 +18151,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "DEN",
         "14": "DEN",
         "13": "DEN",
         "12": "DEN",
@@ -17467,9 +18211,11 @@
       "position": "WR",
       "nflTeam": "DET",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "DET",
         "14": "DET"
       }
     },
@@ -17479,6 +18225,7 @@
       "position": "TE",
       "nflTeam": "NYG",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 1.8,
@@ -17494,6 +18241,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "NYG",
         "14": "NYG",
         "13": "NYG",
         "12": "NYG",
@@ -17515,6 +18263,7 @@
       "position": "RB",
       "nflTeam": "TB",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 9.8,
         "13": 20.8,
         "12": 29.7,
@@ -17530,6 +18279,7 @@
         "1": 20.3
       },
       "nflTeamsByWeek": {
+        "15": "TB",
         "14": "TB",
         "13": "TB",
         "12": "TB",
@@ -17551,6 +18301,7 @@
       "position": "TE",
       "nflTeam": "TEN",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -17566,6 +18317,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "TEN",
         "14": "TEN",
         "13": "TEN",
         "12": "TEN",
@@ -17587,6 +18339,7 @@
       "position": "QB",
       "nflTeam": "ARI / BAL",
       "pointsByWeek": {
+        "15": 2.68,
         "13": 21.36,
         "12": 6.82,
         "11": 0.0,
@@ -17594,6 +18347,7 @@
         "9": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "ARI",
         "13": "ARI",
         "12": "ARI",
         "11": "BAL",
@@ -17607,6 +18361,7 @@
       "position": "WR",
       "nflTeam": "BAL",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "12": 0.0,
         "11": 14.7,
@@ -17622,6 +18377,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "BAL",
         "14": "BAL",
         "12": "BAL",
         "11": "BAL",
@@ -17643,6 +18399,7 @@
       "position": "WR",
       "nflTeam": "JAX",
       "pointsByWeek": {
+        "15": 8.3,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -17658,6 +18415,7 @@
         "1": 19.3
       },
       "nflTeamsByWeek": {
+        "15": "JAX",
         "14": "JAX",
         "13": "JAX",
         "12": "JAX",
@@ -17679,6 +18437,7 @@
       "position": "WR",
       "nflTeam": "DAL",
       "pointsByWeek": {
+        "15": 0.0,
         "13": 0.0,
         "12": 0.0,
         "11": 0.0,
@@ -17694,6 +18453,7 @@
         "1": 2.0
       },
       "nflTeamsByWeek": {
+        "15": "DAL",
         "13": "DAL",
         "12": "DAL",
         "11": "DAL",
@@ -17715,6 +18475,7 @@
       "position": "WR",
       "nflTeam": "CAR",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -17730,6 +18491,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "CAR",
         "14": "CAR",
         "13": "CAR",
         "12": "CAR",
@@ -17751,6 +18513,7 @@
       "position": "RB",
       "nflTeam": "JAX",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 2.1,
         "13": 0.0,
         "12": 3.1,
@@ -17766,6 +18529,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "JAX",
         "14": "JAX",
         "13": "JAX",
         "12": "JAX",
@@ -17787,6 +18551,7 @@
       "position": "QB",
       "nflTeam": "TB",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -17802,6 +18567,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "TB",
         "14": "TB",
         "13": "TB",
         "12": "TB",
@@ -17823,6 +18589,7 @@
       "position": "WR",
       "nflTeam": "DAL",
       "pointsByWeek": {
+        "15": 0.2,
         "13": 0.0,
         "12": 11.1,
         "11": 10.1,
@@ -17838,6 +18605,7 @@
         "1": 1.8
       },
       "nflTeamsByWeek": {
+        "15": "DAL",
         "13": "DAL",
         "12": "DAL",
         "11": "DAL",
@@ -17859,6 +18627,7 @@
       "position": "TE",
       "nflTeam": "HOU",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -17874,6 +18643,7 @@
         "1": 0.8
       },
       "nflTeamsByWeek": {
+        "15": "HOU",
         "14": "HOU",
         "13": "HOU",
         "12": "HOU",
@@ -17895,6 +18665,7 @@
       "position": "WR",
       "nflTeam": "ATL",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 26.6,
         "13": 22.8,
         "12": 16.8,
@@ -17910,6 +18681,7 @@
         "1": 5.5
       },
       "nflTeamsByWeek": {
+        "15": "ATL",
         "14": "ATL",
         "13": "ATL",
         "12": "ATL",
@@ -17945,6 +18717,7 @@
       "position": "WR",
       "nflTeam": "JAX",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 23.8,
         "13": 17.3,
         "12": 12.0,
@@ -17960,6 +18733,7 @@
         "1": 12.2
       },
       "nflTeamsByWeek": {
+        "15": "JAX",
         "14": "JAX",
         "13": "JAX",
         "12": "JAX",
@@ -17981,6 +18755,7 @@
       "position": "TE",
       "nflTeam": "DAL",
       "pointsByWeek": {
+        "15": 3.5,
         "13": 4.6,
         "12": 2.5,
         "11": 8.5,
@@ -17996,6 +18771,7 @@
         "1": 3.4
       },
       "nflTeamsByWeek": {
+        "15": "DAL",
         "13": "DAL",
         "12": "DAL",
         "11": "DAL",
@@ -18055,6 +18831,7 @@
       "position": "WR",
       "nflTeam": "LV",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "12": 0.0,
         "11": 0.0,
@@ -18070,6 +18847,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "LV",
         "14": "LV",
         "12": "LV",
         "11": "LV",
@@ -18091,6 +18869,7 @@
       "position": "WR",
       "nflTeam": "IND",
       "pointsByWeek": {
+        "15": 1.7,
         "14": 3.8,
         "12": 0.0,
         "11": 5.0,
@@ -18106,6 +18885,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "IND",
         "14": "IND",
         "12": "IND",
         "11": "IND",
@@ -18165,6 +18945,7 @@
       "position": "WR",
       "nflTeam": "LV",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "12": 0.0,
         "11": 0.0,
@@ -18180,6 +18961,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "LV",
         "14": "LV",
         "12": "LV",
         "11": "LV",
@@ -18239,6 +19021,7 @@
       "position": "RB",
       "nflTeam": "ARI",
       "pointsByWeek": {
+        "15": 0.0,
         "13": 0.0,
         "12": 0.0,
         "11": 0.0,
@@ -18254,6 +19037,7 @@
         "1": 13.0
       },
       "nflTeamsByWeek": {
+        "15": "ARI",
         "13": "ARI",
         "12": "ARI",
         "11": "ARI",
@@ -18275,6 +19059,7 @@
       "position": "WR",
       "nflTeam": "DET",
       "pointsByWeek": {
+        "15": 13.8,
         "14": 31.5,
         "13": 3.4,
         "12": 14.0,
@@ -18290,6 +19075,7 @@
         "1": 8.5
       },
       "nflTeamsByWeek": {
+        "15": "DET",
         "14": "DET",
         "13": "DET",
         "12": "DET",
@@ -18349,6 +19135,7 @@
       "position": "RB",
       "nflTeam": "DET",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -18357,6 +19144,7 @@
         "9": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "DET",
         "14": "DET",
         "13": "DET",
         "12": "DET",
@@ -18409,6 +19197,7 @@
       "position": "RB",
       "nflTeam": "DAL",
       "pointsByWeek": {
+        "15": 0.0,
         "13": 0.4,
         "12": 1.3,
         "11": 0.0,
@@ -18424,6 +19213,7 @@
         "1": 0.7
       },
       "nflTeamsByWeek": {
+        "15": "DAL",
         "13": "DAL",
         "12": "DAL",
         "11": "DAL",
@@ -18519,6 +19309,7 @@
       "position": "WR",
       "nflTeam": "CAR",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -18531,6 +19322,7 @@
         "4": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "CAR",
         "14": "CAR",
         "13": "CAR",
         "12": "CAR",
@@ -18549,6 +19341,7 @@
       "position": "QB",
       "nflTeam": "HOU",
       "pointsByWeek": {
+        "15": 8.9,
         "14": 13.26,
         "13": 11.82,
         "12": 24.54,
@@ -18564,6 +19357,7 @@
         "1": 16.46
       },
       "nflTeamsByWeek": {
+        "15": "HOU",
         "14": "HOU",
         "13": "HOU",
         "12": "HOU",
@@ -18585,6 +19379,7 @@
       "position": "RB",
       "nflTeam": "DET",
       "pointsByWeek": {
+        "15": 0.3,
         "14": 1.5,
         "13": 0.0,
         "12": 0.0,
@@ -18600,6 +19395,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "DET",
         "14": "DET",
         "13": "DET",
         "12": "DET",
@@ -18653,6 +19449,7 @@
       "position": "WR",
       "nflTeam": "TB",
       "pointsByWeek": {
+        "15": 4.1,
         "14": 8.9,
         "13": 10.7,
         "12": 20.4,
@@ -18668,6 +19465,7 @@
         "1": 11.3
       },
       "nflTeamsByWeek": {
+        "15": "TB",
         "14": "TB",
         "13": "TB",
         "12": "TB",
@@ -18689,6 +19487,7 @@
       "position": "WR",
       "nflTeam": "BAL",
       "pointsByWeek": {
+        "15": 10.3,
         "14": 11.0,
         "12": 0.0,
         "11": 0.0,
@@ -18704,6 +19503,7 @@
         "1": 2.1
       },
       "nflTeamsByWeek": {
+        "15": "BAL",
         "14": "BAL",
         "12": "BAL",
         "11": "BAL",
@@ -18725,6 +19525,7 @@
       "position": "QB",
       "nflTeam": "WSH",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -18740,6 +19541,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "WSH",
         "14": "WSH",
         "13": "WSH",
         "12": "WSH",
@@ -18761,6 +19563,7 @@
       "position": "WR",
       "nflTeam": "JAX",
       "pointsByWeek": {
+        "15": 4.5,
         "14": 9.9,
         "13": 3.5,
         "12": 10.8,
@@ -18776,6 +19579,7 @@
         "1": 10.0
       },
       "nflTeamsByWeek": {
+        "15": "JAX",
         "14": "JAX",
         "13": "JAX",
         "12": "JAX",
@@ -18797,6 +19601,7 @@
       "position": "TE",
       "nflTeam": "NYG",
       "pointsByWeek": {
+        "15": 4.0,
         "14": 19.6,
         "13": 18.7,
         "12": 4.0,
@@ -18812,6 +19617,7 @@
         "1": 27.8
       },
       "nflTeamsByWeek": {
+        "15": "NYG",
         "14": "NYG",
         "13": "NYG",
         "12": "NYG",
@@ -18907,6 +19713,7 @@
       "position": "TE",
       "nflTeam": "NO",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -18919,6 +19726,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "NO",
         "14": "NO",
         "13": "NO",
         "12": "NO",
@@ -18937,6 +19745,7 @@
       "position": "TE",
       "nflTeam": "NO",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -18952,6 +19761,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "NO",
         "14": "NO",
         "13": "NO",
         "12": "NO",
@@ -19011,6 +19821,7 @@
       "position": "TE",
       "nflTeam": "MIA",
       "pointsByWeek": {
+        "15": 5.2,
         "14": 7.4,
         "13": 4.0,
         "12": 17.8,
@@ -19026,6 +19837,7 @@
         "1": 3.8
       },
       "nflTeamsByWeek": {
+        "15": "MIA",
         "14": "MIA",
         "13": "MIA",
         "12": "MIA",
@@ -19047,6 +19859,7 @@
       "position": "TE",
       "nflTeam": "CLE",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -19062,6 +19875,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "CLE",
         "14": "CLE",
         "13": "CLE",
         "12": "CLE",
@@ -19083,6 +19897,7 @@
       "position": "RB",
       "nflTeam": "MIA",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 1.7,
         "13": 0.0,
         "12": 0.0,
@@ -19095,6 +19910,7 @@
         "4": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "MIA",
         "14": "MIA",
         "13": "MIA",
         "12": "MIA",
@@ -19113,6 +19929,7 @@
       "position": "WR",
       "nflTeam": "ARI",
       "pointsByWeek": {
+        "15": 0.0,
         "13": 0.0,
         "12": 0.0,
         "11": 0.0,
@@ -19128,6 +19945,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "ARI",
         "13": "ARI",
         "12": "ARI",
         "11": "ARI",
@@ -19149,6 +19967,7 @@
       "position": "TE",
       "nflTeam": "DEN",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -19163,6 +19982,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "DEN",
         "14": "DEN",
         "13": "DEN",
         "12": "DEN",
@@ -19219,10 +20039,12 @@
       "position": "RB",
       "nflTeam": "IND",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "12": 1.7
       },
       "nflTeamsByWeek": {
+        "15": "IND",
         "14": "IND",
         "12": "IND"
       }
@@ -19233,6 +20055,7 @@
       "position": "WR",
       "nflTeam": "PIT",
       "pointsByWeek": {
+        "15": 12.7,
         "14": 12.1,
         "13": 9.9,
         "12": 12.6,
@@ -19248,6 +20071,7 @@
         "1": 8.0
       },
       "nflTeamsByWeek": {
+        "15": "PIT",
         "14": "PIT",
         "13": "PIT",
         "12": "PIT",
@@ -19269,6 +20093,7 @@
       "position": "QB",
       "nflTeam": "MIN",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -19284,6 +20109,7 @@
         "1": 19.22
       },
       "nflTeamsByWeek": {
+        "15": "MIN",
         "14": "MIN",
         "13": "MIN",
         "12": "MIN",
@@ -19305,6 +20131,7 @@
       "position": "QB",
       "nflTeam": "CLE",
       "pointsByWeek": {
+        "15": 4.52,
         "14": 15.7,
         "13": 21.86,
         "12": 0.0,
@@ -19320,6 +20147,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "CLE",
         "14": "CLE",
         "13": "CLE",
         "12": "CLE",
@@ -19377,6 +20205,7 @@
       "position": "WR",
       "nflTeam": "TEN",
       "pointsByWeek": {
+        "15": 5.1,
         "14": 23.2,
         "13": 30.7,
         "12": 22.1,
@@ -19392,6 +20221,7 @@
         "1": 7.8
       },
       "nflTeamsByWeek": {
+        "15": "TEN",
         "14": "TEN",
         "13": "TEN",
         "12": "TEN",
@@ -19413,6 +20243,7 @@
       "position": "WR",
       "nflTeam": "TEN",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -19422,6 +20253,7 @@
         "7": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "TEN",
         "14": "TEN",
         "13": "TEN",
         "12": "TEN",
@@ -19475,6 +20307,7 @@
       "position": "TE",
       "nflTeam": "WSH",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -19490,6 +20323,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "WSH",
         "14": "WSH",
         "13": "WSH",
         "12": "WSH",
@@ -19511,6 +20345,7 @@
       "position": "WR",
       "nflTeam": "JAX",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 2.0,
         "13": 0.0,
         "12": 1.7,
@@ -19526,6 +20361,7 @@
         "1": 7.0
       },
       "nflTeamsByWeek": {
+        "15": "JAX",
         "14": "JAX",
         "13": "JAX",
         "12": "JAX",
@@ -19547,6 +20383,7 @@
       "position": "TE",
       "nflTeam": "TEN",
       "pointsByWeek": {
+        "15": 15.6,
         "14": 14.3,
         "13": 0.0,
         "12": 5.5,
@@ -19562,6 +20399,7 @@
         "1": 6.8
       },
       "nflTeamsByWeek": {
+        "15": "TEN",
         "14": "TEN",
         "13": "TEN",
         "12": "TEN",
@@ -19615,6 +20453,7 @@
       "position": "RB",
       "nflTeam": "PIT",
       "pointsByWeek": {
+        "15": 4.9,
         "14": 9.4,
         "13": 11.7,
         "12": 5.6,
@@ -19630,6 +20469,7 @@
         "1": 10.3
       },
       "nflTeamsByWeek": {
+        "15": "PIT",
         "14": "PIT",
         "13": "PIT",
         "12": "PIT",
@@ -19651,6 +20491,7 @@
       "position": "WR",
       "nflTeam": "LV",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "12": 0.0,
         "11": 0.0,
@@ -19666,6 +20507,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "LV",
         "14": "LV",
         "12": "LV",
         "11": "LV",
@@ -19687,6 +20529,7 @@
       "position": "RB",
       "nflTeam": "TEN",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -19702,6 +20545,7 @@
         "1": 4.4
       },
       "nflTeamsByWeek": {
+        "15": "TEN",
         "14": "TEN",
         "13": "TEN",
         "12": "TEN",
@@ -19761,6 +20605,7 @@
       "position": "TE",
       "nflTeam": "TEN",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -19776,6 +20621,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "TEN",
         "14": "TEN",
         "13": "TEN",
         "12": "TEN",
@@ -19797,6 +20643,7 @@
       "position": "WR",
       "nflTeam": "NYJ",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "12": 0.0,
         "11": 0.0,
@@ -19810,6 +20657,7 @@
         "3": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "NYJ",
         "14": "NYJ",
         "12": "NYJ",
         "11": "NYJ",
@@ -19829,6 +20677,7 @@
       "position": "K",
       "nflTeam": "TEN",
       "pointsByWeek": {
+        "15": 8.0,
         "14": 6.0,
         "13": 9.0,
         "12": 8.0,
@@ -19844,6 +20693,7 @@
         "1": 5.0
       },
       "nflTeamsByWeek": {
+        "15": "TEN",
         "14": "TEN",
         "13": "TEN",
         "12": "TEN",
@@ -19865,6 +20715,7 @@
       "position": "WR",
       "nflTeam": "LAR",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -19880,6 +20731,7 @@
         "1": 12.4
       },
       "nflTeamsByWeek": {
+        "15": "LAR",
         "14": "LAR",
         "13": "LAR",
         "12": "LAR",
@@ -19901,6 +20753,7 @@
       "position": "RB",
       "nflTeam": "HOU",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -19916,6 +20769,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "HOU",
         "14": "HOU",
         "13": "HOU",
         "12": "HOU",
@@ -19975,6 +20829,7 @@
       "position": "TE",
       "nflTeam": "LV",
       "pointsByWeek": {
+        "15": 20.0,
         "14": 8.5,
         "12": 0.0,
         "11": 0.0,
@@ -19990,6 +20845,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "LV",
         "14": "LV",
         "12": "LV",
         "11": "LV",
@@ -20087,6 +20943,7 @@
       "position": "WR",
       "nflTeam": "TB",
       "pointsByWeek": {
+        "15": 2.3,
         "14": 1.4,
         "13": -0.9,
         "12": 3.3,
@@ -20102,6 +20959,7 @@
         "1": -0.4
       },
       "nflTeamsByWeek": {
+        "15": "TB",
         "14": "TB",
         "13": "TB",
         "12": "TB",
@@ -20147,6 +21005,7 @@
       "position": "WR",
       "nflTeam": "BAL",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 2.4,
         "12": 6.7,
         "11": 10.4,
@@ -20162,6 +21021,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "BAL",
         "14": "BAL",
         "12": "BAL",
         "11": "BAL",
@@ -20183,6 +21043,7 @@
       "position": "WR",
       "nflTeam": "NO",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -20198,6 +21059,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "NO",
         "14": "NO",
         "13": "NO",
         "12": "NO",
@@ -20257,6 +21119,7 @@
       "position": "WR",
       "nflTeam": "WSH",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -20272,6 +21135,7 @@
         "1": 1.4
       },
       "nflTeamsByWeek": {
+        "15": "WSH",
         "14": "WSH",
         "13": "WSH",
         "12": "WSH",
@@ -20293,6 +21157,7 @@
       "position": "WR",
       "nflTeam": "NYJ",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "12": 0.0,
         "11": 16.4,
@@ -20306,6 +21171,7 @@
         "3": 3.3
       },
       "nflTeamsByWeek": {
+        "15": "NYJ",
         "14": "NYJ",
         "12": "NYJ",
         "11": "NYJ",
@@ -20325,6 +21191,7 @@
       "position": "TE",
       "nflTeam": "LAR",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 3.4,
@@ -20340,6 +21207,7 @@
         "1": 2.3
       },
       "nflTeamsByWeek": {
+        "15": "LAR",
         "14": "LAR",
         "13": "LAR",
         "12": "LAR",
@@ -20361,6 +21229,7 @@
       "position": "RB",
       "nflTeam": "LV",
       "pointsByWeek": {
+        "15": 6.4,
         "14": 5.8,
         "12": 1.9,
         "11": 4.2,
@@ -20376,6 +21245,7 @@
         "1": 4.1
       },
       "nflTeamsByWeek": {
+        "15": "LV",
         "14": "LV",
         "12": "LV",
         "11": "LV",
@@ -20397,6 +21267,7 @@
       "position": "K",
       "nflTeam": "CLE",
       "pointsByWeek": {
+        "15": 7.0,
         "14": 11.0,
         "13": 9.0,
         "12": 8.0,
@@ -20412,6 +21283,7 @@
         "1": 4.0
       },
       "nflTeamsByWeek": {
+        "15": "CLE",
         "14": "CLE",
         "13": "CLE",
         "12": "CLE",
@@ -20457,6 +21329,7 @@
       "position": "WR",
       "nflTeam": "MIN",
       "pointsByWeek": {
+        "15": 7.0,
         "14": 0.0,
         "13": 0.0,
         "12": 6.0,
@@ -20472,6 +21345,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "MIN",
         "14": "MIN",
         "13": "MIN",
         "12": "MIN",
@@ -20493,10 +21367,12 @@
       "position": "WR",
       "nflTeam": "WSH",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "WSH",
         "14": "WSH",
         "13": "WSH"
       }
@@ -20543,6 +21419,7 @@
       "position": "WR",
       "nflTeam": "HOU",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -20558,6 +21435,7 @@
         "1": 7.3
       },
       "nflTeamsByWeek": {
+        "15": "HOU",
         "14": "HOU",
         "13": "HOU",
         "12": "HOU",
@@ -20579,6 +21457,7 @@
       "position": "WR",
       "nflTeam": "ARI / HOU",
       "pointsByWeek": {
+        "15": 15.8,
         "14": 8.8,
         "13": 8.8,
         "12": 16.3,
@@ -20594,6 +21473,7 @@
         "1": 4.3
       },
       "nflTeamsByWeek": {
+        "15": "HOU",
         "14": "HOU",
         "13": "HOU",
         "12": "HOU",
@@ -20615,6 +21495,7 @@
       "position": "RB",
       "nflTeam": "PIT",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -20629,6 +21510,7 @@
         "2": 1.6
       },
       "nflTeamsByWeek": {
+        "15": "PIT",
         "14": "PIT",
         "13": "PIT",
         "12": "PIT",
@@ -20721,6 +21603,7 @@
       "position": "TE",
       "nflTeam": "PIT",
       "pointsByWeek": {
+        "15": 2.0,
         "14": 1.6,
         "13": 6.4,
         "12": 0.0,
@@ -20736,6 +21619,7 @@
         "1": 3.8
       },
       "nflTeamsByWeek": {
+        "15": "PIT",
         "14": "PIT",
         "13": "PIT",
         "12": "PIT",
@@ -20757,6 +21641,7 @@
       "position": "WR",
       "nflTeam": "GB",
       "pointsByWeek": {
+        "15": 17.6,
         "14": 16.8,
         "13": 20.3,
         "12": 16.5,
@@ -20772,6 +21657,7 @@
         "1": 32.7
       },
       "nflTeamsByWeek": {
+        "15": "GB",
         "14": "GB",
         "13": "GB",
         "12": "GB",
@@ -20793,6 +21679,7 @@
       "position": "RB",
       "nflTeam": "TB",
       "pointsByWeek": {
+        "15": 8.2,
         "14": 7.7,
         "13": 0.0,
         "12": 0.0,
@@ -20808,6 +21695,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "TB",
         "14": "TB",
         "13": "TB",
         "12": "TB",
@@ -20829,6 +21717,7 @@
       "position": "TE",
       "nflTeam": "DET",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 1.2,
         "12": 0.0,
@@ -20844,6 +21733,7 @@
         "1": 1.5
       },
       "nflTeamsByWeek": {
+        "15": "DET",
         "14": "DET",
         "13": "DET",
         "12": "DET",
@@ -20865,6 +21755,7 @@
       "position": "RB",
       "nflTeam": "ATL",
       "pointsByWeek": {
+        "15": 11.5,
         "14": 14.4,
         "13": 15.2,
         "12": 26.3,
@@ -20880,6 +21771,7 @@
         "1": 31.3
       },
       "nflTeamsByWeek": {
+        "15": "ATL",
         "14": "ATL",
         "13": "ATL",
         "12": "ATL",
@@ -20901,6 +21793,7 @@
       "position": "WR",
       "nflTeam": "DEN",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -20914,6 +21807,7 @@
         "3": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "DEN",
         "14": "DEN",
         "13": "DEN",
         "12": "DEN",
@@ -21011,6 +21905,7 @@
       "position": "WR",
       "nflTeam": "CLE",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 1.5,
         "13": 0.0,
         "12": -2.0,
@@ -21026,6 +21921,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "CLE",
         "14": "CLE",
         "13": "CLE",
         "12": "CLE",
@@ -21047,6 +21943,7 @@
       "position": "WR",
       "nflTeam": "TB",
       "pointsByWeek": {
+        "15": 4.5,
         "14": 11.2,
         "13": 0.0,
         "12": 0.0,
@@ -21062,6 +21959,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "TB",
         "14": "TB",
         "13": "TB",
         "12": "TB",
@@ -21083,6 +21981,7 @@
       "position": "TE",
       "nflTeam": "WSH",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 4.9,
         "12": 0.0,
@@ -21098,6 +21997,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "WSH",
         "14": "WSH",
         "13": "WSH",
         "12": "WSH",
@@ -21119,6 +22019,7 @@
       "position": "TE",
       "nflTeam": "LV",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "12": 0.0,
         "11": 0.0,
@@ -21133,6 +22034,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "LV",
         "14": "LV",
         "12": "LV",
         "11": "LV",
@@ -21153,6 +22055,7 @@
       "position": "WR",
       "nflTeam": "NYJ",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "12": 0.0,
         "11": 1.5,
@@ -21168,6 +22071,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "NYJ",
         "14": "NYJ",
         "12": "NYJ",
         "11": "NYJ",
@@ -21189,6 +22093,7 @@
       "position": "RB",
       "nflTeam": "MIA",
       "pointsByWeek": {
+        "15": 3.6,
         "14": 14.7,
         "13": 2.4,
         "12": 1.1,
@@ -21204,6 +22109,7 @@
         "1": -0.1
       },
       "nflTeamsByWeek": {
+        "15": "MIA",
         "14": "MIA",
         "13": "MIA",
         "12": "MIA",
@@ -21225,6 +22131,7 @@
       "position": "QB",
       "nflTeam": "ARI",
       "pointsByWeek": {
+        "15": 12.54,
         "13": 0.0,
         "12": 0.0,
         "11": 0.0,
@@ -21240,6 +22147,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "ARI",
         "13": "ARI",
         "12": "ARI",
         "11": "ARI",
@@ -21299,6 +22207,7 @@
       "position": "RB",
       "nflTeam": "NO",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -21314,6 +22223,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "NO",
         "14": "NO",
         "13": "NO",
         "12": "NO",
@@ -21409,6 +22319,7 @@
       "position": "K",
       "nflTeam": "TB",
       "pointsByWeek": {
+        "15": 10.0,
         "14": 3.0,
         "13": 10.0,
         "12": 0.0,
@@ -21424,6 +22335,7 @@
         "1": 11.0
       },
       "nflTeamsByWeek": {
+        "15": "TB",
         "14": "TB",
         "13": "TB",
         "12": "TB",
@@ -21445,6 +22357,7 @@
       "position": "TE",
       "nflTeam": "DAL",
       "pointsByWeek": {
+        "15": 0.0,
         "13": 0.0,
         "12": 0.0,
         "11": 0.0,
@@ -21460,6 +22373,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "DAL",
         "13": "DAL",
         "12": "DAL",
         "11": "DAL",
@@ -21481,6 +22395,7 @@
       "position": "WR",
       "nflTeam": "MIN",
       "pointsByWeek": {
+        "15": 19.4,
         "14": 15.3,
         "13": 40.9,
         "12": 15.4,
@@ -21496,6 +22411,7 @@
         "1": 31.2
       },
       "nflTeamsByWeek": {
+        "15": "MIN",
         "14": "MIN",
         "13": "MIN",
         "12": "MIN",
@@ -21561,6 +22477,7 @@
       "position": "RB",
       "nflTeam": "WSH",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -21576,6 +22493,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "WSH",
         "14": "WSH",
         "13": "WSH",
         "12": "WSH",
@@ -21597,6 +22515,7 @@
       "position": "RB",
       "nflTeam": "LAR",
       "pointsByWeek": {
+        "15": 13.9,
         "14": 3.5,
         "13": 2.5,
         "12": 16.5,
@@ -21612,6 +22531,7 @@
         "1": 15.5
       },
       "nflTeamsByWeek": {
+        "15": "LAR",
         "14": "LAR",
         "13": "LAR",
         "12": "LAR",
@@ -21633,6 +22553,7 @@
       "position": "TE",
       "nflTeam": "CIN",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -21648,6 +22569,7 @@
         "1": 1.4
       },
       "nflTeamsByWeek": {
+        "15": "CIN",
         "14": "CIN",
         "13": "CIN",
         "12": "CIN",
@@ -21669,6 +22591,7 @@
       "position": "RB",
       "nflTeam": "NO",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -21684,6 +22607,7 @@
         "1": 1.2
       },
       "nflTeamsByWeek": {
+        "15": "NO",
         "14": "NO",
         "13": "NO",
         "12": "NO",
@@ -21705,6 +22629,7 @@
       "position": "WR",
       "nflTeam": "NYG",
       "pointsByWeek": {
+        "15": 1.5,
         "14": 0.0,
         "13": 4.4,
         "12": 24.0,
@@ -21720,6 +22645,7 @@
         "1": 4.5
       },
       "nflTeamsByWeek": {
+        "15": "NYG",
         "14": "NYG",
         "13": "NYG",
         "12": "NYG",
@@ -21817,6 +22743,7 @@
       "position": "RB",
       "nflTeam": "NYG",
       "pointsByWeek": {
+        "15": 19.2,
         "14": 6.2,
         "13": 0.0,
         "12": 7.3,
@@ -21832,6 +22759,7 @@
         "1": 14.1
       },
       "nflTeamsByWeek": {
+        "15": "NYG",
         "14": "NYG",
         "13": "NYG",
         "12": "NYG",
@@ -21891,6 +22819,7 @@
       "position": "TE",
       "nflTeam": "MIN",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -21898,6 +22827,7 @@
         "10": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "MIN",
         "14": "MIN",
         "13": "MIN",
         "12": "MIN",
@@ -21911,6 +22841,7 @@
       "position": "K",
       "nflTeam": "PIT",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 11.0,
         "13": 7.0,
         "12": 10.0,
@@ -21926,6 +22857,7 @@
         "1": 8.0
       },
       "nflTeamsByWeek": {
+        "15": "PIT",
         "14": "PIT",
         "13": "PIT",
         "12": "PIT",
@@ -21947,6 +22879,7 @@
       "position": "RB",
       "nflTeam": "IND",
       "pointsByWeek": {
+        "15": 9.6,
         "14": 23.5,
         "12": 32.9,
         "11": 6.7,
@@ -21962,6 +22895,7 @@
         "1": 25.1
       },
       "nflTeamsByWeek": {
+        "15": "IND",
         "14": "IND",
         "12": "IND",
         "11": "IND",
@@ -21983,6 +22917,7 @@
       "position": "QB",
       "nflTeam": "DAL",
       "pointsByWeek": {
+        "15": 28.04,
         "13": 7.82,
         "12": 25.54,
         "11": 35.9,
@@ -21998,6 +22933,7 @@
         "1": 14.4
       },
       "nflTeamsByWeek": {
+        "15": "DAL",
         "13": "DAL",
         "12": "DAL",
         "11": "DAL",
@@ -22019,6 +22955,7 @@
       "position": "RB",
       "nflTeam": "DEN",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 2.7,
@@ -22027,6 +22964,7 @@
         "8": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "DEN",
         "14": "DEN",
         "13": "DEN",
         "12": "DEN",
@@ -22067,6 +23005,7 @@
       "position": "WR",
       "nflTeam": "LV",
       "pointsByWeek": {
+        "15": 9.5,
         "14": 19.7,
         "12": 3.4,
         "11": 7.0,
@@ -22082,6 +23021,7 @@
         "1": 4.7
       },
       "nflTeamsByWeek": {
+        "15": "LV",
         "14": "LV",
         "12": "LV",
         "11": "LV",
@@ -22103,6 +23043,7 @@
       "position": "TE",
       "nflTeam": "MIA",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -22118,6 +23059,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "MIA",
         "14": "MIA",
         "13": "MIA",
         "12": "MIA",
@@ -22177,6 +23119,7 @@
       "position": "TE",
       "nflTeam": "DAL",
       "pointsByWeek": {
+        "15": 0.0,
         "13": 0.0,
         "12": 0.0,
         "11": 0.0,
@@ -22192,6 +23135,7 @@
         "1": 2.6
       },
       "nflTeamsByWeek": {
+        "15": "DAL",
         "13": "DAL",
         "12": "DAL",
         "11": "DAL",
@@ -22213,6 +23157,7 @@
       "position": "QB",
       "nflTeam": "CIN",
       "pointsByWeek": {
+        "15": 0.48,
         "14": 0.0,
         "13": 0.92,
         "12": 0.0,
@@ -22228,6 +23173,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "CIN",
         "14": "CIN",
         "13": "CIN",
         "12": "CIN",
@@ -22249,6 +23195,7 @@
       "position": "WR",
       "nflTeam": "NO",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": -2.0,
         "12": 0.0,
@@ -22264,6 +23211,7 @@
         "1": 7.2
       },
       "nflTeamsByWeek": {
+        "15": "NO",
         "14": "NO",
         "13": "NO",
         "12": "NO",
@@ -22285,6 +23233,7 @@
       "position": "TE",
       "nflTeam": "LAR",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -22300,6 +23249,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "LAR",
         "14": "LAR",
         "13": "LAR",
         "12": "LAR",
@@ -22321,6 +23271,7 @@
       "position": "RB",
       "nflTeam": "HOU",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 7.9,
         "12": 6.9,
@@ -22336,6 +23287,7 @@
         "1": 28.9
       },
       "nflTeamsByWeek": {
+        "15": "HOU",
         "14": "HOU",
         "13": "HOU",
         "12": "HOU",
@@ -22357,6 +23309,7 @@
       "position": "RB",
       "nflTeam": "NYJ",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "12": 0.0,
         "11": 0.0,
@@ -22372,6 +23325,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "NYJ",
         "14": "NYJ",
         "12": "NYJ",
         "11": "NYJ",
@@ -22393,6 +23347,7 @@
       "position": "WR",
       "nflTeam": "PIT",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -22408,6 +23363,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "PIT",
         "14": "PIT",
         "13": "PIT",
         "12": "PIT",
@@ -22465,6 +23421,7 @@
       "position": "QB",
       "nflTeam": "MIA",
       "pointsByWeek": {
+        "15": 12.2,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -22480,6 +23437,7 @@
         "1": 16.7
       },
       "nflTeamsByWeek": {
+        "15": "MIA",
         "14": "MIA",
         "13": "MIA",
         "12": "MIA",
@@ -22611,6 +23569,7 @@
       "position": "WR",
       "nflTeam": "BAL",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "12": 0.0,
         "11": 0.0,
@@ -22626,6 +23585,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "BAL",
         "14": "BAL",
         "12": "BAL",
         "11": "BAL",
@@ -22683,6 +23643,7 @@
       "position": "QB",
       "nflTeam": "TB",
       "pointsByWeek": {
+        "15": 3.88,
         "14": 28.24,
         "13": 19.36,
         "12": 14.92,
@@ -22698,6 +23659,7 @@
         "1": 11.64
       },
       "nflTeamsByWeek": {
+        "15": "TB",
         "14": "TB",
         "13": "TB",
         "12": "TB",
@@ -22719,6 +23681,7 @@
       "position": "TE",
       "nflTeam": "ARI",
       "pointsByWeek": {
+        "15": 13.1,
         "13": 13.4,
         "12": 18.7,
         "11": 14.8,
@@ -22734,6 +23697,7 @@
         "1": 24.5
       },
       "nflTeamsByWeek": {
+        "15": "ARI",
         "13": "ARI",
         "12": "ARI",
         "11": "ARI",
@@ -22755,6 +23719,7 @@
       "position": "TE",
       "nflTeam": "ARI",
       "pointsByWeek": {
+        "15": 3.3,
         "13": 0.0,
         "12": 0.0,
         "11": 1.4,
@@ -22770,6 +23735,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "ARI",
         "13": "ARI",
         "12": "ARI",
         "11": "ARI",
@@ -22791,6 +23757,7 @@
       "position": "RB",
       "nflTeam": "MIA",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 5.6,
         "12": 18.3,
@@ -22806,6 +23773,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "MIA",
         "14": "MIA",
         "13": "MIA",
         "12": "MIA",
@@ -22827,6 +23795,7 @@
       "position": "QB",
       "nflTeam": "HOU",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -22842,6 +23811,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "HOU",
         "14": "HOU",
         "13": "HOU",
         "12": "HOU",
@@ -22863,6 +23833,7 @@
       "position": "WR",
       "nflTeam": "NYJ",
       "pointsByWeek": {
+        "15": 2.4,
         "14": 4.9,
         "12": 0.0,
         "11": 0.0,
@@ -22878,6 +23849,7 @@
         "1": 4.0
       },
       "nflTeamsByWeek": {
+        "15": "NYJ",
         "14": "NYJ",
         "12": "NYJ",
         "11": "NYJ",
@@ -22915,6 +23887,7 @@
       "position": "RB",
       "nflTeam": "ARI",
       "pointsByWeek": {
+        "15": 6.4,
         "13": 21.8,
         "12": 16.6,
         "11": 2.3,
@@ -22930,6 +23903,7 @@
         "1": 9.0
       },
       "nflTeamsByWeek": {
+        "15": "ARI",
         "13": "ARI",
         "12": "ARI",
         "11": "ARI",
@@ -22989,6 +23963,7 @@
       "position": "K",
       "nflTeam": "DAL",
       "pointsByWeek": {
+        "15": 6.0,
         "13": 4.0,
         "12": 9.0,
         "11": 10.0,
@@ -23004,6 +23979,7 @@
         "1": 2.0
       },
       "nflTeamsByWeek": {
+        "15": "DAL",
         "13": "DAL",
         "12": "DAL",
         "11": "DAL",
@@ -23061,6 +24037,7 @@
       "position": "TE",
       "nflTeam": "LAR",
       "pointsByWeek": {
+        "15": 15.1,
         "14": 8.3,
         "13": 6.9,
         "12": 1.9,
@@ -23076,6 +24053,7 @@
         "1": 1.6
       },
       "nflTeamsByWeek": {
+        "15": "LAR",
         "14": "LAR",
         "13": "LAR",
         "12": "LAR",
@@ -23097,6 +24075,7 @@
       "position": "QB",
       "nflTeam": "DAL",
       "pointsByWeek": {
+        "15": 0.0,
         "13": 0.8,
         "12": 0.0,
         "11": 0.0,
@@ -23112,6 +24091,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "DAL",
         "13": "DAL",
         "12": "DAL",
         "11": "DAL",
@@ -23171,6 +24151,7 @@
       "position": "WR",
       "nflTeam": "GB",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 3.3,
         "9": 0.0,
         "8": -2.0,
@@ -23178,6 +24159,7 @@
         "6": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "GB",
         "14": "GB",
         "9": "GB",
         "8": "GB",
@@ -23191,6 +24173,7 @@
       "position": "RB",
       "nflTeam": "CAR",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -23204,6 +24187,7 @@
         "3": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "CAR",
         "14": "CAR",
         "13": "CAR",
         "12": "CAR",
@@ -23223,6 +24207,7 @@
       "position": "WR",
       "nflTeam": "ARI",
       "pointsByWeek": {
+        "15": 0.0,
         "13": 0.0,
         "12": 0.0,
         "11": 0.0,
@@ -23238,6 +24223,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "ARI",
         "13": "ARI",
         "12": "ARI",
         "11": "ARI",
@@ -23297,6 +24283,7 @@
       "position": "WR",
       "nflTeam": "ARI",
       "pointsByWeek": {
+        "15": 18.9,
         "13": 25.4,
         "12": 0.0,
         "11": 0.0,
@@ -23312,6 +24299,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "ARI",
         "13": "ARI",
         "12": "ARI",
         "11": "ARI",
@@ -23333,6 +24321,7 @@
       "position": "WR",
       "nflTeam": "DEN",
       "pointsByWeek": {
+        "15": 3.6,
         "14": 5.5,
         "13": 0.0,
         "12": 1.4,
@@ -23348,6 +24337,7 @@
         "1": 3.1
       },
       "nflTeamsByWeek": {
+        "15": "DEN",
         "14": "DEN",
         "13": "DEN",
         "12": "DEN",
@@ -23369,6 +24359,7 @@
       "position": "RB",
       "nflTeam": "TB",
       "pointsByWeek": {
+        "15": 21.3,
         "14": 2.4,
         "13": 0.0,
         "12": 1.9,
@@ -23384,6 +24375,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "TB",
         "14": "TB",
         "13": "TB",
         "12": "TB",
@@ -23443,6 +24435,7 @@
       "position": "WR",
       "nflTeam": "TB",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 5.4,
         "12": 8.9,
@@ -23458,6 +24451,7 @@
         "1": 8.3
       },
       "nflTeamsByWeek": {
+        "15": "TB",
         "14": "TB",
         "13": "TB",
         "12": "TB",
@@ -23479,6 +24473,7 @@
       "position": "TE",
       "nflTeam": "CIN",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 5.9,
         "13": 2.2,
         "12": 2.1,
@@ -23494,6 +24489,7 @@
         "1": 18.8
       },
       "nflTeamsByWeek": {
+        "15": "CIN",
         "14": "CIN",
         "13": "CIN",
         "12": "CIN",
@@ -23553,11 +24549,13 @@
       "position": "K",
       "nflTeam": "TEN",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "TEN",
         "14": "TEN",
         "13": "TEN",
         "12": "TEN"
@@ -23607,6 +24605,7 @@
       "position": "WR",
       "nflTeam": "PIT",
       "pointsByWeek": {
+        "15": 0.9,
         "14": 1.7,
         "13": 4.9,
         "12": 1.7,
@@ -23622,6 +24621,7 @@
         "1": 8.8
       },
       "nflTeamsByWeek": {
+        "15": "PIT",
         "14": "PIT",
         "13": "PIT",
         "12": "PIT",
@@ -23643,6 +24643,7 @@
       "position": "QB",
       "nflTeam": "NO",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -23658,6 +24659,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "NO",
         "14": "NO",
         "13": "NO",
         "12": "NO",
@@ -23755,6 +24757,7 @@
       "position": "TE",
       "nflTeam": "LAR",
       "pointsByWeek": {
+        "15": 1.4,
         "14": 6.7,
         "13": 5.3,
         "12": 2.4,
@@ -23770,6 +24773,7 @@
         "1": 1.2
       },
       "nflTeamsByWeek": {
+        "15": "LAR",
         "14": "LAR",
         "13": "LAR",
         "12": "LAR",
@@ -23823,6 +24827,7 @@
       "position": "QB",
       "nflTeam": "BAL",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "12": 0.0,
         "11": 0.0,
@@ -23838,6 +24843,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "BAL",
         "14": "BAL",
         "12": "BAL",
         "11": "BAL",
@@ -23859,6 +24865,7 @@
       "position": "QB",
       "nflTeam": "ARI / CIN",
       "pointsByWeek": {
+        "15": 0.0,
         "13": 0.24,
         "12": -1.16,
         "11": 10.7,
@@ -23872,6 +24879,7 @@
         "2": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "ARI",
         "13": "ARI",
         "12": "ARI",
         "11": "ARI",
@@ -23891,6 +24899,7 @@
       "position": "TE",
       "nflTeam": "LV",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "12": 0.0,
         "11": 0.0,
@@ -23906,6 +24915,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "LV",
         "14": "LV",
         "12": "LV",
         "11": "LV",
@@ -23943,6 +24953,7 @@
       "position": "RB",
       "nflTeam": "TEN",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -23958,6 +24969,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "TEN",
         "14": "TEN",
         "13": "TEN",
         "12": "TEN",
@@ -23979,6 +24991,7 @@
       "position": "QB",
       "nflTeam": "NYG",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -23994,6 +25007,7 @@
         "1": 26.6
       },
       "nflTeamsByWeek": {
+        "15": "NYG",
         "14": "NYG",
         "13": "NYG",
         "12": "NYG",
@@ -24015,6 +25029,7 @@
       "position": "WR",
       "nflTeam": "ARI",
       "pointsByWeek": {
+        "15": 19.4,
         "13": 21.4,
         "12": 5.9,
         "11": 9.7,
@@ -24022,6 +25037,7 @@
         "9": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "ARI",
         "13": "ARI",
         "12": "ARI",
         "11": "ARI",
@@ -24109,6 +25125,7 @@
       "position": "RB",
       "nflTeam": "DAL",
       "pointsByWeek": {
+        "15": 0.0,
         "13": 0.0,
         "12": 0.0,
         "11": 0.0,
@@ -24124,6 +25141,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "DAL",
         "13": "DAL",
         "12": "DAL",
         "11": "DAL",
@@ -24145,6 +25163,7 @@
       "position": "WR",
       "nflTeam": "HOU",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -24160,6 +25179,7 @@
         "1": 3.1
       },
       "nflTeamsByWeek": {
+        "15": "HOU",
         "14": "HOU",
         "13": "HOU",
         "12": "HOU",
@@ -24181,6 +25201,7 @@
       "position": "TE",
       "nflTeam": "MIA",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -24196,6 +25217,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "MIA",
         "14": "MIA",
         "13": "MIA",
         "12": "MIA",
@@ -24279,6 +25301,7 @@
       "position": "RB",
       "nflTeam": "GB",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 2.6,
@@ -24294,6 +25317,7 @@
         "1": 3.7
       },
       "nflTeamsByWeek": {
+        "15": "GB",
         "14": "GB",
         "13": "GB",
         "12": "GB",
@@ -24315,6 +25339,7 @@
       "position": "WR",
       "nflTeam": "NO",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -24328,6 +25353,7 @@
         "3": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "NO",
         "14": "NO",
         "13": "NO",
         "12": "NO",
@@ -24347,6 +25373,7 @@
       "position": "RB",
       "nflTeam": "CLE",
       "pointsByWeek": {
+        "15": 12.2,
         "14": 22.7,
         "13": 1.3,
         "12": 0.0,
@@ -24362,6 +25389,7 @@
         "1": 5.6
       },
       "nflTeamsByWeek": {
+        "15": "CLE",
         "14": "CLE",
         "13": "CLE",
         "12": "CLE",
@@ -24383,6 +25411,7 @@
       "position": "RB",
       "nflTeam": "MIN",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 2.2,
         "13": 1.9,
         "12": 0.0,
@@ -24398,6 +25427,7 @@
         "1": 1.1
       },
       "nflTeamsByWeek": {
+        "15": "MIN",
         "14": "MIN",
         "13": "MIN",
         "12": "MIN",
@@ -24419,9 +25449,11 @@
       "position": "WR",
       "nflTeam": "ARI",
       "pointsByWeek": {
+        "15": 0.0,
         "13": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "ARI",
         "13": "ARI"
       }
     },
@@ -24431,6 +25463,7 @@
       "position": "RB",
       "nflTeam": "HOU",
       "pointsByWeek": {
+        "15": 4.6,
         "14": 8.5,
         "13": 7.9,
         "12": 8.8,
@@ -24446,6 +25479,7 @@
         "1": 5.0
       },
       "nflTeamsByWeek": {
+        "15": "HOU",
         "14": "HOU",
         "13": "HOU",
         "12": "HOU",
@@ -24483,6 +25517,7 @@
       "position": "K",
       "nflTeam": "NYG",
       "pointsByWeek": {
+        "15": 2.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -24498,6 +25533,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "NYG",
         "14": "NYG",
         "13": "NYG",
         "12": "NYG",
@@ -24555,6 +25591,7 @@
       "position": "WR",
       "nflTeam": "DEN",
       "pointsByWeek": {
+        "15": 21.4,
         "14": 17.9,
         "13": 31.5,
         "12": 8.2,
@@ -24570,6 +25607,7 @@
         "1": 8.2
       },
       "nflTeamsByWeek": {
+        "15": "DEN",
         "14": "DEN",
         "13": "DEN",
         "12": "DEN",
@@ -24591,6 +25629,7 @@
       "position": "WR",
       "nflTeam": "NO",
       "pointsByWeek": {
+        "15": 19.4,
         "14": 27.6,
         "13": 1.9,
         "12": 19.9,
@@ -24606,6 +25645,7 @@
         "1": 28.2
       },
       "nflTeamsByWeek": {
+        "15": "NO",
         "14": "NO",
         "13": "NO",
         "12": "NO",
@@ -24627,6 +25667,7 @@
       "position": "RB",
       "nflTeam": "DET",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 6.4,
         "13": 6.4,
         "12": 3.5,
@@ -24642,6 +25683,7 @@
         "1": 2.8
       },
       "nflTeamsByWeek": {
+        "15": "DET",
         "14": "DET",
         "13": "DET",
         "12": "DET",
@@ -24663,6 +25705,7 @@
       "position": "TE",
       "nflTeam": "NYJ",
       "pointsByWeek": {
+        "15": 6.9,
         "14": 1.1,
         "12": 0.0,
         "11": 0.0,
@@ -24678,6 +25721,7 @@
         "1": 1.4
       },
       "nflTeamsByWeek": {
+        "15": "NYJ",
         "14": "NYJ",
         "12": "NYJ",
         "11": "NYJ",
@@ -24699,6 +25743,7 @@
       "position": "RB",
       "nflTeam": "NO",
       "pointsByWeek": {
+        "15": 1.9,
         "14": 1.5,
         "13": 1.5,
         "12": 2.3,
@@ -24714,6 +25759,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "NO",
         "14": "NO",
         "13": "NO",
         "12": "NO",
@@ -24735,6 +25781,7 @@
       "position": "WR",
       "nflTeam": "CIN",
       "pointsByWeek": {
+        "15": 3.2,
         "14": 1.1,
         "13": 3.3,
         "12": 7.1,
@@ -24750,6 +25797,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "CIN",
         "14": "CIN",
         "13": "CIN",
         "12": "CIN",
@@ -24771,6 +25819,7 @@
       "position": "RB",
       "nflTeam": "LAR",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -24784,6 +25833,7 @@
         "3": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "LAR",
         "14": "LAR",
         "13": "LAR",
         "12": "LAR",
@@ -24803,6 +25853,7 @@
       "position": "K",
       "nflTeam": "LAR",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -24811,6 +25862,7 @@
         "8": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "LAR",
         "14": "LAR",
         "13": "LAR",
         "12": "LAR",
@@ -24863,6 +25915,7 @@
       "position": "RB",
       "nflTeam": "MIN",
       "pointsByWeek": {
+        "15": 9.3,
         "14": 9.7,
         "13": 16.8,
         "12": 14.0,
@@ -24878,6 +25931,7 @@
         "1": 10.0
       },
       "nflTeamsByWeek": {
+        "15": "MIN",
         "14": "MIN",
         "13": "MIN",
         "12": "MIN",
@@ -24937,6 +25991,7 @@
       "position": "WR",
       "nflTeam": "NYG",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -24949,6 +26004,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "NYG",
         "14": "NYG",
         "13": "NYG",
         "12": "NYG",
@@ -25055,6 +26111,7 @@
       "position": "WR",
       "nflTeam": "ATL",
       "pointsByWeek": {
+        "15": 18.0,
         "14": 1.7,
         "13": 0.0,
         "12": 0.0,
@@ -25070,6 +26127,7 @@
         "1": 2.9
       },
       "nflTeamsByWeek": {
+        "15": "ATL",
         "14": "ATL",
         "13": "ATL",
         "12": "ATL",
@@ -25091,6 +26149,7 @@
       "position": "QB",
       "nflTeam": "CAR",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -25106,6 +26165,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "CAR",
         "14": "CAR",
         "13": "CAR",
         "12": "CAR",
@@ -25147,6 +26207,7 @@
       "position": "K",
       "nflTeam": "CAR",
       "pointsByWeek": {
+        "15": 10.0,
         "14": 11.0,
         "13": 3.0,
         "12": 8.0,
@@ -25162,6 +26223,7 @@
         "1": 8.0
       },
       "nflTeamsByWeek": {
+        "15": "CAR",
         "14": "CAR",
         "13": "CAR",
         "12": "CAR",
@@ -25183,6 +26245,7 @@
       "position": "TE",
       "nflTeam": "PIT",
       "pointsByWeek": {
+        "15": 9.4,
         "14": 9.2,
         "13": 12.8,
         "12": 1.1,
@@ -25198,6 +26261,7 @@
         "1": 15.6
       },
       "nflTeamsByWeek": {
+        "15": "PIT",
         "14": "PIT",
         "13": "PIT",
         "12": "PIT",
@@ -25219,6 +26283,7 @@
       "position": "WR",
       "nflTeam": "WSH",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -25234,6 +26299,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "WSH",
         "14": "WSH",
         "13": "WSH",
         "12": "WSH",
@@ -25255,6 +26321,7 @@
       "position": "QB",
       "nflTeam": "NYJ",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "12": 0.0,
         "11": 0.0,
@@ -25268,6 +26335,7 @@
         "3": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "NYJ",
         "14": "NYJ",
         "12": "NYJ",
         "11": "NYJ",
@@ -25287,6 +26355,7 @@
       "position": "WR",
       "nflTeam": "TEN",
       "pointsByWeek": {
+        "15": 19.0,
         "14": 7.9,
         "13": 10.4,
         "12": 10.8,
@@ -25302,6 +26371,7 @@
         "1": 8.1
       },
       "nflTeamsByWeek": {
+        "15": "TEN",
         "14": "TEN",
         "13": "TEN",
         "12": "TEN",
@@ -25361,6 +26431,7 @@
       "position": "K",
       "nflTeam": "GB",
       "pointsByWeek": {
+        "15": 4.0,
         "14": 6.0,
         "13": 18.0,
         "12": 10.0,
@@ -25376,6 +26447,7 @@
         "1": 13.0
       },
       "nflTeamsByWeek": {
+        "15": "GB",
         "14": "GB",
         "13": "GB",
         "12": "GB",
@@ -25433,6 +26505,7 @@
       "position": "TE",
       "nflTeam": "NYG",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -25448,6 +26521,7 @@
         "1": 1.9
       },
       "nflTeamsByWeek": {
+        "15": "NYG",
         "14": "NYG",
         "13": "NYG",
         "12": "NYG",
@@ -25505,6 +26579,7 @@
       "position": "WR",
       "nflTeam": "WSH",
       "pointsByWeek": {
+        "15": 1.8,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -25513,6 +26588,7 @@
         "9": 2.2
       },
       "nflTeamsByWeek": {
+        "15": "WSH",
         "14": "WSH",
         "13": "WSH",
         "12": "WSH",
@@ -25527,6 +26603,7 @@
       "position": "WR",
       "nflTeam": "WSH",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 4.5,
         "12": 0.0,
@@ -25542,6 +26619,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "WSH",
         "14": "WSH",
         "13": "WSH",
         "12": "WSH",
@@ -25599,6 +26677,7 @@
       "position": "RB",
       "nflTeam": "ATL",
       "pointsByWeek": {
+        "15": 3.9,
         "14": 5.9,
         "13": 0.0,
         "12": 0.0,
@@ -25608,6 +26687,7 @@
         "7": 3.8
       },
       "nflTeamsByWeek": {
+        "15": "ATL",
         "14": "ATL",
         "13": "ATL",
         "12": "ATL",
@@ -25623,6 +26703,7 @@
       "position": "RB",
       "nflTeam": "MIA",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -25638,6 +26719,7 @@
         "1": 10.6
       },
       "nflTeamsByWeek": {
+        "15": "MIA",
         "14": "MIA",
         "13": "MIA",
         "12": "MIA",
@@ -25659,6 +26741,7 @@
       "position": "RB",
       "nflTeam": "DAL",
       "pointsByWeek": {
+        "15": 9.8,
         "13": 7.6,
         "12": 33.3,
         "11": 24.1,
@@ -25674,6 +26757,7 @@
         "1": 24.2
       },
       "nflTeamsByWeek": {
+        "15": "DAL",
         "13": "DAL",
         "12": "DAL",
         "11": "DAL",
@@ -25695,6 +26779,7 @@
       "position": "RB",
       "nflTeam": "NYJ",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "12": 0.0,
         "11": 0.0,
@@ -25710,6 +26795,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "NYJ",
         "14": "NYJ",
         "12": "NYJ",
         "11": "NYJ",
@@ -25731,6 +26817,7 @@
       "position": "RB",
       "nflTeam": "PIT",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -25746,6 +26833,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "PIT",
         "14": "PIT",
         "13": "PIT",
         "12": "PIT",
@@ -25767,11 +26855,13 @@
       "position": "WR",
       "nflTeam": "JAX",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "JAX",
         "14": "JAX",
         "13": "JAX",
         "12": "JAX"
@@ -25783,6 +26873,7 @@
       "position": "WR",
       "nflTeam": "HOU",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -25798,6 +26889,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "HOU",
         "14": "HOU",
         "13": "HOU",
         "12": "HOU",
@@ -25851,6 +26943,7 @@
       "position": "QB",
       "nflTeam": "PIT",
       "pointsByWeek": {
+        "15": 16.26,
         "14": 7.84,
         "13": 13.64,
         "12": 9.68,
@@ -25866,6 +26959,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "PIT",
         "14": "PIT",
         "13": "PIT",
         "12": "PIT",
@@ -25887,6 +26981,7 @@
       "position": "K",
       "nflTeam": "ARI",
       "pointsByWeek": {
+        "15": 1.0,
         "13": 16.0,
         "12": 5.0,
         "11": 1.0,
@@ -25902,6 +26997,7 @@
         "1": 15.0
       },
       "nflTeamsByWeek": {
+        "15": "ARI",
         "13": "ARI",
         "12": "ARI",
         "11": "ARI",
@@ -25923,6 +27019,7 @@
       "position": "RB",
       "nflTeam": "TEN",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -25935,6 +27032,7 @@
         "3": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "TEN",
         "14": "TEN",
         "13": "TEN",
         "12": "TEN",
@@ -25953,6 +27051,7 @@
       "position": "RB",
       "nflTeam": "TB",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 6.3,
@@ -25968,6 +27067,7 @@
         "1": 2.8
       },
       "nflTeamsByWeek": {
+        "15": "TB",
         "14": "TB",
         "13": "TB",
         "12": "TB",
@@ -25989,6 +27089,7 @@
       "position": "QB",
       "nflTeam": "DET",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -26004,6 +27105,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "DET",
         "14": "DET",
         "13": "DET",
         "12": "DET",
@@ -26025,6 +27127,7 @@
       "position": "TE",
       "nflTeam": "LV",
       "pointsByWeek": {
+        "15": 3.8,
         "14": 5.7,
         "12": 18.3,
         "11": 1.4,
@@ -26040,6 +27143,7 @@
         "1": 9.2
       },
       "nflTeamsByWeek": {
+        "15": "LV",
         "14": "LV",
         "12": "LV",
         "11": "LV",
@@ -26061,6 +27165,7 @@
       "position": "QB",
       "nflTeam": "IND",
       "pointsByWeek": {
+        "15": 16.4,
         "14": 26.5,
         "12": 17.42,
         "11": 0.2,
@@ -26076,6 +27181,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "IND",
         "14": "IND",
         "12": "IND",
         "11": "IND",
@@ -26133,6 +27239,7 @@
       "position": "TE",
       "nflTeam": "ARI",
       "pointsByWeek": {
+        "15": 0.0,
         "13": 0.0,
         "12": 0.0,
         "11": 0.0,
@@ -26141,6 +27248,7 @@
         "8": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "ARI",
         "13": "ARI",
         "12": "ARI",
         "11": "ARI",
@@ -26191,6 +27299,7 @@
       "position": "WR",
       "nflTeam": "TEN",
       "pointsByWeek": {
+        "15": 2.2,
         "14": 0.0,
         "13": 0.0,
         "12": 1.9,
@@ -26206,6 +27315,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "TEN",
         "14": "TEN",
         "13": "TEN",
         "12": "TEN",
@@ -26227,6 +27337,7 @@
       "position": "WR",
       "nflTeam": "CLE",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -26242,6 +27353,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "CLE",
         "14": "CLE",
         "13": "CLE",
         "12": "CLE",
@@ -26263,6 +27375,7 @@
       "position": "QB",
       "nflTeam": "DET",
       "pointsByWeek": {
+        "15": 6.58,
         "14": 25.84,
         "13": 15.32,
         "12": 15.82,
@@ -26278,6 +27391,7 @@
         "1": 16.44
       },
       "nflTeamsByWeek": {
+        "15": "DET",
         "14": "DET",
         "13": "DET",
         "12": "DET",
@@ -26299,6 +27413,7 @@
       "position": "RB",
       "nflTeam": "LAR",
       "pointsByWeek": {
+        "15": 23.4,
         "14": 12.1,
         "13": 13.0,
         "12": 28.5,
@@ -26314,6 +27429,7 @@
         "1": 5.4
       },
       "nflTeamsByWeek": {
+        "15": "LAR",
         "14": "LAR",
         "13": "LAR",
         "12": "LAR",
@@ -26335,6 +27451,7 @@
       "position": "K",
       "nflTeam": "NYG",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 3.0,
         "13": 5.0,
         "12": 10.0,
@@ -26350,6 +27467,7 @@
         "1": 4.0
       },
       "nflTeamsByWeek": {
+        "15": "NYG",
         "14": "NYG",
         "13": "NYG",
         "12": "NYG",
@@ -26371,6 +27489,7 @@
       "position": "WR",
       "nflTeam": "LV",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 7.4,
         "12": 1.3,
         "11": 22.8,
@@ -26386,6 +27505,7 @@
         "1": 11.3
       },
       "nflTeamsByWeek": {
+        "15": "LV",
         "14": "LV",
         "12": "LV",
         "11": "LV",
@@ -26407,6 +27527,7 @@
       "position": "TE",
       "nflTeam": "TEN",
       "pointsByWeek": {
+        "15": 1.9,
         "14": 1.3,
         "13": 5.3,
         "12": 0.9,
@@ -26422,6 +27543,7 @@
         "1": 1.7
       },
       "nflTeamsByWeek": {
+        "15": "TEN",
         "14": "TEN",
         "13": "TEN",
         "12": "TEN",
@@ -26443,6 +27565,7 @@
       "position": "TE",
       "nflTeam": "WSH",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 7.5,
         "13": 0.0,
         "12": 0.0,
@@ -26458,6 +27581,7 @@
         "1": 3.3
       },
       "nflTeamsByWeek": {
+        "15": "WSH",
         "14": "WSH",
         "13": "WSH",
         "12": "WSH",
@@ -26479,6 +27603,7 @@
       "position": "WR",
       "nflTeam": "NYJ",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "12": 0.0,
         "11": 0.0,
@@ -26494,6 +27619,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "NYJ",
         "14": "NYJ",
         "12": "NYJ",
         "11": "NYJ",
@@ -26515,6 +27641,7 @@
       "position": "RB",
       "nflTeam": "DET",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 8.7,
         "13": 0.0,
         "12": 0.0,
@@ -26530,6 +27657,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "DET",
         "14": "DET",
         "13": "DET",
         "12": "DET",
@@ -26582,11 +27710,24 @@
       }
     },
     {
+      "playerId": 4685110,
+      "name": "Anthony Smith",
+      "position": "WR",
+      "nflTeam": "DAL",
+      "pointsByWeek": {
+        "15": 0.0
+      },
+      "nflTeamsByWeek": {
+        "15": "DAL"
+      }
+    },
+    {
       "playerId": 3116365,
       "name": "Mark Andrews",
       "position": "TE",
       "nflTeam": "BAL",
       "pointsByWeek": {
+        "15": 5.3,
         "14": 1.9,
         "12": 4.0,
         "11": 3.4,
@@ -26602,6 +27743,7 @@
         "1": 8.9
       },
       "nflTeamsByWeek": {
+        "15": "BAL",
         "14": "BAL",
         "12": "BAL",
         "11": "BAL",
@@ -26623,6 +27765,7 @@
       "position": "QB",
       "nflTeam": "CAR",
       "pointsByWeek": {
+        "15": 0.48,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -26638,6 +27781,7 @@
         "1": 2.4
       },
       "nflTeamsByWeek": {
+        "15": "CAR",
         "14": "CAR",
         "13": "CAR",
         "12": "CAR",
@@ -26659,6 +27803,7 @@
       "position": "QB",
       "nflTeam": "JAX",
       "pointsByWeek": {
+        "15": 1.9,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -26674,6 +27819,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "JAX",
         "14": "JAX",
         "13": "JAX",
         "12": "JAX",
@@ -26695,6 +27841,7 @@
       "position": "RB",
       "nflTeam": "CIN",
       "pointsByWeek": {
+        "15": 3.6,
         "14": 3.1,
         "13": 5.7,
         "12": 6.4,
@@ -26710,6 +27857,7 @@
         "1": 8.0
       },
       "nflTeamsByWeek": {
+        "15": "CIN",
         "14": "CIN",
         "13": "CIN",
         "12": "CIN",
@@ -26731,6 +27879,7 @@
       "position": "RB",
       "nflTeam": "TEN",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 0.0,
@@ -26742,6 +27891,7 @@
         "5": 0.3
       },
       "nflTeamsByWeek": {
+        "15": "TEN",
         "14": "TEN",
         "13": "TEN",
         "12": "TEN",
@@ -26759,6 +27909,7 @@
       "position": "RB",
       "nflTeam": "MIA",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "13": 0.0,
         "12": 3.8,
@@ -26774,6 +27925,7 @@
         "1": 0.0
       },
       "nflTeamsByWeek": {
+        "15": "MIA",
         "14": "MIA",
         "13": "MIA",
         "12": "MIA",
@@ -26795,6 +27947,7 @@
       "position": "TE",
       "nflTeam": "BAL",
       "pointsByWeek": {
+        "15": 0.0,
         "14": 0.0,
         "12": 0.0,
         "11": 0.0,
@@ -26810,6 +27963,7 @@
         "1": 1.4
       },
       "nflTeamsByWeek": {
+        "15": "BAL",
         "14": "BAL",
         "12": "BAL",
         "11": "BAL",

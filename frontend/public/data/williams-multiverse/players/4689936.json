@@ -22,7 +22,7 @@
       "team": null
     }
   },
-  "metadataGeneratedAt": "2026-12-20T10:56:39.527141+00:00",
+  "metadataGeneratedAt": "2026-12-21T19:25:03.606585+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -43,25 +43,25 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 13,
-        "points": 118.0,
-        "average": 9.08,
+        "weeks": 14,
+        "points": 129.0,
+        "average": 9.21,
         "high": {
           "season": 2026,
           "week": 4,
           "points": 18.0
         },
-        "starts": 11,
-        "starterPoints": 103.0
+        "starts": 12,
+        "starterPoints": 114.0
       },
       "seasonStats": {
         "gp": 11,
         "points": 103.0,
         "fppg": 9.36,
         "nflStats": {
-          "fgMade": 22.0,
-          "fgAttempts": 25.0,
-          "extraPoints": 42.0
+          "fgMade": 24.0,
+          "fgAttempts": 27.0,
+          "extraPoints": 45.0
         },
         "participationComplete": true,
         "scope": "Fantasy totals: completed active-slot starts; NFL stats: full regular season"
@@ -615,13 +615,32 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 2.0,
+            "fgAttempts": 2.0,
+            "extraPoints": 3.0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 15,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "status": "final",
+          "points": 11.0,
           "nflTeam": "DET",
           "nflOpponent": "MIN",
           "rosters": [
@@ -632,9 +651,9 @@
                 "logo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg"
               },
               "slot": "K",
-              "points": null,
+              "points": 11.0,
               "nflTeam": "DET",
-              "nflOpponent": null
+              "nflOpponent": "MIN"
             }
           ]
         },
@@ -2437,15 +2456,15 @@
     }
   ],
   "career": {
-    "weeks": 47,
-    "points": 421.0,
-    "average": 8.96,
+    "weeks": 48,
+    "points": 432.0,
+    "average": 9.0,
     "high": {
       "season": 2024,
       "week": 6,
       "points": 19.0
     },
-    "starts": 38,
-    "starterPoints": 354.0
+    "starts": 39,
+    "starterPoints": 365.0
   }
 }

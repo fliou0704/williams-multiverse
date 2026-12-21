@@ -22,7 +22,7 @@
       "team": "GB"
     }
   },
-  "metadataGeneratedAt": "2026-12-20T10:56:39.527141+00:00",
+  "metadataGeneratedAt": "2026-12-21T19:25:03.606585+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -460,12 +460,12 @@
           "rosters": []
         },
         {
-          "gameState": "upcoming",
+          "gameState": "did_not_play",
           "nflStats": {},
           "season": 2026,
           "week": 15,
           "fantasyStatus": "live",
-          "status": "upcoming",
+          "status": "final",
           "points": null,
           "nflTeam": "PIT",
           "nflOpponent": "BAL",

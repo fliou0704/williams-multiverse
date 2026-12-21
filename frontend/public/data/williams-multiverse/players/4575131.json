@@ -22,7 +22,7 @@
       "team": "WAS"
     }
   },
-  "metadataGeneratedAt": "2026-12-20T10:56:39.527141+00:00",
+  "metadataGeneratedAt": "2026-12-21T19:25:03.606585+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -55,24 +55,24 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 13,
-        "points": 102.6,
-        "average": 7.89,
+        "weeks": 14,
+        "points": 104.0,
+        "average": 7.43,
         "high": {
           "season": 2026,
           "week": 11,
           "points": 15.7
         },
-        "starts": 4,
-        "starterPoints": 47.8
+        "starts": 5,
+        "starterPoints": 49.2
       },
       "seasonStats": {
         "gp": 4,
         "points": 47.8,
         "fppg": 11.95,
         "nflStats": {
-          "rushAttempts": 123.0,
-          "rushYards": 482.0,
+          "rushAttempts": 135.0,
+          "rushYards": 516.0,
           "rushTD": 6.0,
           "receptions": 11.0,
           "recYards": 74.0,
@@ -666,13 +666,32 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 12.0,
+            "rushYards": 34.0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 15,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "status": "final",
+          "points": 1.4,
           "nflTeam": "WSH",
           "nflOpponent": "ATL",
           "rosters": [
@@ -683,9 +702,9 @@
                 "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
               },
               "slot": "RB",
-              "points": null,
+              "points": 1.4,
               "nflTeam": "WSH",
-              "nflOpponent": null
+              "nflOpponent": "ATL"
             }
           ]
         },
@@ -1621,15 +1640,15 @@
     }
   ],
   "career": {
-    "weeks": 30,
-    "points": 242.9,
-    "average": 8.1,
+    "weeks": 31,
+    "points": 244.3,
+    "average": 7.88,
     "high": {
       "season": 2025,
       "week": 5,
       "points": 27.0
     },
-    "starts": 7,
-    "starterPoints": 60.3
+    "starts": 8,
+    "starterPoints": 61.7
   }
 }

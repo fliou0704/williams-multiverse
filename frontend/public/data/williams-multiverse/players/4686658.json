@@ -22,7 +22,7 @@
       "team": "LV"
     }
   },
-  "metadataGeneratedAt": "2026-12-20T10:56:39.527141+00:00",
+  "metadataGeneratedAt": "2026-12-21T19:25:03.606585+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -55,9 +55,9 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 13,
-        "points": 53.2,
-        "average": 4.09,
+        "weeks": 14,
+        "points": 59.6,
+        "average": 4.26,
         "high": {
           "season": 2026,
           "week": 3,
@@ -71,8 +71,8 @@
         "points": 0,
         "fppg": null,
         "nflStats": {
-          "rushAttempts": 105.0,
-          "rushYards": 417.0,
+          "rushAttempts": 117.0,
+          "rushYards": 481.0,
           "rushTD": 1.0,
           "receptions": 4.0,
           "recYards": 15.0,
@@ -666,13 +666,32 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 12.0,
+            "rushYards": 64.0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 15,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "status": "final",
+          "points": 6.4,
           "nflTeam": "LV",
           "nflOpponent": "DEN",
           "rosters": [
@@ -683,9 +702,9 @@
                 "logo": "data/williams-multiverse/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
               },
               "slot": "BE",
-              "points": null,
+              "points": 6.4,
               "nflTeam": "LV",
-              "nflOpponent": null
+              "nflOpponent": "DEN"
             }
           ]
         },
@@ -787,9 +806,9 @@
     }
   ],
   "career": {
-    "weeks": 13,
-    "points": 53.2,
-    "average": 4.09,
+    "weeks": 14,
+    "points": 59.6,
+    "average": 4.26,
     "high": {
       "season": 2026,
       "week": 3,

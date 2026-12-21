@@ -22,7 +22,7 @@
       "team": "NO"
     }
   },
-  "metadataGeneratedAt": "2026-12-20T10:56:39.527141+00:00",
+  "metadataGeneratedAt": "2026-12-21T19:25:03.606585+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -55,9 +55,9 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 13,
-        "points": 102.6,
-        "average": 7.89,
+        "weeks": 14,
+        "points": 104.5,
+        "average": 7.46,
         "high": {
           "season": 2026,
           "week": 4,
@@ -71,11 +71,11 @@
         "points": 23.6,
         "fppg": 7.87,
         "nflStats": {
-          "rushAttempts": 51.0,
-          "rushYards": 159.0,
+          "rushAttempts": 55.0,
+          "rushYards": 165.0,
           "rushTD": 3.0,
-          "receptions": 32.0,
-          "recYards": 187.0,
+          "receptions": 33.0,
+          "recYards": 190.0,
           "recTD": 3.0
         },
         "participationComplete": true,
@@ -642,13 +642,32 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 4.0,
+            "rushYards": 6.0,
+            "rushTD": 0,
+            "receptions": 1.0,
+            "recYards": 3.0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 15,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "status": "final",
+          "points": 1.9,
           "nflTeam": "NO",
           "nflOpponent": "TB",
           "rosters": [
@@ -659,9 +678,9 @@
                 "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
               },
               "slot": "BE",
-              "points": null,
+              "points": 1.9,
               "nflTeam": "NO",
-              "nflOpponent": null
+              "nflOpponent": "TB"
             }
           ]
         },
@@ -2500,9 +2519,9 @@
     }
   ],
   "career": {
-    "weeks": 47,
-    "points": 468.6,
-    "average": 9.97,
+    "weeks": 48,
+    "points": 470.5,
+    "average": 9.8,
     "high": {
       "season": 2024,
       "week": 2,

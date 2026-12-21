@@ -22,7 +22,7 @@
       "team": "LV"
     }
   },
-  "metadataGeneratedAt": "2026-12-20T10:56:39.527141+00:00",
+  "metadataGeneratedAt": "2026-12-21T19:25:03.606585+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -43,9 +43,9 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 13,
-        "points": 111.0,
-        "average": 8.54,
+        "weeks": 14,
+        "points": 114.8,
+        "average": 8.2,
         "high": {
           "season": 2026,
           "week": 12,
@@ -59,8 +59,8 @@
         "points": 32.2,
         "fppg": 8.05,
         "nflStats": {
-          "receptions": 50.0,
-          "recYards": 508.0,
+          "receptions": 52.0,
+          "recYards": 526.0,
           "recTD": 2.0
         },
         "participationComplete": true,
@@ -627,13 +627,32 @@
           "rosters": []
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 2.0,
+            "recYards": 18.0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 15,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "status": "final",
+          "points": 3.8,
           "nflTeam": "LV",
           "nflOpponent": "DEN",
           "rosters": []
@@ -1553,9 +1572,9 @@
     }
   ],
   "career": {
-    "weeks": 30,
-    "points": 184.8,
-    "average": 6.16,
+    "weeks": 31,
+    "points": 188.6,
+    "average": 6.08,
     "high": {
       "season": 2026,
       "week": 12,

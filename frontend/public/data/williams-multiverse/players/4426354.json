@@ -22,7 +22,7 @@
       "team": "PIT"
     }
   },
-  "metadataGeneratedAt": "2026-12-20T10:56:39.527141+00:00",
+  "metadataGeneratedAt": "2026-12-21T19:25:03.606585+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -47,24 +47,24 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 13,
-        "points": 188.6,
-        "average": 14.51,
+        "weeks": 14,
+        "points": 202.6,
+        "average": 14.47,
         "high": {
           "season": 2026,
           "week": 10,
           "points": 43.5
         },
-        "starts": 13,
-        "starterPoints": 188.6
+        "starts": 14,
+        "starterPoints": 202.6
       },
       "seasonStats": {
         "gp": 13,
         "points": 188.6,
         "fppg": 14.51,
         "nflStats": {
-          "receptions": 65.0,
-          "recYards": 870.0,
+          "receptions": 70.0,
+          "recYards": 960.0,
           "recTD": 6.0,
           "rushYards": 6.0
         },
@@ -656,13 +656,32 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 5.0,
+            "recYards": 90.0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 15,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "status": "final",
+          "points": 14.0,
           "nflTeam": "DAL",
           "nflOpponent": "LAR",
           "rosters": [
@@ -673,9 +692,9 @@
                 "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
               },
               "slot": "WR",
-              "points": null,
+              "points": 14.0,
               "nflTeam": "DAL",
-              "nflOpponent": null
+              "nflOpponent": "LAR"
             }
           ]
         },
@@ -2471,15 +2490,15 @@
     }
   ],
   "career": {
-    "weeks": 47,
-    "points": 644.9,
-    "average": 13.72,
+    "weeks": 48,
+    "points": 658.9,
+    "average": 13.73,
     "high": {
       "season": 2026,
       "week": 10,
       "points": 43.5
     },
-    "starts": 35,
-    "starterPoints": 504.7
+    "starts": 36,
+    "starterPoints": 518.7
   }
 }

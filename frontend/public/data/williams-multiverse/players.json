@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T10:56:39.527141+00:00",
+  "generatedAt": "2026-12-21T19:25:03.606585+00:00",
   "seasons": [
     2024,
     2025,
@@ -10,8 +10,8 @@
   "sources": {
     "nflverse": {
       "url": "https://github.com/nflverse/nflverse-data/releases/download/players/players.csv",
-      "sha256": "7c442c83dde6d10102d07dd4ec154b90a73ea95a9d542958f2626ba842ffc0d2",
-      "cachedAt": "2026-12-20T10:56:39.089334+00:00"
+      "sha256": "f33b67f1a1eb920bd3b010cfe937fc2ba183886d5b3ca9a20187e097d54ad9eb",
+      "cachedAt": "2026-12-21T19:25:02.904514+00:00"
     }
   },
   "players": [
@@ -656,6 +656,7 @@
         "2026/lineups/11.json",
         "2026/lineups/12.json",
         "2026/lineups/13.json",
+        "2026/lineups/15.json",
         "2026/lineups/7.json",
         "2026/teams.json"
       ],
@@ -27324,7 +27325,6 @@
         "2026/lineups/1.json",
         "2026/lineups/13.json",
         "2026/lineups/14.json",
-        "2026/lineups/15.json",
         "2026/lineups/2.json",
         "2026/teams.json"
       ],
