@@ -63,7 +63,7 @@
       {
         "playerId": 3916433,
         "name": "Jakobi Meyers",
-        "slot": "FLEX",
+        "slot": "BE",
         "nflTeam": "JAX",
         "position": "WR",
         "points": null
@@ -95,7 +95,7 @@
       {
         "playerId": 3912547,
         "name": "Sam Darnold",
-        "slot": "BE",
+        "slot": "QB",
         "nflTeam": "SEA",
         "position": "QB",
         "points": null
@@ -127,7 +127,7 @@
       {
         "playerId": 3052587,
         "name": "Baker Mayfield",
-        "slot": "QB",
+        "slot": "BE",
         "nflTeam": "TB",
         "position": "QB",
         "points": null
@@ -135,7 +135,7 @@
       {
         "playerId": 4430871,
         "name": "Sean Tucker",
-        "slot": "BE",
+        "slot": "FLEX",
         "nflTeam": "TB",
         "position": "RB",
         "points": null
@@ -445,7 +445,7 @@
       {
         "playerId": 3916148,
         "name": "Tony Pollard",
-        "slot": "BE",
+        "slot": "FLEX",
         "nflTeam": "TEN",
         "position": "RB",
         "points": null
@@ -485,7 +485,7 @@
       {
         "playerId": 4426385,
         "name": "Zach Charbonnet",
-        "slot": "FLEX",
+        "slot": "BE",
         "nflTeam": "SEA",
         "position": "RB",
         "points": null
@@ -493,7 +493,7 @@
       {
         "playerId": 4697745,
         "name": "Tyler Loop",
-        "slot": "IR",
+        "slot": "BE",
         "nflTeam": "BAL",
         "position": "K",
         "points": null
@@ -528,14 +528,6 @@
         "slot": "BE",
         "nflTeam": "TEN",
         "position": "WR",
-        "points": null
-      },
-      {
-        "playerId": 2573401,
-        "name": "Tyler Higbee",
-        "slot": "TE",
-        "nflTeam": "LAR",
-        "position": "TE",
         "points": null
       }
     ],

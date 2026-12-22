@@ -415,8 +415,8 @@
           "name": "Jakobi Meyers",
           "nflTeam": "JAX",
           "position": "WR",
-          "slot": "RB/WR/TE",
-          "group": "starter",
+          "slot": "BE",
+          "group": "bench",
           "injuryStatus": "ACTIVE",
           "seasonPoints": 147.6
         },
@@ -437,7 +437,7 @@
           "position": "RB",
           "slot": "BE",
           "group": "bench",
-          "injuryStatus": "OUT",
+          "injuryStatus": "QUESTIONABLE",
           "seasonPoints": 127.7
         },
         {
@@ -455,8 +455,8 @@
           "name": "Sam Darnold",
           "nflTeam": "SEA",
           "position": "QB",
-          "slot": "BE",
-          "group": "bench",
+          "slot": "QB",
+          "group": "starter",
           "injuryStatus": "ACTIVE",
           "seasonPoints": 159.74
         },
@@ -495,8 +495,8 @@
           "name": "Baker Mayfield",
           "nflTeam": "TB",
           "position": "QB",
-          "slot": "QB",
-          "group": "starter",
+          "slot": "BE",
+          "group": "bench",
           "injuryStatus": "ACTIVE",
           "seasonPoints": 136.36
         },
@@ -505,8 +505,8 @@
           "name": "Sean Tucker",
           "nflTeam": "TB",
           "position": "RB",
-          "slot": "BE",
-          "group": "bench",
+          "slot": "RB/WR/TE",
+          "group": "starter",
           "injuryStatus": "ACTIVE",
           "seasonPoints": 45.6
         }
@@ -1090,7 +1090,7 @@
           "position": "RB",
           "slot": "BE",
           "group": "bench",
-          "injuryStatus": "OUT",
+          "injuryStatus": "QUESTIONABLE",
           "seasonPoints": 238.4
         },
         {
@@ -1140,7 +1140,7 @@
           "position": "TE",
           "slot": "IR",
           "group": "ir",
-          "injuryStatus": "OUT",
+          "injuryStatus": "QUESTIONABLE",
           "seasonPoints": 94.7
         },
         {
@@ -3635,8 +3635,8 @@
           "name": "Tony Pollard",
           "nflTeam": "TEN",
           "position": "RB",
-          "slot": "BE",
-          "group": "bench",
+          "slot": "RB/WR/TE",
+          "group": "starter",
           "injuryStatus": "ACTIVE",
           "seasonPoints": 219.9
         },
@@ -3667,7 +3667,7 @@
           "position": "TE",
           "slot": "BE",
           "group": "bench",
-          "injuryStatus": "OUT",
+          "injuryStatus": "QUESTIONABLE",
           "seasonPoints": 80.7
         },
         {
@@ -3685,8 +3685,8 @@
           "name": "Zach Charbonnet",
           "nflTeam": "SEA",
           "position": "RB",
-          "slot": "RB/WR/TE",
-          "group": "starter",
+          "slot": "BE",
+          "group": "bench",
           "injuryStatus": "QUESTIONABLE",
           "seasonPoints": 86.0
         },
@@ -3695,8 +3695,8 @@
           "name": "Tyler Loop",
           "nflTeam": "BAL",
           "position": "K",
-          "slot": "IR",
-          "group": "ir",
+          "slot": "BE",
+          "group": "bench",
           "injuryStatus": "ACTIVE",
           "seasonPoints": 75.0
         },
@@ -3739,16 +3739,6 @@
           "group": "bench",
           "injuryStatus": "ACTIVE",
           "seasonPoints": 106.8
-        },
-        {
-          "playerId": 2573401,
-          "name": "Tyler Higbee",
-          "nflTeam": "LAR",
-          "position": "TE",
-          "slot": "TE",
-          "group": "starter",
-          "injuryStatus": "ACTIVE",
-          "seasonPoints": 85.2
         }
       ],
       "rosterLabel": "Current Roster",
@@ -3856,6 +3846,13 @@
             12,
             13,
             14
+          ]
+        },
+        {
+          "playerId": 2573401,
+          "name": "Tyler Higbee",
+          "weeks": [
+            15
           ]
         }
       ]
@@ -4846,7 +4843,7 @@
           "position": "QB",
           "slot": "QB",
           "group": "starter",
-          "injuryStatus": "ACTIVE",
+          "injuryStatus": "QUESTIONABLE",
           "seasonPoints": 312.44
         },
         {
@@ -5516,7 +5513,7 @@
           "position": "QB",
           "slot": "QB",
           "group": "starter",
-          "injuryStatus": "OUT",
+          "injuryStatus": "QUESTIONABLE",
           "seasonPoints": 220.88
         },
         {
@@ -5626,7 +5623,7 @@
           "position": "RB",
           "slot": "BE",
           "group": "bench",
-          "injuryStatus": "OUT",
+          "injuryStatus": "QUESTIONABLE",
           "seasonPoints": 8.7
         }
       ],
@@ -7428,7 +7425,7 @@
           "position": "RB",
           "slot": "BE",
           "group": "bench",
-          "injuryStatus": "OUT",
+          "injuryStatus": "QUESTIONABLE",
           "seasonPoints": 127.2
         },
         {
@@ -7538,7 +7535,7 @@
           "position": "RB",
           "slot": "BE",
           "group": "bench",
-          "injuryStatus": "OUT",
+          "injuryStatus": "DOUBTFUL",
           "seasonPoints": 61.5
         },
         {
