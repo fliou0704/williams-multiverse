@@ -22,7 +22,7 @@
       "team": "DET"
     }
   },
-  "metadataGeneratedAt": "2026-12-21T21:55:07.773856+00:00",
+  "metadataGeneratedAt": "2026-12-22T08:02:21.444332+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -55,9 +55,9 @@
         "starterPoints": 90.4
       },
       "seasonStats": {
-        "gp": 7,
-        "points": 75.2,
-        "fppg": 10.74,
+        "gp": 8,
+        "points": 90.4,
+        "fppg": 11.3,
         "nflStats": {
           "receptions": 61.0,
           "recYards": 604.0,
@@ -674,7 +674,7 @@
           },
           "season": 2026,
           "week": 15,
-          "fantasyStatus": "live",
+          "fantasyStatus": "final",
           "status": "final",
           "points": 15.2,
           "nflTeam": "MIN",
@@ -703,7 +703,19 @@
           "points": null,
           "nflTeam": "MIN",
           "nflOpponent": "WSH",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 6,
+                "name": "Chicago Crew",
+                "logo": "data/williams-multiverse/team-logos/372fb2c8406c3a4d2aab0263b58f6290fbe2aa569fc754db92526fd7d5a5ba01.webp"
+              },
+              "slot": "TE",
+              "points": null,
+              "nflTeam": "MIN",
+              "nflOpponent": null
+            }
+          ]
         },
         {
           "gameState": "upcoming",
@@ -752,7 +764,8 @@
             12,
             13,
             14,
-            15
+            15,
+            16
           ],
           "evidence": [
             "current_roster",

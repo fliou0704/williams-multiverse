@@ -8,7 +8,7 @@
     "nflTeam": "MIN",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/min.png"
   },
-  "metadataGeneratedAt": "2026-12-21T21:55:07.773856+00:00",
+  "metadataGeneratedAt": "2026-12-22T08:02:21.444332+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -634,7 +634,7 @@
           },
           "season": 2026,
           "week": 15,
-          "fantasyStatus": "live",
+          "fantasyStatus": "final",
           "status": "final",
           "points": 3.0,
           "nflTeam": "MIN",
@@ -663,7 +663,19 @@
           "points": null,
           "nflTeam": "MIN",
           "nflOpponent": "WSH",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 4,
+                "name": "Baby Just Said Bread",
+                "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+              },
+              "slot": "BE",
+              "points": null,
+              "nflTeam": "MIN",
+              "nflOpponent": null
+            }
+          ]
         },
         {
           "gameState": "upcoming",
@@ -706,7 +718,8 @@
             12,
             13,
             14,
-            15
+            15,
+            16
           ],
           "evidence": [
             "current_roster",

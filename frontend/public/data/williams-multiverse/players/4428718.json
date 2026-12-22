@@ -22,7 +22,7 @@
       "team": "LV"
     }
   },
-  "metadataGeneratedAt": "2026-12-21T21:55:07.773856+00:00",
+  "metadataGeneratedAt": "2026-12-22T08:02:21.444332+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -679,7 +679,7 @@
           },
           "season": 2026,
           "week": 15,
-          "fantasyStatus": "live",
+          "fantasyStatus": "final",
           "status": "final",
           "points": 9.5,
           "nflTeam": "LV",
@@ -708,7 +708,19 @@
           "points": null,
           "nflTeam": "LV",
           "nflOpponent": "TEN",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 3,
+                "name": "Cmon, gimme achane",
+                "logo": "data/williams-multiverse/team-logos/7068d904106956c621f784a8a48f75baff5b84f2805d3870e29d16afe53d543f.webp"
+              },
+              "slot": "BE",
+              "points": null,
+              "nflTeam": "LV",
+              "nflOpponent": null
+            }
+          ]
         },
         {
           "gameState": "upcoming",
@@ -757,7 +769,8 @@
             12,
             13,
             14,
-            15
+            15,
+            16
           ],
           "evidence": [
             "current_roster",

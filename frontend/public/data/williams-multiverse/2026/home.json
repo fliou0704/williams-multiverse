@@ -3,141 +3,202 @@
   "season": 2026,
   "state": {
     "phase": "playoffs",
-    "currentWeek": 15,
-    "lastCompletedWeek": 14,
+    "currentWeek": 16,
+    "lastCompletedWeek": 15,
     "regularSeasonWeeks": 14
   },
   "currentMatchups": [
     {
-      "week": 15,
+      "week": 16,
       "homeTeamId": 7,
-      "awayTeamId": null,
-      "homeScore": 80.58,
-      "awayScore": null,
-      "status": "bye",
-      "bracket": "championship",
-      "winnerTeamId": null
-    },
-    {
-      "week": 15,
-      "homeTeamId": 5,
       "awayTeamId": 11,
-      "homeScore": 82.5,
-      "awayScore": 113.04,
-      "status": "live",
+      "homeScore": 0.0,
+      "awayScore": 0.0,
+      "status": "upcoming",
       "bracket": "championship",
       "winnerTeamId": null
     },
     {
-      "week": 15,
-      "homeTeamId": 4,
-      "awayTeamId": 9,
-      "homeScore": 132.56,
-      "awayScore": 122.98,
-      "status": "live",
-      "bracket": "championship",
-      "winnerTeamId": null
-    },
-    {
-      "week": 15,
+      "week": 16,
       "homeTeamId": 10,
-      "awayTeamId": null,
-      "homeScore": 97.8,
-      "awayScore": null,
-      "status": "bye",
+      "awayTeamId": 9,
+      "homeScore": 0.0,
+      "awayScore": 0.0,
+      "status": "upcoming",
       "bracket": "championship",
       "winnerTeamId": null
     },
     {
-      "week": 15,
+      "week": 16,
+      "homeTeamId": 4,
+      "awayTeamId": 5,
+      "homeScore": 0.0,
+      "awayScore": 0.0,
+      "status": "upcoming",
+      "bracket": "placement",
+      "winnerTeamId": null
+    },
+    {
+      "week": 16,
       "homeTeamId": 12,
-      "awayTeamId": 8,
-      "homeScore": 130.9,
-      "awayScore": 79.18,
-      "status": "live",
+      "awayTeamId": 1,
+      "homeScore": 0.0,
+      "awayScore": 0.0,
+      "status": "upcoming",
       "bracket": "consolation",
       "winnerTeamId": null
     },
     {
-      "week": 15,
-      "homeTeamId": 1,
-      "awayTeamId": 2,
-      "homeScore": 108.9,
-      "awayScore": 101.94,
-      "status": "live",
+      "week": 16,
+      "homeTeamId": 8,
+      "awayTeamId": 3,
+      "homeScore": 0.0,
+      "awayScore": 0.0,
+      "status": "upcoming",
       "bracket": "consolation",
       "winnerTeamId": null
     },
     {
-      "week": 15,
-      "homeTeamId": 3,
+      "week": 16,
+      "homeTeamId": 2,
       "awayTeamId": 6,
-      "homeScore": 111.9,
-      "awayScore": 102.98,
-      "status": "live",
+      "homeScore": 0.0,
+      "awayScore": 0.0,
+      "status": "upcoming",
       "bracket": "consolation",
       "winnerTeamId": null
     }
   ],
   "recap": {
-    "week": 14,
-    "phase": "regular",
+    "week": 15,
+    "phase": "playoffs",
     "topTeam": {
-      "teamId": 4,
-      "points": 153.14
+      "teamId": 9,
+      "points": 147.78
     },
     "closestMatchup": {
-      "week": 14,
-      "homeTeamId": 1,
-      "awayTeamId": 5,
-      "homeScore": 103.7,
-      "awayScore": 103.1,
+      "week": 15,
+      "homeTeamId": 4,
+      "awayTeamId": 9,
+      "homeScore": 132.56,
+      "awayScore": 147.78,
       "status": "final",
-      "bracket": "regular",
-      "winnerTeamId": 1
+      "bracket": "championship",
+      "winnerTeamId": 9
     },
     "topPlayers": [
       {
-        "playerId": 4430878,
-        "name": "Jaxon Smith-Njigba",
-        "teamId": 7,
-        "points": 42.1,
+        "playerId": 4685472,
+        "name": "Tetairoa McMillan",
+        "teamId": 9,
+        "points": 34.1,
         "slot": "WR",
-        "bench": false
-      },
-      {
-        "playerId": 4241416,
-        "name": "Chuba Hubbard",
-        "teamId": 4,
-        "points": 39.5,
-        "slot": "RB",
         "bench": false
       },
       {
         "playerId": 3918298,
         "name": "Josh Allen",
         "teamId": 2,
-        "points": 35.14,
+        "points": 32.54,
         "slot": "QB",
         "bench": false
       },
       {
-        "playerId": 4038941,
-        "name": "Justin Herbert",
-        "teamId": 11,
-        "points": 32.58,
-        "slot": "QB",
-        "bench": false
+        "playerId": 4431611,
+        "name": "Caleb Williams",
+        "teamId": 2,
+        "points": 32.54,
+        "slot": "BE",
+        "bench": true
       },
       {
-        "playerId": 4426388,
-        "name": "Jameson Williams",
+        "playerId": 4685720,
+        "name": "Bryce Young",
         "teamId": 3,
-        "points": 31.5,
-        "slot": "WR",
+        "points": 30.5,
+        "slot": "QB",
         "bench": false
+      },
+      {
+        "playerId": 4429795,
+        "name": "Jahmyr Gibbs",
+        "teamId": 2,
+        "points": 30.2,
+        "slot": "BE",
+        "bench": true
       }
     ],
-    "matches": []
+    "matches": [
+      {
+        "week": 15,
+        "homeTeamId": 7,
+        "awayTeamId": null,
+        "homeScore": 96.98,
+        "awayScore": null,
+        "status": "bye",
+        "bracket": "championship",
+        "winnerTeamId": null
+      },
+      {
+        "week": 15,
+        "homeTeamId": 5,
+        "awayTeamId": 11,
+        "homeScore": 88.96,
+        "awayScore": 124.24,
+        "status": "final",
+        "bracket": "championship",
+        "winnerTeamId": 11
+      },
+      {
+        "week": 15,
+        "homeTeamId": 4,
+        "awayTeamId": 9,
+        "homeScore": 132.56,
+        "awayScore": 147.78,
+        "status": "final",
+        "bracket": "championship",
+        "winnerTeamId": 9
+      },
+      {
+        "week": 15,
+        "homeTeamId": 10,
+        "awayTeamId": null,
+        "homeScore": 97.8,
+        "awayScore": null,
+        "status": "bye",
+        "bracket": "championship",
+        "winnerTeamId": null
+      },
+      {
+        "week": 15,
+        "homeTeamId": 12,
+        "awayTeamId": 8,
+        "homeScore": 130.9,
+        "awayScore": 79.18,
+        "status": "final",
+        "bracket": "consolation",
+        "winnerTeamId": 12
+      },
+      {
+        "week": 15,
+        "homeTeamId": 1,
+        "awayTeamId": 2,
+        "homeScore": 108.9,
+        "awayScore": 101.94,
+        "status": "final",
+        "bracket": "consolation",
+        "winnerTeamId": 1
+      },
+      {
+        "week": 15,
+        "homeTeamId": 3,
+        "awayTeamId": 6,
+        "homeScore": 126.9,
+        "awayScore": 102.98,
+        "status": "final",
+        "bracket": "consolation",
+        "winnerTeamId": 3
+      }
+    ]
   }
 }

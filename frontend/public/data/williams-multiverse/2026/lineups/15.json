@@ -46,7 +46,8 @@
         "slot": "BE",
         "nflTeam": "NE",
         "position": "QB",
-        "points": null
+        "points": 0.0,
+        "nflOpponent": "KC"
       },
       {
         "playerId": 4569173,
@@ -54,7 +55,8 @@
         "slot": "RB",
         "nflTeam": "NE",
         "position": "RB",
-        "points": null
+        "points": 16.4,
+        "nflOpponent": "KC"
       },
       {
         "playerId": 2976212,
@@ -98,7 +100,8 @@
         "slot": "BE",
         "nflTeam": "KC",
         "position": "RB",
-        "points": null
+        "points": 1.9,
+        "nflOpponent": "NE"
       },
       {
         "playerId": 3912547,
@@ -216,7 +219,8 @@
         "slot": "QB",
         "nflTeam": "KC",
         "position": "QB",
-        "points": null
+        "points": 6.46,
+        "nflOpponent": "NE"
       },
       {
         "playerId": -16026,
@@ -370,7 +374,8 @@
         "slot": "TE",
         "nflTeam": "KC",
         "position": "TE",
-        "points": null
+        "points": 11.2,
+        "nflOpponent": "NE"
       },
       {
         "playerId": 4432773,
@@ -616,7 +621,8 @@
         "slot": "RB",
         "nflTeam": "KC",
         "position": "RB",
-        "points": null
+        "points": 24.8,
+        "nflOpponent": "NE"
       },
       {
         "playerId": 4685472,
@@ -916,7 +922,8 @@
         "slot": "BE",
         "nflTeam": "NE",
         "position": "WR",
-        "points": null
+        "points": 0.0,
+        "nflOpponent": "KC"
       },
       {
         "playerId": 4426354,
@@ -978,7 +985,8 @@
         "slot": "BE",
         "nflTeam": "KC",
         "position": "WR",
-        "points": null
+        "points": 2.2,
+        "nflOpponent": "NE"
       },
       {
         "playerId": 4036378,
@@ -1186,7 +1194,8 @@
         "slot": "BE",
         "nflTeam": "NE",
         "position": "WR",
-        "points": null
+        "points": 5.7,
+        "nflOpponent": "KC"
       }
     ],
     "1": [
@@ -1413,7 +1422,8 @@
         "slot": "BE",
         "nflTeam": "KC",
         "position": "WR",
-        "points": null
+        "points": 1.6,
+        "nflOpponent": "NE"
       },
       {
         "playerId": 3046779,
@@ -1558,7 +1568,8 @@
         "slot": "TE",
         "nflTeam": "NE",
         "position": "TE",
-        "points": null
+        "points": 15.0,
+        "nflOpponent": "KC"
       },
       {
         "playerId": 4428718,
@@ -1658,7 +1669,8 @@
         "slot": "BE",
         "nflTeam": "KC",
         "position": "WR",
-        "points": null
+        "points": 2.7,
+        "nflOpponent": "NE"
       },
       {
         "playerId": 4685702,

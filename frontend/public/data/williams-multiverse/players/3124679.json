@@ -22,7 +22,7 @@
       "team": "MIA"
     }
   },
-  "metadataGeneratedAt": "2026-12-21T21:55:07.773856+00:00",
+  "metadataGeneratedAt": "2026-12-22T08:02:21.444332+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -55,9 +55,9 @@
         "starterPoints": 27.0
       },
       "seasonStats": {
-        "gp": 1,
-        "points": 18.0,
-        "fppg": 18.0,
+        "gp": 2,
+        "points": 27.0,
+        "fppg": 13.5,
         "nflStats": {
           "fgMade": 37.0,
           "fgAttempts": 42.0,
@@ -518,7 +518,7 @@
           },
           "season": 2026,
           "week": 15,
-          "fantasyStatus": "live",
+          "fantasyStatus": "final",
           "status": "final",
           "points": 9.0,
           "nflTeam": "NYJ",
@@ -547,7 +547,19 @@
           "points": null,
           "nflTeam": "NYJ",
           "nflOpponent": "NE",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 12,
+                "name": "Texas!!",
+                "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+              },
+              "slot": "K",
+              "points": null,
+              "nflTeam": "NYJ",
+              "nflOpponent": null
+            }
+          ]
         },
         {
           "gameState": "upcoming",
@@ -583,7 +595,8 @@
           },
           "weeks": [
             14,
-            15
+            15,
+            16
           ],
           "evidence": [
             "current_roster",

@@ -8,7 +8,7 @@
     "nflTeam": "BUF",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/buf.png"
   },
-  "metadataGeneratedAt": "2026-12-21T21:55:07.773856+00:00",
+  "metadataGeneratedAt": "2026-12-22T08:02:21.444332+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -49,9 +49,9 @@
         "starterPoints": 25.0
       },
       "seasonStats": {
-        "gp": 6,
-        "points": 26.0,
-        "fppg": 4.33,
+        "gp": 7,
+        "points": 25.0,
+        "fppg": 3.57,
         "nflStats": {
           "sacks": 35.0,
           "defInterceptions": 8.0,
@@ -598,7 +598,7 @@
           },
           "season": 2026,
           "week": 15,
-          "fantasyStatus": "live",
+          "fantasyStatus": "final",
           "status": "final",
           "points": -1.0,
           "nflTeam": "BUF",
@@ -627,7 +627,19 @@
           "points": null,
           "nflTeam": "BUF",
           "nflOpponent": "DEN",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 12,
+                "name": "Texas!!",
+                "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+              },
+              "slot": "D/ST",
+              "points": null,
+              "nflTeam": "BUF",
+              "nflOpponent": null
+            }
+          ]
         },
         {
           "gameState": "upcoming",
@@ -683,7 +695,8 @@
             12,
             13,
             14,
-            15
+            15,
+            16
           ],
           "evidence": [
             "current_roster",

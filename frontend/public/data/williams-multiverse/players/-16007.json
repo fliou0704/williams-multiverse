@@ -8,7 +8,7 @@
     "nflTeam": "DEN",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/den.png"
   },
-  "metadataGeneratedAt": "2026-12-21T21:55:07.773856+00:00",
+  "metadataGeneratedAt": "2026-12-22T08:02:21.444332+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -49,9 +49,9 @@
         "starterPoints": 84.0
       },
       "seasonStats": {
-        "gp": 11,
-        "points": 79.0,
-        "fppg": 7.18,
+        "gp": 12,
+        "points": 84.0,
+        "fppg": 7.0,
         "nflStats": {
           "sacks": 42.0,
           "defInterceptions": 10.0,
@@ -646,7 +646,7 @@
           },
           "season": 2026,
           "week": 15,
-          "fantasyStatus": "live",
+          "fantasyStatus": "final",
           "status": "final",
           "points": 5.0,
           "nflTeam": "DEN",
@@ -675,7 +675,19 @@
           "points": null,
           "nflTeam": "DEN",
           "nflOpponent": "BUF",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 3,
+                "name": "Cmon, gimme achane",
+                "logo": "data/williams-multiverse/team-logos/7068d904106956c621f784a8a48f75baff5b84f2805d3870e29d16afe53d543f.webp"
+              },
+              "slot": "D/ST",
+              "points": null,
+              "nflTeam": "DEN",
+              "nflOpponent": null
+            }
+          ]
         },
         {
           "gameState": "upcoming",
@@ -720,7 +732,8 @@
             12,
             13,
             14,
-            15
+            15,
+            16
           ],
           "evidence": [
             "current_roster",

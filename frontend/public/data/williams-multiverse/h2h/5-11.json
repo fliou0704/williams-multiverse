@@ -6,11 +6,33 @@
       "teamBId": 11,
       "summary": {
         "wins": 3,
-        "losses": 1,
+        "losses": 2,
         "ties": 0,
-        "total": 4
+        "total": 5
       },
       "rows": [
+        {
+          "season": 2026,
+          "week": 15,
+          "teamAId": 5,
+          "teamBId": 11,
+          "teamA": {
+            "teamId": 5,
+            "name": "Mr. Playground",
+            "logo": "data/williams-multiverse/team-logos/1c4929a3c604bf3af64a7bb2428e77fb93c559b6cfb4cae2951f6ce8c73a3218.svg"
+          },
+          "teamB": {
+            "teamId": 11,
+            "name": "Noodles",
+            "logo": "data/williams-multiverse/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+          },
+          "teamAScore": 88.96,
+          "teamBScore": 124.24,
+          "result": "L",
+          "isPlayoff": true,
+          "roundLabel": "Playoffs — Semifinal",
+          "actualMeeting": true
+        },
         {
           "season": 2026,
           "week": 12,
@@ -107,9 +129,9 @@
       "seasonSummaries": {
         "2026": {
           "wins": 1,
-          "losses": 1,
+          "losses": 2,
           "ties": 0,
-          "total": 2
+          "total": 3
         },
         "2025": {
           "wins": 2,
@@ -126,21 +148,43 @@
       },
       "playoffSummary": {
         "wins": 0,
-        "losses": 0,
+        "losses": 1,
         "ties": 0,
-        "total": 0
+        "total": 1
       }
     },
     "11": {
       "teamAId": 11,
       "teamBId": 5,
       "summary": {
-        "wins": 1,
+        "wins": 2,
         "losses": 3,
         "ties": 0,
-        "total": 4
+        "total": 5
       },
       "rows": [
+        {
+          "season": 2026,
+          "week": 15,
+          "teamAId": 11,
+          "teamBId": 5,
+          "teamA": {
+            "teamId": 11,
+            "name": "Noodles",
+            "logo": "data/williams-multiverse/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+          },
+          "teamB": {
+            "teamId": 5,
+            "name": "Mr. Playground",
+            "logo": "data/williams-multiverse/team-logos/1c4929a3c604bf3af64a7bb2428e77fb93c559b6cfb4cae2951f6ce8c73a3218.svg"
+          },
+          "teamAScore": 124.24,
+          "teamBScore": 88.96,
+          "result": "W",
+          "isPlayoff": true,
+          "roundLabel": "Playoffs — Semifinal",
+          "actualMeeting": true
+        },
         {
           "season": 2026,
           "week": 12,
@@ -236,10 +280,10 @@
       ],
       "seasonSummaries": {
         "2026": {
-          "wins": 1,
+          "wins": 2,
           "losses": 1,
           "ties": 0,
-          "total": 2
+          "total": 3
         },
         "2025": {
           "wins": 0,
@@ -255,10 +299,10 @@
         "total": 4
       },
       "playoffSummary": {
-        "wins": 0,
+        "wins": 1,
         "losses": 0,
         "ties": 0,
-        "total": 0
+        "total": 1
       }
     }
   },

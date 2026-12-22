@@ -22,7 +22,7 @@
       "team": "LA"
     }
   },
-  "metadataGeneratedAt": "2026-12-21T21:55:07.773856+00:00",
+  "metadataGeneratedAt": "2026-12-22T08:02:21.444332+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -55,9 +55,9 @@
         "starterPoints": 3.7
       },
       "seasonStats": {
-        "gp": 1,
-        "points": 2.3,
-        "fppg": 2.3,
+        "gp": 2,
+        "points": 3.7,
+        "fppg": 1.85,
         "nflStats": {
           "receptions": 38.0,
           "recYards": 392.0,
@@ -518,7 +518,7 @@
           },
           "season": 2026,
           "week": 15,
-          "fantasyStatus": "live",
+          "fantasyStatus": "final",
           "status": "final",
           "points": 1.4,
           "nflTeam": "LAR",
@@ -547,7 +547,19 @@
           "points": null,
           "nflTeam": "LAR",
           "nflOpponent": "SEA",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 9,
+                "name": "Winding Way Up",
+                "logo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg"
+              },
+              "slot": "TE",
+              "points": null,
+              "nflTeam": "LAR",
+              "nflOpponent": null
+            }
+          ]
         },
         {
           "gameState": "upcoming",
@@ -596,7 +608,8 @@
             "logo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg"
           },
           "weeks": [
-            15
+            15,
+            16
           ],
           "evidence": [
             "current_roster",

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "season": 2026,
-  "generatedAt": "2026-12-21T21:55:00.108890+00:00",
+  "generatedAt": "2026-12-22T08:02:14.338698+00:00",
   "coverage": {
     "complete": false,
     "status": "likely_complete",
@@ -12,7 +12,7 @@
       "mTeam.transactionCounter"
     ],
     "cardOnlyTradeExplanation": "Period feed acceptance placeholders have no executed status/items and distinct source IDs; executed playercard transfers supply the movement.",
-    "queriedThroughPeriod": 15,
+    "queriedThroughPeriod": 16,
     "requestedPeriods": [
       0,
       1,
@@ -30,7 +30,8 @@
       13,
       14,
       15,
-      16
+      16,
+      17
     ],
     "successfulPeriods": [
       0,
@@ -49,7 +50,8 @@
       13,
       14,
       15,
-      16
+      16,
+      17
     ],
     "failedPeriods": [],
     "sourceSweepCompleted": true,
@@ -66,8 +68,8 @@
       "period": 911,
       "playercard": 391
     },
-    "sourceAppearances": 1522,
-    "repeatedSourceIdAppearancesMerged": 611,
+    "sourceAppearances": 1454,
+    "repeatedSourceIdAppearancesMerged": 543,
     "overlappingSourceIds": 391,
     "playercardOnlyExecutedCounts": {},
     "executedPayloadConflictCount": 0,
@@ -335,7 +337,7 @@
       "activityAssignments": 192
     },
     "lineupWindows": {
-      "rosterEntriesChecked": 2958,
+      "rosterEntriesChecked": 3155,
       "weeksChecked": [
         1,
         2,
@@ -351,7 +353,8 @@
         12,
         13,
         14,
-        15
+        15,
+        16
       ],
       "anomalies": [],
       "scope": "Player ownership anywhere within scoring period; precise historical snapshot timestamps are unavailable."

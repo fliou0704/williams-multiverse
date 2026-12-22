@@ -22,7 +22,7 @@
       "team": "NE"
     }
   },
-  "metadataGeneratedAt": "2026-12-21T21:55:07.773856+00:00",
+  "metadataGeneratedAt": "2026-12-22T08:02:21.444332+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -55,27 +55,27 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 13,
-        "points": 180.3,
-        "average": 13.87,
+        "weeks": 14,
+        "points": 196.7,
+        "average": 14.05,
         "high": {
           "season": 2026,
           "week": 12,
           "points": 42.0
         },
-        "starts": 8,
-        "starterPoints": 78.4
+        "starts": 9,
+        "starterPoints": 94.8
       },
       "seasonStats": {
-        "gp": 8,
-        "points": 78.4,
-        "fppg": 9.8,
+        "gp": 9,
+        "points": 94.8,
+        "fppg": 10.53,
         "nflStats": {
-          "rushAttempts": 156.0,
-          "rushYards": 638.0,
+          "rushAttempts": 179.0,
+          "rushYards": 719.0,
           "rushTD": 5.0,
-          "receptions": 39.0,
-          "recYards": 315.0,
+          "receptions": 43.0,
+          "recYards": 358.0,
           "recTD": 3.0
         },
         "participationComplete": true,
@@ -666,13 +666,32 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 23.0,
+            "rushYards": 81.0,
+            "rushTD": 0,
+            "receptions": 4.0,
+            "recYards": 43.0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 15,
-          "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 16.4,
           "nflTeam": "NE",
           "nflOpponent": "KC",
           "rosters": [
@@ -683,9 +702,9 @@
                 "logo": "data/williams-multiverse/team-logos/61db5face7900d10a3ba4caffee75eb090ae36309720142fe58329ceab68599d.svg"
               },
               "slot": "RB",
-              "points": null,
+              "points": 16.4,
               "nflTeam": "NE",
-              "nflOpponent": null
+              "nflOpponent": "KC"
             }
           ]
         },
@@ -699,7 +718,19 @@
           "points": null,
           "nflTeam": "NE",
           "nflOpponent": "NYJ",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 7,
+                "name": "Danny Dime Bags",
+                "logo": "data/williams-multiverse/team-logos/61db5face7900d10a3ba4caffee75eb090ae36309720142fe58329ceab68599d.svg"
+              },
+              "slot": "RB",
+              "points": null,
+              "nflTeam": "NE",
+              "nflOpponent": null
+            }
+          ]
         },
         {
           "gameState": "upcoming",
@@ -748,7 +779,8 @@
             12,
             13,
             14,
-            15
+            15,
+            16
           ],
           "evidence": [
             "current_roster",
@@ -2455,15 +2487,15 @@
     }
   ],
   "career": {
-    "weeks": 47,
-    "points": 535.0,
-    "average": 11.38,
+    "weeks": 48,
+    "points": 551.4,
+    "average": 11.49,
     "high": {
       "season": 2026,
       "week": 12,
       "points": 42.0
     },
-    "starts": 15,
-    "starterPoints": 132.2
+    "starts": 16,
+    "starterPoints": 148.6
   }
 }

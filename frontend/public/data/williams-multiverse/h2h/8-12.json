@@ -6,11 +6,33 @@
       "teamBId": 12,
       "summary": {
         "wins": 2,
-        "losses": 0,
+        "losses": 1,
         "ties": 0,
-        "total": 2
+        "total": 3
       },
       "rows": [
+        {
+          "season": 2026,
+          "week": 15,
+          "teamAId": 8,
+          "teamBId": 12,
+          "teamA": {
+            "teamId": 8,
+            "name": "It's a Loaf Story",
+            "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+          },
+          "teamB": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamAScore": 79.18,
+          "teamBScore": 130.9,
+          "result": "L",
+          "isPlayoff": true,
+          "roundLabel": "Losers Consolation",
+          "actualMeeting": true
+        },
         {
           "season": 2026,
           "week": 4,
@@ -63,9 +85,9 @@
       "seasonSummaries": {
         "2026": {
           "wins": 1,
-          "losses": 0,
+          "losses": 1,
           "ties": 0,
-          "total": 1
+          "total": 2
         },
         "2025": {
           "wins": 1,
@@ -82,21 +104,43 @@
       },
       "playoffSummary": {
         "wins": 0,
-        "losses": 0,
+        "losses": 1,
         "ties": 0,
-        "total": 0
+        "total": 1
       }
     },
     "12": {
       "teamAId": 12,
       "teamBId": 8,
       "summary": {
-        "wins": 0,
+        "wins": 1,
         "losses": 2,
         "ties": 0,
-        "total": 2
+        "total": 3
       },
       "rows": [
+        {
+          "season": 2026,
+          "week": 15,
+          "teamAId": 12,
+          "teamBId": 8,
+          "teamA": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamB": {
+            "teamId": 8,
+            "name": "It's a Loaf Story",
+            "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
+          },
+          "teamAScore": 130.9,
+          "teamBScore": 79.18,
+          "result": "W",
+          "isPlayoff": true,
+          "roundLabel": "Losers Consolation",
+          "actualMeeting": true
+        },
         {
           "season": 2026,
           "week": 4,
@@ -148,10 +192,10 @@
       ],
       "seasonSummaries": {
         "2026": {
-          "wins": 0,
+          "wins": 1,
           "losses": 1,
           "ties": 0,
-          "total": 1
+          "total": 2
         },
         "2025": {
           "wins": 0,
@@ -167,10 +211,10 @@
         "total": 2
       },
       "playoffSummary": {
-        "wins": 0,
+        "wins": 1,
         "losses": 0,
         "ties": 0,
-        "total": 0
+        "total": 1
       }
     }
   },

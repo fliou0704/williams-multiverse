@@ -22,7 +22,7 @@
       "team": null
     }
   },
-  "metadataGeneratedAt": "2026-12-21T21:55:07.773856+00:00",
+  "metadataGeneratedAt": "2026-12-22T08:02:21.444332+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -67,9 +67,9 @@
         "starterPoints": 1.9
       },
       "seasonStats": {
-        "gp": 1,
-        "points": 0.0,
-        "fppg": 0.0,
+        "gp": 2,
+        "points": 1.9,
+        "fppg": 0.95,
         "nflStats": {
           "rushAttempts": 54.0,
           "rushYards": 191.0,
@@ -605,7 +605,7 @@
           },
           "season": 2026,
           "week": 15,
-          "fantasyStatus": "live",
+          "fantasyStatus": "final",
           "status": "final",
           "points": 1.9,
           "nflTeam": "LAC",
@@ -634,7 +634,19 @@
           "points": null,
           "nflTeam": "LAC",
           "nflOpponent": "MIA",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 2,
+                "name": "Big Reputation ",
+                "logo": "data/williams-multiverse/team-logos/ff5bc13f2cd80a1a738fe3c4be4b9611967a0f556300460c1f44ffa34a7fc6bb.svg"
+              },
+              "slot": "RB",
+              "points": null,
+              "nflTeam": "LAC",
+              "nflOpponent": null
+            }
+          ]
         },
         {
           "gameState": "upcoming",
@@ -670,7 +682,8 @@
           },
           "weeks": [
             14,
-            15
+            15,
+            16
           ],
           "evidence": [
             "current_roster",
