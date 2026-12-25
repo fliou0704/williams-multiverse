@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T20:07:24.333664+00:00",
+  "generatedAt": "2026-12-25T19:30:55.461210+00:00",
   "seasons": [
     2024,
     2025,
@@ -10,8 +10,8 @@
   "sources": {
     "nflverse": {
       "url": "https://github.com/nflverse/nflverse-data/releases/download/players/players.csv",
-      "sha256": "571b1f2035e74f907ad78789fe0e2580387493dc0e809cae0774deecb33ec201",
-      "cachedAt": "2026-12-22T20:07:23.676329+00:00"
+      "sha256": "6cfc9346f582c4e0b68be600c1939d6e851e8c6bb8f50895412d8ce767177b68",
+      "cachedAt": "2026-12-25T19:30:54.854926+00:00"
     }
   },
   "players": [
@@ -3325,7 +3325,6 @@
         "2026/activity.json",
         "2026/lineups/10.json",
         "2026/lineups/15.json",
-        "2026/lineups/16.json",
         "2026/lineups/9.json",
         "2026/teams.json"
       ],
@@ -3759,7 +3758,8 @@
       "entityType": "player",
       "name": "Darren Waller",
       "seasons": [
-        2025
+        2025,
+        2026
       ],
       "observedIn": [
         "2025/activity.json",
@@ -3782,7 +3782,10 @@
         "2025/lineups/7.json",
         "2025/lineups/8.json",
         "2025/lineups/9.json",
-        "2025/teams.json"
+        "2025/teams.json",
+        "2026/activity.json",
+        "2026/lineups/16.json",
+        "2026/teams.json"
       ],
       "match": {
         "method": "nflverse_espn_id",
@@ -7386,7 +7389,6 @@
         "2026/lineups/13.json",
         "2026/lineups/14.json",
         "2026/lineups/15.json",
-        "2026/lineups/16.json",
         "2026/lineups/2.json",
         "2026/lineups/3.json",
         "2026/lineups/4.json",
@@ -9804,7 +9806,7 @@
       "birthDate": "1997-01-12",
       "college": "Auburn",
       "jerseyNumber": null,
-      "nflTeam": "IND",
+      "nflTeam": "MIN",
       "rookieSeason": 2019,
       "lastSeason": 2026,
       "ids": {
@@ -14560,6 +14562,7 @@
         "2026/lineups/10.json",
         "2026/lineups/11.json",
         "2026/lineups/12.json",
+        "2026/lineups/16.json",
         "2026/lineups/6.json",
         "2026/lineups/7.json",
         "2026/lineups/8.json",
@@ -18708,6 +18711,61 @@
         "team": "SF"
       },
       "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/uy1bdu0dokosyzl4ohmi",
+      "headshotValidation": "valid",
+      "fieldSources": {
+        "name": "espn",
+        "position": "espn",
+        "positionGroup": "nflverse",
+        "heightInches": "nflverse",
+        "weightPounds": "nflverse",
+        "birthDate": "nflverse",
+        "college": "nflverse",
+        "jerseyNumber": "nflverse",
+        "nflTeam": "nflverse",
+        "rookieSeason": "nflverse",
+        "lastSeason": "nflverse",
+        "headshot": "nflverse"
+      }
+    },
+    {
+      "espnId": 4372780,
+      "entityType": "player",
+      "name": "Tommy Tremble",
+      "seasons": [
+        2026
+      ],
+      "observedIn": [
+        "2026/activity.json",
+        "2026/lineups/16.json",
+        "2026/teams.json"
+      ],
+      "match": {
+        "method": "nflverse_espn_id",
+        "sleeperEspnIdMatch": false,
+        "nflverseIdCollision": false
+      },
+      "position": "TE",
+      "positionGroup": "TE",
+      "heightInches": 76,
+      "weightPounds": 250,
+      "birthDate": "2000-06-02",
+      "college": "Notre Dame",
+      "jerseyNumber": "82",
+      "nflTeam": "CAR",
+      "rookieSeason": 2021,
+      "lastSeason": 2026,
+      "ids": {
+        "gsis": "00-0037005",
+        "nfl": "53512",
+        "pfr": "TremTo00"
+      },
+      "nflDraft": {
+        "year": 2021,
+        "round": 3,
+        "overallPick": 83,
+        "team": "CAR"
+      },
+      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/t7wjikfv09d3o1q7wjdx",
       "headshotValidation": "valid",
       "fieldSources": {
         "name": "espn",
@@ -23310,6 +23368,61 @@
       }
     },
     {
+      "espnId": 4431353,
+      "entityType": "player",
+      "name": "Xavier Restrepo",
+      "seasons": [
+        2026
+      ],
+      "observedIn": [
+        "2026/activity.json",
+        "2026/lineups/16.json",
+        "2026/teams.json"
+      ],
+      "match": {
+        "method": "nflverse_espn_id",
+        "sleeperEspnIdMatch": false,
+        "nflverseIdCollision": false
+      },
+      "position": "WR",
+      "positionGroup": "WR",
+      "heightInches": 70,
+      "weightPounds": 202,
+      "birthDate": "2002-04-12",
+      "college": "Miami",
+      "jerseyNumber": "87",
+      "nflTeam": "TEN",
+      "rookieSeason": 2025,
+      "lastSeason": 2026,
+      "ids": {
+        "gsis": "00-0040522",
+        "nfl": "58968",
+        "pfr": "RestXa00"
+      },
+      "nflDraft": {
+        "year": null,
+        "round": null,
+        "overallPick": null,
+        "team": null
+      },
+      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/f8aoygwmzxztmfrmo8tc",
+      "headshotValidation": "valid",
+      "fieldSources": {
+        "name": "espn",
+        "position": "espn",
+        "positionGroup": "nflverse",
+        "heightInches": "nflverse",
+        "weightPounds": "nflverse",
+        "birthDate": "nflverse",
+        "college": "nflverse",
+        "jerseyNumber": "nflverse",
+        "nflTeam": "nflverse",
+        "rookieSeason": "nflverse",
+        "lastSeason": "nflverse",
+        "headshot": "nflverse"
+      }
+    },
+    {
       "espnId": 4431431,
       "entityType": "player",
       "name": "Corey Kiner",
@@ -25869,7 +25982,6 @@
         "2026/lineups/12.json",
         "2026/lineups/14.json",
         "2026/lineups/15.json",
-        "2026/lineups/16.json",
         "2026/lineups/5.json",
         "2026/lineups/6.json",
         "2026/lineups/7.json",
@@ -27917,7 +28029,6 @@
         "2026/lineups/13.json",
         "2026/lineups/14.json",
         "2026/lineups/15.json",
-        "2026/lineups/16.json",
         "2026/lineups/6.json",
         "2026/lineups/7.json",
         "2026/lineups/8.json",
@@ -28922,6 +29033,61 @@
         "team": "LV"
       },
       "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ocdjq5ohmtgdghqdh5m4",
+      "headshotValidation": "valid",
+      "fieldSources": {
+        "name": "espn",
+        "position": "espn",
+        "positionGroup": "nflverse",
+        "heightInches": "nflverse",
+        "weightPounds": "nflverse",
+        "birthDate": "nflverse",
+        "college": "nflverse",
+        "jerseyNumber": "nflverse",
+        "nflTeam": "nflverse",
+        "rookieSeason": "nflverse",
+        "lastSeason": "nflverse",
+        "headshot": "nflverse"
+      }
+    },
+    {
+      "espnId": 4686728,
+      "entityType": "player",
+      "name": "Gunnar Helm",
+      "seasons": [
+        2026
+      ],
+      "observedIn": [
+        "2026/activity.json",
+        "2026/lineups/16.json",
+        "2026/teams.json"
+      ],
+      "match": {
+        "method": "nflverse_espn_id",
+        "sleeperEspnIdMatch": false,
+        "nflverseIdCollision": false
+      },
+      "position": "TE",
+      "positionGroup": "TE",
+      "heightInches": 77,
+      "weightPounds": 241,
+      "birthDate": "2002-09-06",
+      "college": "Texas",
+      "jerseyNumber": "84",
+      "nflTeam": "TEN",
+      "rookieSeason": 2025,
+      "lastSeason": 2026,
+      "ids": {
+        "gsis": "00-0040584",
+        "nfl": "58325",
+        "pfr": "HelmGu00"
+      },
+      "nflDraft": {
+        "year": 2025,
+        "round": 4,
+        "overallPick": 120,
+        "team": "TEN"
+      },
+      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/vxm3tzziboxezsb9thjm",
       "headshotValidation": "valid",
       "fieldSources": {
         "name": "espn",
@@ -30580,7 +30746,6 @@
         "2026/lineups/13.json",
         "2026/lineups/14.json",
         "2026/lineups/15.json",
-        "2026/lineups/16.json",
         "2026/lineups/3.json",
         "2026/lineups/4.json",
         "2026/lineups/5.json",
@@ -30644,6 +30809,7 @@
         "2026/lineups/11.json",
         "2026/lineups/13.json",
         "2026/lineups/14.json",
+        "2026/lineups/16.json",
         "2026/teams.json"
       ],
       "match": {
@@ -31865,7 +32031,6 @@
         "2026/lineups/13.json",
         "2026/lineups/14.json",
         "2026/lineups/15.json",
-        "2026/lineups/16.json",
         "2026/lineups/8.json",
         "2026/lineups/9.json",
         "2026/teams.json"

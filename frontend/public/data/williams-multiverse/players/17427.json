@@ -22,7 +22,7 @@
       "team": null
     }
   },
-  "metadataGeneratedAt": "2026-12-22T20:07:24.333664+00:00",
+  "metadataGeneratedAt": "2026-12-25T19:30:55.461210+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -550,28 +550,35 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 1.0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 16,
-          "fantasyStatus": "upcoming",
+          "fantasyStatus": "live",
           "status": "upcoming",
-          "points": null,
+          "points": 1.0,
           "nflTeam": "CHI",
           "nflOpponent": "GB",
-          "rosters": [
-            {
-              "team": {
-                "teamId": 4,
-                "name": "Baby Just Said Bread",
-                "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
-              },
-              "slot": "K",
-              "points": null,
-              "nflTeam": "CHI",
-              "nflOpponent": null
-            }
-          ]
+          "rosters": []
         },
         {
           "gameState": "upcoming",
@@ -608,26 +615,32 @@
           "weeks": [
             9,
             10,
-            15,
-            16
+            15
           ],
           "evidence": [
-            "current_roster",
             "transaction",
             "weekly_roster"
           ]
         }
       ],
-      "rosterSnapshot": [
-        {
-          "teamId": 4,
-          "name": "Baby Just Said Bread",
-          "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
-        }
-      ],
+      "rosterSnapshot": [],
       "rosterSnapshotLabel": "Current roster",
       "draft": [],
       "transactions": [
+        {
+          "type": "drop",
+          "timestamp": "2026-12-24T03:04:50.855000+00:00",
+          "timestampKind": "proposed",
+          "week": 16,
+          "fromTeams": [
+            {
+              "teamId": 4,
+              "name": "Baby Just Said Bread",
+              "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+            }
+          ],
+          "toTeams": []
+        },
         {
           "type": "free_agent_add",
           "timestamp": "2026-12-20T00:38:47.322000+00:00",

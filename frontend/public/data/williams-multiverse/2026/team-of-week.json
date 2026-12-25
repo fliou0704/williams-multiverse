@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "algorithmVersion": 2,
   "season": 2026,
-  "sourceHash": "a5175751691b83fd1e27cc184372fd03e691cb658ba6df644a4b251551998b03",
+  "sourceHash": "0707e2f7b8d150ffa2f597cd04b46ae3967548a967c622ba640c2aaaad421a0a",
   "weeks": {
     "1": {
       "totalPoints": 273.56,
@@ -1822,10 +1822,10 @@
           "points": 25.7,
           "teamId": null,
           "slot": "TE",
-          "headshot": null,
+          "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/t7wjikfv09d3o1q7wjdx",
           "logo": null,
-          "entityType": null,
-          "hasProfile": false
+          "entityType": "player",
+          "hasProfile": true
         },
         {
           "playerId": 4430878,

@@ -22,7 +22,7 @@
       "team": "DAL"
     }
   },
-  "metadataGeneratedAt": "2026-12-22T20:07:24.333664+00:00",
+  "metadataGeneratedAt": "2026-12-25T19:30:55.461210+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -43,9 +43,9 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 14,
+        "weeks": 15,
         "points": 109.4,
-        "average": 7.81,
+        "average": 7.29,
         "high": {
           "season": 2026,
           "week": 2,
@@ -670,13 +670,32 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 16,
-          "fantasyStatus": "upcoming",
-          "status": "upcoming",
-          "points": null,
+          "fantasyStatus": "live",
+          "status": "final",
+          "points": 0.0,
           "nflTeam": "HOU",
           "nflOpponent": "PHI",
           "rosters": [
@@ -687,9 +706,9 @@
                 "logo": "data/williams-multiverse/team-logos/ff5bc13f2cd80a1a738fe3c4be4b9611967a0f556300460c1f44ffa34a7fc6bb.svg"
               },
               "slot": "BE",
-              "points": null,
+              "points": 0.0,
               "nflTeam": "HOU",
-              "nflOpponent": null
+              "nflOpponent": "PHI"
             }
           ]
         },
@@ -2398,9 +2417,9 @@
     }
   ],
   "career": {
-    "weeks": 48,
+    "weeks": 49,
     "points": 405.3,
-    "average": 8.44,
+    "average": 8.27,
     "high": {
       "season": 2026,
       "week": 2,

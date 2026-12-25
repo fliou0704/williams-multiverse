@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "season": 2026,
-  "generatedAt": "2026-12-22T20:07:16.735002+00:00",
+  "generatedAt": "2026-12-25T19:30:47.259491+00:00",
   "coverage": {
     "complete": false,
     "status": "likely_complete",
@@ -58,24 +58,24 @@
     "playerUniverseSweepCompleted": true,
     "playerUniverseReturnedCount": 1069,
     "knownPlayerCoverageCompleted": true,
-    "requestedPlayerCount": 290,
+    "requestedPlayerCount": 294,
     "returnedPlayerCount": 1069,
     "missingPlayerCount": 0,
     "failedCardPlayerCount": 0,
     "unknownPlayerNames": 0,
-    "sourceEventCount": 916,
+    "sourceEventCount": 928,
     "sourceUniqueCounts": {
-      "period": 916,
-      "playercard": 392
+      "period": 928,
+      "playercard": 399
     },
-    "sourceAppearances": 1470,
-    "repeatedSourceIdAppearancesMerged": 554,
-    "overlappingSourceIds": 392,
+    "sourceAppearances": 1518,
+    "repeatedSourceIdAppearancesMerged": 590,
+    "overlappingSourceIds": 399,
     "playercardOnlyExecutedCounts": {},
     "executedPayloadConflictCount": 0,
     "excludedSourceCounts": {
       "FUTURE_ROSTER:EXECUTED": 56,
-      "ROSTER:EXECUTED": 445,
+      "ROSTER:EXECUTED": 450,
       "TRADE_DECLINE:EXECUTED": 1,
       "TRADE_PROPOSAL:CANCELED": 4,
       "TRADE_PROPOSAL:PENDING": 4,
@@ -83,9 +83,9 @@
       "WAIVER:FAILED_INVALIDPLAYERSOURCE": 6,
       "WAIVER:PENDING": 6
     },
-    "executedMovementCount": 392,
+    "executedMovementCount": 399,
     "firstTimestamp": "2026-09-03T00:20:49.522000+00:00",
-    "lastTimestamp": "2026-12-22T17:45:47.684000+00:00",
+    "lastTimestamp": "2026-12-25T12:48:08.459000+00:00",
     "usesFaab": false,
     "independentCounters": {
       "available": true,
@@ -143,13 +143,13 @@
         {
           "teamId": 4,
           "source": {
-            "acquisitions": 15,
-            "drops": 14,
+            "acquisitions": 16,
+            "drops": 15,
             "trades": 0
           },
           "observed": {
-            "acquisitions": 15,
-            "drops": 14,
+            "acquisitions": 16,
+            "drops": 15,
             "trades": 0
           },
           "acquisitionPeriodDifferences": []
@@ -191,13 +191,13 @@
         {
           "teamId": 7,
           "source": {
-            "acquisitions": 26,
-            "drops": 26,
+            "acquisitions": 27,
+            "drops": 27,
             "trades": 0
           },
           "observed": {
-            "acquisitions": 27,
-            "drops": 26,
+            "acquisitions": 28,
+            "drops": 27,
             "trades": 0
           },
           "acquisitionPeriodDifferences": [
@@ -225,13 +225,13 @@
         {
           "teamId": 9,
           "source": {
-            "acquisitions": 9,
-            "drops": 11,
+            "acquisitions": 12,
+            "drops": 13,
             "trades": 0
           },
           "observed": {
-            "acquisitions": 10,
-            "drops": 11,
+            "acquisitions": 13,
+            "drops": 13,
             "trades": 0
           },
           "acquisitionPeriodDifferences": [
@@ -245,13 +245,13 @@
         {
           "teamId": 10,
           "source": {
-            "acquisitions": 20,
-            "drops": 19,
+            "acquisitions": 21,
+            "drops": 21,
             "trades": 0
           },
           "observed": {
-            "acquisitions": 20,
-            "drops": 19,
+            "acquisitions": 21,
+            "drops": 21,
             "trades": 0
           },
           "acquisitionPeriodDifferences": []
@@ -301,7 +301,7 @@
     "limitation": "Counts verify quantities, not every historical detail. Historical acquisition counters differ for some boundary-period moves; discrepancies remain explicit. No failed claims, private member IDs, or inferred historical waiver priority are published.",
     "communicationFeed": {
       "status": "returned",
-      "topicCount": 200,
+      "topicCount": 207,
       "usedForExecutedMovements": false
     },
     "draft": {
@@ -325,9 +325,9 @@
     "semanticDuplicateGroups": [],
     "issues": [],
     "ownership": {
-      "arrivalsChecked": 370,
-      "departuresChecked": 174,
-      "reAcquisitionsChecked": 80,
+      "arrivalsChecked": 376,
+      "departuresChecked": 180,
+      "reAcquisitionsChecked": 82,
       "anomalies": [],
       "scope": "Executed movement chain including drafts; internal sanity check, not an independent roster reconstruction."
     },
@@ -10130,6 +10130,192 @@
             {
               "playerId": 2573401,
               "name": "Tyler Higbee"
+            }
+          ]
+        }
+      ],
+      "faab": null,
+      "waiverType": null
+    },
+    {
+      "id": "event-b3910c3a1bd4549ff3b0",
+      "season": 2026,
+      "timestamp": "2026-12-23T08:03:07.731000+00:00",
+      "timestampKind": "processed",
+      "type": "waiver_add",
+      "week": 16,
+      "status": "executed",
+      "teams": [
+        {
+          "teamId": 9,
+          "playersAdded": [
+            {
+              "playerId": 4372780,
+              "name": "Tommy Tremble"
+            }
+          ],
+          "playersDropped": []
+        }
+      ],
+      "faab": null,
+      "waiverType": "PROCESS"
+    },
+    {
+      "id": "event-0e29a33f71e75e59a681",
+      "season": 2026,
+      "timestamp": "2026-12-23T08:03:07.732000+00:00",
+      "timestampKind": "processed",
+      "type": "waiver_add",
+      "week": 16,
+      "status": "executed",
+      "teams": [
+        {
+          "teamId": 7,
+          "playersAdded": [
+            {
+              "playerId": 4837248,
+              "name": "Fernando Mendoza"
+            }
+          ],
+          "playersDropped": [
+            {
+              "playerId": 4832955,
+              "name": "Emmett Johnson"
+            }
+          ]
+        }
+      ],
+      "faab": null,
+      "waiverType": "PROCESS"
+    },
+    {
+      "id": "event-cb26fac60a2413fa2ef7",
+      "season": 2026,
+      "timestamp": "2026-12-24T03:04:50.855000+00:00",
+      "timestampKind": "proposed",
+      "type": "free_agent_add",
+      "week": 16,
+      "status": "executed",
+      "teams": [
+        {
+          "teamId": 4,
+          "playersAdded": [
+            {
+              "playerId": 4249087,
+              "name": "Matt Gay"
+            }
+          ],
+          "playersDropped": [
+            {
+              "playerId": 17427,
+              "name": "Cairo Santos"
+            }
+          ]
+        }
+      ],
+      "faab": null,
+      "waiverType": null
+    },
+    {
+      "id": "event-09c0950dbb6fa9f4ff41",
+      "season": 2026,
+      "timestamp": "2026-12-24T03:07:04.851000+00:00",
+      "timestampKind": "proposed",
+      "type": "drop",
+      "week": 16,
+      "status": "executed",
+      "teams": [
+        {
+          "teamId": 10,
+          "playersAdded": [],
+          "playersDropped": [
+            {
+              "playerId": 4571557,
+              "name": "Spencer Shrader"
+            }
+          ]
+        }
+      ],
+      "faab": null,
+      "waiverType": null
+    },
+    {
+      "id": "event-da90d920db7c319a1403",
+      "season": 2026,
+      "timestamp": "2026-12-24T17:19:06.477000+00:00",
+      "timestampKind": "proposed",
+      "type": "free_agent_add",
+      "week": 16,
+      "status": "executed",
+      "teams": [
+        {
+          "teamId": 9,
+          "playersAdded": [
+            {
+              "playerId": 4686728,
+              "name": "Gunnar Helm"
+            }
+          ],
+          "playersDropped": [
+            {
+              "playerId": 5081432,
+              "name": "Antonio Williams"
+            }
+          ]
+        }
+      ],
+      "faab": null,
+      "waiverType": null
+    },
+    {
+      "id": "event-4047da2e470856c14b18",
+      "season": 2026,
+      "timestamp": "2026-12-24T23:28:24.631000+00:00",
+      "timestampKind": "proposed",
+      "type": "free_agent_add",
+      "week": 16,
+      "status": "executed",
+      "teams": [
+        {
+          "teamId": 9,
+          "playersAdded": [
+            {
+              "playerId": 2576925,
+              "name": "Darren Waller"
+            }
+          ],
+          "playersDropped": [
+            {
+              "playerId": 3121023,
+              "name": "Dallas Goedert"
+            }
+          ]
+        }
+      ],
+      "faab": null,
+      "waiverType": null
+    },
+    {
+      "id": "event-8427615d0db0a513665f",
+      "season": 2026,
+      "timestamp": "2026-12-25T12:48:08.459000+00:00",
+      "timestampKind": "proposed",
+      "type": "free_agent_add",
+      "week": 16,
+      "status": "executed",
+      "teams": [
+        {
+          "teamId": 10,
+          "playersAdded": [
+            {
+              "playerId": 4431353,
+              "name": "Xavier Restrepo"
+            }
+          ],
+          "playersDropped": [
+            {
+              "playerId": 4685261,
+              "name": "Germie Bernard"
             }
           ]
         }

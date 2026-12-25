@@ -1,8 +1,8 @@
 {
-  "totalEntities": 405,
-  "humanPlayers": 373,
+  "totalEntities": 408,
+  "humanPlayers": 376,
   "teamDefenses": 32,
-  "nflverseMatches": 373,
+  "nflverseMatches": 376,
   "sleeperFallbackMatches": 0,
   "espnOnlyPlayers": 0,
   "unresolvedIdentityPlayers": [],
@@ -452,6 +452,12 @@
       "reason": "no_draft_fields_in_source; may be undrafted, not inferred"
     },
     {
+      "espnId": 4431353,
+      "name": "Xavier Restrepo",
+      "position": "WR",
+      "reason": "no_draft_fields_in_source; may be undrafted, not inferred"
+    },
+    {
       "espnId": 4431431,
       "name": "Corey Kiner",
       "position": "RB",
@@ -541,44 +547,44 @@
   "sleeperIdCollisions": [],
   "coverage": {
     "headshot": {
-      "count": 373,
+      "count": 376,
       "percent": 100.0
     },
     "heightInches": {
-      "count": 373,
+      "count": 376,
       "percent": 100.0
     },
     "weightPounds": {
-      "count": 373,
+      "count": 376,
       "percent": 100.0
     },
     "birthDate": {
-      "count": 373,
+      "count": 376,
       "percent": 100.0
     },
     "college": {
-      "count": 373,
+      "count": 376,
       "percent": 100.0
     },
     "position": {
-      "count": 373,
+      "count": 376,
       "percent": 100.0
     },
     "nflTeam": {
-      "count": 373,
+      "count": 376,
       "percent": 100.0
     },
     "jerseyNumber": {
-      "count": 343,
-      "percent": 91.96
+      "count": 346,
+      "percent": 92.02
     },
     "nflDraftAny": {
-      "count": 317,
-      "percent": 84.99
+      "count": 319,
+      "percent": 84.84
     },
     "nflDraftComplete": {
-      "count": 317,
-      "percent": 84.99
+      "count": 319,
+      "percent": 84.84
     }
   },
   "imageChecks": {
@@ -646,6 +652,7 @@
     "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/eo62l8ec8e3lzt86ihth": "valid",
     "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/eu1nxtlztiwr5ko48iwz": "valid",
     "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/evzxqxsyr1m3ohchqcan": "valid",
+    "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/f8aoygwmzxztmfrmo8tc": "valid",
     "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/fas5rkweusx2hl7abtzh": "valid",
     "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/fd8nwhm6pvxfyzphzl6i": "valid",
     "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/feplgtl0x1svqen9szwv": "valid",
@@ -834,6 +841,7 @@
     "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/t0advoaoix6fvhu6zs5e": "valid",
     "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/t2e5ffjyc1iimyxufxjs": "valid",
     "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/t6fs7i54i4n7xjiayoz0": "valid",
+    "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/t7wjikfv09d3o1q7wjdx": "valid",
     "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/t8xrcrcuttghirqbc1bu": "valid",
     "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/tayjlp1hgmm6rewgl1k4": "valid",
     "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/tch3y6jlj7khvyi9jg0c": "valid",
@@ -888,6 +896,7 @@
     "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/vtk4cn0bfnqv0cnh79an": "valid",
     "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/vu51ogqu4i3abbwpj2fl": "valid",
     "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/vws2nawkkxxb8s82ny1s": "valid",
+    "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/vxm3tzziboxezsb9thjm": "valid",
     "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/vyibrxegz375ntjby5zs": "valid",
     "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/w3edoyyuomqlovvp9ixc": "valid",
     "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/w3weqkxsrjw9y4lb16gv": "valid",
@@ -957,12 +966,12 @@
     "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/zz4imen7bzozyeicm1mn": "valid"
   },
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T20:07:24.333664+00:00",
+  "generatedAt": "2026-12-25T19:30:55.461210+00:00",
   "sources": {
     "nflverse": {
       "url": "https://github.com/nflverse/nflverse-data/releases/download/players/players.csv",
-      "sha256": "571b1f2035e74f907ad78789fe0e2580387493dc0e809cae0774deecb33ec201",
-      "cachedAt": "2026-12-22T20:07:23.676329+00:00"
+      "sha256": "6cfc9346f582c4e0b68be600c1939d6e851e8c6bb8f50895412d8ce767177b68",
+      "cachedAt": "2026-12-25T19:30:54.854926+00:00"
     }
   },
   "universeFiles": [

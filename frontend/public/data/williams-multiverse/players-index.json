@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "metadataGeneratedAt": "2026-12-22T20:07:24.333664+00:00",
+  "metadataGeneratedAt": "2026-12-25T19:30:55.461210+00:00",
   "players": [
     {
       "espnId": -16025,
@@ -1479,7 +1479,7 @@
       "entityType": "player",
       "name": "Darius Slayton",
       "position": "WR",
-      "nflTeam": "IND",
+      "nflTeam": "MIN",
       "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/otksyfjll5waf0vsczeu",
       "logo": null,
       "seasons": [
@@ -1510,6 +1510,7 @@
       "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/t0advoaoix6fvhu6zs5e",
       "logo": null,
       "seasons": [
+        2026,
         2025
       ],
       "path": "williams-multiverse/players/2576925.json"
@@ -2164,6 +2165,19 @@
         2024
       ],
       "path": "williams-multiverse/players/14993.json"
+    },
+    {
+      "espnId": 4686728,
+      "entityType": "player",
+      "name": "Gunnar Helm",
+      "position": "TE",
+      "nflTeam": "TEN",
+      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/vxm3tzziboxezsb9thjm",
+      "logo": null,
+      "seasons": [
+        2026
+      ],
+      "path": "williams-multiverse/players/4686728.json"
     },
     {
       "espnId": 3051926,
@@ -5070,6 +5084,19 @@
       "path": "williams-multiverse/players/4240391.json"
     },
     {
+      "espnId": 4372780,
+      "entityType": "player",
+      "name": "Tommy Tremble",
+      "position": "TE",
+      "nflTeam": "CAR",
+      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/t7wjikfv09d3o1q7wjdx",
+      "logo": null,
+      "seasons": [
+        2026
+      ],
+      "path": "williams-multiverse/players/4372780.json"
+    },
+    {
       "espnId": 3916148,
       "entityType": "player",
       "name": "Tony Pollard",
@@ -5599,6 +5626,19 @@
         2024
       ],
       "path": "williams-multiverse/players/4430034.json"
+    },
+    {
+      "espnId": 4431353,
+      "entityType": "player",
+      "name": "Xavier Restrepo",
+      "position": "WR",
+      "nflTeam": "TEN",
+      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/f8aoygwmzxztmfrmo8tc",
+      "logo": null,
+      "seasons": [
+        2026
+      ],
+      "path": "williams-multiverse/players/4431353.json"
     },
     {
       "espnId": 4683062,

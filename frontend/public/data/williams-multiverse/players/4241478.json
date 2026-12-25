@@ -22,7 +22,7 @@
       "team": "PHI"
     }
   },
-  "metadataGeneratedAt": "2026-12-22T20:07:24.333664+00:00",
+  "metadataGeneratedAt": "2026-12-25T19:30:55.461210+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -47,24 +47,24 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 14,
-        "points": 157.0,
-        "average": 11.21,
+        "weeks": 15,
+        "points": 164.4,
+        "average": 10.96,
         "high": {
           "season": 2026,
           "week": 12,
           "points": 43.0
         },
-        "starts": 11,
-        "starterPoints": 157.0
+        "starts": 12,
+        "starterPoints": 164.4
       },
       "seasonStats": {
         "gp": 11,
         "points": 157.0,
         "fppg": 14.27,
         "nflStats": {
-          "receptions": 50.0,
-          "recYards": 710.0,
+          "receptions": 53.0,
+          "recYards": 754.0,
           "recTD": 6.0,
           "rushYards": 0
         },
@@ -699,13 +699,32 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 3.0,
+            "recYards": 44.0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 16,
-          "fantasyStatus": "upcoming",
-          "status": "upcoming",
-          "points": null,
+          "fantasyStatus": "live",
+          "status": "final",
+          "points": 7.4,
           "nflTeam": "PHI",
           "nflOpponent": "HOU",
           "rosters": [
@@ -716,9 +735,9 @@
                 "logo": "data/williams-multiverse/team-logos/7068d904106956c621f784a8a48f75baff5b84f2805d3870e29d16afe53d543f.webp"
               },
               "slot": "FLEX",
-              "points": null,
+              "points": 7.4,
               "nflTeam": "PHI",
-              "nflOpponent": null
+              "nflOpponent": "HOU"
             }
           ]
         },
@@ -2503,15 +2522,15 @@
     }
   ],
   "career": {
-    "weeks": 48,
-    "points": 558.2,
-    "average": 11.63,
+    "weeks": 49,
+    "points": 565.6,
+    "average": 11.54,
     "high": {
       "season": 2026,
       "week": 12,
       "points": 43.0
     },
-    "starts": 32,
-    "starterPoints": 436.2
+    "starts": 33,
+    "starterPoints": 443.6
   }
 }
