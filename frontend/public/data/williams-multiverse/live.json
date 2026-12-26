@@ -8,8 +8,8 @@
       "week": 16,
       "homeTeamId": 2,
       "awayTeamId": 6,
-      "homeScore": 29.62,
-      "awayScore": 9.6,
+      "homeScore": 43.44,
+      "awayScore": 11.6,
       "status": "live",
       "winnerTeamId": null,
       "bracket": "consolation",
@@ -23,7 +23,7 @@
       "homeTeamId": 4,
       "awayTeamId": 5,
       "homeScore": 26.1,
-      "awayScore": 5.2,
+      "awayScore": 24.8,
       "status": "live",
       "winnerTeamId": null,
       "bracket": "placement",
@@ -36,8 +36,8 @@
       "week": 16,
       "homeTeamId": 7,
       "awayTeamId": 11,
-      "homeScore": 32.1,
-      "awayScore": 50.8,
+      "homeScore": 62.3,
+      "awayScore": 64.6,
       "status": "live",
       "winnerTeamId": null,
       "bracket": "championship",
@@ -50,8 +50,8 @@
       "week": 16,
       "homeTeamId": 8,
       "awayTeamId": 3,
-      "homeScore": 4.0,
-      "awayScore": 41.0,
+      "homeScore": 5.0,
+      "awayScore": 41.2,
       "status": "live",
       "winnerTeamId": null,
       "bracket": "consolation",
@@ -79,7 +79,7 @@
       "homeTeamId": 12,
       "awayTeamId": 1,
       "homeScore": 16.2,
-      "awayScore": 17.5,
+      "awayScore": 33.6,
       "status": "live",
       "winnerTeamId": null,
       "bracket": "consolation",
@@ -138,7 +138,7 @@
           "position": "QB",
           "nflTeam": "SEA",
           "injuryStatus": "ACTIVE",
-          "points": 0.0
+          "points": 11.22
         },
         {
           "playerId": 3916433,
@@ -183,7 +183,7 @@
           "position": "WR",
           "nflTeam": "SEA",
           "injuryStatus": "ACTIVE",
-          "points": 0.0
+          "points": 27.2
         },
         {
           "playerId": 4431452,
@@ -228,7 +228,7 @@
           "position": "WR",
           "nflTeam": "DEN",
           "injuryStatus": "ACTIVE",
-          "points": 24.1
+          "points": 27.1
         },
         {
           "playerId": 4711533,
@@ -271,7 +271,7 @@
         {
           "playerId": 2577417,
           "name": "Dak Prescott",
-          "slot": "BE",
+          "slot": "QB",
           "position": "QB",
           "nflTeam": "DAL",
           "injuryStatus": "ACTIVE",
@@ -280,7 +280,7 @@
         {
           "playerId": 3116389,
           "name": "Samaje Perine",
-          "slot": "RB",
+          "slot": "BE",
           "position": "RB",
           "nflTeam": "CIN",
           "injuryStatus": "ACTIVE",
@@ -292,13 +292,13 @@
           "slot": "FLEX",
           "position": "WR",
           "nflTeam": "BUF",
-          "injuryStatus": "ACTIVE",
-          "points": 0.2
+          "injuryStatus": "QUESTIONABLE",
+          "points": 14.0
         },
         {
           "playerId": 4038941,
           "name": "Justin Herbert",
-          "slot": "QB",
+          "slot": "BE",
           "position": "QB",
           "nflTeam": "LAC",
           "injuryStatus": "ACTIVE",
@@ -388,7 +388,7 @@
         {
           "playerId": 4870808,
           "name": "Jeremiyah Love",
-          "slot": "BE",
+          "slot": "RB",
           "position": "RB",
           "nflTeam": "ARI",
           "injuryStatus": "ACTIVE",
@@ -424,6 +424,15 @@
           "points": 0.0
         },
         {
+          "playerId": 4241474,
+          "name": "Brian Robinson Jr.",
+          "slot": "BE",
+          "position": "RB",
+          "nflTeam": "ATL",
+          "injuryStatus": "ACTIVE",
+          "points": 0.0
+        },
+        {
           "playerId": 4374302,
           "name": "Amon-Ra St. Brown",
           "slot": "WR",
@@ -439,7 +448,7 @@
           "position": "QB",
           "nflTeam": "DEN",
           "injuryStatus": "ACTIVE",
-          "points": 16.52
+          "points": 18.44
         },
         {
           "playerId": 4431353,
@@ -475,12 +484,12 @@
           "position": "TE",
           "nflTeam": "SEA",
           "injuryStatus": "ACTIVE",
-          "points": 0.0
+          "points": 10.3
         },
         {
           "playerId": 4596448,
           "name": "Bucky Irving",
-          "slot": "BE",
+          "slot": "IR",
           "position": "RB",
           "nflTeam": "TB",
           "injuryStatus": "OUT",
@@ -502,7 +511,7 @@
           "position": "WR",
           "nflTeam": "LAR",
           "injuryStatus": "ACTIVE",
-          "points": 0.0
+          "points": 13.3
         },
         {
           "playerId": 4723086,
@@ -612,7 +621,7 @@
           "position": "WR",
           "nflTeam": "BUF",
           "injuryStatus": "ACTIVE",
-          "points": 15.6
+          "points": 23.3
         },
         {
           "playerId": 4426385,
@@ -766,8 +775,8 @@
           "slot": "BE",
           "position": "TE",
           "nflTeam": "BUF",
-          "injuryStatus": "ACTIVE",
-          "points": 16.3
+          "injuryStatus": "QUESTIONABLE",
+          "points": 18.1
         },
         {
           "playerId": 4427366,
@@ -850,7 +859,7 @@
           "position": "D/ST",
           "nflTeam": "SEA",
           "injuryStatus": null,
-          "points": 0.0
+          "points": 9.0
         },
         {
           "playerId": 3139477,
@@ -913,7 +922,7 @@
           "position": "RB",
           "nflTeam": "LAR",
           "injuryStatus": "ACTIVE",
-          "points": 0.0
+          "points": 10.6
         },
         {
           "playerId": 4432762,
@@ -976,7 +985,7 @@
           "position": "RB",
           "nflTeam": "SEA",
           "injuryStatus": "ACTIVE",
-          "points": 0.0
+          "points": 13.9
         },
         {
           "playerId": 5083754,
@@ -1223,7 +1232,7 @@
           "position": "RB",
           "nflTeam": "LAR",
           "injuryStatus": "ACTIVE",
-          "points": 0.0
+          "points": 15.5
         },
         {
           "playerId": 4432620,
@@ -1250,7 +1259,7 @@
           "position": "RB",
           "nflTeam": "DEN",
           "injuryStatus": "ACTIVE",
-          "points": 7.6
+          "points": 8.2
         },
         {
           "playerId": 4723820,
@@ -1306,7 +1315,7 @@
           "position": "D/ST",
           "nflTeam": "LAR",
           "injuryStatus": null,
-          "points": 0.0
+          "points": 1.0
         },
         {
           "playerId": 14880,
@@ -1443,7 +1452,7 @@
           "position": "D/ST",
           "nflTeam": "DEN",
           "injuryStatus": null,
-          "points": 11.0
+          "points": 7.0
         },
         {
           "playerId": 12483,
@@ -1452,7 +1461,7 @@
           "position": "QB",
           "nflTeam": "LAR",
           "injuryStatus": "ACTIVE",
-          "points": 0.0
+          "points": 3.64
         },
         {
           "playerId": 3046439,
@@ -1524,7 +1533,7 @@
           "position": "RB",
           "nflTeam": "BUF",
           "injuryStatus": "ACTIVE",
-          "points": 13.4
+          "points": 13.6
         },
         {
           "playerId": 4426388,
@@ -1569,7 +1578,7 @@
           "position": "RB",
           "nflTeam": "DEN",
           "injuryStatus": "ACTIVE",
-          "points": 9.2
+          "points": 13.2
         },
         {
           "playerId": 4685720,
@@ -1616,7 +1625,7 @@
           "position": "K",
           "nflTeam": "DEN",
           "injuryStatus": "ACTIVE",
-          "points": 10.0
+          "points": 13.0
         },
         {
           "playerId": 3046779,
@@ -1643,7 +1652,7 @@
           "position": "QB",
           "nflTeam": "BUF",
           "injuryStatus": "ACTIVE",
-          "points": 15.32
+          "points": 26.14
         },
         {
           "playerId": 4038815,
@@ -1753,7 +1762,7 @@
           "position": "K",
           "nflTeam": "BUF",
           "injuryStatus": "ACTIVE",
-          "points": 4.0
+          "points": 6.0
         },
         {
           "playerId": 3924327,
@@ -1905,6 +1914,6 @@
     "williams-multiverse/2026/home.json": "8a5246553be326475ef0dce5ae8c8747f359f27b12408d23d3c053852bad25ad",
     "williams-multiverse/2026/teams.json": "1c90ac17de0560e906e2b757f20504b1cf58ae89f510af935a4baf36c705f7ac"
   },
-  "snapshotId": "caf4781c3bbae9ef6089f4a39724b86953d1a48c79abb4dee48e6fa3d2e1a38c",
-  "fetchedAt": "2026-12-26T00:13:19.940193+00:00"
+  "snapshotId": "a75297342886a80c13e958f979e53a4c968de6f4060cccaedf7febc27b378248",
+  "fetchedAt": "2026-12-26T06:12:22.932047+00:00"
 }

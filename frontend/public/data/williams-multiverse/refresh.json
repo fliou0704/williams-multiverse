@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "mode": "live",
   "baseGenerationId": "a25abcbdecb56096541a8d5914588d268e769ddf0a9a371de9d9271a5f28f905",
-  "lastSuccessfulEspnFetchAt": "2026-12-26T00:13:19.940193+00:00",
+  "lastSuccessfulEspnFetchAt": "2026-12-26T06:12:22.932047+00:00",
   "season": 2026,
   "latestMatchupPeriod": 16,
   "lastCompletedWeek": 15,
-  "generationId": "7d5ca370743da569d3eeea16b61260427bb86191b70d1a6da3f358222174807f",
+  "generationId": "3917dd5b8e3b1941a5d237906692a73afbc64701f6ad6ea8d7cf5e0f41196e2c",
   "producedChanges": true,
-  "sourceRevision": "1b3336968f020cfce4558e11177edb39539b89c9",
-  "runId": "51869200676",
+  "sourceRevision": "dafeb941640b77ea48cf85791bd387837be1264a",
+  "runId": "51907514961",
   "dataHashes": {
     "site.json": "fd23389a17a3ece39e0439d32b1b0da70d73052abaa07edaa60ad01adf824a86",
     "williams-multiverse/2024/activity.json": "6d78f552bc15ce63195fd011d09dbb4ad3810873b61063bc96cef17742a9c4e0",
@@ -571,7 +571,7 @@
     "williams-multiverse/players.json": "a8373468df172f8260370880cec7fe56208233ca14fbec8fb73fbf38818a3838",
     "williams-multiverse/record-book.json": "3da240f38c401439f581fd37baa5bce4514ee82aa5e13261c4ae7dbf61876380",
     "williams-multiverse/team-logos.json": "8139ece0ef875577f716f74ece565a20db740110ff2fa129d2a5fcf8ea88b487",
-    "williams-multiverse/live.json": "d171ec6a63f8ee054b5d6201b52c2ebf11265c366436bf5f7a1131f49fc95f24"
+    "williams-multiverse/live.json": "8d2c5745c024eda041dec088455fc52781133c734699d56c7a993f8300eb8e1f"
   },
   "assetHashes": {
     "williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp": "058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404",
@@ -592,5 +592,5 @@
     "williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg": "f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003",
     "williams-multiverse/team-logos/ff5bc13f2cd80a1a738fe3c4be4b9611967a0f556300460c1f44ffa34a7fc6bb.svg": "ff5bc13f2cd80a1a738fe3c4be4b9611967a0f556300460c1f44ffa34a7fc6bb"
   },
-  "liveContentHash": "2ffa798daae03bf04a2d109a81db43cc08966627afe628962f699c9c2b24fecf"
+  "liveContentHash": "dd8166d70966eb07a0070b616b587963ca6bf4d6f33c5625aaf87ae78df013c8"
 }
