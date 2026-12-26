@@ -813,33 +813,32 @@
     },
     "4685278": {
       "16": {
-        "played": false,
+        "played": true,
         "stats": {
-          "passAttempts": null,
-          "passYards": null,
-          "passTD": null,
-          "interceptions": null,
-          "rushAttempts": null,
-          "rushYards": null,
-          "rushTD": null,
-          "receptions": null,
-          "recYards": null,
-          "recTD": null,
-          "fgMade": null,
-          "fgAttempts": null,
-          "extraPoints": null,
-          "sacks": null,
-          "defInterceptions": null,
-          "fumbleRecoveries": null,
-          "defTD": null,
-          "pointsAllowed": null
+          "passAttempts": 0,
+          "passYards": 0,
+          "passTD": 0,
+          "interceptions": 0,
+          "rushAttempts": 0,
+          "rushYards": 0,
+          "rushTD": 0,
+          "receptions": 3.0,
+          "recYards": 22.0,
+          "recTD": 0,
+          "fgMade": 0,
+          "fgAttempts": 0,
+          "extraPoints": 0,
+          "sacks": 0,
+          "defInterceptions": 0,
+          "fumbleRecoveries": 0,
+          "defTD": 0,
+          "pointsAllowed": 0
         },
         "nflTeam": "CHI",
-        "hasActualStats": false,
+        "hasActualStats": true,
         "eventId": "401873141",
-        "points": 0.0,
-        "actualRecord": true,
-        "participationSource": "espn_eventlog"
+        "points": 5.2,
+        "actualRecord": true
       },
       "15": {
         "played": true,
@@ -1235,6 +1234,34 @@
       }
     },
     "3917232": {
+      "16": {
+        "played": true,
+        "stats": {
+          "passAttempts": 0,
+          "passYards": 0,
+          "passTD": 0,
+          "interceptions": 0,
+          "rushAttempts": 0,
+          "rushYards": 0,
+          "rushTD": 0,
+          "receptions": 0,
+          "recYards": 0,
+          "recTD": 0,
+          "fgMade": 1.0,
+          "fgAttempts": 2.0,
+          "extraPoints": 3.0,
+          "sacks": 0,
+          "defInterceptions": 0,
+          "fumbleRecoveries": 0,
+          "defTD": 0,
+          "pointsAllowed": 0
+        },
+        "nflTeam": "BUF",
+        "hasActualStats": true,
+        "eventId": "401873142",
+        "points": 6.0,
+        "actualRecord": true
+      },
       "15": {
         "played": true,
         "stats": {
@@ -4836,6 +4863,34 @@
       }
     },
     "4568490": {
+      "16": {
+        "played": true,
+        "stats": {
+          "passAttempts": 0,
+          "passYards": 0,
+          "passTD": 0,
+          "interceptions": 0,
+          "rushAttempts": 8.0,
+          "rushYards": 33.0,
+          "rushTD": 0,
+          "receptions": 5.0,
+          "recYards": 49.0,
+          "recTD": 0,
+          "fgMade": 0,
+          "fgAttempts": 0,
+          "extraPoints": 0,
+          "sacks": 0,
+          "defInterceptions": 0,
+          "fumbleRecoveries": 0,
+          "defTD": 0,
+          "pointsAllowed": 0
+        },
+        "nflTeam": "DEN",
+        "hasActualStats": true,
+        "eventId": "401873142",
+        "points": 13.2,
+        "actualRecord": true
+      },
       "15": {
         "played": true,
         "stats": {
@@ -6029,8 +6084,8 @@
           "rushAttempts": 0,
           "rushYards": 0,
           "rushTD": 0,
-          "receptions": 1.0,
-          "recYards": 1.0,
+          "receptions": 2.0,
+          "recYards": 16.0,
           "recTD": 1.0,
           "fgMade": 0,
           "fgAttempts": 0,
@@ -6044,7 +6099,7 @@
         "nflTeam": "CHI",
         "hasActualStats": true,
         "eventId": "401873141",
-        "points": 7.1,
+        "points": 9.6,
         "actualRecord": true
       },
       "15": {
@@ -10823,6 +10878,34 @@
       }
     },
     "4372016": {
+      "16": {
+        "played": true,
+        "stats": {
+          "passAttempts": 0,
+          "passYards": 0,
+          "passTD": 0,
+          "interceptions": 0,
+          "rushAttempts": 0,
+          "rushYards": 0,
+          "rushTD": 0,
+          "receptions": 5.0,
+          "recYards": 49.0,
+          "recTD": 0,
+          "fgMade": 0,
+          "fgAttempts": 0,
+          "extraPoints": 0,
+          "sacks": 0,
+          "defInterceptions": 0,
+          "fumbleRecoveries": 0,
+          "defTD": 0,
+          "pointsAllowed": 0
+        },
+        "nflTeam": "DEN",
+        "hasActualStats": true,
+        "eventId": "401873142",
+        "points": 9.9,
+        "actualRecord": true
+      },
       "15": {
         "played": true,
         "stats": {
@@ -13225,9 +13308,9 @@
           "passYards": 0,
           "passTD": 0,
           "interceptions": 0,
-          "rushAttempts": 7.0,
-          "rushYards": 16.0,
-          "rushTD": 0,
+          "rushAttempts": 19.0,
+          "rushYards": 63.0,
+          "rushTD": 2.0,
           "receptions": 2.0,
           "recYards": 17.0,
           "recTD": 0,
@@ -13243,7 +13326,7 @@
         "nflTeam": "CHI",
         "hasActualStats": true,
         "eventId": "401873141",
-        "points": 5.3,
+        "points": 22.0,
         "actualRecord": true
       },
       "15": {
@@ -13641,6 +13724,34 @@
       }
     },
     "2985659": {
+      "16": {
+        "played": true,
+        "stats": {
+          "passAttempts": 0,
+          "passYards": 0,
+          "passTD": 0,
+          "interceptions": 0,
+          "rushAttempts": 0,
+          "rushYards": 0,
+          "rushTD": 0,
+          "receptions": 0,
+          "recYards": 0,
+          "recTD": 0,
+          "fgMade": 4.0,
+          "fgAttempts": 4.0,
+          "extraPoints": 0,
+          "sacks": 0,
+          "defInterceptions": 0,
+          "fumbleRecoveries": 0,
+          "defTD": 0,
+          "pointsAllowed": 0
+        },
+        "nflTeam": "DEN",
+        "hasActualStats": true,
+        "eventId": "401873142",
+        "points": 13.0,
+        "actualRecord": true
+      },
       "15": {
         "played": true,
         "stats": {
@@ -14440,8 +14551,8 @@
           "rushAttempts": 0,
           "rushYards": 0,
           "rushTD": 0,
-          "receptions": 3.0,
-          "recYards": 48.0,
+          "receptions": 4.0,
+          "recYards": 65.0,
           "recTD": 1.0,
           "fgMade": 0,
           "fgAttempts": 0,
@@ -14455,7 +14566,7 @@
         "nflTeam": "GB",
         "hasActualStats": true,
         "eventId": "401873141",
-        "points": 13.8,
+        "points": 16.5,
         "actualRecord": true
       },
       "15": {
@@ -14855,12 +14966,12 @@
       "16": {
         "played": true,
         "stats": {
-          "passAttempts": 11.0,
-          "passYards": 49.0,
+          "passAttempts": 28.0,
+          "passYards": 120.0,
           "passTD": 1.0,
           "interceptions": 0,
-          "rushAttempts": 2.0,
-          "rushYards": 11.0,
+          "rushAttempts": 5.0,
+          "rushYards": 6.0,
           "rushTD": 0,
           "receptions": 0,
           "recYards": 0,
@@ -14877,7 +14988,7 @@
         "nflTeam": "CHI",
         "hasActualStats": true,
         "eventId": "401873141",
-        "points": 5.06,
+        "points": 7.4,
         "actualRecord": true
       },
       "15": {
@@ -15672,6 +15783,34 @@
       }
     },
     "3915416": {
+      "16": {
+        "played": true,
+        "stats": {
+          "passAttempts": 0,
+          "passYards": 0,
+          "passTD": 0,
+          "interceptions": 0,
+          "rushAttempts": 0,
+          "rushYards": 0,
+          "rushTD": 0,
+          "receptions": 3.0,
+          "recYards": 70.0,
+          "recTD": 1.0,
+          "fgMade": 0,
+          "fgAttempts": 0,
+          "extraPoints": 0,
+          "sacks": 0,
+          "defInterceptions": 0,
+          "fumbleRecoveries": 0,
+          "defTD": 0,
+          "pointsAllowed": 0
+        },
+        "nflTeam": "BUF",
+        "hasActualStats": true,
+        "eventId": "401873142",
+        "points": 14.0,
+        "actualRecord": true
+      },
       "15": {
         "played": true,
         "stats": {
@@ -19649,6 +19788,34 @@
       }
     },
     "4685512": {
+      "16": {
+        "played": null,
+        "stats": {
+          "passAttempts": null,
+          "passYards": null,
+          "passTD": null,
+          "interceptions": null,
+          "rushAttempts": null,
+          "rushYards": null,
+          "rushTD": null,
+          "receptions": null,
+          "recYards": null,
+          "recTD": null,
+          "fgMade": null,
+          "fgAttempts": null,
+          "extraPoints": null,
+          "sacks": null,
+          "defInterceptions": null,
+          "fumbleRecoveries": null,
+          "defTD": null,
+          "pointsAllowed": null
+        },
+        "nflTeam": "SEA",
+        "hasActualStats": false,
+        "eventId": "401873143",
+        "points": 0.0,
+        "actualRecord": true
+      },
       "15": {
         "played": null,
         "stats": {
@@ -20057,8 +20224,8 @@
           "rushAttempts": 0,
           "rushYards": 0,
           "rushTD": 0,
-          "receptions": 1.0,
-          "recYards": 3.0,
+          "receptions": 2.0,
+          "recYards": 7.0,
           "recTD": 0,
           "fgMade": 0,
           "fgAttempts": 0,
@@ -20072,7 +20239,7 @@
         "nflTeam": "CHI",
         "hasActualStats": true,
         "eventId": "401873141",
-        "points": 1.3,
+        "points": 2.7,
         "actualRecord": true
       },
       "15": {
@@ -21655,10 +21822,10 @@
       "16": {
         "played": true,
         "stats": {
-          "passAttempts": 20.0,
-          "passYards": 130.0,
-          "passTD": 1.0,
-          "interceptions": 1.0,
+          "passAttempts": 37.0,
+          "passYards": 270.0,
+          "passTD": 2.0,
+          "interceptions": 2.0,
           "rushAttempts": 1.0,
           "rushYards": 4.0,
           "rushTD": 0,
@@ -21677,7 +21844,7 @@
         "nflTeam": "GB",
         "hasActualStats": true,
         "eventId": "401873141",
-        "points": 7.6,
+        "points": 15.2,
         "actualRecord": true
       },
       "15": {
@@ -23659,6 +23826,34 @@
       }
     },
     "4259619": {
+      "16": {
+        "played": null,
+        "stats": {
+          "passAttempts": null,
+          "passYards": null,
+          "passTD": null,
+          "interceptions": null,
+          "rushAttempts": null,
+          "rushYards": null,
+          "rushTD": null,
+          "receptions": null,
+          "recYards": null,
+          "recTD": null,
+          "fgMade": null,
+          "fgAttempts": null,
+          "extraPoints": null,
+          "sacks": null,
+          "defInterceptions": null,
+          "fumbleRecoveries": null,
+          "defTD": null,
+          "pointsAllowed": null
+        },
+        "nflTeam": "LAR",
+        "hasActualStats": false,
+        "eventId": "401873143",
+        "points": 0.0,
+        "actualRecord": true
+      },
       "15": {
         "played": null,
         "stats": {
@@ -31614,6 +31809,34 @@
       }
     },
     "4032473": {
+      "16": {
+        "played": true,
+        "stats": {
+          "passAttempts": 0,
+          "passYards": 0,
+          "passTD": 0,
+          "interceptions": 0,
+          "rushAttempts": 2.0,
+          "rushYards": 9.0,
+          "rushTD": 0,
+          "receptions": 2.0,
+          "recYards": 11.0,
+          "recTD": 0,
+          "fgMade": 0,
+          "fgAttempts": 0,
+          "extraPoints": 0,
+          "sacks": 0,
+          "defInterceptions": 0,
+          "fumbleRecoveries": 0,
+          "defTD": 0,
+          "pointsAllowed": 0
+        },
+        "nflTeam": "SEA",
+        "hasActualStats": true,
+        "eventId": "401873143",
+        "points": 4.0,
+        "actualRecord": true
+      },
       "15": {
         "played": true,
         "stats": {
@@ -40959,6 +41182,34 @@
       }
     },
     "12483": {
+      "16": {
+        "played": true,
+        "stats": {
+          "passAttempts": 41.0,
+          "passYards": 191.0,
+          "passTD": 0,
+          "interceptions": 2.0,
+          "rushAttempts": 1.0,
+          "rushYards": 0,
+          "rushTD": 0,
+          "receptions": 0,
+          "recYards": 0,
+          "recTD": 0,
+          "fgMade": 0,
+          "fgAttempts": 0,
+          "extraPoints": 0,
+          "sacks": 0,
+          "defInterceptions": 0,
+          "fumbleRecoveries": 0,
+          "defTD": 0,
+          "pointsAllowed": 0
+        },
+        "nflTeam": "LAR",
+        "hasActualStats": true,
+        "eventId": "401873143",
+        "points": 3.64,
+        "actualRecord": true
+      },
       "15": {
         "played": true,
         "stats": {
@@ -42425,6 +42676,34 @@
       }
     },
     "4702555": {
+      "16": {
+        "played": true,
+        "stats": {
+          "passAttempts": 0,
+          "passYards": 0,
+          "passTD": 0,
+          "interceptions": 0,
+          "rushAttempts": 10.0,
+          "rushYards": 30.0,
+          "rushTD": 0,
+          "receptions": 3.0,
+          "recYards": 22.0,
+          "recTD": 0,
+          "fgMade": 0,
+          "fgAttempts": 0,
+          "extraPoints": 0,
+          "sacks": 0,
+          "defInterceptions": 0,
+          "fumbleRecoveries": 0,
+          "defTD": 0,
+          "pointsAllowed": 0
+        },
+        "nflTeam": "DEN",
+        "hasActualStats": true,
+        "eventId": "401873142",
+        "points": 8.2,
+        "actualRecord": true
+      },
       "15": {
         "played": true,
         "stats": {
@@ -45610,6 +45889,34 @@
       }
     },
     "4635008": {
+      "16": {
+        "played": true,
+        "stats": {
+          "passAttempts": 0,
+          "passYards": 0,
+          "passTD": 0,
+          "interceptions": 0,
+          "rushAttempts": 0,
+          "rushYards": 0,
+          "rushTD": 0,
+          "receptions": 1.0,
+          "recYards": 12.0,
+          "recTD": 0,
+          "fgMade": 0,
+          "fgAttempts": 0,
+          "extraPoints": 0,
+          "sacks": 0,
+          "defInterceptions": 0,
+          "fumbleRecoveries": 0,
+          "defTD": 0,
+          "pointsAllowed": 0
+        },
+        "nflTeam": "BUF",
+        "hasActualStats": true,
+        "eventId": "401873142",
+        "points": 2.2,
+        "actualRecord": true
+      },
       "15": {
         "played": true,
         "stats": {
@@ -49167,6 +49474,34 @@
       }
     },
     "3924327": {
+      "16": {
+        "played": null,
+        "stats": {
+          "passAttempts": null,
+          "passYards": null,
+          "passTD": null,
+          "interceptions": null,
+          "rushAttempts": null,
+          "rushYards": null,
+          "rushTD": null,
+          "receptions": null,
+          "recYards": null,
+          "recTD": null,
+          "fgMade": null,
+          "fgAttempts": null,
+          "extraPoints": null,
+          "sacks": null,
+          "defInterceptions": null,
+          "fumbleRecoveries": null,
+          "defTD": null,
+          "pointsAllowed": null
+        },
+        "nflTeam": "SEA",
+        "hasActualStats": false,
+        "eventId": "401873143",
+        "points": 0.0,
+        "actualRecord": true
+      },
       "15": {
         "played": null,
         "stats": {
@@ -50748,6 +51083,34 @@
       }
     },
     "-16002": {
+      "16": {
+        "played": true,
+        "stats": {
+          "passAttempts": 0,
+          "passYards": 0,
+          "passTD": 0,
+          "interceptions": 0,
+          "rushAttempts": 0,
+          "rushYards": 0,
+          "rushTD": 0,
+          "receptions": 0,
+          "recYards": 0,
+          "recTD": 0,
+          "fgMade": 0,
+          "fgAttempts": 0,
+          "extraPoints": 0,
+          "sacks": 0,
+          "defInterceptions": 0,
+          "fumbleRecoveries": 1.0,
+          "defTD": 0,
+          "pointsAllowed": 20.0
+        },
+        "nflTeam": "BUF",
+        "hasActualStats": true,
+        "eventId": "401873142",
+        "points": 1.0,
+        "actualRecord": true
+      },
       "15": {
         "played": true,
         "stats": {
@@ -51158,11 +51521,11 @@
           "fgMade": 0,
           "fgAttempts": 0,
           "extraPoints": 0,
-          "sacks": 0,
-          "defInterceptions": 1.0,
+          "sacks": 2.0,
+          "defInterceptions": 2.0,
           "fumbleRecoveries": 0,
           "defTD": 0,
-          "pointsAllowed": 10.0
+          "pointsAllowed": 19.0
         },
         "nflTeam": "CHI",
         "hasActualStats": true,
@@ -52352,6 +52715,34 @@
       }
     },
     "-16007": {
+      "16": {
+        "played": true,
+        "stats": {
+          "passAttempts": 0,
+          "passYards": 0,
+          "passTD": 0,
+          "interceptions": 0,
+          "rushAttempts": 0,
+          "rushYards": 0,
+          "rushTD": 0,
+          "receptions": 0,
+          "recYards": 0,
+          "recTD": 0,
+          "fgMade": 0,
+          "fgAttempts": 0,
+          "extraPoints": 0,
+          "sacks": 4.0,
+          "defInterceptions": 0,
+          "fumbleRecoveries": 2.0,
+          "defTD": 0,
+          "pointsAllowed": 24.0
+        },
+        "nflTeam": "DEN",
+        "hasActualStats": true,
+        "eventId": "401873142",
+        "points": 7.0,
+        "actualRecord": true
+      },
       "15": {
         "played": true,
         "stats": {
@@ -53160,12 +53551,12 @@
           "defInterceptions": 0,
           "fumbleRecoveries": 1.0,
           "defTD": 0,
-          "pointsAllowed": 7.0
+          "pointsAllowed": 21.0
         },
         "nflTeam": "GB",
         "hasActualStats": true,
         "eventId": "401873141",
-        "points": 13.0,
+        "points": 7.0,
         "actualRecord": true
       },
       "15": {
@@ -53956,6 +54347,34 @@
       }
     },
     "16800": {
+      "16": {
+        "played": null,
+        "stats": {
+          "passAttempts": null,
+          "passYards": null,
+          "passTD": null,
+          "interceptions": null,
+          "rushAttempts": null,
+          "rushYards": null,
+          "rushTD": null,
+          "receptions": null,
+          "recYards": null,
+          "recTD": null,
+          "fgMade": null,
+          "fgAttempts": null,
+          "extraPoints": null,
+          "sacks": null,
+          "defInterceptions": null,
+          "fumbleRecoveries": null,
+          "defTD": null,
+          "pointsAllowed": null
+        },
+        "nflTeam": "LAR",
+        "hasActualStats": false,
+        "eventId": "401873143",
+        "points": 0.0,
+        "actualRecord": true
+      },
       "15": {
         "played": null,
         "stats": {
@@ -54744,6 +55163,34 @@
       }
     },
     "-16014": {
+      "16": {
+        "played": true,
+        "stats": {
+          "passAttempts": 0,
+          "passYards": 0,
+          "passTD": 0,
+          "interceptions": 0,
+          "rushAttempts": 0,
+          "rushYards": 0,
+          "rushTD": 0,
+          "receptions": 0,
+          "recYards": 0,
+          "recTD": 0,
+          "fgMade": 0,
+          "fgAttempts": 0,
+          "extraPoints": 0,
+          "sacks": 1.0,
+          "defInterceptions": 0,
+          "fumbleRecoveries": 0,
+          "defTD": 0,
+          "pointsAllowed": 20.0
+        },
+        "nflTeam": "LAR",
+        "hasActualStats": true,
+        "eventId": "401873143",
+        "points": 1.0,
+        "actualRecord": true
+      },
       "15": {
         "played": true,
         "stats": {
@@ -58318,6 +58765,34 @@
       }
     },
     "-16026": {
+      "16": {
+        "played": true,
+        "stats": {
+          "passAttempts": 0,
+          "passYards": 0,
+          "passTD": 0,
+          "interceptions": 0,
+          "rushAttempts": 0,
+          "rushYards": 0,
+          "rushTD": 0,
+          "receptions": 0,
+          "recYards": 0,
+          "recTD": 0,
+          "fgMade": 0,
+          "fgAttempts": 0,
+          "extraPoints": 0,
+          "sacks": 0,
+          "defInterceptions": 2.0,
+          "fumbleRecoveries": 0,
+          "defTD": 0,
+          "pointsAllowed": 13.0
+        },
+        "nflTeam": "SEA",
+        "hasActualStats": true,
+        "eventId": "401873143",
+        "points": 9.0,
+        "actualRecord": true
+      },
       "15": {
         "played": true,
         "stats": {
@@ -63369,11 +63844,11 @@
           "passYards": 0,
           "passTD": 0,
           "interceptions": 0,
-          "rushAttempts": 10.0,
-          "rushYards": 21.0,
+          "rushAttempts": 16.0,
+          "rushYards": 29.0,
           "rushTD": 0,
-          "receptions": 0,
-          "recYards": 0,
+          "receptions": 2.0,
+          "recYards": 7.0,
           "recTD": 0,
           "fgMade": 0,
           "fgAttempts": 0,
@@ -63387,7 +63862,7 @@
         "nflTeam": "GB",
         "hasActualStats": true,
         "eventId": "401873141",
-        "points": 2.1,
+        "points": 5.6,
         "actualRecord": true
       },
       "15": {
@@ -63797,8 +64272,8 @@
           "rushAttempts": 0,
           "rushYards": 0,
           "rushTD": 0,
-          "receptions": 2.0,
-          "recYards": 21.0,
+          "receptions": 3.0,
+          "recYards": 22.0,
           "recTD": 0,
           "fgMade": 0,
           "fgAttempts": 0,
@@ -63812,7 +64287,7 @@
         "nflTeam": "CHI",
         "hasActualStats": true,
         "eventId": "401873141",
-        "points": 4.1,
+        "points": 5.2,
         "actualRecord": true
       },
       "15": {
@@ -65397,6 +65872,34 @@
       }
     },
     "3918298": {
+      "16": {
+        "played": true,
+        "stats": {
+          "passAttempts": 39.0,
+          "passYards": 291.0,
+          "passTD": 3.0,
+          "interceptions": 0,
+          "rushAttempts": 4.0,
+          "rushYards": 25.0,
+          "rushTD": 0,
+          "receptions": 0,
+          "recYards": 0,
+          "recTD": 0,
+          "fgMade": 0,
+          "fgAttempts": 0,
+          "extraPoints": 0,
+          "sacks": 0,
+          "defInterceptions": 0,
+          "fumbleRecoveries": 0,
+          "defTD": 0,
+          "pointsAllowed": 0
+        },
+        "nflTeam": "BUF",
+        "hasActualStats": true,
+        "eventId": "401873142",
+        "points": 26.14,
+        "actualRecord": true
+      },
       "15": {
         "played": true,
         "stats": {
@@ -65791,6 +66294,34 @@
       }
     },
     "4710855": {
+      "16": {
+        "played": true,
+        "stats": {
+          "passAttempts": 0,
+          "passYards": 0,
+          "passTD": 0,
+          "interceptions": 0,
+          "rushAttempts": 0,
+          "rushYards": 0,
+          "rushTD": 0,
+          "receptions": 6.0,
+          "recYards": 73.0,
+          "recTD": 0,
+          "fgMade": 0,
+          "fgAttempts": 0,
+          "extraPoints": 0,
+          "sacks": 0,
+          "defInterceptions": 0,
+          "fumbleRecoveries": 0,
+          "defTD": 0,
+          "pointsAllowed": 0
+        },
+        "nflTeam": "LAR",
+        "hasActualStats": true,
+        "eventId": "401873143",
+        "points": 13.3,
+        "actualRecord": true
+      },
       "15": {
         "played": true,
         "stats": {
@@ -67342,6 +67873,34 @@
       }
     },
     "4426338": {
+      "16": {
+        "played": true,
+        "stats": {
+          "passAttempts": 46.0,
+          "passYards": 311.0,
+          "passTD": 1.0,
+          "interceptions": 0,
+          "rushAttempts": 1.0,
+          "rushYards": 0,
+          "rushTD": 0,
+          "receptions": 0,
+          "recYards": 0,
+          "recTD": 0,
+          "fgMade": 0,
+          "fgAttempts": 0,
+          "extraPoints": 0,
+          "sacks": 0,
+          "defInterceptions": 0,
+          "fumbleRecoveries": 0,
+          "defTD": 0,
+          "pointsAllowed": 0
+        },
+        "nflTeam": "DEN",
+        "hasActualStats": true,
+        "eventId": "401873142",
+        "points": 18.44,
+        "actualRecord": true
+      },
       "15": {
         "played": true,
         "stats": {
@@ -76440,6 +76999,34 @@
       }
     },
     "4379399": {
+      "16": {
+        "played": true,
+        "stats": {
+          "passAttempts": 0,
+          "passYards": 0,
+          "passTD": 0,
+          "interceptions": 0,
+          "rushAttempts": 16.0,
+          "rushYards": 56.0,
+          "rushTD": 0,
+          "receptions": 4.0,
+          "recYards": 40.0,
+          "recTD": 0,
+          "fgMade": 0,
+          "fgAttempts": 0,
+          "extraPoints": 0,
+          "sacks": 0,
+          "defInterceptions": 0,
+          "fumbleRecoveries": 0,
+          "defTD": 0,
+          "pointsAllowed": 0
+        },
+        "nflTeam": "BUF",
+        "hasActualStats": true,
+        "eventId": "401873142",
+        "points": 13.6,
+        "actualRecord": true
+      },
       "15": {
         "played": true,
         "stats": {
@@ -76834,6 +77421,35 @@
       }
     },
     "4426385": {
+      "16": {
+        "played": false,
+        "stats": {
+          "passAttempts": null,
+          "passYards": null,
+          "passTD": null,
+          "interceptions": null,
+          "rushAttempts": null,
+          "rushYards": null,
+          "rushTD": null,
+          "receptions": null,
+          "recYards": null,
+          "recTD": null,
+          "fgMade": null,
+          "fgAttempts": null,
+          "extraPoints": null,
+          "sacks": null,
+          "defInterceptions": null,
+          "fumbleRecoveries": null,
+          "defTD": null,
+          "pointsAllowed": null
+        },
+        "nflTeam": "SEA",
+        "hasActualStats": false,
+        "eventId": "401873143",
+        "points": 0.0,
+        "actualRecord": true,
+        "participationSource": "espn_eventlog"
+      },
       "15": {
         "played": true,
         "stats": {
@@ -78448,11 +79064,11 @@
           "passYards": 0,
           "passTD": 0,
           "interceptions": 0,
-          "rushAttempts": 8.0,
-          "rushYards": 36.0,
+          "rushAttempts": 13.0,
+          "rushYards": 54.0,
           "rushTD": 0,
-          "receptions": 0,
-          "recYards": 0,
+          "receptions": 2.0,
+          "recYards": 9.0,
           "recTD": 0,
           "fgMade": 0,
           "fgAttempts": 0,
@@ -78466,7 +79082,7 @@
         "nflTeam": "CHI",
         "hasActualStats": true,
         "eventId": "401873141",
-        "points": 3.6,
+        "points": 8.3,
         "actualRecord": true
       },
       "15": {
@@ -84032,6 +84648,34 @@
       }
     },
     "4426515": {
+      "16": {
+        "played": null,
+        "stats": {
+          "passAttempts": null,
+          "passYards": null,
+          "passTD": null,
+          "interceptions": null,
+          "rushAttempts": null,
+          "rushYards": null,
+          "rushTD": null,
+          "receptions": null,
+          "recYards": null,
+          "recTD": null,
+          "fgMade": null,
+          "fgAttempts": null,
+          "extraPoints": null,
+          "sacks": null,
+          "defInterceptions": null,
+          "fumbleRecoveries": null,
+          "defTD": null,
+          "pointsAllowed": null
+        },
+        "nflTeam": "LAR",
+        "hasActualStats": false,
+        "eventId": "401873143",
+        "points": 0.0,
+        "actualRecord": true
+      },
       "15": {
         "played": null,
         "stats": {
@@ -84827,6 +85471,34 @@
       }
     },
     "3912547": {
+      "16": {
+        "played": true,
+        "stats": {
+          "passAttempts": 23.0,
+          "passYards": 173.0,
+          "passTD": 1.0,
+          "interceptions": 0,
+          "rushAttempts": 2.0,
+          "rushYards": 3.0,
+          "rushTD": 0,
+          "receptions": 0,
+          "recYards": 0,
+          "recTD": 0,
+          "fgMade": 0,
+          "fgAttempts": 0,
+          "extraPoints": 0,
+          "sacks": 0,
+          "defInterceptions": 0,
+          "fumbleRecoveries": 0,
+          "defTD": 0,
+          "pointsAllowed": 0
+        },
+        "nflTeam": "SEA",
+        "hasActualStats": true,
+        "eventId": "401873143",
+        "points": 11.22,
+        "actualRecord": true
+      },
       "15": {
         "played": true,
         "stats": {
@@ -86839,15 +87511,15 @@
       "16": {
         "played": true,
         "stats": {
-          "passAttempts": 0,
-          "passYards": 0,
+          "passAttempts": 1.0,
+          "passYards": 9.0,
           "passTD": 0,
           "interceptions": 0,
           "rushAttempts": 0,
           "rushYards": 0,
           "rushTD": 0,
-          "receptions": 2.0,
-          "recYards": 38.0,
+          "receptions": 4.0,
+          "recYards": 57.0,
           "recTD": 0,
           "fgMade": 0,
           "fgAttempts": 0,
@@ -86861,7 +87533,7 @@
         "nflTeam": "GB",
         "hasActualStats": true,
         "eventId": "401873141",
-        "points": 5.8,
+        "points": 10.06,
         "actualRecord": true
       },
       "15": {
@@ -88837,6 +89509,34 @@
       }
     },
     "4887558": {
+      "16": {
+        "played": true,
+        "stats": {
+          "passAttempts": 0,
+          "passYards": 0,
+          "passTD": 0,
+          "interceptions": 0,
+          "rushAttempts": 24.0,
+          "rushYards": 113.0,
+          "rushTD": 0,
+          "receptions": 2.0,
+          "recYards": 6.0,
+          "recTD": 0,
+          "fgMade": 0,
+          "fgAttempts": 0,
+          "extraPoints": 0,
+          "sacks": 0,
+          "defInterceptions": 0,
+          "fumbleRecoveries": 0,
+          "defTD": 0,
+          "pointsAllowed": 0
+        },
+        "nflTeam": "SEA",
+        "hasActualStats": true,
+        "eventId": "401873143",
+        "points": 13.9,
+        "actualRecord": true
+      },
       "15": {
         "played": true,
         "stats": {
@@ -90023,6 +90723,34 @@
       }
     },
     "4430737": {
+      "16": {
+        "played": true,
+        "stats": {
+          "passAttempts": 0,
+          "passYards": 0,
+          "passTD": 0,
+          "interceptions": 0,
+          "rushAttempts": 4.0,
+          "rushYards": 14.0,
+          "rushTD": 0,
+          "receptions": 6.0,
+          "recYards": 32.0,
+          "recTD": 0,
+          "fgMade": 0,
+          "fgAttempts": 0,
+          "extraPoints": 0,
+          "sacks": 0,
+          "defInterceptions": 0,
+          "fumbleRecoveries": 0,
+          "defTD": 0,
+          "pointsAllowed": 0
+        },
+        "nflTeam": "LAR",
+        "hasActualStats": true,
+        "eventId": "401873143",
+        "points": 10.6,
+        "actualRecord": true
+      },
       "15": {
         "played": true,
         "stats": {
@@ -91233,6 +91961,34 @@
       }
     },
     "4385690": {
+      "16": {
+        "played": true,
+        "stats": {
+          "passAttempts": 0,
+          "passYards": 0,
+          "passTD": 0,
+          "interceptions": 0,
+          "rushAttempts": 0,
+          "rushYards": 0,
+          "rushTD": 0,
+          "receptions": 7.0,
+          "recYards": 51.0,
+          "recTD": 1.0,
+          "fgMade": 0,
+          "fgAttempts": 0,
+          "extraPoints": 0,
+          "sacks": 0,
+          "defInterceptions": 0,
+          "fumbleRecoveries": 0,
+          "defTD": 0,
+          "pointsAllowed": 0
+        },
+        "nflTeam": "BUF",
+        "hasActualStats": true,
+        "eventId": "401873142",
+        "points": 18.1,
+        "actualRecord": true
+      },
       "15": {
         "played": true,
         "stats": {
@@ -94422,6 +95178,34 @@
       }
     },
     "4570037": {
+      "16": {
+        "played": null,
+        "stats": {
+          "passAttempts": null,
+          "passYards": null,
+          "passTD": null,
+          "interceptions": null,
+          "rushAttempts": null,
+          "rushYards": null,
+          "rushTD": null,
+          "receptions": null,
+          "recYards": null,
+          "recTD": null,
+          "fgMade": null,
+          "fgAttempts": null,
+          "extraPoints": null,
+          "sacks": null,
+          "defInterceptions": null,
+          "fumbleRecoveries": null,
+          "defTD": null,
+          "pointsAllowed": null
+        },
+        "nflTeam": "LAR",
+        "hasActualStats": false,
+        "eventId": "401873143",
+        "points": 0.0,
+        "actualRecord": true
+      },
       "15": {
         "played": null,
         "stats": {
@@ -95257,7 +96041,7 @@
           "recTD": 0,
           "fgMade": 0,
           "fgAttempts": 0,
-          "extraPoints": 1.0,
+          "extraPoints": 3.0,
           "sacks": 0,
           "defInterceptions": 0,
           "fumbleRecoveries": 0,
@@ -95267,7 +96051,7 @@
         "nflTeam": "CHI",
         "hasActualStats": true,
         "eventId": "401873141",
-        "points": 1.0,
+        "points": 3.0,
         "actualRecord": true
       },
       "15": {
@@ -98826,6 +99610,34 @@
       }
     },
     "3128429": {
+      "16": {
+        "played": true,
+        "stats": {
+          "passAttempts": 0,
+          "passYards": 0,
+          "passTD": 0,
+          "interceptions": 0,
+          "rushAttempts": 0,
+          "rushYards": 0,
+          "rushTD": 0,
+          "receptions": 1.0,
+          "recYards": 8.0,
+          "recTD": 0,
+          "fgMade": 0,
+          "fgAttempts": 0,
+          "extraPoints": 0,
+          "sacks": 0,
+          "defInterceptions": 0,
+          "fumbleRecoveries": 0,
+          "defTD": 0,
+          "pointsAllowed": 0
+        },
+        "nflTeam": "DEN",
+        "hasActualStats": true,
+        "eventId": "401873142",
+        "points": 1.8,
+        "actualRecord": true
+      },
       "15": {
         "played": true,
         "stats": {
@@ -99616,6 +100428,34 @@
       }
     },
     "4430878": {
+      "16": {
+        "played": true,
+        "stats": {
+          "passAttempts": 0,
+          "passYards": 0,
+          "passTD": 0,
+          "interceptions": 0,
+          "rushAttempts": 1.0,
+          "rushYards": 1.0,
+          "rushTD": 0,
+          "receptions": 9.0,
+          "recYards": 121.0,
+          "recTD": 1.0,
+          "fgMade": 0,
+          "fgAttempts": 0,
+          "extraPoints": 0,
+          "sacks": 0,
+          "defInterceptions": 0,
+          "fumbleRecoveries": 0,
+          "defTD": 0,
+          "pointsAllowed": 0
+        },
+        "nflTeam": "SEA",
+        "hasActualStats": true,
+        "eventId": "401873143",
+        "points": 27.2,
+        "actualRecord": true
+      },
       "15": {
         "played": true,
         "stats": {
@@ -100799,6 +101639,34 @@
       }
     },
     "4576297": {
+      "16": {
+        "played": true,
+        "stats": {
+          "passAttempts": 0,
+          "passYards": 0,
+          "passTD": 0,
+          "interceptions": 0,
+          "rushAttempts": 1.0,
+          "rushYards": 1.0,
+          "rushTD": 1.0,
+          "receptions": 3.0,
+          "recYards": 12.0,
+          "recTD": 0,
+          "fgMade": 0,
+          "fgAttempts": 0,
+          "extraPoints": 0,
+          "sacks": 0,
+          "defInterceptions": 0,
+          "fumbleRecoveries": 0,
+          "defTD": 0,
+          "pointsAllowed": 0
+        },
+        "nflTeam": "SEA",
+        "hasActualStats": true,
+        "eventId": "401873143",
+        "points": 10.3,
+        "actualRecord": true
+      },
       "15": {
         "played": true,
         "stats": {
@@ -102013,6 +102881,34 @@
       }
     },
     "2473037": {
+      "16": {
+        "played": true,
+        "stats": {
+          "passAttempts": 0,
+          "passYards": 0,
+          "passTD": 0,
+          "interceptions": 0,
+          "rushAttempts": 0,
+          "rushYards": 0,
+          "rushTD": 0,
+          "receptions": 0,
+          "recYards": 0,
+          "recTD": 0,
+          "fgMade": 2.0,
+          "fgAttempts": 2.0,
+          "extraPoints": 2.0,
+          "sacks": 0,
+          "defInterceptions": 0,
+          "fumbleRecoveries": 0,
+          "defTD": 0,
+          "pointsAllowed": 0
+        },
+        "nflTeam": "SEA",
+        "hasActualStats": true,
+        "eventId": "401873143",
+        "points": 10.0,
+        "actualRecord": true
+      },
       "15": {
         "played": true,
         "stats": {
@@ -102407,6 +103303,34 @@
       }
     },
     "2573401": {
+      "16": {
+        "played": true,
+        "stats": {
+          "passAttempts": 0,
+          "passYards": 0,
+          "passTD": 0,
+          "interceptions": 0,
+          "rushAttempts": 0,
+          "rushYards": 0,
+          "rushTD": 0,
+          "receptions": 2.0,
+          "recYards": 24.0,
+          "recTD": 0,
+          "fgMade": 0,
+          "fgAttempts": 0,
+          "extraPoints": 0,
+          "sacks": 0,
+          "defInterceptions": 0,
+          "fumbleRecoveries": 0,
+          "defTD": 0,
+          "pointsAllowed": 0
+        },
+        "nflTeam": "LAR",
+        "hasActualStats": true,
+        "eventId": "401873143",
+        "points": 4.4,
+        "actualRecord": true
+      },
       "15": {
         "played": true,
         "stats": {
@@ -105654,6 +106578,34 @@
       }
     },
     "4600981": {
+      "16": {
+        "played": true,
+        "stats": {
+          "passAttempts": 0,
+          "passYards": 0,
+          "passTD": 0,
+          "interceptions": 0,
+          "rushAttempts": 0,
+          "rushYards": 0,
+          "rushTD": 0,
+          "receptions": 10.0,
+          "recYards": 131.0,
+          "recTD": 1.0,
+          "fgMade": 0,
+          "fgAttempts": 0,
+          "extraPoints": 0,
+          "sacks": 0,
+          "defInterceptions": 0,
+          "fumbleRecoveries": 0,
+          "defTD": 0,
+          "pointsAllowed": 0
+        },
+        "nflTeam": "DEN",
+        "hasActualStats": true,
+        "eventId": "401873142",
+        "points": 27.1,
+        "actualRecord": true
+      },
       "15": {
         "played": true,
         "stats": {
@@ -107232,6 +108184,34 @@
       }
     },
     "4373678": {
+      "16": {
+        "played": true,
+        "stats": {
+          "passAttempts": 0,
+          "passYards": 0,
+          "passTD": 0,
+          "interceptions": 0,
+          "rushAttempts": 0,
+          "rushYards": 0,
+          "rushTD": 0,
+          "receptions": 7.0,
+          "recYards": 103.0,
+          "recTD": 1.0,
+          "fgMade": 0,
+          "fgAttempts": 0,
+          "extraPoints": 0,
+          "sacks": 0,
+          "defInterceptions": 0,
+          "fumbleRecoveries": 0,
+          "defTD": 0,
+          "pointsAllowed": 0
+        },
+        "nflTeam": "BUF",
+        "hasActualStats": true,
+        "eventId": "401873142",
+        "points": 23.3,
+        "actualRecord": true
+      },
       "15": {
         "played": true,
         "stats": {
@@ -113155,6 +114135,34 @@
       }
     },
     "4429096": {
+      "16": {
+        "played": true,
+        "stats": {
+          "passAttempts": 0,
+          "passYards": 0,
+          "passTD": 0,
+          "interceptions": 0,
+          "rushAttempts": 13.0,
+          "rushYards": 56.0,
+          "rushTD": 1.0,
+          "receptions": 3.0,
+          "recYards": 9.0,
+          "recTD": 0,
+          "fgMade": 0,
+          "fgAttempts": 0,
+          "extraPoints": 0,
+          "sacks": 0,
+          "defInterceptions": 0,
+          "fumbleRecoveries": 0,
+          "defTD": 0,
+          "pointsAllowed": 0
+        },
+        "nflTeam": "LAR",
+        "hasActualStats": true,
+        "eventId": "401873143",
+        "points": 15.5,
+        "actualRecord": true
+      },
       "15": {
         "played": true,
         "stats": {
@@ -117851,7 +118859,7 @@
       "kickoff": 1798221600000,
       "home": "CHI",
       "away": "GB",
-      "complete": false,
+      "complete": true,
       "completionUnknown": false
     },
     {
@@ -117860,7 +118868,7 @@
       "kickoff": 1798234200000,
       "home": "DEN",
       "away": "BUF",
-      "complete": false,
+      "complete": true,
       "completionUnknown": false
     },
     {
@@ -117869,7 +118877,7 @@
       "kickoff": 1798247700000,
       "home": "SEA",
       "away": "LAR",
-      "complete": false,
+      "complete": true,
       "completionUnknown": false
     },
     {

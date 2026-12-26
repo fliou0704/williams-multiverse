@@ -22,7 +22,7 @@
       "team": "CHI"
     }
   },
-  "metadataGeneratedAt": "2026-12-25T19:30:55.461210+00:00",
+  "metadataGeneratedAt": "2026-12-26T13:26:46.125353+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -55,27 +55,27 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 14,
-        "points": 113.9,
-        "average": 8.14,
+        "weeks": 15,
+        "points": 122.2,
+        "average": 8.15,
         "high": {
           "season": 2026,
           "week": 4,
           "points": 28.0
         },
-        "starts": 2,
-        "starterPoints": 20.7
+        "starts": 3,
+        "starterPoints": 29.0
       },
       "seasonStats": {
         "gp": 2,
         "points": 20.7,
         "fppg": 10.35,
         "nflStats": {
-          "rushAttempts": 118.0,
-          "rushYards": 536.0,
+          "rushAttempts": 131.0,
+          "rushYards": 590.0,
           "rushTD": 7.0,
-          "receptions": 9.0,
-          "recYards": 93.0,
+          "receptions": 11.0,
+          "recYards": 102.0,
           "recTD": 0
         },
         "participationComplete": true,
@@ -715,11 +715,11 @@
             "passYards": 0,
             "passTD": 0,
             "interceptions": 0,
-            "rushAttempts": 8.0,
-            "rushYards": 36.0,
+            "rushAttempts": 13.0,
+            "rushYards": 54.0,
             "rushTD": 0,
-            "receptions": 0,
-            "recYards": 0,
+            "receptions": 2.0,
+            "recYards": 9.0,
             "recTD": 0,
             "fgMade": 0,
             "fgAttempts": 0,
@@ -733,8 +733,8 @@
           "season": 2026,
           "week": 16,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": 3.6,
+          "status": "final",
+          "points": 8.3,
           "nflTeam": "CHI",
           "nflOpponent": "GB",
           "rosters": [
@@ -745,7 +745,7 @@
                 "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
               },
               "slot": "FLEX",
-              "points": 3.6,
+              "points": 8.3,
               "nflTeam": "CHI",
               "nflOpponent": "GB"
             }
@@ -1626,15 +1626,15 @@
     }
   ],
   "career": {
-    "weeks": 31,
-    "points": 260.6,
-    "average": 8.41,
+    "weeks": 32,
+    "points": 268.9,
+    "average": 8.4,
     "high": {
       "season": 2026,
       "week": 4,
       "points": 28.0
     },
-    "starts": 6,
-    "starterPoints": 63.4
+    "starts": 7,
+    "starterPoints": 71.7
   }
 }

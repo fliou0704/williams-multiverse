@@ -22,7 +22,7 @@
       "team": "GB"
     }
   },
-  "metadataGeneratedAt": "2026-12-25T19:30:55.461210+00:00",
+  "metadataGeneratedAt": "2026-12-26T13:26:46.125353+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -47,9 +47,9 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 14,
+        "weeks": 15,
         "points": 6.4,
-        "average": 0.46,
+        "average": 0.43,
         "high": {
           "season": 2026,
           "week": 1,
@@ -543,7 +543,7 @@
           "rosters": []
         },
         {
-          "gameState": "upcoming",
+          "gameState": "did_not_play",
           "nflStats": {
             "passAttempts": null,
             "passYards": null,
@@ -567,7 +567,7 @@
           "season": 2026,
           "week": 16,
           "fantasyStatus": "live",
-          "status": "upcoming",
+          "status": "final",
           "points": 0.0,
           "nflTeam": "GB",
           "nflOpponent": "CHI",
@@ -2340,9 +2340,9 @@
     }
   ],
   "career": {
-    "weeks": 48,
+    "weeks": 49,
     "points": 251.9,
-    "average": 5.25,
+    "average": 5.14,
     "high": {
       "season": 2024,
       "week": 1,

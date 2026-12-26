@@ -10,7 +10,8 @@
         "slot": "WR",
         "nflTeam": "SEA",
         "position": "WR",
-        "points": null
+        "points": 27.2,
+        "nflOpponent": "LAR"
       },
       {
         "playerId": 4432665,
@@ -34,7 +35,8 @@
         "slot": "IR",
         "nflTeam": "LAR",
         "position": "WR",
-        "points": null
+        "points": 0.0,
+        "nflOpponent": "SEA"
       },
       {
         "playerId": 4431452,
@@ -91,7 +93,8 @@
         "slot": "BE",
         "nflTeam": "SEA",
         "position": "QB",
-        "points": null
+        "points": 11.22,
+        "nflOpponent": "LAR"
       },
       {
         "playerId": 4567104,
@@ -116,7 +119,8 @@
         "slot": "WR",
         "nflTeam": "DEN",
         "position": "WR",
-        "points": null
+        "points": 27.1,
+        "nflOpponent": "BUF"
       },
       {
         "playerId": 3052587,
@@ -155,7 +159,7 @@
       {
         "playerId": 4870808,
         "name": "Jeremiyah Love",
-        "slot": "BE",
+        "slot": "RB",
         "nflTeam": "ARI",
         "position": "RB",
         "points": null
@@ -174,7 +178,8 @@
         "slot": "FLEX",
         "nflTeam": "BUF",
         "position": "WR",
-        "points": null
+        "points": 14.0,
+        "nflOpponent": "DEN"
       },
       {
         "playerId": 4259545,
@@ -182,7 +187,7 @@
         "slot": "RB",
         "nflTeam": "CHI",
         "position": "RB",
-        "points": 5.3,
+        "points": 22.0,
         "nflOpponent": "GB"
       },
       {
@@ -197,7 +202,7 @@
       {
         "playerId": 2577417,
         "name": "Dak Prescott",
-        "slot": "BE",
+        "slot": "QB",
         "nflTeam": "DAL",
         "position": "QB",
         "points": null
@@ -254,7 +259,7 @@
       {
         "playerId": 3116389,
         "name": "Samaje Perine",
-        "slot": "RB",
+        "slot": "BE",
         "nflTeam": "CIN",
         "position": "RB",
         "points": null
@@ -270,7 +275,7 @@
       {
         "playerId": 4038941,
         "name": "Justin Herbert",
-        "slot": "QB",
+        "slot": "BE",
         "nflTeam": "LAC",
         "position": "QB",
         "points": null
@@ -312,7 +317,7 @@
       {
         "playerId": 4596448,
         "name": "Bucky Irving",
-        "slot": "BE",
+        "slot": "IR",
         "nflTeam": "TB",
         "position": "RB",
         "points": null
@@ -331,7 +336,7 @@
         "slot": "FLEX",
         "nflTeam": "CHI",
         "position": "RB",
-        "points": 3.6,
+        "points": 8.3,
         "nflOpponent": "GB"
       },
       {
@@ -357,7 +362,7 @@
         "slot": "TE",
         "nflTeam": "CHI",
         "position": "TE",
-        "points": 4.1,
+        "points": 5.2,
         "nflOpponent": "GB"
       },
       {
@@ -366,7 +371,8 @@
         "slot": "BE",
         "nflTeam": "DEN",
         "position": "QB",
-        "points": null
+        "points": 18.44,
+        "nflOpponent": "BUF"
       },
       {
         "playerId": 4576297,
@@ -374,7 +380,8 @@
         "slot": "BE",
         "nflTeam": "SEA",
         "position": "TE",
-        "points": null
+        "points": 10.3,
+        "nflOpponent": "LAR"
       },
       {
         "playerId": 4879194,
@@ -398,7 +405,8 @@
         "slot": "BE",
         "nflTeam": "LAR",
         "position": "WR",
-        "points": null
+        "points": 13.3,
+        "nflOpponent": "SEA"
       },
       {
         "playerId": 4431353,
@@ -406,6 +414,14 @@
         "slot": "BE",
         "nflTeam": "TEN",
         "position": "WR",
+        "points": null
+      },
+      {
+        "playerId": 4241474,
+        "name": "Brian Robinson Jr.",
+        "slot": "BE",
+        "nflTeam": "ATL",
+        "position": "RB",
         "points": null
       }
     ],
@@ -456,7 +472,7 @@
         "slot": "WR",
         "nflTeam": "GB",
         "position": "WR",
-        "points": 5.8,
+        "points": 10.06,
         "nflOpponent": "CHI"
       },
       {
@@ -473,7 +489,8 @@
         "slot": "BE",
         "nflTeam": "BUF",
         "position": "WR",
-        "points": null
+        "points": 23.3,
+        "nflOpponent": "DEN"
       },
       {
         "playerId": 4426385,
@@ -481,7 +498,8 @@
         "slot": "BE",
         "nflTeam": "SEA",
         "position": "RB",
-        "points": null
+        "points": 0.0,
+        "nflOpponent": "LAR"
       },
       {
         "playerId": 4697745,
@@ -579,7 +597,7 @@
         "slot": "FLEX",
         "nflTeam": "CHI",
         "position": "WR",
-        "points": 7.1,
+        "points": 9.6,
         "nflOpponent": "GB"
       },
       {
@@ -604,7 +622,7 @@
         "slot": "WR",
         "nflTeam": "GB",
         "position": "WR",
-        "points": 13.8,
+        "points": 16.5,
         "nflOpponent": "CHI"
       },
       {
@@ -621,7 +639,8 @@
         "slot": "BE",
         "nflTeam": "BUF",
         "position": "TE",
-        "points": null
+        "points": 18.1,
+        "nflOpponent": "DEN"
       },
       {
         "playerId": 4832800,
@@ -703,7 +722,8 @@
         "slot": "RB",
         "nflTeam": "LAR",
         "position": "RB",
-        "points": null
+        "points": 10.6,
+        "nflOpponent": "SEA"
       },
       {
         "playerId": 4429615,
@@ -719,7 +739,7 @@
         "slot": "WR",
         "nflTeam": "CHI",
         "position": "WR",
-        "points": 0.0,
+        "points": 5.2,
         "nflOpponent": "GB"
       },
       {
@@ -744,7 +764,8 @@
         "slot": "D/ST",
         "nflTeam": "SEA",
         "position": "D/ST",
-        "points": null
+        "points": 9.0,
+        "nflOpponent": "LAR"
       },
       {
         "playerId": 4686361,
@@ -801,7 +822,8 @@
         "slot": "BE",
         "nflTeam": "SEA",
         "position": "RB",
-        "points": null
+        "points": 13.9,
+        "nflOpponent": "LAR"
       },
       {
         "playerId": 4601080,
@@ -891,7 +913,7 @@
         "slot": "QB",
         "nflTeam": "GB",
         "position": "QB",
-        "points": 7.6,
+        "points": 15.2,
         "nflOpponent": "CHI"
       },
       {
@@ -916,7 +938,8 @@
         "slot": "D/ST",
         "nflTeam": "BUF",
         "position": "D/ST",
-        "points": null
+        "points": 1.0,
+        "nflOpponent": "DEN"
       },
       {
         "playerId": 4686422,
@@ -976,7 +999,8 @@
         "slot": "WR",
         "nflTeam": "DEN",
         "position": "WR",
-        "points": null
+        "points": 9.9,
+        "nflOpponent": "BUF"
       },
       {
         "playerId": 4432620,
@@ -1000,7 +1024,8 @@
         "slot": "RB",
         "nflTeam": "LAR",
         "position": "RB",
-        "points": null
+        "points": 15.5,
+        "nflOpponent": "SEA"
       },
       {
         "playerId": 4360569,
@@ -1024,7 +1049,8 @@
         "slot": "RB",
         "nflTeam": "DEN",
         "position": "RB",
-        "points": null
+        "points": 8.2,
+        "nflOpponent": "BUF"
       },
       {
         "playerId": 4870795,
@@ -1172,7 +1198,8 @@
         "slot": "D/ST",
         "nflTeam": "LAR",
         "position": "D/ST",
-        "points": null
+        "points": 1.0,
+        "nflOpponent": "SEA"
       },
       {
         "playerId": 5081397,
@@ -1222,7 +1249,8 @@
         "slot": "RB",
         "nflTeam": "BUF",
         "position": "RB",
-        "points": null
+        "points": 13.6,
+        "nflOpponent": "DEN"
       },
       {
         "playerId": 4241478,
@@ -1255,7 +1283,8 @@
         "slot": "BE",
         "nflTeam": "LAR",
         "position": "QB",
-        "points": null
+        "points": 3.64,
+        "nflOpponent": "SEA"
       },
       {
         "playerId": 4568490,
@@ -1263,7 +1292,8 @@
         "slot": "RB",
         "nflTeam": "DEN",
         "position": "RB",
-        "points": null
+        "points": 13.2,
+        "nflOpponent": "BUF"
       },
       {
         "playerId": 3126486,
@@ -1303,7 +1333,8 @@
         "slot": "D/ST",
         "nflTeam": "DEN",
         "position": "D/ST",
-        "points": null
+        "points": 7.0,
+        "nflOpponent": "BUF"
       },
       {
         "playerId": 4568263,
@@ -1372,7 +1403,8 @@
         "slot": "QB",
         "nflTeam": "BUF",
         "position": "QB",
-        "points": null
+        "points": 26.14,
+        "nflOpponent": "DEN"
       },
       {
         "playerId": 4239993,
@@ -1396,7 +1428,7 @@
         "slot": "BE",
         "nflTeam": "CHI",
         "position": "QB",
-        "points": 5.06,
+        "points": 7.4,
         "nflOpponent": "GB"
       },
       {
@@ -1446,7 +1478,8 @@
         "slot": "K",
         "nflTeam": "DEN",
         "position": "K",
-        "points": null
+        "points": 13.0,
+        "nflOpponent": "BUF"
       },
       {
         "playerId": -16005,
@@ -1536,7 +1569,7 @@
         "slot": "RB",
         "nflTeam": "GB",
         "position": "RB",
-        "points": 2.1,
+        "points": 5.6,
         "nflOpponent": "CHI"
       },
       {
@@ -1594,7 +1627,8 @@
         "slot": "K",
         "nflTeam": "BUF",
         "position": "K",
-        "points": null
+        "points": 6.0,
+        "nflOpponent": "DEN"
       },
       {
         "playerId": 4430968,
@@ -1610,7 +1644,8 @@
         "slot": "BE",
         "nflTeam": "SEA",
         "position": "QB",
-        "points": null
+        "points": 0.0,
+        "nflOpponent": "LAR"
       },
       {
         "playerId": 4373626,

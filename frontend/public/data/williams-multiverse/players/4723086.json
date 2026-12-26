@@ -22,7 +22,7 @@
       "team": "CHI"
     }
   },
-  "metadataGeneratedAt": "2026-12-25T19:30:55.461210+00:00",
+  "metadataGeneratedAt": "2026-12-26T13:26:46.125353+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -43,24 +43,24 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 14,
-        "points": 94.7,
-        "average": 6.76,
+        "weeks": 15,
+        "points": 99.9,
+        "average": 6.66,
         "high": {
           "season": 2026,
           "week": 7,
           "points": 19.9
         },
-        "starts": 8,
-        "starterPoints": 60.6
+        "starts": 9,
+        "starterPoints": 65.8
       },
       "seasonStats": {
         "gp": 8,
         "points": 60.6,
         "fppg": 7.58,
         "nflStats": {
-          "receptions": 41.0,
-          "recYards": 397.0,
+          "receptions": 44.0,
+          "recYards": 419.0,
           "recTD": 3.0
         },
         "participationComplete": true,
@@ -703,8 +703,8 @@
             "rushAttempts": 0,
             "rushYards": 0,
             "rushTD": 0,
-            "receptions": 2.0,
-            "recYards": 21.0,
+            "receptions": 3.0,
+            "recYards": 22.0,
             "recTD": 0,
             "fgMade": 0,
             "fgAttempts": 0,
@@ -718,8 +718,8 @@
           "season": 2026,
           "week": 16,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": 4.1,
+          "status": "final",
+          "points": 5.2,
           "nflTeam": "CHI",
           "nflOpponent": "GB",
           "rosters": [
@@ -730,7 +730,7 @@
                 "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
               },
               "slot": "TE",
-              "points": 4.1,
+              "points": 5.2,
               "nflTeam": "CHI",
               "nflOpponent": "GB"
             }
@@ -1552,15 +1552,15 @@
     }
   ],
   "career": {
-    "weeks": 31,
-    "points": 259.8,
-    "average": 8.38,
+    "weeks": 32,
+    "points": 265.0,
+    "average": 8.28,
     "high": {
       "season": 2025,
       "week": 9,
       "points": 29.8
     },
-    "starts": 8,
-    "starterPoints": 60.6
+    "starts": 9,
+    "starterPoints": 65.8
   }
 }

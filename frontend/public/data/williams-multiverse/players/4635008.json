@@ -22,7 +22,7 @@
       "team": "BUF"
     }
   },
-  "metadataGeneratedAt": "2026-12-25T19:30:55.461210+00:00",
+  "metadataGeneratedAt": "2026-12-26T13:26:46.125353+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -47,9 +47,9 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 14,
-        "points": 91.0,
-        "average": 6.5,
+        "weeks": 15,
+        "points": 93.2,
+        "average": 6.21,
         "high": {
           "season": 2026,
           "week": 4,
@@ -63,8 +63,8 @@
         "points": 0,
         "fppg": null,
         "nflStats": {
-          "receptions": 30.0,
-          "recYards": 370.0,
+          "receptions": 31.0,
+          "recYards": 382.0,
           "recTD": 4.0,
           "rushYards": 0
         },
@@ -591,13 +591,32 @@
           "rosters": []
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 1.0,
+            "recYards": 12.0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 16,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "status": "final",
+          "points": 2.2,
           "nflTeam": "BUF",
           "nflOpponent": "DEN",
           "rosters": []
@@ -2382,9 +2401,9 @@
     }
   ],
   "career": {
-    "weeks": 48,
-    "points": 304.9,
-    "average": 6.35,
+    "weeks": 49,
+    "points": 307.1,
+    "average": 6.27,
     "high": {
       "season": 2025,
       "week": 1,

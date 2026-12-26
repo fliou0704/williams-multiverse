@@ -22,7 +22,7 @@
       "team": "DEN"
     }
   },
-  "metadataGeneratedAt": "2026-12-25T19:30:55.461210+00:00",
+  "metadataGeneratedAt": "2026-12-26T13:26:46.125353+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -51,9 +51,9 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 14,
-        "points": 204.38,
-        "average": 14.6,
+        "weeks": 15,
+        "points": 222.82,
+        "average": 14.85,
         "high": {
           "season": 2026,
           "week": 7,
@@ -67,8 +67,8 @@
         "points": 27.2,
         "fppg": 13.6,
         "nflStats": {
-          "passYards": 3022.0,
-          "passTD": 19.0,
+          "passYards": 3333.0,
+          "passTD": 20.0,
           "interceptions": 10.0,
           "rushYards": 135.0,
           "rushTD": 2.0
@@ -692,13 +692,32 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 46.0,
+            "passYards": 311.0,
+            "passTD": 1.0,
+            "interceptions": 0,
+            "rushAttempts": 1.0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 16,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "status": "final",
+          "points": 18.44,
           "nflTeam": "DEN",
           "nflOpponent": "BUF",
           "rosters": [
@@ -709,9 +728,9 @@
                 "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
               },
               "slot": "BE",
-              "points": null,
+              "points": 18.44,
               "nflTeam": "DEN",
-              "nflOpponent": null
+              "nflOpponent": "BUF"
             }
           ]
         },
@@ -2427,9 +2446,9 @@
     }
   ],
   "career": {
-    "weeks": 48,
-    "points": 826.42,
-    "average": 17.22,
+    "weeks": 49,
+    "points": 844.86,
+    "average": 17.24,
     "high": {
       "season": 2025,
       "week": 7,

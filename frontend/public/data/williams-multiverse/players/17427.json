@@ -22,7 +22,7 @@
       "team": null
     }
   },
-  "metadataGeneratedAt": "2026-12-25T19:30:55.461210+00:00",
+  "metadataGeneratedAt": "2026-12-26T13:26:46.125353+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -43,9 +43,9 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 14,
-        "points": 121.0,
-        "average": 8.64,
+        "weeks": 15,
+        "points": 124.0,
+        "average": 8.27,
         "high": {
           "season": 2026,
           "week": 7,
@@ -61,7 +61,7 @@
         "nflStats": {
           "fgMade": 23.0,
           "fgAttempts": 29.0,
-          "extraPoints": 42.0
+          "extraPoints": 45.0
         },
         "participationComplete": true,
         "scope": "Fantasy totals: completed active-slot starts; NFL stats: full regular season"
@@ -564,7 +564,7 @@
             "recTD": 0,
             "fgMade": 0,
             "fgAttempts": 0,
-            "extraPoints": 1.0,
+            "extraPoints": 3.0,
             "sacks": 0,
             "defInterceptions": 0,
             "fumbleRecoveries": 0,
@@ -574,8 +574,8 @@
           "season": 2026,
           "week": 16,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": 1.0,
+          "status": "final",
+          "points": 3.0,
           "nflTeam": "CHI",
           "nflOpponent": "GB",
           "rosters": []
@@ -2175,9 +2175,9 @@
     }
   ],
   "career": {
-    "weeks": 48,
-    "points": 353.0,
-    "average": 7.35,
+    "weeks": 49,
+    "points": 356.0,
+    "average": 7.27,
     "high": {
       "season": 2025,
       "week": 4,
