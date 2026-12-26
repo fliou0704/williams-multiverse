@@ -1,13 +1,15 @@
 {
   "schemaVersion": 1,
-  "lastSuccessfulEspnFetchAt": "2026-12-26T13:26:52.434514+00:00",
+  "mode": "live",
+  "baseGenerationId": "518076516e104f94e86d2ec9cdefe1d0b0139c4a3b764bd6ad904025d63a253f",
+  "lastSuccessfulEspnFetchAt": "2026-12-26T22:03:57.700963+00:00",
   "season": 2026,
   "latestMatchupPeriod": 16,
   "lastCompletedWeek": 15,
-  "generationId": "518076516e104f94e86d2ec9cdefe1d0b0139c4a3b764bd6ad904025d63a253f",
+  "generationId": "cb530d890671dec110360cd806a9f799ea5466246eb20e39768c331aacc86dbd",
   "producedChanges": true,
-  "sourceRevision": "9a355bf26feeff6eda4882b165d4a16d0dedcffe",
-  "runId": "51954182799",
+  "sourceRevision": "e459cd0c34278e2e63fd06bad199aa203b4ce135",
+  "runId": "52015288494",
   "dataHashes": {
     "site.json": "fd23389a17a3ece39e0439d32b1b0da70d73052abaa07edaa60ad01adf824a86",
     "williams-multiverse/2024/activity.json": "6d78f552bc15ce63195fd011d09dbb4ad3810873b61063bc96cef17742a9c4e0",
@@ -568,7 +570,8 @@
     "williams-multiverse/players-index.json": "8d7152bb974dc3f447a13f54762c3ee6b09f8d6d7bca014548dd3e5b4fc05807",
     "williams-multiverse/players.json": "816cbebf772c4e2a45c27500c118c8d4d9e616fe30067d3939614b7b45f08029",
     "williams-multiverse/record-book.json": "1c7a689b48bd9168645740fe66aac35641aaf6024f7f3e1109bad2544d43b2a1",
-    "williams-multiverse/team-logos.json": "8139ece0ef875577f716f74ece565a20db740110ff2fa129d2a5fcf8ea88b487"
+    "williams-multiverse/team-logos.json": "8139ece0ef875577f716f74ece565a20db740110ff2fa129d2a5fcf8ea88b487",
+    "williams-multiverse/live.json": "b3d6165a0f3f7e66644f4df2f4ef7b3d78219185e59d859cbd1fa46ddff9b081"
   },
   "assetHashes": {
     "williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp": "058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404",
@@ -589,5 +592,5 @@
     "williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg": "f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003",
     "williams-multiverse/team-logos/ff5bc13f2cd80a1a738fe3c4be4b9611967a0f556300460c1f44ffa34a7fc6bb.svg": "ff5bc13f2cd80a1a738fe3c4be4b9611967a0f556300460c1f44ffa34a7fc6bb"
   },
-  "mode": "full"
+  "liveContentHash": "950bf36713be46c69e93e1bf5986776dd6e901e081b8364690f99f4926bf6cce"
 }
