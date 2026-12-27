@@ -22,7 +22,7 @@
       "team": "MIN"
     }
   },
-  "metadataGeneratedAt": "2026-12-26T13:26:46.125353+00:00",
+  "metadataGeneratedAt": "2026-12-27T14:51:30.254070+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -47,9 +47,9 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 14,
-        "points": 159.9,
-        "average": 11.42,
+        "weeks": 15,
+        "points": 161.6,
+        "average": 10.77,
         "high": {
           "season": 2026,
           "week": 2,
@@ -63,8 +63,8 @@
         "points": 86.5,
         "fppg": 10.81,
         "nflStats": {
-          "receptions": 59.0,
-          "recYards": 649.0,
+          "receptions": 60.0,
+          "recYards": 656.0,
           "recTD": 6.0,
           "rushYards": 0
         },
@@ -699,13 +699,32 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 1.0,
+            "recYards": 7.0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 16,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "status": "final",
+          "points": 1.7,
           "nflTeam": "WSH",
           "nflOpponent": "MIN",
           "rosters": [
@@ -716,9 +735,9 @@
                 "logo": "data/williams-multiverse/team-logos/61db5face7900d10a3ba4caffee75eb090ae36309720142fe58329ceab68599d.svg"
               },
               "slot": "BE",
-              "points": null,
+              "points": 1.7,
               "nflTeam": "WSH",
-              "nflOpponent": null
+              "nflOpponent": "MIN"
             }
           ]
         },
@@ -2421,9 +2440,9 @@
     }
   ],
   "career": {
-    "weeks": 48,
-    "points": 492.12,
-    "average": 10.25,
+    "weeks": 49,
+    "points": 493.82,
+    "average": 10.08,
     "high": {
       "season": 2025,
       "week": 5,

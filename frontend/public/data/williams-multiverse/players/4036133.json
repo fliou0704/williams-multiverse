@@ -22,7 +22,7 @@
       "team": "DET"
     }
   },
-  "metadataGeneratedAt": "2026-12-26T13:26:46.125353+00:00",
+  "metadataGeneratedAt": "2026-12-27T14:51:30.254070+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -43,24 +43,24 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 14,
-        "points": 151.4,
-        "average": 10.81,
+        "weeks": 15,
+        "points": 160.8,
+        "average": 10.72,
         "high": {
           "season": 2026,
           "week": 4,
           "points": 24.9
         },
-        "starts": 8,
-        "starterPoints": 90.4
+        "starts": 9,
+        "starterPoints": 99.8
       },
       "seasonStats": {
         "gp": 8,
         "points": 90.4,
         "fppg": 11.3,
         "nflStats": {
-          "receptions": 61.0,
-          "recYards": 604.0,
+          "receptions": 67.0,
+          "recYards": 658.0,
           "recTD": 5.0
         },
         "participationComplete": true,
@@ -694,13 +694,32 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 6.0,
+            "recYards": 54.0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 16,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "status": "final",
+          "points": 9.4,
           "nflTeam": "MIN",
           "nflOpponent": "WSH",
           "rosters": [
@@ -711,9 +730,9 @@
                 "logo": "data/williams-multiverse/team-logos/372fb2c8406c3a4d2aab0263b58f6290fbe2aa569fc754db92526fd7d5a5ba01.webp"
               },
               "slot": "TE",
-              "points": null,
+              "points": 9.4,
               "nflTeam": "MIN",
-              "nflOpponent": null
+              "nflOpponent": "WSH"
             }
           ]
         },
@@ -2474,15 +2493,15 @@
     }
   ],
   "career": {
-    "weeks": 48,
-    "points": 350.7,
-    "average": 7.31,
+    "weeks": 49,
+    "points": 360.1,
+    "average": 7.35,
     "high": {
       "season": 2026,
       "week": 4,
       "points": 24.9
     },
-    "starts": 24,
-    "starterPoints": 225.2
+    "starts": 25,
+    "starterPoints": 234.6
   }
 }
