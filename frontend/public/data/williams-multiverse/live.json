@@ -8,8 +8,8 @@
       "week": 16,
       "homeTeamId": 2,
       "awayTeamId": 6,
-      "homeScore": 43.44,
-      "awayScore": 11.6,
+      "homeScore": 50.74,
+      "awayScore": 25.6,
       "status": "live",
       "winnerTeamId": null,
       "bracket": "consolation",
@@ -22,8 +22,8 @@
       "week": 16,
       "homeTeamId": 4,
       "awayTeamId": 5,
-      "homeScore": 26.1,
-      "awayScore": 28.46,
+      "homeScore": 38.4,
+      "awayScore": 41.22,
       "status": "live",
       "winnerTeamId": null,
       "bracket": "placement",
@@ -36,7 +36,7 @@
       "week": 16,
       "homeTeamId": 7,
       "awayTeamId": 11,
-      "homeScore": 62.3,
+      "homeScore": 63.3,
       "awayScore": 64.6,
       "status": "live",
       "winnerTeamId": null,
@@ -50,7 +50,7 @@
       "week": 16,
       "homeTeamId": 8,
       "awayTeamId": 3,
-      "homeScore": 10.88,
+      "homeScore": 26.48,
       "awayScore": 41.2,
       "status": "live",
       "winnerTeamId": null,
@@ -65,7 +65,7 @@
       "homeTeamId": 10,
       "awayTeamId": 9,
       "homeScore": 27.56,
-      "awayScore": 18.16,
+      "awayScore": 23.56,
       "status": "live",
       "winnerTeamId": null,
       "bracket": "championship",
@@ -210,7 +210,7 @@
           "position": "K",
           "nflTeam": "MIN",
           "injuryStatus": "ACTIVE",
-          "points": 0.0
+          "points": 1.0
         },
         {
           "playerId": 4569173,
@@ -284,7 +284,7 @@
           "position": "RB",
           "nflTeam": "CIN",
           "injuryStatus": "ACTIVE",
-          "points": 11.8
+          "points": 31.6
         },
         {
           "playerId": 3915416,
@@ -585,7 +585,7 @@
           "position": "RB",
           "nflTeam": "IND",
           "injuryStatus": "ACTIVE",
-          "points": 8.1
+          "points": 13.5
         },
         {
           "playerId": 4248528,
@@ -713,7 +713,7 @@
           "position": "D/ST",
           "nflTeam": "MIN",
           "injuryStatus": null,
-          "points": 0.0
+          "points": 10.0
         },
         {
           "playerId": 3042519,
@@ -722,7 +722,7 @@
           "position": "RB",
           "nflTeam": "MIN",
           "injuryStatus": "ACTIVE",
-          "points": 0.0
+          "points": 5.3
         },
         {
           "playerId": 3043078,
@@ -767,7 +767,7 @@
           "position": "WR",
           "nflTeam": "MIN",
           "injuryStatus": "ACTIVE",
-          "points": 0.0
+          "points": 2.3
         },
         {
           "playerId": 4385690,
@@ -803,7 +803,7 @@
           "position": "TE",
           "nflTeam": "IND",
           "injuryStatus": "ACTIVE",
-          "points": 3.7
+          "points": 21.3
         },
         {
           "playerId": 4433970,
@@ -895,7 +895,7 @@
           "position": "QB",
           "nflTeam": "IND",
           "injuryStatus": "ACTIVE",
-          "points": 3.66
+          "points": 16.42
         },
         {
           "playerId": 4429615,
@@ -1187,7 +1187,7 @@
           "position": "RB",
           "nflTeam": "MIN",
           "injuryStatus": "ACTIVE",
-          "points": 0.0
+          "points": 2.9
         },
         {
           "playerId": 4361411,
@@ -1324,7 +1324,7 @@
           "position": "QB",
           "nflTeam": "MIN",
           "injuryStatus": "ACTIVE",
-          "points": 0.0
+          "points": 7.38
         },
         {
           "playerId": 2971573,
@@ -1342,7 +1342,7 @@
           "position": "QB",
           "nflTeam": "CIN",
           "injuryStatus": "ACTIVE",
-          "points": 5.88
+          "points": 21.48
         },
         {
           "playerId": 4243331,
@@ -1670,7 +1670,7 @@
           "position": "WR",
           "nflTeam": "CIN",
           "injuryStatus": "ACTIVE",
-          "points": 0.0
+          "points": 7.3
         },
         {
           "playerId": 4258173,
@@ -1825,7 +1825,7 @@
           "position": "WR",
           "nflTeam": "CIN",
           "injuryStatus": "ACTIVE",
-          "points": 0.0
+          "points": 14.0
         },
         {
           "playerId": 4373626,
@@ -1914,6 +1914,6 @@
     "williams-multiverse/2026/home.json": "12f139f291bcd37a1f6ad1005fdfeb8dd5489f77423ee464491e8d204eb17608",
     "williams-multiverse/2026/teams.json": "26bd911ef7a9257b86c1754326dd33b8a54895a95c1447b64d6f1c673b947143"
   },
-  "snapshotId": "b000988f3fdc1f77a6058de74ca3c3012ba5c0c73c8da3f501634e1c4b35d036",
-  "fetchedAt": "2026-12-26T22:03:57.700963+00:00"
+  "snapshotId": "53519a1c11fb87b47980f47d4e1eccc18c22273a0ad46fd389428cfa8e3fbd58",
+  "fetchedAt": "2026-12-27T01:24:05.301177+00:00"
 }
