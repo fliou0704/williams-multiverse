@@ -8,7 +8,7 @@
       "week": 16,
       "homeTeamId": 2,
       "awayTeamId": 6,
-      "homeScore": 72.44,
+      "homeScore": 77.24,
       "awayScore": 73.92,
       "status": "live",
       "winnerTeamId": null,
@@ -23,7 +23,7 @@
       "homeTeamId": 4,
       "awayTeamId": 5,
       "homeScore": 92.5,
-      "awayScore": 77.12,
+      "awayScore": 92.12,
       "status": "live",
       "winnerTeamId": null,
       "bracket": "placement",
@@ -36,8 +36,8 @@
       "week": 16,
       "homeTeamId": 7,
       "awayTeamId": 11,
-      "homeScore": 130.04,
-      "awayScore": 122.46,
+      "homeScore": 134.74,
+      "awayScore": 136.18,
       "status": "live",
       "winnerTeamId": null,
       "bracket": "championship",
@@ -64,7 +64,7 @@
       "week": 16,
       "homeTeamId": 10,
       "awayTeamId": 9,
-      "homeScore": 103.56,
+      "homeScore": 105.56,
       "awayScore": 85.4,
       "status": "live",
       "winnerTeamId": null,
@@ -78,8 +78,8 @@
       "week": 16,
       "homeTeamId": 12,
       "awayTeamId": 1,
-      "homeScore": 83.2,
-      "awayScore": 50.08,
+      "homeScore": 103.4,
+      "awayScore": 52.24,
       "status": "live",
       "winnerTeamId": null,
       "bracket": "consolation",
@@ -147,7 +147,7 @@
           "position": "WR",
           "nflTeam": "JAX",
           "injuryStatus": "ACTIVE",
-          "points": 14.1
+          "points": 15.6
         },
         {
           "playerId": 4361579,
@@ -156,7 +156,7 @@
           "position": "RB",
           "nflTeam": "DAL",
           "injuryStatus": "ACTIVE",
-          "points": 1.2
+          "points": 5.9
         },
         {
           "playerId": 4429059,
@@ -275,7 +275,7 @@
           "position": "QB",
           "nflTeam": "DAL",
           "injuryStatus": "ACTIVE",
-          "points": 6.16
+          "points": 19.88
         },
         {
           "playerId": 3116389,
@@ -364,7 +364,7 @@
           "slot": "BE",
           "position": "WR",
           "nflTeam": "JAX",
-          "injuryStatus": "ACTIVE",
+          "injuryStatus": "QUESTIONABLE",
           "points": 3.5
         },
         {
@@ -412,7 +412,7 @@
           "position": "K",
           "nflTeam": "DAL",
           "injuryStatus": "ACTIVE",
-          "points": 6.0
+          "points": 8.0
         },
         {
           "playerId": 4239996,
@@ -876,8 +876,8 @@
           "slot": "FLEX",
           "position": "WR",
           "nflTeam": "DAL",
-          "injuryStatus": "ACTIVE",
-          "points": 7.2
+          "injuryStatus": "QUESTIONABLE",
+          "points": 11.2
         },
         {
           "playerId": 4360698,
@@ -967,7 +967,7 @@
           "position": "K",
           "nflTeam": "JAX",
           "injuryStatus": "ACTIVE",
-          "points": 7.0
+          "points": 18.0
         },
         {
           "playerId": 4696044,
@@ -1086,7 +1086,7 @@
           "position": "WR",
           "nflTeam": "DAL",
           "injuryStatus": "ACTIVE",
-          "points": 13.0
+          "points": 31.3
         },
         {
           "playerId": 4429205,
@@ -1140,7 +1140,7 @@
           "position": "RB",
           "nflTeam": "JAX",
           "injuryStatus": "ACTIVE",
-          "points": 9.6
+          "points": 11.5
         }
       ],
       "1": [
@@ -1151,7 +1151,7 @@
           "position": "D/ST",
           "nflTeam": "JAX",
           "injuryStatus": null,
-          "points": 9.0
+          "points": 5.0
         },
         {
           "playerId": 3929630,
@@ -1169,7 +1169,7 @@
           "position": "QB",
           "nflTeam": "JAX",
           "injuryStatus": "ACTIVE",
-          "points": 7.48
+          "points": 13.64
         },
         {
           "playerId": 4360438,
@@ -1697,7 +1697,7 @@
           "position": "TE",
           "nflTeam": "JAX",
           "injuryStatus": "ACTIVE",
-          "points": 2.7
+          "points": 7.5
         },
         {
           "playerId": 4431611,
@@ -1914,6 +1914,6 @@
     "williams-multiverse/2026/home.json": "21181685bedd4bb939dc0a5696a1c02e457189575db736e3a324e5a0037d5107",
     "williams-multiverse/2026/teams.json": "9889444809c17bc0997f3a48bba3353806c67abbde201abc6dc5d93869796f09"
   },
-  "snapshotId": "f01e31442d126bf12edd78a63b867028a83088160b1a6a9ea8a42d915bc07dbf",
-  "fetchedAt": "2026-12-28T02:46:33.027773+00:00"
+  "snapshotId": "77d36864b83981004d3d8988861a0a595e4857f350855eb35bcf3ddf49911ea4",
+  "fetchedAt": "2026-12-28T10:28:17.333561+00:00"
 }
