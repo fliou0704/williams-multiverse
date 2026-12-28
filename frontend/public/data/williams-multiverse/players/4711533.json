@@ -22,7 +22,7 @@
       "team": "MIA"
     }
   },
-  "metadataGeneratedAt": "2026-12-27T14:51:30.254070+00:00",
+  "metadataGeneratedAt": "2026-12-28T21:05:13.536069+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -55,9 +55,9 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 14,
-        "points": 127.7,
-        "average": 9.12,
+        "weeks": 15,
+        "points": 143.5,
+        "average": 9.57,
         "high": {
           "season": 2026,
           "week": 12,
@@ -71,11 +71,11 @@
         "points": 79.7,
         "fppg": 11.39,
         "nflStats": {
-          "rushAttempts": 161.0,
-          "rushYards": 705.0,
-          "rushTD": 4.0,
-          "receptions": 22.0,
-          "recYards": 112.0,
+          "rushAttempts": 177.0,
+          "rushYards": 767.0,
+          "rushTD": 5.0,
+          "receptions": 25.0,
+          "recYards": 118.0,
           "recTD": 0
         },
         "participationComplete": true,
@@ -673,13 +673,32 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 16.0,
+            "rushYards": 62.0,
+            "rushTD": 1.0,
+            "receptions": 3.0,
+            "recYards": 6.0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 16,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "status": "final",
+          "points": 15.8,
           "nflTeam": "MIA",
           "nflOpponent": "LAC",
           "rosters": [
@@ -690,9 +709,9 @@
                 "logo": "data/williams-multiverse/team-logos/61db5face7900d10a3ba4caffee75eb090ae36309720142fe58329ceab68599d.svg"
               },
               "slot": "BE",
-              "points": null,
+              "points": 15.8,
               "nflTeam": "MIA",
-              "nflOpponent": null
+              "nflOpponent": "LAC"
             }
           ]
         },
@@ -782,9 +801,9 @@
     }
   ],
   "career": {
-    "weeks": 14,
-    "points": 127.7,
-    "average": 9.12,
+    "weeks": 15,
+    "points": 143.5,
+    "average": 9.57,
     "high": {
       "season": 2026,
       "week": 12,

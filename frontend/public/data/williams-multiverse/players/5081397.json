@@ -22,7 +22,7 @@
       "team": "CLE"
     }
   },
-  "metadataGeneratedAt": "2026-12-27T14:51:30.254070+00:00",
+  "metadataGeneratedAt": "2026-12-28T21:05:13.536069+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -55,9 +55,9 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 14,
-        "points": 79.6,
-        "average": 5.69,
+        "weeks": 15,
+        "points": 88.2,
+        "average": 5.88,
         "high": {
           "season": 2026,
           "week": 14,
@@ -71,11 +71,11 @@
         "points": 34.0,
         "fppg": 11.33,
         "nflStats": {
-          "rushAttempts": 45.0,
-          "rushYards": 208.0,
+          "rushAttempts": 53.0,
+          "rushYards": 236.0,
           "rushTD": 1.0,
-          "receptions": 28.0,
-          "recYards": 248.0,
+          "receptions": 32.0,
+          "recYards": 266.0,
           "recTD": 0
         },
         "participationComplete": true,
@@ -661,13 +661,32 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 8.0,
+            "rushYards": 28.0,
+            "rushTD": 0,
+            "receptions": 4.0,
+            "recYards": 18.0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 16,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "status": "final",
+          "points": 8.6,
           "nflTeam": "CLE",
           "nflOpponent": "BAL",
           "rosters": [
@@ -678,9 +697,9 @@
                 "logo": "data/williams-multiverse/team-logos/1cbaaaca78c7625d50568b8f8abbec7a27cf8ad18215fdc6ae030a90b69450be.webp"
               },
               "slot": "BE",
-              "points": null,
+              "points": 8.6,
               "nflTeam": "CLE",
-              "nflOpponent": null
+              "nflOpponent": "BAL"
             }
           ]
         },
@@ -1520,9 +1539,9 @@
     }
   ],
   "career": {
-    "weeks": 31,
-    "points": 167.2,
-    "average": 5.39,
+    "weeks": 32,
+    "points": 175.8,
+    "average": 5.49,
     "high": {
       "season": 2025,
       "week": 1,

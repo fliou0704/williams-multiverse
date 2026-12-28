@@ -22,7 +22,7 @@
       "team": "ATL"
     }
   },
-  "metadataGeneratedAt": "2026-12-27T14:51:30.254070+00:00",
+  "metadataGeneratedAt": "2026-12-28T21:05:13.536069+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -47,9 +47,9 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 14,
-        "points": 37.0,
-        "average": 2.64,
+        "weeks": 15,
+        "points": 53.1,
+        "average": 3.54,
         "high": {
           "season": 2026,
           "week": 11,
@@ -63,8 +63,8 @@
         "points": 0,
         "fppg": null,
         "nflStats": {
-          "receptions": 13.0,
-          "recYards": 180.0,
+          "receptions": 19.0,
+          "recYards": 281.0,
           "recTD": 1.0,
           "rushYards": 0
         },
@@ -519,13 +519,32 @@
           "rosters": []
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 6.0,
+            "recYards": 101.0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 16,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "status": "final",
+          "points": 16.1,
           "nflTeam": "TEN",
           "nflOpponent": "LV",
           "rosters": []
@@ -2207,9 +2226,9 @@
     }
   ],
   "career": {
-    "weeks": 48,
-    "points": 283.5,
-    "average": 5.91,
+    "weeks": 49,
+    "points": 299.6,
+    "average": 6.11,
     "high": {
       "season": 2024,
       "week": 10,

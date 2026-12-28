@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "season": 2026,
-  "generatedAt": "2026-12-27T14:51:23.848718+00:00",
+  "generatedAt": "2026-12-28T21:05:04.986241+00:00",
   "coverage": {
     "complete": false,
     "status": "likely_complete",
@@ -56,26 +56,26 @@
     "failedPeriods": [],
     "sourceSweepCompleted": true,
     "playerUniverseSweepCompleted": true,
-    "playerUniverseReturnedCount": 1069,
+    "playerUniverseReturnedCount": 1071,
     "knownPlayerCoverageCompleted": true,
-    "requestedPlayerCount": 294,
-    "returnedPlayerCount": 1069,
+    "requestedPlayerCount": 295,
+    "returnedPlayerCount": 1071,
     "missingPlayerCount": 0,
     "failedCardPlayerCount": 0,
     "unknownPlayerNames": 0,
-    "sourceEventCount": 931,
+    "sourceEventCount": 935,
     "sourceUniqueCounts": {
-      "period": 931,
-      "playercard": 400
+      "period": 935,
+      "playercard": 403
     },
-    "sourceAppearances": 1528,
-    "repeatedSourceIdAppearancesMerged": 597,
-    "overlappingSourceIds": 400,
+    "sourceAppearances": 1544,
+    "repeatedSourceIdAppearancesMerged": 609,
+    "overlappingSourceIds": 403,
     "playercardOnlyExecutedCounts": {},
     "executedPayloadConflictCount": 0,
     "excludedSourceCounts": {
       "FUTURE_ROSTER:EXECUTED": 56,
-      "ROSTER:EXECUTED": 452,
+      "ROSTER:EXECUTED": 453,
       "TRADE_DECLINE:EXECUTED": 1,
       "TRADE_PROPOSAL:CANCELED": 4,
       "TRADE_PROPOSAL:PENDING": 4,
@@ -83,9 +83,9 @@
       "WAIVER:FAILED_INVALIDPLAYERSOURCE": 6,
       "WAIVER:PENDING": 6
     },
-    "executedMovementCount": 400,
+    "executedMovementCount": 403,
     "firstTimestamp": "2026-09-03T00:20:49.522000+00:00",
-    "lastTimestamp": "2026-12-26T00:24:43.883000+00:00",
+    "lastTimestamp": "2026-12-28T01:06:16.905000+00:00",
     "usesFaab": false,
     "independentCounters": {
       "available": true,
@@ -245,13 +245,13 @@
         {
           "teamId": 10,
           "source": {
-            "acquisitions": 22,
-            "drops": 21,
+            "acquisitions": 24,
+            "drops": 23,
             "trades": 0
           },
           "observed": {
-            "acquisitions": 22,
-            "drops": 21,
+            "acquisitions": 24,
+            "drops": 23,
             "trades": 0
           },
           "acquisitionPeriodDifferences": []
@@ -301,7 +301,7 @@
     "limitation": "Counts verify quantities, not every historical detail. Historical acquisition counters differ for some boundary-period moves; discrepancies remain explicit. No failed claims, private member IDs, or inferred historical waiver priority are published.",
     "communicationFeed": {
       "status": "returned",
-      "topicCount": 208,
+      "topicCount": 211,
       "usedForExecutedMovements": false
     },
     "draft": {
@@ -325,9 +325,9 @@
     "semanticDuplicateGroups": [],
     "issues": [],
     "ownership": {
-      "arrivalsChecked": 377,
-      "departuresChecked": 180,
-      "reAcquisitionsChecked": 83,
+      "arrivalsChecked": 379,
+      "departuresChecked": 182,
+      "reAcquisitionsChecked": 84,
       "anomalies": [],
       "scope": "Executed movement chain including drafts; internal sanity check, not an independent roster reconstruction."
     },
@@ -10341,6 +10341,80 @@
             }
           ],
           "playersDropped": []
+        }
+      ],
+      "faab": null,
+      "waiverType": null
+    },
+    {
+      "id": "event-13e1076487887c89154a",
+      "season": 2026,
+      "timestamp": "2026-12-28T00:23:26.748000+00:00",
+      "timestampKind": "proposed",
+      "type": "drop",
+      "week": 16,
+      "status": "executed",
+      "teams": [
+        {
+          "teamId": 10,
+          "playersAdded": [],
+          "playersDropped": [
+            {
+              "playerId": 4879194,
+              "name": "Josh Cameron"
+            }
+          ]
+        }
+      ],
+      "faab": null,
+      "waiverType": null
+    },
+    {
+      "id": "event-34160dfaa20b7784d70e",
+      "season": 2026,
+      "timestamp": "2026-12-28T00:59:56.485000+00:00",
+      "timestampKind": "proposed",
+      "type": "free_agent_add",
+      "week": 16,
+      "status": "executed",
+      "teams": [
+        {
+          "teamId": 10,
+          "playersAdded": [
+            {
+              "playerId": 5123663,
+              "name": "Isaac TeSlaa"
+            }
+          ],
+          "playersDropped": []
+        }
+      ],
+      "faab": null,
+      "waiverType": null
+    },
+    {
+      "id": "event-39be074625d5c2dc7644",
+      "season": 2026,
+      "timestamp": "2026-12-28T01:06:16.905000+00:00",
+      "timestampKind": "proposed",
+      "type": "free_agent_add",
+      "week": 16,
+      "status": "executed",
+      "teams": [
+        {
+          "teamId": 10,
+          "playersAdded": [
+            {
+              "playerId": 4682648,
+              "name": "Malachi Fields"
+            }
+          ],
+          "playersDropped": [
+            {
+              "playerId": 5123663,
+              "name": "Isaac TeSlaa"
+            }
+          ]
         }
       ],
       "faab": null,

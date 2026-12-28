@@ -8,7 +8,7 @@
     "nflTeam": "LAC",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lac.png"
   },
-  "metadataGeneratedAt": "2026-12-27T14:51:30.254070+00:00",
+  "metadataGeneratedAt": "2026-12-28T21:05:13.536069+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -37,9 +37,9 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 14,
-        "points": 61.0,
-        "average": 4.36,
+        "weeks": 15,
+        "points": 69.0,
+        "average": 4.6,
         "high": {
           "season": 2026,
           "week": 3,
@@ -53,11 +53,11 @@
         "points": 35.0,
         "fppg": 3.89,
         "nflStats": {
-          "sacks": 27.0,
-          "defInterceptions": 11.0,
+          "sacks": 31.0,
+          "defInterceptions": 13.0,
           "fumbleRecoveries": 8.0,
           "defTD": 2.0,
-          "pointsAllowed": 368.0
+          "pointsAllowed": 388.0
         },
         "participationComplete": true,
         "scope": "Fantasy totals: completed active-slot starts; NFL stats: full regular season"
@@ -630,13 +630,32 @@
           "rosters": []
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 4.0,
+            "defInterceptions": 2.0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 20.0
+          },
           "season": 2026,
           "week": 16,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "status": "final",
+          "points": 8.0,
           "nflTeam": "LAC",
           "nflOpponent": "MIA",
           "rosters": []
@@ -2258,9 +2277,9 @@
     }
   ],
   "career": {
-    "weeks": 48,
-    "points": 297.0,
-    "average": 6.19,
+    "weeks": 49,
+    "points": 305.0,
+    "average": 6.22,
     "high": {
       "season": 2024,
       "week": 9,

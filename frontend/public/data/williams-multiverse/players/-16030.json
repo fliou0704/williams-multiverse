@@ -8,7 +8,7 @@
     "nflTeam": "JAX",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/jax.png"
   },
-  "metadataGeneratedAt": "2026-12-27T14:51:30.254070+00:00",
+  "metadataGeneratedAt": "2026-12-28T21:05:13.536069+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -37,27 +37,27 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 14,
-        "points": 101.0,
-        "average": 7.21,
+        "weeks": 15,
+        "points": 106.0,
+        "average": 7.07,
         "high": {
           "season": 2026,
           "week": 8,
           "points": 21.0
         },
-        "starts": 11,
-        "starterPoints": 83.0
+        "starts": 12,
+        "starterPoints": 88.0
       },
       "seasonStats": {
         "gp": 11,
         "points": 83.0,
         "fppg": 7.55,
         "nflStats": {
-          "sacks": 27.0,
-          "defInterceptions": 15.0,
+          "sacks": 29.0,
+          "defInterceptions": 17.0,
           "fumbleRecoveries": 6.0,
           "defTD": 1.0,
-          "pointsAllowed": 233.0
+          "pointsAllowed": 257.0
         },
         "participationComplete": true,
         "scope": "Fantasy totals: completed active-slot starts; NFL stats: full regular season"
@@ -678,13 +678,32 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 2.0,
+            "defInterceptions": 2.0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 24.0
+          },
           "season": 2026,
           "week": 16,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "status": "final",
+          "points": 5.0,
           "nflTeam": "JAX",
           "nflOpponent": "DAL",
           "rosters": [
@@ -695,9 +714,9 @@
                 "logo": "data/williams-multiverse/team-logos/9ea394434ced53bd31a924b50ee9d861410095ab1dcf973b7a0f311de529fec7.webp"
               },
               "slot": "D/ST",
-              "points": null,
+              "points": 5.0,
               "nflTeam": "JAX",
-              "nflOpponent": null
+              "nflOpponent": "DAL"
             }
           ]
         },
@@ -2322,15 +2341,15 @@
     }
   ],
   "career": {
-    "weeks": 48,
-    "points": 276.0,
-    "average": 5.75,
+    "weeks": 49,
+    "points": 281.0,
+    "average": 5.73,
     "high": {
       "season": 2026,
       "week": 8,
       "points": 21.0
     },
-    "starts": 15,
-    "starterPoints": 97.0
+    "starts": 16,
+    "starterPoints": 102.0
   }
 }

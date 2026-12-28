@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T14:51:30.254070+00:00",
+  "generatedAt": "2026-12-28T21:05:13.536069+00:00",
   "seasons": [
     2024,
     2025,
@@ -10,8 +10,8 @@
   "sources": {
     "nflverse": {
       "url": "https://github.com/nflverse/nflverse-data/releases/download/players/players.csv",
-      "sha256": "8e03fb8e636bfc7d4a6cad50ee675e2c2f46d32047e5a06edae5ee26d0f9a3c1",
-      "cachedAt": "2026-12-27T14:51:29.552607+00:00"
+      "sha256": "e978b399a0f600b796e356ff8be4f40e544e081fac0cd696bc76f88675526d57",
+      "cachedAt": "2026-12-28T21:05:12.555383+00:00"
     }
   },
   "players": [
@@ -27589,6 +27589,7 @@
         "2026/lineups/1.json",
         "2026/lineups/13.json",
         "2026/lineups/14.json",
+        "2026/lineups/16.json",
         "2026/lineups/2.json",
         "2026/teams.json"
       ],
@@ -31401,7 +31402,6 @@
         "2026/lineups/13.json",
         "2026/lineups/14.json",
         "2026/lineups/15.json",
-        "2026/lineups/16.json",
         "2026/teams.json"
       ],
       "match": {
@@ -32332,6 +32332,59 @@
         "team": "DAL"
       },
       "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/tqwq3cgpqu7j9hzoyicx",
+      "headshotValidation": "valid",
+      "fieldSources": {
+        "name": "espn",
+        "position": "espn",
+        "positionGroup": "nflverse",
+        "heightInches": "nflverse",
+        "weightPounds": "nflverse",
+        "birthDate": "nflverse",
+        "college": "nflverse",
+        "jerseyNumber": "nflverse",
+        "nflTeam": "nflverse",
+        "rookieSeason": "nflverse",
+        "lastSeason": "nflverse",
+        "headshot": "nflverse"
+      }
+    },
+    {
+      "espnId": 5123663,
+      "entityType": "player",
+      "name": "Isaac TeSlaa",
+      "seasons": [
+        2026
+      ],
+      "observedIn": [
+        "2026/activity.json"
+      ],
+      "match": {
+        "method": "nflverse_espn_id",
+        "sleeperEspnIdMatch": false,
+        "nflverseIdCollision": false
+      },
+      "position": "WR",
+      "positionGroup": "WR",
+      "heightInches": 76,
+      "weightPounds": 214,
+      "birthDate": "2002-02-20",
+      "college": "Arkansas; Hillsdale",
+      "jerseyNumber": "18",
+      "nflTeam": "DET",
+      "rookieSeason": 2025,
+      "lastSeason": 2026,
+      "ids": {
+        "gsis": "00-0040669",
+        "nfl": "58275",
+        "pfr": "TeSlIs00"
+      },
+      "nflDraft": {
+        "year": 2025,
+        "round": 3,
+        "overallPick": 70,
+        "team": "DET"
+      },
+      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ducfhbiy2a8loytcjymn",
       "headshotValidation": "valid",
       "fieldSources": {
         "name": "espn",

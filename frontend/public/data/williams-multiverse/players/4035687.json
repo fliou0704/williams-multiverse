@@ -22,7 +22,7 @@
       "team": "IND"
     }
   },
-  "metadataGeneratedAt": "2026-12-27T14:51:30.254070+00:00",
+  "metadataGeneratedAt": "2026-12-28T21:05:13.536069+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -47,9 +47,9 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 14,
-        "points": 25.1,
-        "average": 1.79,
+        "weeks": 15,
+        "points": 26.5,
+        "average": 1.77,
         "high": {
           "season": 2026,
           "week": 1,
@@ -63,8 +63,8 @@
         "points": 8.8,
         "fppg": 8.8,
         "nflStats": {
-          "receptions": 12.0,
-          "recYards": 131.0,
+          "receptions": 13.0,
+          "recYards": 135.0,
           "recTD": 0,
           "rushYards": 0
         },
@@ -615,13 +615,32 @@
           "rosters": []
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 1.0,
+            "recYards": 4.0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 16,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "status": "final",
+          "points": 1.4,
           "nflTeam": "PIT",
           "nflOpponent": "CAR",
           "rosters": []
@@ -2408,9 +2427,9 @@
     }
   ],
   "career": {
-    "weeks": 48,
-    "points": 393.3,
-    "average": 8.19,
+    "weeks": 49,
+    "points": 394.7,
+    "average": 8.06,
     "high": {
       "season": 2024,
       "week": 17,

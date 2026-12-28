@@ -22,7 +22,7 @@
       "team": "CLE"
     }
   },
-  "metadataGeneratedAt": "2026-12-27T14:51:30.254070+00:00",
+  "metadataGeneratedAt": "2026-12-28T21:05:13.536069+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -47,9 +47,9 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 14,
-        "points": 114.0,
-        "average": 8.14,
+        "weeks": 15,
+        "points": 132.9,
+        "average": 8.86,
         "high": {
           "season": 2026,
           "week": 2,
@@ -63,9 +63,9 @@
         "points": 16.1,
         "fppg": 8.05,
         "nflStats": {
-          "receptions": 37.0,
-          "recYards": 570.0,
-          "recTD": 3.0,
+          "receptions": 42.0,
+          "recYards": 649.0,
+          "recTD": 4.0,
           "rushYards": 0
         },
         "participationComplete": true,
@@ -699,13 +699,32 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 5.0,
+            "recYards": 79.0,
+            "recTD": 1.0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 16,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "status": "final",
+          "points": 18.9,
           "nflTeam": "CLE",
           "nflOpponent": "BAL",
           "rosters": [
@@ -716,9 +735,9 @@
                 "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
               },
               "slot": "BE",
-              "points": null,
+              "points": 18.9,
               "nflTeam": "CLE",
-              "nflOpponent": null
+              "nflOpponent": "BAL"
             }
           ]
         },
@@ -809,9 +828,9 @@
     }
   ],
   "career": {
-    "weeks": 14,
-    "points": 114.0,
-    "average": 8.14,
+    "weeks": 15,
+    "points": 132.9,
+    "average": 8.86,
     "high": {
       "season": 2026,
       "week": 2,

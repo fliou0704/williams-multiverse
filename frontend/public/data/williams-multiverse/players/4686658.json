@@ -22,7 +22,7 @@
       "team": "LV"
     }
   },
-  "metadataGeneratedAt": "2026-12-27T14:51:30.254070+00:00",
+  "metadataGeneratedAt": "2026-12-28T21:05:13.536069+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -55,9 +55,9 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 14,
-        "points": 59.6,
-        "average": 4.26,
+        "weeks": 15,
+        "points": 63.3,
+        "average": 4.22,
         "high": {
           "season": 2026,
           "week": 3,
@@ -71,11 +71,11 @@
         "points": 0,
         "fppg": null,
         "nflStats": {
-          "rushAttempts": 117.0,
-          "rushYards": 481.0,
+          "rushAttempts": 124.0,
+          "rushYards": 509.0,
           "rushTD": 1.0,
-          "receptions": 4.0,
-          "recYards": 15.0,
+          "receptions": 5.0,
+          "recYards": 14.0,
           "recTD": 0
         },
         "participationComplete": true,
@@ -709,13 +709,32 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 7.0,
+            "rushYards": 28.0,
+            "rushTD": 0,
+            "receptions": 1.0,
+            "recYards": -1.0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 16,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "status": "final",
+          "points": 3.7,
           "nflTeam": "LV",
           "nflOpponent": "TEN",
           "rosters": [
@@ -726,9 +745,9 @@
                 "logo": "data/williams-multiverse/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
               },
               "slot": "BE",
-              "points": null,
+              "points": 3.7,
               "nflTeam": "LV",
-              "nflOpponent": null
+              "nflOpponent": "TEN"
             }
           ]
         },
@@ -819,9 +838,9 @@
     }
   ],
   "career": {
-    "weeks": 14,
-    "points": 59.6,
-    "average": 4.26,
+    "weeks": 15,
+    "points": 63.3,
+    "average": 4.22,
     "high": {
       "season": 2026,
       "week": 3,

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "metadataGeneratedAt": "2026-12-27T14:51:30.254070+00:00",
+  "metadataGeneratedAt": "2026-12-28T21:05:13.536069+00:00",
   "players": [
     {
       "espnId": -16025,
@@ -2289,6 +2289,19 @@
         2024
       ],
       "path": "williams-multiverse/players/4372561.json"
+    },
+    {
+      "espnId": 5123663,
+      "entityType": "player",
+      "name": "Isaac TeSlaa",
+      "position": "WR",
+      "nflTeam": "DET",
+      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ducfhbiy2a8loytcjymn",
+      "logo": null,
+      "seasons": [
+        2026
+      ],
+      "path": "williams-multiverse/players/5123663.json"
     },
     {
       "espnId": 4361050,

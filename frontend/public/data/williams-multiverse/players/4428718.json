@@ -22,7 +22,7 @@
       "team": "LV"
     }
   },
-  "metadataGeneratedAt": "2026-12-27T14:51:30.254070+00:00",
+  "metadataGeneratedAt": "2026-12-28T21:05:13.536069+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -47,9 +47,9 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 14,
-        "points": 150.8,
-        "average": 10.77,
+        "weeks": 15,
+        "points": 152.6,
+        "average": 10.17,
         "high": {
           "season": 2026,
           "week": 6,
@@ -63,8 +63,8 @@
         "points": 31.5,
         "fppg": 10.5,
         "nflStats": {
-          "receptions": 44.0,
-          "recYards": 709.0,
+          "receptions": 45.0,
+          "recYards": 717.0,
           "recTD": 6.0,
           "rushYards": -1.0
         },
@@ -699,13 +699,32 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 1.0,
+            "recYards": 8.0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 16,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "status": "final",
+          "points": 1.8,
           "nflTeam": "LV",
           "nflOpponent": "TEN",
           "rosters": [
@@ -716,9 +735,9 @@
                 "logo": "data/williams-multiverse/team-logos/7068d904106956c621f784a8a48f75baff5b84f2805d3870e29d16afe53d543f.webp"
               },
               "slot": "BE",
-              "points": null,
+              "points": 1.8,
               "nflTeam": "LV",
-              "nflOpponent": null
+              "nflOpponent": "TEN"
             }
           ]
         },
@@ -1619,9 +1638,9 @@
     }
   ],
   "career": {
-    "weeks": 31,
-    "points": 312.5,
-    "average": 10.08,
+    "weeks": 32,
+    "points": 314.3,
+    "average": 9.82,
     "high": {
       "season": 2025,
       "week": 3,

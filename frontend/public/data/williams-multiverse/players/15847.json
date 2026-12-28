@@ -22,7 +22,7 @@
       "team": "KC"
     }
   },
-  "metadataGeneratedAt": "2026-12-27T14:51:30.254070+00:00",
+  "metadataGeneratedAt": "2026-12-28T21:05:13.536069+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -43,24 +43,24 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 14,
-        "points": 181.4,
-        "average": 12.96,
+        "weeks": 15,
+        "points": 193.4,
+        "average": 12.89,
         "high": {
           "season": 2026,
           "week": 11,
           "points": 25.4
         },
-        "starts": 14,
-        "starterPoints": 181.4
+        "starts": 15,
+        "starterPoints": 193.4
       },
       "seasonStats": {
         "gp": 14,
         "points": 181.4,
         "fppg": 12.96,
         "nflStats": {
-          "receptions": 60.0,
-          "recYards": 833.0,
+          "receptions": 66.0,
+          "recYards": 893.0,
           "recTD": 5.0
         },
         "participationComplete": true,
@@ -694,13 +694,32 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 6.0,
+            "recYards": 60.0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 16,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "status": "final",
+          "points": 12.0,
           "nflTeam": "KC",
           "nflOpponent": "SF",
           "rosters": [
@@ -711,9 +730,9 @@
                 "logo": "data/williams-multiverse/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
               },
               "slot": "TE",
-              "points": null,
+              "points": 12.0,
               "nflTeam": "KC",
-              "nflOpponent": null
+              "nflOpponent": "SF"
             }
           ]
         },
@@ -2496,15 +2515,15 @@
     }
   ],
   "career": {
-    "weeks": 48,
-    "points": 570.0,
+    "weeks": 49,
+    "points": 582.0,
     "average": 11.88,
     "high": {
       "season": 2026,
       "week": 11,
       "points": 25.4
     },
-    "starts": 40,
-    "starterPoints": 478.1
+    "starts": 41,
+    "starterPoints": 490.1
   }
 }

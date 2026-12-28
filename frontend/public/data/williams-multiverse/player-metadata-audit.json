@@ -1,8 +1,8 @@
 {
-  "totalEntities": 408,
-  "humanPlayers": 376,
+  "totalEntities": 409,
+  "humanPlayers": 377,
   "teamDefenses": 32,
-  "nflverseMatches": 376,
+  "nflverseMatches": 377,
   "sleeperFallbackMatches": 0,
   "espnOnlyPlayers": 0,
   "unresolvedIdentityPlayers": [],
@@ -553,44 +553,44 @@
   "sleeperIdCollisions": [],
   "coverage": {
     "headshot": {
-      "count": 376,
+      "count": 377,
       "percent": 100.0
     },
     "heightInches": {
-      "count": 376,
+      "count": 377,
       "percent": 100.0
     },
     "weightPounds": {
-      "count": 376,
+      "count": 377,
       "percent": 100.0
     },
     "birthDate": {
-      "count": 376,
+      "count": 377,
       "percent": 100.0
     },
     "college": {
-      "count": 376,
+      "count": 377,
       "percent": 100.0
     },
     "position": {
-      "count": 376,
+      "count": 377,
       "percent": 100.0
     },
     "nflTeam": {
-      "count": 376,
+      "count": 377,
       "percent": 100.0
     },
     "jerseyNumber": {
-      "count": 345,
-      "percent": 91.76
+      "count": 346,
+      "percent": 91.78
     },
     "nflDraftAny": {
-      "count": 319,
-      "percent": 84.84
+      "count": 320,
+      "percent": 84.88
     },
     "nflDraftComplete": {
-      "count": 319,
-      "percent": 84.84
+      "count": 320,
+      "percent": 84.88
     }
   },
   "imageChecks": {
@@ -644,6 +644,7 @@
     "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/dpmpctgbwlvgyzg3opli": "valid",
     "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/dpxovcfku6ud2aohgf6a": "valid",
     "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/dre1d2f2d6dxqohzn5l2": "valid",
+    "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ducfhbiy2a8loytcjymn": "valid",
     "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/dutj0wamu7giwghnmr4m": "valid",
     "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/dykckg6we3cnw9yhpggi": "valid",
     "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/dyobqe3w5eypevsk3f2b": "valid",
@@ -972,12 +973,12 @@
     "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/zz4imen7bzozyeicm1mn": "valid"
   },
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T14:51:30.254070+00:00",
+  "generatedAt": "2026-12-28T21:05:13.536069+00:00",
   "sources": {
     "nflverse": {
       "url": "https://github.com/nflverse/nflverse-data/releases/download/players/players.csv",
-      "sha256": "8e03fb8e636bfc7d4a6cad50ee675e2c2f46d32047e5a06edae5ee26d0f9a3c1",
-      "cachedAt": "2026-12-27T14:51:29.552607+00:00"
+      "sha256": "e978b399a0f600b796e356ff8be4f40e544e081fac0cd696bc76f88675526d57",
+      "cachedAt": "2026-12-28T21:05:12.555383+00:00"
     }
   },
   "universeFiles": [
