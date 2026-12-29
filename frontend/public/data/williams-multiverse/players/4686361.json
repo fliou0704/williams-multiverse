@@ -22,7 +22,7 @@
       "team": "JAX"
     }
   },
-  "metadataGeneratedAt": "2026-12-28T23:36:48.015167+00:00",
+  "metadataGeneratedAt": "2026-12-29T11:45:10.397615+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -55,9 +55,9 @@
         "starterPoints": 168.0
       },
       "seasonStats": {
-        "gp": 14,
-        "points": 150.0,
-        "fppg": 10.71,
+        "gp": 15,
+        "points": 168.0,
+        "fppg": 11.2,
         "nflStats": {
           "fgMade": 34.0,
           "fgAttempts": 36.0,
@@ -705,7 +705,7 @@
           },
           "season": 2026,
           "week": 16,
-          "fantasyStatus": "live",
+          "fantasyStatus": "final",
           "status": "final",
           "points": 18.0,
           "nflTeam": "JAX",
@@ -734,7 +734,19 @@
           "points": null,
           "nflTeam": "JAX",
           "nflOpponent": "WSH",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 5,
+                "name": "Mr. Playground",
+                "logo": "data/williams-multiverse/team-logos/1c4929a3c604bf3af64a7bb2428e77fb93c559b6cfb4cae2951f6ce8c73a3218.svg"
+              },
+              "slot": "K",
+              "points": null,
+              "nflTeam": "JAX",
+              "nflOpponent": null
+            }
+          ]
         },
         {
           "gameState": "upcoming",
@@ -771,7 +783,8 @@
             13,
             14,
             15,
-            16
+            16,
+            17
           ],
           "evidence": [
             "current_roster",

@@ -22,7 +22,7 @@
       "team": "BUF"
     }
   },
-  "metadataGeneratedAt": "2026-12-28T23:36:48.015167+00:00",
+  "metadataGeneratedAt": "2026-12-29T11:45:10.397615+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -55,9 +55,9 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 14,
-        "points": 57.1,
-        "average": 4.08,
+        "weeks": 15,
+        "points": 58.1,
+        "average": 3.87,
         "high": {
           "season": 2026,
           "week": 7,
@@ -71,8 +71,8 @@
         "points": 6.2,
         "fppg": 3.1,
         "nflStats": {
-          "rushAttempts": 61.0,
-          "rushYards": 182.0,
+          "rushAttempts": 63.0,
+          "rushYards": 192.0,
           "rushTD": 1.0,
           "receptions": 13.0,
           "recYards": 79.0,
@@ -577,13 +577,32 @@
           "rosters": []
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 2.0,
+            "rushYards": 10.0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 16,
-          "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 1.0,
           "nflTeam": "NYG",
           "nflOpponent": "DET",
           "rosters": []
@@ -2097,9 +2116,9 @@
     }
   ],
   "career": {
-    "weeks": 48,
-    "points": 262.5,
-    "average": 5.47,
+    "weeks": 49,
+    "points": 263.5,
+    "average": 5.38,
     "high": {
       "season": 2025,
       "week": 13,

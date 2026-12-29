@@ -22,7 +22,7 @@
       "team": "TEN"
     }
   },
-  "metadataGeneratedAt": "2026-12-28T23:36:48.015167+00:00",
+  "metadataGeneratedAt": "2026-12-29T11:45:10.397615+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -63,9 +63,9 @@
         "starterPoints": 127.14
       },
       "seasonStats": {
-        "gp": 7,
-        "points": 118.64,
-        "fppg": 16.95,
+        "gp": 8,
+        "points": 127.14,
+        "fppg": 15.89,
         "nflStats": {
           "passYards": 3230.0,
           "passTD": 17.0,
@@ -643,7 +643,7 @@
           },
           "season": 2026,
           "week": 16,
-          "fantasyStatus": "live",
+          "fantasyStatus": "final",
           "status": "final",
           "points": 8.5,
           "nflTeam": "TEN",
@@ -672,7 +672,19 @@
           "points": null,
           "nflTeam": "TEN",
           "nflOpponent": "PIT",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 4,
+                "name": "Baby Just Said Bread",
+                "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+              },
+              "slot": "QB",
+              "points": null,
+              "nflTeam": "TEN",
+              "nflOpponent": null
+            }
+          ]
         },
         {
           "gameState": "upcoming",
@@ -700,7 +712,8 @@
             13,
             14,
             15,
-            16
+            16,
+            17
           ],
           "evidence": [
             "current_roster",

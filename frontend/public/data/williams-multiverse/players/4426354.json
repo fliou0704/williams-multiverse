@@ -22,7 +22,7 @@
       "team": "PIT"
     }
   },
-  "metadataGeneratedAt": "2026-12-28T23:36:48.015167+00:00",
+  "metadataGeneratedAt": "2026-12-29T11:45:10.397615+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -59,9 +59,9 @@
         "starterPoints": 233.9
       },
       "seasonStats": {
-        "gp": 14,
-        "points": 202.6,
-        "fppg": 14.47,
+        "gp": 15,
+        "points": 233.9,
+        "fppg": 15.59,
         "nflStats": {
           "receptions": 80.0,
           "recYards": 1053.0,
@@ -722,7 +722,7 @@
           },
           "season": 2026,
           "week": 16,
-          "fantasyStatus": "live",
+          "fantasyStatus": "final",
           "status": "final",
           "points": 31.3,
           "nflTeam": "DAL",
@@ -751,7 +751,19 @@
           "points": null,
           "nflTeam": "DAL",
           "nflOpponent": "NYG",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 12,
+                "name": "Texas!!",
+                "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+              },
+              "slot": "WR",
+              "points": null,
+              "nflTeam": "DAL",
+              "nflOpponent": null
+            }
+          ]
         },
         {
           "gameState": "upcoming",
@@ -789,7 +801,8 @@
             13,
             14,
             15,
-            16
+            16,
+            17
           ],
           "evidence": [
             "current_roster",

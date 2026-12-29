@@ -22,7 +22,7 @@
       "team": "DEN"
     }
   },
-  "metadataGeneratedAt": "2026-12-28T23:36:48.015167+00:00",
+  "metadataGeneratedAt": "2026-12-29T11:45:10.397615+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -59,9 +59,9 @@
         "starterPoints": 66.4
       },
       "seasonStats": {
-        "gp": 2,
-        "points": 39.3,
-        "fppg": 19.65,
+        "gp": 3,
+        "points": 66.4,
+        "fppg": 22.13,
         "nflStats": {
           "receptions": 49.0,
           "recYards": 672.0,
@@ -566,7 +566,7 @@
           },
           "season": 2026,
           "week": 16,
-          "fantasyStatus": "live",
+          "fantasyStatus": "final",
           "status": "final",
           "points": 27.1,
           "nflTeam": "DEN",
@@ -595,7 +595,19 @@
           "points": null,
           "nflTeam": "DEN",
           "nflOpponent": "NE",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 7,
+                "name": "Danny Dime Bags",
+                "logo": "data/williams-multiverse/team-logos/61db5face7900d10a3ba4caffee75eb090ae36309720142fe58329ceab68599d.svg"
+              },
+              "slot": "WR",
+              "points": null,
+              "nflTeam": "DEN",
+              "nflOpponent": null
+            }
+          ]
         },
         {
           "gameState": "upcoming",
@@ -620,7 +632,8 @@
           "weeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "evidence": [
             "current_roster",

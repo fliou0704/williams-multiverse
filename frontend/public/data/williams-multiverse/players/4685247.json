@@ -22,7 +22,7 @@
       "team": "NYJ"
     }
   },
-  "metadataGeneratedAt": "2026-12-28T23:36:48.015167+00:00",
+  "metadataGeneratedAt": "2026-12-29T11:45:10.397615+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -67,9 +67,9 @@
         "starterPoints": 112.8
       },
       "seasonStats": {
-        "gp": 6,
-        "points": 92.8,
-        "fppg": 15.47,
+        "gp": 7,
+        "points": 112.8,
+        "fppg": 16.11,
         "nflStats": {
           "rushAttempts": 217.0,
           "rushYards": 1020.0,
@@ -720,7 +720,7 @@
           },
           "season": 2026,
           "week": 16,
-          "fantasyStatus": "live",
+          "fantasyStatus": "final",
           "status": "final",
           "points": 20.0,
           "nflTeam": "NYJ",
@@ -749,7 +749,19 @@
           "points": null,
           "nflTeam": "NYJ",
           "nflOpponent": "MIN",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 12,
+                "name": "Texas!!",
+                "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+              },
+              "slot": "FLEX",
+              "points": null,
+              "nflTeam": "NYJ",
+              "nflOpponent": null
+            }
+          ]
         },
         {
           "gameState": "upcoming",
@@ -786,7 +798,8 @@
             13,
             14,
             15,
-            16
+            16,
+            17
           ],
           "evidence": [
             "current_roster",

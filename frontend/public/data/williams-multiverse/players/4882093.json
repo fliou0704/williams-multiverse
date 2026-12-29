@@ -22,7 +22,7 @@
       "team": "JAX"
     }
   },
-  "metadataGeneratedAt": "2026-12-28T23:36:48.015167+00:00",
+  "metadataGeneratedAt": "2026-12-29T11:45:10.397615+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -67,9 +67,9 @@
         "starterPoints": 148.2
       },
       "seasonStats": {
-        "gp": 9,
-        "points": 136.7,
-        "fppg": 15.19,
+        "gp": 10,
+        "points": 148.2,
+        "fppg": 14.82,
         "nflStats": {
           "rushAttempts": 214.0,
           "rushYards": 846.0,
@@ -732,7 +732,7 @@
           },
           "season": 2026,
           "week": 16,
-          "fantasyStatus": "live",
+          "fantasyStatus": "final",
           "status": "final",
           "points": 11.5,
           "nflTeam": "JAX",
@@ -761,7 +761,19 @@
           "points": null,
           "nflTeam": "JAX",
           "nflOpponent": "WSH",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 12,
+                "name": "Texas!!",
+                "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+              },
+              "slot": "RB",
+              "points": null,
+              "nflTeam": "JAX",
+              "nflOpponent": null
+            }
+          ]
         },
         {
           "gameState": "upcoming",
@@ -799,7 +811,8 @@
             13,
             14,
             15,
-            16
+            16,
+            17
           ],
           "evidence": [
             "current_roster",

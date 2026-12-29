@@ -6,11 +6,33 @@
       "teamBId": 5,
       "summary": {
         "wins": 2,
-        "losses": 2,
+        "losses": 3,
         "ties": 0,
-        "total": 4
+        "total": 5
       },
       "rows": [
+        {
+          "season": 2026,
+          "week": 16,
+          "teamAId": 4,
+          "teamBId": 5,
+          "teamA": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamB": {
+            "teamId": 5,
+            "name": "Mr. Playground",
+            "logo": "data/williams-multiverse/team-logos/1c4929a3c604bf3af64a7bb2428e77fb93c559b6cfb4cae2951f6ce8c73a3218.svg"
+          },
+          "teamAScore": 92.5,
+          "teamBScore": 97.62,
+          "result": "L",
+          "isPlayoff": true,
+          "roundLabel": "Winners Consolation",
+          "actualMeeting": true
+        },
         {
           "season": 2026,
           "week": 4,
@@ -112,9 +134,9 @@
       "seasonSummaries": {
         "2026": {
           "wins": 0,
-          "losses": 1,
+          "losses": 2,
           "ties": 0,
-          "total": 1
+          "total": 2
         },
         "2025": {
           "wins": 1,
@@ -137,21 +159,43 @@
       },
       "playoffSummary": {
         "wins": 1,
-        "losses": 0,
+        "losses": 1,
         "ties": 0,
-        "total": 1
+        "total": 2
       }
     },
     "5": {
       "teamAId": 5,
       "teamBId": 4,
       "summary": {
-        "wins": 2,
+        "wins": 3,
         "losses": 2,
         "ties": 0,
-        "total": 4
+        "total": 5
       },
       "rows": [
+        {
+          "season": 2026,
+          "week": 16,
+          "teamAId": 5,
+          "teamBId": 4,
+          "teamA": {
+            "teamId": 5,
+            "name": "Mr. Playground",
+            "logo": "data/williams-multiverse/team-logos/1c4929a3c604bf3af64a7bb2428e77fb93c559b6cfb4cae2951f6ce8c73a3218.svg"
+          },
+          "teamB": {
+            "teamId": 4,
+            "name": "Baby Just Said Bread",
+            "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+          },
+          "teamAScore": 97.62,
+          "teamBScore": 92.5,
+          "result": "W",
+          "isPlayoff": true,
+          "roundLabel": "Winners Consolation",
+          "actualMeeting": true
+        },
         {
           "season": 2026,
           "week": 4,
@@ -252,10 +296,10 @@
       ],
       "seasonSummaries": {
         "2026": {
-          "wins": 1,
+          "wins": 2,
           "losses": 0,
           "ties": 0,
-          "total": 1
+          "total": 2
         },
         "2025": {
           "wins": 1,
@@ -277,10 +321,10 @@
         "total": 3
       },
       "playoffSummary": {
-        "wins": 0,
+        "wins": 1,
         "losses": 1,
         "ties": 0,
-        "total": 1
+        "total": 2
       }
     }
   },

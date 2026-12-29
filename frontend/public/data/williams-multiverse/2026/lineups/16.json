@@ -308,10 +308,11 @@
       {
         "playerId": 4374302,
         "name": "Amon-Ra St. Brown",
-        "slot": "BE",
+        "slot": "WR",
         "nflTeam": "DET",
         "position": "WR",
-        "points": null
+        "points": 15.4,
+        "nflOpponent": "NYG"
       },
       {
         "playerId": 4890973,
@@ -451,10 +452,11 @@
       {
         "playerId": 4682648,
         "name": "Malachi Fields",
-        "slot": "WR",
+        "slot": "BE",
         "nflTeam": "NYG",
         "position": "WR",
-        "points": null
+        "points": 1.9,
+        "nflOpponent": "DET"
       }
     ],
     "9": [
@@ -554,7 +556,8 @@
         "slot": "D/ST",
         "nflTeam": "DET",
         "position": "D/ST",
-        "points": null
+        "points": 7.0,
+        "nflOpponent": "NYG"
       },
       {
         "playerId": 4689936,
@@ -562,7 +565,8 @@
         "slot": "K",
         "nflTeam": "DET",
         "position": "K",
-        "points": null
+        "points": 4.0,
+        "nflOpponent": "NYG"
       },
       {
         "playerId": 4883647,
@@ -707,7 +711,8 @@
         "slot": "BE",
         "nflTeam": "NYG",
         "position": "QB",
-        "points": null
+        "points": 11.78,
+        "nflOpponent": "DET"
       },
       {
         "playerId": -16016,
@@ -807,7 +812,8 @@
         "slot": "TE",
         "nflTeam": "DET",
         "position": "TE",
-        "points": null
+        "points": 5.5,
+        "nflOpponent": "NYG"
       },
       {
         "playerId": 3139477,
@@ -1071,7 +1077,8 @@
         "slot": "WR",
         "nflTeam": "NYG",
         "position": "WR",
-        "points": null
+        "points": 6.6,
+        "nflOpponent": "DET"
       },
       {
         "playerId": 4372016,
@@ -1195,7 +1202,8 @@
         "slot": "BE",
         "nflTeam": "DET",
         "position": "RB",
-        "points": null
+        "points": 0.0,
+        "nflOpponent": "NYG"
       }
     ],
     "8": [
@@ -1214,7 +1222,8 @@
         "slot": "FLEX",
         "nflTeam": "NYG",
         "position": "RB",
-        "points": null
+        "points": 4.3,
+        "nflOpponent": "DET"
       },
       {
         "playerId": 3915511,
@@ -1377,7 +1386,8 @@
         "slot": "WR",
         "nflTeam": "DET",
         "position": "WR",
-        "points": null
+        "points": 16.0,
+        "nflOpponent": "NYG"
       },
       {
         "playerId": 12483,
@@ -1495,7 +1505,8 @@
         "slot": "BE",
         "nflTeam": "DET",
         "position": "RB",
-        "points": null
+        "points": 24.4,
+        "nflOpponent": "NYG"
       },
       {
         "playerId": 4258173,
@@ -1566,7 +1577,8 @@
         "slot": "BE",
         "nflTeam": "DET",
         "position": "QB",
-        "points": null
+        "points": 13.0,
+        "nflOpponent": "NYG"
       },
       {
         "playerId": 15818,
@@ -1720,7 +1732,8 @@
         "slot": "FLEX",
         "nflTeam": "NYG",
         "position": "TE",
-        "points": null
+        "points": 22.6,
+        "nflOpponent": "DET"
       },
       {
         "playerId": -16023,

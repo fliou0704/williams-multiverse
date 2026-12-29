@@ -22,7 +22,7 @@
       "team": "LA"
     }
   },
-  "metadataGeneratedAt": "2026-12-28T23:36:48.015167+00:00",
+  "metadataGeneratedAt": "2026-12-29T11:45:10.397615+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -67,9 +67,9 @@
         "starterPoints": 144.5
       },
       "seasonStats": {
-        "gp": 7,
-        "points": 129.0,
-        "fppg": 18.43,
+        "gp": 8,
+        "points": 144.5,
+        "fppg": 18.06,
         "nflStats": {
           "rushAttempts": 205.0,
           "rushYards": 1136.0,
@@ -732,7 +732,7 @@
           },
           "season": 2026,
           "week": 16,
-          "fantasyStatus": "live",
+          "fantasyStatus": "final",
           "status": "final",
           "points": 15.5,
           "nflTeam": "LAR",
@@ -761,7 +761,19 @@
           "points": null,
           "nflTeam": "LAR",
           "nflOpponent": "TB",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 1,
+                "name": "Cyclocorum",
+                "logo": "data/williams-multiverse/team-logos/9ea394434ced53bd31a924b50ee9d861410095ab1dcf973b7a0f311de529fec7.webp"
+              },
+              "slot": "RB",
+              "points": null,
+              "nflTeam": "LAR",
+              "nflOpponent": null
+            }
+          ]
         },
         {
           "gameState": "upcoming",
@@ -799,7 +811,8 @@
             13,
             14,
             15,
-            16
+            16,
+            17
           ],
           "evidence": [
             "current_roster",

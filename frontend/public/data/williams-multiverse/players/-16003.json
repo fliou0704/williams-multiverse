@@ -8,7 +8,7 @@
     "nflTeam": "CHI",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/chi.png"
   },
-  "metadataGeneratedAt": "2026-12-28T23:36:48.015167+00:00",
+  "metadataGeneratedAt": "2026-12-29T11:45:10.397615+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -49,9 +49,9 @@
         "starterPoints": 55.0
       },
       "seasonStats": {
-        "gp": 9,
-        "points": 47.0,
-        "fppg": 5.22,
+        "gp": 10,
+        "points": 55.0,
+        "fppg": 5.5,
         "nflStats": {
           "sacks": 42.0,
           "defInterceptions": 15.0,
@@ -641,7 +641,7 @@
           },
           "season": 2026,
           "week": 16,
-          "fantasyStatus": "live",
+          "fantasyStatus": "final",
           "status": "final",
           "points": 8.0,
           "nflTeam": "CHI",
@@ -670,7 +670,19 @@
           "points": null,
           "nflTeam": "CHI",
           "nflOpponent": "DET",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 7,
+                "name": "Danny Dime Bags",
+                "logo": "data/williams-multiverse/team-logos/61db5face7900d10a3ba4caffee75eb090ae36309720142fe58329ceab68599d.svg"
+              },
+              "slot": "D/ST",
+              "points": null,
+              "nflTeam": "CHI",
+              "nflOpponent": null
+            }
+          ]
         },
         {
           "gameState": "upcoming",
@@ -713,7 +725,8 @@
             12,
             14,
             15,
-            16
+            16,
+            17
           ],
           "evidence": [
             "current_roster",

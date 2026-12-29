@@ -8,7 +8,7 @@
     "nflTeam": "CLE",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/cle.png"
   },
-  "metadataGeneratedAt": "2026-12-28T23:36:48.015167+00:00",
+  "metadataGeneratedAt": "2026-12-29T11:45:10.397615+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -49,9 +49,9 @@
         "starterPoints": 63.0
       },
       "seasonStats": {
-        "gp": 7,
-        "points": 46.0,
-        "fppg": 6.57,
+        "gp": 8,
+        "points": 63.0,
+        "fppg": 7.88,
         "nflStats": {
           "sacks": 47.0,
           "defInterceptions": 9.0,
@@ -629,7 +629,7 @@
           },
           "season": 2026,
           "week": 16,
-          "fantasyStatus": "live",
+          "fantasyStatus": "final",
           "status": "final",
           "points": 17.0,
           "nflTeam": "CLE",
@@ -658,7 +658,19 @@
           "points": null,
           "nflTeam": "CLE",
           "nflOpponent": "IND",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 2,
+                "name": "Big Reputation ",
+                "logo": "data/williams-multiverse/team-logos/ff5bc13f2cd80a1a738fe3c4be4b9611967a0f556300460c1f44ffa34a7fc6bb.svg"
+              },
+              "slot": "D/ST",
+              "points": null,
+              "nflTeam": "CLE",
+              "nflOpponent": null
+            }
+          ]
         },
         {
           "gameState": "upcoming",
@@ -683,7 +695,8 @@
           "weeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "evidence": [
             "current_roster",

@@ -22,7 +22,7 @@
       "team": "TB"
     }
   },
-  "metadataGeneratedAt": "2026-12-28T23:36:48.015167+00:00",
+  "metadataGeneratedAt": "2026-12-29T11:45:10.397615+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -51,9 +51,9 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 14,
-        "points": 90.62,
-        "average": 6.47,
+        "weeks": 15,
+        "points": 91.66,
+        "average": 6.11,
         "high": {
           "season": 2026,
           "week": 5,
@@ -67,7 +67,7 @@
         "points": 6.48,
         "fppg": 6.48,
         "nflStats": {
-          "passYards": 1028.0,
+          "passYards": 1054.0,
           "passTD": 8.0,
           "interceptions": 6.0,
           "rushYards": 75.0,
@@ -536,13 +536,32 @@
           "rosters": []
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 3.0,
+            "passYards": 26.0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 16,
-          "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 1.04,
           "nflTeam": "NYG",
           "nflOpponent": "DET",
           "rosters": []
@@ -628,9 +647,9 @@
     }
   ],
   "career": {
-    "weeks": 14,
-    "points": 90.62,
-    "average": 6.47,
+    "weeks": 15,
+    "points": 91.66,
+    "average": 6.11,
     "high": {
       "season": 2026,
       "week": 5,

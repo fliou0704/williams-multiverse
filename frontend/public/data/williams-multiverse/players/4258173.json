@@ -22,7 +22,7 @@
       "team": "HOU"
     }
   },
-  "metadataGeneratedAt": "2026-12-28T23:36:48.015167+00:00",
+  "metadataGeneratedAt": "2026-12-29T11:45:10.397615+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -59,9 +59,9 @@
         "starterPoints": 179.8
       },
       "seasonStats": {
-        "gp": 13,
-        "points": 175.5,
-        "fppg": 13.5,
+        "gp": 14,
+        "points": 179.8,
+        "fppg": 12.84,
         "nflStats": {
           "receptions": 64.0,
           "recYards": 781.0,
@@ -722,7 +722,7 @@
           },
           "season": 2026,
           "week": 16,
-          "fantasyStatus": "live",
+          "fantasyStatus": "final",
           "status": "final",
           "points": 4.3,
           "nflTeam": "HOU",
@@ -751,7 +751,19 @@
           "points": null,
           "nflTeam": "HOU",
           "nflOpponent": "GB",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 2,
+                "name": "Big Reputation ",
+                "logo": "data/williams-multiverse/team-logos/ff5bc13f2cd80a1a738fe3c4be4b9611967a0f556300460c1f44ffa34a7fc6bb.svg"
+              },
+              "slot": "WR",
+              "points": null,
+              "nflTeam": "HOU",
+              "nflOpponent": null
+            }
+          ]
         },
         {
           "gameState": "upcoming",
@@ -789,7 +801,8 @@
             13,
             14,
             15,
-            16
+            16,
+            17
           ],
           "evidence": [
             "current_roster",

@@ -3109,6 +3109,28 @@
     "negativeStarterWeeks": [
       {
         "season": 2026,
+        "week": 16,
+        "team": {
+          "teamId": 9,
+          "name": "Winding Way Up",
+          "logo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg"
+        },
+        "opponent": {
+          "teamId": 10,
+          "name": "But What If They Did",
+          "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+        },
+        "playerId": 4372780,
+        "name": "Tommy Tremble",
+        "nflTeam": "CAR",
+        "position": "TE",
+        "slot": "TE",
+        "value": -0.1,
+        "isPlayoff": true,
+        "nflOpponent": "PIT"
+      },
+      {
+        "season": 2026,
         "week": 12,
         "team": {
           "teamId": 10,
@@ -5497,7 +5519,7 @@
         "complete": false,
         "regularSeasonComplete": true,
         "missingLineupWeeks": [],
-        "missingPlayerPoints": 185,
+        "missingPlayerPoints": 186,
         "playerSeasonCoverage": {
           "configuredWeeks": [
             1,
@@ -5515,7 +5537,8 @@
             13,
             14,
             15,
-            16
+            16,
+            17
           ],
           "sourcePlayers": 802,
           "eligiblePlayerSeasons": 0,

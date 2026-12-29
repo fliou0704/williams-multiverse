@@ -22,7 +22,7 @@
       "team": "NYG"
     }
   },
-  "metadataGeneratedAt": "2026-12-28T23:36:48.015167+00:00",
+  "metadataGeneratedAt": "2026-12-29T11:45:10.397615+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -47,9 +47,9 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 14,
-        "points": 97.4,
-        "average": 6.96,
+        "weeks": 15,
+        "points": 99.3,
+        "average": 6.62,
         "high": {
           "season": 2026,
           "week": 12,
@@ -63,8 +63,8 @@
         "points": 0,
         "fppg": null,
         "nflStats": {
-          "receptions": 31.0,
-          "recYards": 544.0,
+          "receptions": 32.0,
+          "recYards": 553.0,
           "recTD": 2.0,
           "rushYards": 0
         },
@@ -567,13 +567,32 @@
           "rosters": []
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 1.0,
+            "recYards": 9.0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 16,
-          "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 1.9,
           "nflTeam": "NYG",
           "nflOpponent": "DET",
           "rosters": [
@@ -583,10 +602,10 @@
                 "name": "But What If They Did",
                 "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
               },
-              "slot": "WR",
-              "points": null,
+              "slot": "BE",
+              "points": 1.9,
               "nflTeam": "NYG",
-              "nflOpponent": null
+              "nflOpponent": "DET"
             }
           ]
         },
@@ -600,7 +619,19 @@
           "points": null,
           "nflTeam": "NYG",
           "nflOpponent": "DAL",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 10,
+                "name": "But What If They Did",
+                "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+              },
+              "slot": "BE",
+              "points": null,
+              "nflTeam": "NYG",
+              "nflOpponent": null
+            }
+          ]
         },
         {
           "gameState": "upcoming",
@@ -654,7 +685,8 @@
             "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
           },
           "weeks": [
-            16
+            16,
+            17
           ],
           "evidence": [
             "current_roster",
@@ -750,9 +782,9 @@
     }
   ],
   "career": {
-    "weeks": 14,
-    "points": 97.4,
-    "average": 6.96,
+    "weeks": 15,
+    "points": 99.3,
+    "average": 6.62,
     "high": {
       "season": 2026,
       "week": 12,

@@ -6,11 +6,33 @@
       "teamBId": 10,
       "summary": {
         "wins": 2,
-        "losses": 4,
+        "losses": 5,
         "ties": 0,
-        "total": 6
+        "total": 7
       },
       "rows": [
+        {
+          "season": 2026,
+          "week": 16,
+          "teamAId": 9,
+          "teamBId": 10,
+          "teamA": {
+            "teamId": 9,
+            "name": "Winding Way Up",
+            "logo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg"
+          },
+          "teamB": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamAScore": 96.4,
+          "teamBScore": 120.96,
+          "result": "L",
+          "isPlayoff": true,
+          "roundLabel": "Playoffs — Semifinal",
+          "actualMeeting": true
+        },
         {
           "season": 2026,
           "week": 12,
@@ -152,9 +174,9 @@
       "seasonSummaries": {
         "2026": {
           "wins": 1,
-          "losses": 1,
+          "losses": 2,
           "ties": 0,
-          "total": 2
+          "total": 3
         },
         "2025": {
           "wins": 0,
@@ -177,21 +199,43 @@
       },
       "playoffSummary": {
         "wins": 0,
-        "losses": 0,
+        "losses": 1,
         "ties": 0,
-        "total": 0
+        "total": 1
       }
     },
     "10": {
       "teamAId": 10,
       "teamBId": 9,
       "summary": {
-        "wins": 4,
+        "wins": 5,
         "losses": 2,
         "ties": 0,
-        "total": 6
+        "total": 7
       },
       "rows": [
+        {
+          "season": 2026,
+          "week": 16,
+          "teamAId": 10,
+          "teamBId": 9,
+          "teamA": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "teamB": {
+            "teamId": 9,
+            "name": "Winding Way Up",
+            "logo": "data/williams-multiverse/team-logos/22559689fb14c0881a3c1035e2ba0599e817ac8898e326d8eae38196325b1238.svg"
+          },
+          "teamAScore": 120.96,
+          "teamBScore": 96.4,
+          "result": "W",
+          "isPlayoff": true,
+          "roundLabel": "Playoffs — Semifinal",
+          "actualMeeting": true
+        },
         {
           "season": 2026,
           "week": 12,
@@ -332,10 +376,10 @@
       ],
       "seasonSummaries": {
         "2026": {
-          "wins": 1,
+          "wins": 2,
           "losses": 1,
           "ties": 0,
-          "total": 2
+          "total": 3
         },
         "2025": {
           "wins": 2,
@@ -357,10 +401,10 @@
         "total": 6
       },
       "playoffSummary": {
-        "wins": 0,
+        "wins": 1,
         "losses": 0,
         "ties": 0,
-        "total": 0
+        "total": 1
       }
     }
   },

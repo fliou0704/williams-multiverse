@@ -22,7 +22,7 @@
       "team": "TB"
     }
   },
-  "metadataGeneratedAt": "2026-12-28T23:36:48.015167+00:00",
+  "metadataGeneratedAt": "2026-12-29T11:45:10.397615+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -55,9 +55,9 @@
         "starterPoints": 74.0
       },
       "seasonStats": {
-        "gp": 7,
-        "points": 64.0,
-        "fppg": 9.14,
+        "gp": 8,
+        "points": 74.0,
+        "fppg": 9.25,
         "nflStats": {
           "fgMade": 35.0,
           "fgAttempts": 39.0,
@@ -621,7 +621,7 @@
           },
           "season": 2026,
           "week": 16,
-          "fantasyStatus": "live",
+          "fantasyStatus": "final",
           "status": "final",
           "points": 10.0,
           "nflTeam": "LV",
@@ -650,7 +650,19 @@
           "points": null,
           "nflTeam": "LV",
           "nflOpponent": "ARI",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 4,
+                "name": "Baby Just Said Bread",
+                "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+              },
+              "slot": "K",
+              "points": null,
+              "nflTeam": "LV",
+              "nflOpponent": null
+            }
+          ]
         },
         {
           "gameState": "upcoming",
@@ -693,7 +705,8 @@
             "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
           },
           "weeks": [
-            16
+            16,
+            17
           ],
           "evidence": [
             "current_roster",

@@ -22,7 +22,7 @@
       "team": "MIN"
     }
   },
-  "metadataGeneratedAt": "2026-12-28T23:36:48.015167+00:00",
+  "metadataGeneratedAt": "2026-12-29T11:45:10.397615+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -51,9 +51,9 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 14,
-        "points": 112.62,
-        "average": 8.04,
+        "weeks": 15,
+        "points": 124.4,
+        "average": 8.29,
         "high": {
           "season": 2026,
           "week": 10,
@@ -67,10 +67,10 @@
         "points": 47.2,
         "fppg": 11.8,
         "nflStats": {
-          "passYards": 1893.0,
-          "passTD": 8.0,
+          "passYards": 2075.0,
+          "passTD": 9.0,
           "interceptions": 6.0,
-          "rushYards": 149.0,
+          "rushYards": 154.0,
           "rushTD": 0
         },
         "participationComplete": true,
@@ -632,13 +632,32 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 29.0,
+            "passYards": 182.0,
+            "passTD": 1.0,
+            "interceptions": 0,
+            "rushAttempts": 2.0,
+            "rushYards": 5.0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 16,
-          "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 11.78,
           "nflTeam": "NYG",
           "nflOpponent": "DET",
           "rosters": [
@@ -649,9 +668,9 @@
                 "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
               },
               "slot": "BE",
-              "points": null,
+              "points": 11.78,
               "nflTeam": "NYG",
-              "nflOpponent": null
+              "nflOpponent": "DET"
             }
           ]
         },
@@ -665,7 +684,19 @@
           "points": null,
           "nflTeam": "NYG",
           "nflOpponent": "DAL",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 4,
+                "name": "Baby Just Said Bread",
+                "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
+              },
+              "slot": "BE",
+              "points": null,
+              "nflTeam": "NYG",
+              "nflOpponent": null
+            }
+          ]
         },
         {
           "gameState": "upcoming",
@@ -697,7 +728,8 @@
             13,
             14,
             15,
-            16
+            16,
+            17
           ],
           "evidence": [
             "current_roster",
@@ -1532,9 +1564,9 @@
     }
   ],
   "career": {
-    "weeks": 31,
-    "points": 238.0,
-    "average": 7.68,
+    "weeks": 32,
+    "points": 249.78,
+    "average": 7.81,
     "high": {
       "season": 2025,
       "week": 15,

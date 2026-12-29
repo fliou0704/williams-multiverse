@@ -6,11 +6,33 @@
       "teamBId": 12,
       "summary": {
         "wins": 1,
-        "losses": 1,
+        "losses": 2,
         "ties": 0,
-        "total": 2
+        "total": 3
       },
       "rows": [
+        {
+          "season": 2026,
+          "week": 16,
+          "teamAId": 1,
+          "teamBId": 12,
+          "teamA": {
+            "teamId": 1,
+            "name": "Cyclocorum",
+            "logo": "data/williams-multiverse/team-logos/9ea394434ced53bd31a924b50ee9d861410095ab1dcf973b7a0f311de529fec7.webp"
+          },
+          "teamB": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamAScore": 58.84,
+          "teamBScore": 103.4,
+          "result": "L",
+          "isPlayoff": true,
+          "roundLabel": "Losers Consolation",
+          "actualMeeting": true
+        },
         {
           "season": 2026,
           "week": 7,
@@ -63,9 +85,9 @@
       "seasonSummaries": {
         "2026": {
           "wins": 0,
-          "losses": 1,
+          "losses": 2,
           "ties": 0,
-          "total": 1
+          "total": 2
         },
         "2025": {
           "wins": 1,
@@ -82,21 +104,43 @@
       },
       "playoffSummary": {
         "wins": 0,
-        "losses": 0,
+        "losses": 1,
         "ties": 0,
-        "total": 0
+        "total": 1
       }
     },
     "12": {
       "teamAId": 12,
       "teamBId": 1,
       "summary": {
-        "wins": 1,
+        "wins": 2,
         "losses": 1,
         "ties": 0,
-        "total": 2
+        "total": 3
       },
       "rows": [
+        {
+          "season": 2026,
+          "week": 16,
+          "teamAId": 12,
+          "teamBId": 1,
+          "teamA": {
+            "teamId": 12,
+            "name": "Texas!!",
+            "logo": "data/williams-multiverse/team-logos/bc11281fb72988bc6010c23b91705f905d0720b36ae1ada4f0779753d54d1b4b.svg"
+          },
+          "teamB": {
+            "teamId": 1,
+            "name": "Cyclocorum",
+            "logo": "data/williams-multiverse/team-logos/9ea394434ced53bd31a924b50ee9d861410095ab1dcf973b7a0f311de529fec7.webp"
+          },
+          "teamAScore": 103.4,
+          "teamBScore": 58.84,
+          "result": "W",
+          "isPlayoff": true,
+          "roundLabel": "Losers Consolation",
+          "actualMeeting": true
+        },
         {
           "season": 2026,
           "week": 7,
@@ -148,10 +192,10 @@
       ],
       "seasonSummaries": {
         "2026": {
-          "wins": 1,
+          "wins": 2,
           "losses": 0,
           "ties": 0,
-          "total": 1
+          "total": 2
         },
         "2025": {
           "wins": 0,
@@ -167,10 +211,10 @@
         "total": 2
       },
       "playoffSummary": {
-        "wins": 0,
+        "wins": 1,
         "losses": 0,
         "ties": 0,
-        "total": 0
+        "total": 1
       }
     }
   },

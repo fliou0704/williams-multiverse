@@ -2485,12 +2485,164 @@
             "winnerTeamId": 9,
             "bracket": "championship",
             "phase": "playoffs",
-            "roundLabel": "Playoffs — Semifinal",
+            "roundLabel": "Playoffs — First Round",
             "isPlayoff": true,
             "isBye": false
           },
           "labels": [
             "Closest Matchup"
+          ]
+        }
+      ],
+      "stories": []
+    },
+    "16": {
+      "week": 16,
+      "phase": "playoffs",
+      "topTeam": {
+        "teamId": 11,
+        "points": 136.18,
+        "rank": 1
+      },
+      "leaderboard": [
+        {
+          "teamId": 11,
+          "points": 136.18,
+          "rank": 1
+        },
+        {
+          "teamId": 7,
+          "points": 134.74,
+          "rank": 2
+        },
+        {
+          "teamId": 10,
+          "points": 120.96,
+          "rank": 3
+        },
+        {
+          "teamId": 12,
+          "points": 103.4,
+          "rank": 4
+        },
+        {
+          "teamId": 5,
+          "points": 97.62,
+          "rank": 5
+        },
+        {
+          "teamId": 6,
+          "points": 96.52,
+          "rank": 6
+        },
+        {
+          "teamId": 9,
+          "points": 96.4,
+          "rank": 7
+        },
+        {
+          "teamId": 4,
+          "points": 92.5,
+          "rank": 8
+        },
+        {
+          "teamId": 8,
+          "points": 80.58,
+          "rank": 9
+        },
+        {
+          "teamId": 3,
+          "points": 78.18,
+          "rank": 10
+        },
+        {
+          "teamId": 2,
+          "points": 77.24,
+          "rank": 11
+        },
+        {
+          "teamId": 1,
+          "points": 58.84,
+          "rank": 12
+        }
+      ],
+      "topPlayers": [
+        {
+          "playerId": 3116389,
+          "name": "Samaje Perine",
+          "slot": "BE",
+          "nflTeam": "CIN",
+          "position": "RB",
+          "points": 31.6,
+          "nflOpponent": "IND",
+          "teamId": 11,
+          "bench": true
+        },
+        {
+          "playerId": 4426354,
+          "name": "George Pickens",
+          "slot": "WR",
+          "nflTeam": "DAL",
+          "position": "WR",
+          "points": 31.3,
+          "nflOpponent": "JAX",
+          "teamId": 12,
+          "bench": false
+        },
+        {
+          "playerId": 4430878,
+          "name": "Jaxon Smith-Njigba",
+          "slot": "WR",
+          "nflTeam": "SEA",
+          "position": "WR",
+          "points": 27.2,
+          "nflOpponent": "LAR",
+          "teamId": 7,
+          "bench": false
+        },
+        {
+          "playerId": 4600981,
+          "name": "Pat Bryant",
+          "slot": "WR",
+          "nflTeam": "DEN",
+          "position": "WR",
+          "points": 27.1,
+          "nflOpponent": "BUF",
+          "teamId": 7,
+          "bench": false
+        },
+        {
+          "playerId": 3918298,
+          "name": "Josh Allen",
+          "slot": "QB",
+          "nflTeam": "BUF",
+          "position": "QB",
+          "points": 26.14,
+          "nflOpponent": "DEN",
+          "teamId": 2,
+          "bench": false
+        }
+      ],
+      "awards": [
+        {
+          "id": "2026-16-7-11",
+          "match": {
+            "week": 16,
+            "homeTeamId": 7,
+            "awayTeamId": 11,
+            "homeScore": 134.74,
+            "awayScore": 136.18,
+            "status": "final",
+            "winnerTeamId": 11,
+            "bracket": "championship",
+            "phase": "playoffs",
+            "roundLabel": "Playoffs — Semifinal",
+            "isPlayoff": true,
+            "isBye": false
+          },
+          "labels": [
+            "Closest Matchup",
+            "Top Two Scorers"
           ]
         }
       ],
@@ -2513,9 +2665,10 @@
     "13": {},
     "14": {},
     "15": {},
-    "16": {
-      "2026-16-1-12": [
-        "Rivalry Tied 1–1"
+    "16": {},
+    "17": {
+      "2026-17-10-11": [
+        "Rivalry Tied 2–2"
       ]
     }
   },

@@ -8,7 +8,7 @@
     "nflTeam": "JAX",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/jax.png"
   },
-  "metadataGeneratedAt": "2026-12-28T23:36:48.015167+00:00",
+  "metadataGeneratedAt": "2026-12-29T11:45:10.397615+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -49,9 +49,9 @@
         "starterPoints": 88.0
       },
       "seasonStats": {
-        "gp": 11,
-        "points": 83.0,
-        "fppg": 7.55,
+        "gp": 12,
+        "points": 88.0,
+        "fppg": 7.33,
         "nflStats": {
           "sacks": 29.0,
           "defInterceptions": 17.0,
@@ -701,7 +701,7 @@
           },
           "season": 2026,
           "week": 16,
-          "fantasyStatus": "live",
+          "fantasyStatus": "final",
           "status": "final",
           "points": 5.0,
           "nflTeam": "JAX",
@@ -730,7 +730,19 @@
           "points": null,
           "nflTeam": "JAX",
           "nflOpponent": "WSH",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 1,
+                "name": "Cyclocorum",
+                "logo": "data/williams-multiverse/team-logos/9ea394434ced53bd31a924b50ee9d861410095ab1dcf973b7a0f311de529fec7.webp"
+              },
+              "slot": "D/ST",
+              "points": null,
+              "nflTeam": "JAX",
+              "nflOpponent": null
+            }
+          ]
         },
         {
           "gameState": "upcoming",
@@ -755,7 +767,8 @@
           "weeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "evidence": [
             "current_roster",

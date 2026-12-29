@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "season": 2026,
-  "generatedAt": "2026-12-28T23:36:39.379992+00:00",
+  "generatedAt": "2026-12-29T11:45:04.073215+00:00",
   "coverage": {
     "complete": false,
     "status": "likely_complete",
@@ -12,7 +12,7 @@
       "mTeam.transactionCounter"
     ],
     "cardOnlyTradeExplanation": "Period feed acceptance placeholders have no executed status/items and distinct source IDs; executed playercard transfers supply the movement.",
-    "queriedThroughPeriod": 16,
+    "queriedThroughPeriod": 17,
     "requestedPeriods": [
       0,
       1,
@@ -31,7 +31,8 @@
       14,
       15,
       16,
-      17
+      17,
+      18
     ],
     "successfulPeriods": [
       0,
@@ -51,7 +52,8 @@
       14,
       15,
       16,
-      17
+      17,
+      18
     ],
     "failedPeriods": [],
     "sourceSweepCompleted": true,
@@ -63,19 +65,19 @@
     "missingPlayerCount": 0,
     "failedCardPlayerCount": 0,
     "unknownPlayerNames": 0,
-    "sourceEventCount": 935,
+    "sourceEventCount": 936,
     "sourceUniqueCounts": {
-      "period": 935,
+      "period": 936,
       "playercard": 403
     },
-    "sourceAppearances": 1544,
-    "repeatedSourceIdAppearancesMerged": 609,
+    "sourceAppearances": 1497,
+    "repeatedSourceIdAppearancesMerged": 561,
     "overlappingSourceIds": 403,
     "playercardOnlyExecutedCounts": {},
     "executedPayloadConflictCount": 0,
     "excludedSourceCounts": {
       "FUTURE_ROSTER:EXECUTED": 56,
-      "ROSTER:EXECUTED": 453,
+      "ROSTER:EXECUTED": 454,
       "TRADE_DECLINE:EXECUTED": 1,
       "TRADE_PROPOSAL:CANCELED": 4,
       "TRADE_PROPOSAL:PENDING": 4,
@@ -337,7 +339,7 @@
       "activityAssignments": 192
     },
     "lineupWindows": {
-      "rosterEntriesChecked": 3155,
+      "rosterEntriesChecked": 3352,
       "weeksChecked": [
         1,
         2,
@@ -354,7 +356,8 @@
         13,
         14,
         15,
-        16
+        16,
+        17
       ],
       "anomalies": [],
       "scope": "Player ownership anywhere within scoring period; precise historical snapshot timestamps are unavailable."

@@ -6,11 +6,33 @@
       "teamBId": 11,
       "summary": {
         "wins": 2,
-        "losses": 0,
+        "losses": 1,
         "ties": 0,
-        "total": 2
+        "total": 3
       },
       "rows": [
+        {
+          "season": 2026,
+          "week": 16,
+          "teamAId": 7,
+          "teamBId": 11,
+          "teamA": {
+            "teamId": 7,
+            "name": "Danny Dime Bags",
+            "logo": "data/williams-multiverse/team-logos/61db5face7900d10a3ba4caffee75eb090ae36309720142fe58329ceab68599d.svg"
+          },
+          "teamB": {
+            "teamId": 11,
+            "name": "Noodles",
+            "logo": "data/williams-multiverse/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+          },
+          "teamAScore": 134.74,
+          "teamBScore": 136.18,
+          "result": "L",
+          "isPlayoff": true,
+          "roundLabel": "Playoffs — Semifinal",
+          "actualMeeting": true
+        },
         {
           "season": 2026,
           "week": 4,
@@ -63,9 +85,9 @@
       "seasonSummaries": {
         "2026": {
           "wins": 1,
-          "losses": 0,
+          "losses": 1,
           "ties": 0,
-          "total": 1
+          "total": 2
         },
         "2025": {
           "wins": 1,
@@ -82,21 +104,43 @@
       },
       "playoffSummary": {
         "wins": 0,
-        "losses": 0,
+        "losses": 1,
         "ties": 0,
-        "total": 0
+        "total": 1
       }
     },
     "11": {
       "teamAId": 11,
       "teamBId": 7,
       "summary": {
-        "wins": 0,
+        "wins": 1,
         "losses": 2,
         "ties": 0,
-        "total": 2
+        "total": 3
       },
       "rows": [
+        {
+          "season": 2026,
+          "week": 16,
+          "teamAId": 11,
+          "teamBId": 7,
+          "teamA": {
+            "teamId": 11,
+            "name": "Noodles",
+            "logo": "data/williams-multiverse/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+          },
+          "teamB": {
+            "teamId": 7,
+            "name": "Danny Dime Bags",
+            "logo": "data/williams-multiverse/team-logos/61db5face7900d10a3ba4caffee75eb090ae36309720142fe58329ceab68599d.svg"
+          },
+          "teamAScore": 136.18,
+          "teamBScore": 134.74,
+          "result": "W",
+          "isPlayoff": true,
+          "roundLabel": "Playoffs — Semifinal",
+          "actualMeeting": true
+        },
         {
           "season": 2026,
           "week": 4,
@@ -148,10 +192,10 @@
       ],
       "seasonSummaries": {
         "2026": {
-          "wins": 0,
+          "wins": 1,
           "losses": 1,
           "ties": 0,
-          "total": 1
+          "total": 2
         },
         "2025": {
           "wins": 0,
@@ -167,10 +211,10 @@
         "total": 2
       },
       "playoffSummary": {
-        "wins": 0,
+        "wins": 1,
         "losses": 0,
         "ties": 0,
-        "total": 0
+        "total": 1
       }
     }
   },

@@ -22,7 +22,7 @@
       "team": "MIA"
     }
   },
-  "metadataGeneratedAt": "2026-12-28T23:36:48.015167+00:00",
+  "metadataGeneratedAt": "2026-12-29T11:45:10.397615+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -67,9 +67,9 @@
         "starterPoints": 19.6
       },
       "seasonStats": {
-        "gp": 2,
-        "points": 18.3,
-        "fppg": 9.15,
+        "gp": 3,
+        "points": 19.6,
+        "fppg": 6.53,
         "nflStats": {
           "rushAttempts": 57.0,
           "rushYards": 120.0,
@@ -588,7 +588,7 @@
           },
           "season": 2026,
           "week": 16,
-          "fantasyStatus": "live",
+          "fantasyStatus": "final",
           "status": "final",
           "points": 1.3,
           "nflTeam": "MIA",
@@ -617,7 +617,19 @@
           "points": null,
           "nflTeam": "MIA",
           "nflOpponent": "BUF",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 2,
+                "name": "Big Reputation ",
+                "logo": "data/williams-multiverse/team-logos/ff5bc13f2cd80a1a738fe3c4be4b9611967a0f556300460c1f44ffa34a7fc6bb.svg"
+              },
+              "slot": "RB",
+              "points": null,
+              "nflTeam": "MIA",
+              "nflOpponent": null
+            }
+          ]
         },
         {
           "gameState": "upcoming",
@@ -656,7 +668,8 @@
           "weeks": [
             14,
             15,
-            16
+            16,
+            17
           ],
           "evidence": [
             "current_roster",

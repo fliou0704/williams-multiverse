@@ -22,7 +22,7 @@
       "team": "DET"
     }
   },
-  "metadataGeneratedAt": "2026-12-28T23:36:48.015167+00:00",
+  "metadataGeneratedAt": "2026-12-29T11:45:10.397615+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -47,26 +47,26 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 14,
-        "points": 196.7,
-        "average": 14.05,
+        "weeks": 15,
+        "points": 212.7,
+        "average": 14.18,
         "high": {
           "season": 2026,
           "week": 14,
           "points": 31.5
         },
-        "starts": 10,
-        "starterPoints": 133.6
+        "starts": 11,
+        "starterPoints": 149.6
       },
       "seasonStats": {
-        "gp": 10,
-        "points": 133.6,
-        "fppg": 13.36,
+        "gp": 11,
+        "points": 149.6,
+        "fppg": 13.6,
         "nflStats": {
-          "receptions": 55.0,
-          "recYards": 917.0,
+          "receptions": 61.0,
+          "recYards": 1011.0,
           "recTD": 7.0,
-          "rushYards": 20.0
+          "rushYards": 26.0
         },
         "participationComplete": true,
         "scope": "Fantasy totals: completed active-slot starts; NFL stats: full regular season"
@@ -699,13 +699,32 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 1.0,
+            "rushYards": 6.0,
+            "rushTD": 0,
+            "receptions": 6.0,
+            "recYards": 94.0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 16,
-          "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 16.0,
           "nflTeam": "DET",
           "nflOpponent": "NYG",
           "rosters": [
@@ -716,9 +735,9 @@
                 "logo": "data/williams-multiverse/team-logos/7068d904106956c621f784a8a48f75baff5b84f2805d3870e29d16afe53d543f.webp"
               },
               "slot": "WR",
-              "points": null,
+              "points": 16.0,
               "nflTeam": "DET",
-              "nflOpponent": null
+              "nflOpponent": "NYG"
             }
           ]
         },
@@ -732,7 +751,19 @@
           "points": null,
           "nflTeam": "DET",
           "nflOpponent": "CHI",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 3,
+                "name": "Cmon, gimme achane",
+                "logo": "data/williams-multiverse/team-logos/7068d904106956c621f784a8a48f75baff5b84f2805d3870e29d16afe53d543f.webp"
+              },
+              "slot": "WR",
+              "points": null,
+              "nflTeam": "DET",
+              "nflOpponent": null
+            }
+          ]
         },
         {
           "gameState": "upcoming",
@@ -770,7 +801,8 @@
             13,
             14,
             15,
-            16
+            16,
+            17
           ],
           "evidence": [
             "current_roster",
@@ -2503,15 +2535,15 @@
     }
   ],
   "career": {
-    "weeks": 48,
-    "points": 628.8,
-    "average": 13.1,
+    "weeks": 49,
+    "points": 644.8,
+    "average": 13.16,
     "high": {
       "season": 2026,
       "week": 14,
       "points": 31.5
     },
-    "starts": 28,
-    "starterPoints": 374.7
+    "starts": 29,
+    "starterPoints": 390.7
   }
 }
