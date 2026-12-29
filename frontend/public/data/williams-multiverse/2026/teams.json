@@ -1147,8 +1147,8 @@
           "name": "Kyle Monangai",
           "nflTeam": "CHI",
           "position": "RB",
-          "slot": "RB/WR/TE",
-          "group": "starter",
+          "slot": "BE",
+          "group": "bench",
           "injuryStatus": "DOUBTFUL",
           "seasonPoints": 122.2
         },
@@ -1157,8 +1157,8 @@
           "name": "Caleb Douglas",
           "nflTeam": "MIA",
           "position": "WR",
-          "slot": "BE",
-          "group": "bench",
+          "slot": "RB/WR/TE",
+          "group": "starter",
           "injuryStatus": "ACTIVE",
           "seasonPoints": 136.6
         },
@@ -1167,8 +1167,8 @@
           "name": "C.J. Stroud",
           "nflTeam": "HOU",
           "position": "QB",
-          "slot": "QB",
-          "group": "starter",
+          "slot": "BE",
+          "group": "bench",
           "injuryStatus": "ACTIVE",
           "seasonPoints": 277.52
         },
@@ -1187,8 +1187,8 @@
           "name": "Bo Nix",
           "nflTeam": "DEN",
           "position": "QB",
-          "slot": "BE",
-          "group": "bench",
+          "slot": "QB",
+          "group": "starter",
           "injuryStatus": "ACTIVE",
           "seasonPoints": 222.82
         },
@@ -1940,7 +1940,7 @@
           "position": "QB",
           "slot": "BE",
           "group": "bench",
-          "injuryStatus": "QUESTIONABLE",
+          "injuryStatus": "OUT",
           "seasonPoints": 124.4
         },
         {
@@ -3203,7 +3203,7 @@
           "position": "RB",
           "slot": "BE",
           "group": "bench",
-          "injuryStatus": "OUT",
+          "injuryStatus": "QUESTIONABLE",
           "seasonPoints": 265.1
         },
         {
@@ -3826,7 +3826,7 @@
           "position": "RB",
           "slot": "BE",
           "group": "bench",
-          "injuryStatus": "OUT",
+          "injuryStatus": "QUESTIONABLE",
           "seasonPoints": 86.0
         },
         {
@@ -3896,7 +3896,7 @@
           "position": "TE",
           "slot": "BE",
           "group": "bench",
-          "injuryStatus": "OUT",
+          "injuryStatus": "QUESTIONABLE",
           "seasonPoints": 103.0
         }
       ],
@@ -4451,7 +4451,7 @@
           "position": "WR",
           "slot": "WR",
           "group": "starter",
-          "injuryStatus": "OUT",
+          "injuryStatus": "QUESTIONABLE",
           "seasonPoints": 172.2
         },
         {
@@ -4491,7 +4491,7 @@
           "position": "WR",
           "slot": "BE",
           "group": "bench",
-          "injuryStatus": "ACTIVE",
+          "injuryStatus": "QUESTIONABLE",
           "seasonPoints": 89.5
         },
         {
@@ -5818,7 +5818,7 @@
           "position": "TE",
           "slot": "TE",
           "group": "starter",
-          "injuryStatus": "OUT",
+          "injuryStatus": "QUESTIONABLE",
           "seasonPoints": 132.0
         },
         {
@@ -5868,7 +5868,7 @@
           "position": "RB",
           "slot": "BE",
           "group": "bench",
-          "injuryStatus": "OUT",
+          "injuryStatus": "QUESTIONABLE",
           "seasonPoints": 8.7
         }
       ],
@@ -6489,7 +6489,7 @@
           "position": "WR",
           "slot": "RB/WR/TE",
           "group": "starter",
-          "injuryStatus": "OUT",
+          "injuryStatus": "QUESTIONABLE",
           "seasonPoints": 145.6
         },
         {
@@ -7139,7 +7139,7 @@
           "position": "WR",
           "slot": "WR",
           "group": "starter",
-          "injuryStatus": "OUT",
+          "injuryStatus": "QUESTIONABLE",
           "seasonPoints": 134.6
         },
         {
@@ -7199,7 +7199,7 @@
           "position": "WR",
           "slot": "BE",
           "group": "bench",
-          "injuryStatus": "OUT",
+          "injuryStatus": "QUESTIONABLE",
           "seasonPoints": 71.5
         },
         {
@@ -7701,7 +7701,7 @@
           "position": "WR",
           "slot": "WR",
           "group": "starter",
-          "injuryStatus": "OUT",
+          "injuryStatus": "QUESTIONABLE",
           "seasonPoints": 204.7
         },
         {

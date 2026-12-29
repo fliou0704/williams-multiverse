@@ -22,8 +22,8 @@
   ],
   "source": "kona_playercard actual statSplitTypeId=1, statSourceId=0",
   "coverage": {
-    "returnedPlayerCount": 1071,
-    "playersWithWeeklyScores": 802,
+    "returnedPlayerCount": 1072,
+    "playersWithWeeklyScores": 803,
     "conflicts": [],
     "retainedObservedWeeks": [],
     "lineupComparison": {
@@ -9441,6 +9441,18 @@
         "3": "WSH",
         "2": "WSH",
         "1": "WSH"
+      }
+    },
+    {
+      "playerId": 3915802,
+      "name": "Lucky Jackson",
+      "position": "WR",
+      "nflTeam": "DET",
+      "pointsByWeek": {
+        "16": 0.0
+      },
+      "nflTeamsByWeek": {
+        "16": "DET"
       }
     },
     {
@@ -31541,6 +31553,7 @@
     "3127310": "TE",
     "4567156": "WR",
     "2576414": "RB",
+    "3915802": "WR",
     "2531358": "TE",
     "3917849": "TE",
     "4808839": "WR",
