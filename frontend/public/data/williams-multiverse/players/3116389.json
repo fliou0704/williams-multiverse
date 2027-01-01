@@ -22,7 +22,7 @@
       "team": "WAS"
     }
   },
-  "metadataGeneratedAt": "2026-12-29T21:01:07.988214+00:00",
+  "metadataGeneratedAt": "2027-01-01T18:59:48.672737+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -55,9 +55,9 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 15,
-        "points": 122.9,
-        "average": 8.19,
+        "weeks": 16,
+        "points": 129.4,
+        "average": 8.09,
         "high": {
           "season": 2026,
           "week": 16,
@@ -71,11 +71,11 @@
         "points": 32.5,
         "fppg": 6.5,
         "nflStats": {
-          "rushAttempts": 108.0,
-          "rushYards": 456.0,
+          "rushAttempts": 116.0,
+          "rushYards": 478.0,
           "rushTD": 4.0,
-          "receptions": 22.0,
-          "recYards": 213.0,
+          "receptions": 25.0,
+          "recYards": 226.0,
           "recTD": 2.0
         },
         "participationComplete": true,
@@ -752,13 +752,32 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 8.0,
+            "rushYards": 22.0,
+            "rushTD": 0,
+            "receptions": 3.0,
+            "recYards": 13.0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 17,
-          "fantasyStatus": "upcoming",
-          "status": "upcoming",
-          "points": null,
+          "fantasyStatus": "live",
+          "status": "final",
+          "points": 6.5,
           "nflTeam": "CIN",
           "nflOpponent": "BAL",
           "rosters": [
@@ -769,9 +788,9 @@
                 "logo": "data/williams-multiverse/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
               },
               "slot": "BE",
-              "points": null,
+              "points": 6.5,
               "nflTeam": "CIN",
-              "nflOpponent": null
+              "nflOpponent": "BAL"
             }
           ]
         },
@@ -1473,8 +1492,8 @@
     }
   ],
   "career": {
-    "weeks": 32,
-    "points": 200.8,
+    "weeks": 33,
+    "points": 207.3,
     "average": 6.28,
     "high": {
       "season": 2026,

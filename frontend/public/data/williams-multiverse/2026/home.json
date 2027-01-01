@@ -32,9 +32,9 @@
       "week": 17,
       "homeTeamId": 4,
       "awayTeamId": 5,
-      "homeScore": 0.0,
-      "awayScore": 0.0,
-      "status": "upcoming",
+      "homeScore": 24.7,
+      "awayScore": 22.9,
+      "status": "live",
       "bracket": "placement",
       "winnerTeamId": null
     },
@@ -43,8 +43,8 @@
       "homeTeamId": 12,
       "awayTeamId": 8,
       "homeScore": 0.0,
-      "awayScore": 0.0,
-      "status": "upcoming",
+      "awayScore": 32.6,
+      "status": "live",
       "bracket": "consolation",
       "winnerTeamId": null
     },
@@ -52,9 +52,9 @@
       "week": 17,
       "homeTeamId": 1,
       "awayTeamId": 6,
-      "homeScore": 0.0,
-      "awayScore": 0.0,
-      "status": "upcoming",
+      "homeScore": 9.2,
+      "awayScore": 48.5,
+      "status": "live",
       "bracket": "consolation",
       "winnerTeamId": null
     },
@@ -62,9 +62,9 @@
       "week": 17,
       "homeTeamId": 2,
       "awayTeamId": 3,
-      "homeScore": 0.0,
+      "homeScore": 17.6,
       "awayScore": 0.0,
-      "status": "upcoming",
+      "status": "live",
       "bracket": "consolation",
       "winnerTeamId": null
     }

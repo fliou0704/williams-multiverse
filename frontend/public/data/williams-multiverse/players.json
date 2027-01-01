@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T21:01:07.988214+00:00",
+  "generatedAt": "2027-01-01T18:59:48.672737+00:00",
   "seasons": [
     2024,
     2025,
@@ -10,8 +10,8 @@
   "sources": {
     "nflverse": {
       "url": "https://github.com/nflverse/nflverse-data/releases/download/players/players.csv",
-      "sha256": "a53d990e35f06896e69775a3859cda2fba8783b8de1bed4de23bb8b065287168",
-      "cachedAt": "2026-12-29T21:01:07.368975+00:00"
+      "sha256": "0d7201b7d7b3c376106b16cf91674fb718aa2036e687d006d3f565aa14815ea1",
+      "cachedAt": "2027-01-01T18:59:48.212401+00:00"
     }
   },
   "players": [
@@ -297,7 +297,6 @@
         "2026/lineups/14.json",
         "2026/lineups/15.json",
         "2026/lineups/16.json",
-        "2026/lineups/17.json",
         "2026/lineups/2.json",
         "2026/lineups/3.json",
         "2026/lineups/8.json",
@@ -1003,6 +1002,7 @@
         "2026/lineups/1.json",
         "2026/lineups/11.json",
         "2026/lineups/12.json",
+        "2026/lineups/17.json",
         "2026/lineups/2.json",
         "2026/lineups/3.json",
         "2026/lineups/4.json",
@@ -8934,8 +8934,8 @@
       "weightPounds": 212,
       "birthDate": "1997-07-10",
       "college": "Tennessee",
-      "jerseyNumber": "14",
-      "nflTeam": "MIN",
+      "jerseyNumber": null,
+      "nflTeam": "WAS",
       "rookieSeason": 2020,
       "lastSeason": 2026,
       "ids": {
@@ -8959,7 +8959,6 @@
         "weightPounds": "nflverse",
         "birthDate": "nflverse",
         "college": "nflverse",
-        "jerseyNumber": "nflverse",
         "nflTeam": "nflverse",
         "rookieSeason": "nflverse",
         "lastSeason": "nflverse",
@@ -13891,6 +13890,7 @@
         "2026/lineups/10.json",
         "2026/lineups/11.json",
         "2026/lineups/12.json",
+        "2026/lineups/17.json",
         "2026/lineups/2.json",
         "2026/lineups/3.json",
         "2026/lineups/4.json",
@@ -27315,7 +27315,6 @@
         "2026/lineups/14.json",
         "2026/lineups/15.json",
         "2026/lineups/16.json",
-        "2026/lineups/17.json",
         "2026/lineups/2.json",
         "2026/lineups/3.json",
         "2026/lineups/4.json",
@@ -27744,7 +27743,6 @@
         "2026/lineups/13.json",
         "2026/lineups/14.json",
         "2026/lineups/16.json",
-        "2026/lineups/17.json",
         "2026/lineups/2.json",
         "2026/teams.json"
       ],
@@ -30485,7 +30483,7 @@
       "positionGroup": "RB",
       "heightInches": 72,
       "weightPounds": 228,
-      "birthDate": "2002-10-01",
+      "birthDate": "2002-10-21",
       "college": "UCLA; Ball State",
       "jerseyNumber": "36",
       "nflTeam": "PHI",
@@ -32226,6 +32224,7 @@
         "2026/lineups/13.json",
         "2026/lineups/14.json",
         "2026/lineups/15.json",
+        "2026/lineups/17.json",
         "2026/lineups/8.json",
         "2026/lineups/9.json",
         "2026/teams.json"

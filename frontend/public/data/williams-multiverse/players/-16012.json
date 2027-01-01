@@ -8,7 +8,7 @@
     "nflTeam": "KC",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/kc.png"
   },
-  "metadataGeneratedAt": "2026-12-29T21:01:07.988214+00:00",
+  "metadataGeneratedAt": "2027-01-01T18:59:48.672737+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -665,12 +665,24 @@
           "nflStats": {},
           "season": 2026,
           "week": 17,
-          "fantasyStatus": "upcoming",
+          "fantasyStatus": "live",
           "status": "upcoming",
           "points": null,
           "nflTeam": "KC",
           "nflOpponent": "LAC",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 10,
+                "name": "But What If They Did",
+                "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+              },
+              "slot": "D/ST",
+              "points": null,
+              "nflTeam": "KC",
+              "nflOpponent": null
+            }
+          ]
         },
         {
           "gameState": "upcoming",
@@ -722,9 +734,30 @@
             "transaction",
             "weekly_roster"
           ]
+        },
+        {
+          "team": {
+            "teamId": 10,
+            "name": "But What If They Did",
+            "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+          },
+          "weeks": [
+            17
+          ],
+          "evidence": [
+            "current_roster",
+            "transaction",
+            "weekly_roster"
+          ]
         }
       ],
-      "rosterSnapshot": [],
+      "rosterSnapshot": [
+        {
+          "teamId": 10,
+          "name": "But What If They Did",
+          "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+        }
+      ],
       "rosterSnapshotLabel": "Current roster",
       "draft": [
         {
@@ -741,6 +774,20 @@
         }
       ],
       "transactions": [
+        {
+          "type": "waiver_add",
+          "timestamp": "2026-12-30T08:24:16.421000+00:00",
+          "timestampKind": "processed",
+          "week": 17,
+          "fromTeams": [],
+          "toTeams": [
+            {
+              "teamId": 10,
+              "name": "But What If They Did",
+              "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+            }
+          ]
+        },
         {
           "type": "drop",
           "timestamp": "2026-12-03T00:07:45.713000+00:00",

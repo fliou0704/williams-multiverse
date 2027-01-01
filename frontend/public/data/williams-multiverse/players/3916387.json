@@ -22,7 +22,7 @@
       "team": "BAL"
     }
   },
-  "metadataGeneratedAt": "2026-12-29T21:01:07.988214+00:00",
+  "metadataGeneratedAt": "2027-01-01T18:59:48.672737+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -51,9 +51,9 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 15,
+        "weeks": 16,
         "points": 79.08,
-        "average": 5.27,
+        "average": 4.94,
         "high": {
           "season": 2026,
           "week": 1,
@@ -747,13 +747,32 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "did_not_play",
+          "nflStats": {
+            "passAttempts": null,
+            "passYards": null,
+            "passTD": null,
+            "interceptions": null,
+            "rushAttempts": null,
+            "rushYards": null,
+            "rushTD": null,
+            "receptions": null,
+            "recYards": null,
+            "recTD": null,
+            "fgMade": null,
+            "fgAttempts": null,
+            "extraPoints": null,
+            "sacks": null,
+            "defInterceptions": null,
+            "fumbleRecoveries": null,
+            "defTD": null,
+            "pointsAllowed": null
+          },
           "season": 2026,
           "week": 17,
-          "fantasyStatus": "upcoming",
-          "status": "upcoming",
-          "points": null,
+          "fantasyStatus": "live",
+          "status": "final",
+          "points": 0.0,
           "nflTeam": "BAL",
           "nflOpponent": "CIN",
           "rosters": [
@@ -764,9 +783,9 @@
                 "logo": "data/williams-multiverse/team-logos/058a4ceea0d1425700094778d21769981ee3f0b55913cdacd5d63f732e04e404.webp"
               },
               "slot": "IR",
-              "points": null,
+              "points": 0.0,
               "nflTeam": "BAL",
-              "nflOpponent": null
+              "nflOpponent": "CIN"
             }
           ]
         },
@@ -2542,9 +2561,9 @@
     }
   ],
   "career": {
-    "weeks": 49,
+    "weeks": 50,
     "points": 724.32,
-    "average": 14.78,
+    "average": 14.49,
     "high": {
       "season": 2024,
       "week": 15,

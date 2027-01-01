@@ -65,6 +65,12 @@
         "lastSeason": 2026
       },
       {
+        "espnId": 3886598,
+        "name": "Jauan Jennings",
+        "position": "WR",
+        "lastSeason": 2026
+      },
+      {
         "espnId": 3916945,
         "name": "Darius Slayton",
         "position": "WR",
@@ -581,8 +587,8 @@
       "percent": 100.0
     },
     "jerseyNumber": {
-      "count": 346,
-      "percent": 91.78
+      "count": 345,
+      "percent": 91.51
     },
     "nflDraftAny": {
       "count": 320,
@@ -973,12 +979,12 @@
     "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/zz4imen7bzozyeicm1mn": "valid"
   },
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T21:01:07.988214+00:00",
+  "generatedAt": "2027-01-01T18:59:48.672737+00:00",
   "sources": {
     "nflverse": {
       "url": "https://github.com/nflverse/nflverse-data/releases/download/players/players.csv",
-      "sha256": "a53d990e35f06896e69775a3859cda2fba8783b8de1bed4de23bb8b065287168",
-      "cachedAt": "2026-12-29T21:01:07.368975+00:00"
+      "sha256": "0d7201b7d7b3c376106b16cf91674fb718aa2036e687d006d3f565aa14815ea1",
+      "cachedAt": "2027-01-01T18:59:48.212401+00:00"
     }
   },
   "universeFiles": [

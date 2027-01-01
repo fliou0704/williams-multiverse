@@ -22,7 +22,7 @@
       "team": "NYG"
     }
   },
-  "metadataGeneratedAt": "2026-12-29T21:01:07.988214+00:00",
+  "metadataGeneratedAt": "2027-01-01T18:59:48.672737+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -614,24 +614,12 @@
           "nflStats": {},
           "season": 2026,
           "week": 17,
-          "fantasyStatus": "upcoming",
+          "fantasyStatus": "live",
           "status": "upcoming",
           "points": null,
           "nflTeam": "NYG",
           "nflOpponent": "DAL",
-          "rosters": [
-            {
-              "team": {
-                "teamId": 10,
-                "name": "But What If They Did",
-                "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
-              },
-              "slot": "BE",
-              "points": null,
-              "nflTeam": "NYG",
-              "nflOpponent": null
-            }
-          ]
+          "rosters": []
         },
         {
           "gameState": "upcoming",
@@ -685,23 +673,15 @@
             "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
           },
           "weeks": [
-            16,
-            17
+            16
           ],
           "evidence": [
-            "current_roster",
             "transaction",
             "weekly_roster"
           ]
         }
       ],
-      "rosterSnapshot": [
-        {
-          "teamId": 10,
-          "name": "But What If They Did",
-          "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
-        }
-      ],
+      "rosterSnapshot": [],
       "rosterSnapshotLabel": "Current roster",
       "draft": [
         {
@@ -718,6 +698,20 @@
         }
       ],
       "transactions": [
+        {
+          "type": "drop",
+          "timestamp": "2026-12-30T08:24:16.409000+00:00",
+          "timestampKind": "processed",
+          "week": 17,
+          "fromTeams": [
+            {
+              "teamId": 10,
+              "name": "But What If They Did",
+              "logo": "data/williams-multiverse/team-logos/f7b48cd93b8739cf9a906e3cbb521c8a71a0efee876893030df93201d1fc4003.svg"
+            }
+          ],
+          "toTeams": []
+        },
         {
           "type": "free_agent_add",
           "timestamp": "2026-12-28T01:06:16.905000+00:00",

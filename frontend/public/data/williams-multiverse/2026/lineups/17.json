@@ -53,14 +53,6 @@
         "points": null
       },
       {
-        "playerId": 4608686,
-        "name": "Kyle Monangai",
-        "slot": "BE",
-        "nflTeam": "CHI",
-        "position": "RB",
-        "points": null
-      },
-      {
         "playerId": 4869645,
         "name": "Caleb Douglas",
         "slot": "FLEX",
@@ -101,14 +93,6 @@
         "points": null
       },
       {
-        "playerId": -16027,
-        "name": "Buccaneers D/ST",
-        "slot": "D/ST",
-        "nflTeam": "TB",
-        "position": "D/ST",
-        "points": null
-      },
-      {
         "playerId": 4710855,
         "name": "Konata Mumpfield",
         "slot": "BE",
@@ -133,11 +117,27 @@
         "points": null
       },
       {
-        "playerId": 4682648,
-        "name": "Malachi Fields",
+        "playerId": 5081432,
+        "name": "Antonio Williams",
         "slot": "BE",
-        "nflTeam": "NYG",
+        "nflTeam": "WSH",
         "position": "WR",
+        "points": null
+      },
+      {
+        "playerId": 4241985,
+        "name": "J.K. Dobbins",
+        "slot": "BE",
+        "nflTeam": "JAX",
+        "position": "RB",
+        "points": null
+      },
+      {
+        "playerId": -16012,
+        "name": "Chiefs D/ST",
+        "slot": "D/ST",
+        "nflTeam": "KC",
+        "position": "D/ST",
         "points": null
       }
     ],
@@ -252,7 +252,8 @@
         "slot": "BE",
         "nflTeam": "CIN",
         "position": "RB",
-        "points": null
+        "points": 6.5,
+        "nflOpponent": "BAL"
       },
       {
         "playerId": 4597500,
@@ -488,7 +489,8 @@
         "slot": "BE",
         "nflTeam": "BAL",
         "position": "K",
-        "points": null
+        "points": 14.0,
+        "nflOpponent": "CIN"
       },
       {
         "playerId": -16008,
@@ -554,7 +556,8 @@
         "slot": "RB",
         "nflTeam": "BAL",
         "position": "RB",
-        "points": null
+        "points": 24.7,
+        "nflOpponent": "CIN"
       },
       {
         "playerId": 4427366,
@@ -570,7 +573,8 @@
         "slot": "IR",
         "nflTeam": "BAL",
         "position": "QB",
-        "points": null
+        "points": 0.0,
+        "nflOpponent": "CIN"
       },
       {
         "playerId": 4431299,
@@ -708,7 +712,8 @@
         "slot": "WR",
         "nflTeam": "BAL",
         "position": "WR",
-        "points": null
+        "points": 22.9,
+        "nflOpponent": "CIN"
       },
       {
         "playerId": 4685278,
@@ -926,7 +931,8 @@
         "slot": "BE",
         "nflTeam": "BAL",
         "position": "RB",
-        "points": null
+        "points": 15.0,
+        "nflOpponent": "CIN"
       },
       {
         "playerId": 3124679,
@@ -949,7 +955,7 @@
       {
         "playerId": 4696981,
         "name": "Cam Skattebo",
-        "slot": "FLEX",
+        "slot": "RB",
         "nflTeam": "NYG",
         "position": "RB",
         "points": null
@@ -960,7 +966,8 @@
         "slot": "QB",
         "nflTeam": "CIN",
         "position": "QB",
-        "points": null
+        "points": 32.6,
+        "nflOpponent": "BAL"
       },
       {
         "playerId": 4870653,
@@ -989,7 +996,7 @@
       {
         "playerId": 4575131,
         "name": "Jacory Croskey-Merritt",
-        "slot": "RB",
+        "slot": "BE",
         "nflTeam": "WSH",
         "position": "RB",
         "points": null
@@ -1029,7 +1036,7 @@
       {
         "playerId": 5081397,
         "name": "Dylan Sampson",
-        "slot": "BE",
+        "slot": "FLEX",
         "nflTeam": "CLE",
         "position": "RB",
         "points": null
@@ -1082,7 +1089,8 @@
         "slot": "FLEX",
         "nflTeam": "CIN",
         "position": "RB",
-        "points": null
+        "points": 9.2,
+        "nflOpponent": "BAL"
       },
       {
         "playerId": 4595348,
@@ -1212,7 +1220,8 @@
         "slot": "WR",
         "nflTeam": "CIN",
         "position": "WR",
-        "points": null
+        "points": 48.5,
+        "nflOpponent": "BAL"
       },
       {
         "playerId": 4426502,
@@ -1374,7 +1383,8 @@
         "slot": "WR",
         "nflTeam": "CIN",
         "position": "WR",
-        "points": null
+        "points": 17.6,
+        "nflOpponent": "BAL"
       },
       {
         "playerId": 16737,
@@ -1592,7 +1602,8 @@
         "slot": "BE",
         "nflTeam": "BAL",
         "position": "TE",
-        "points": null
+        "points": 3.2,
+        "nflOpponent": "CIN"
       },
       {
         "playerId": 4362619,
