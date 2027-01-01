@@ -8,8 +8,8 @@
       "week": 17,
       "homeTeamId": 1,
       "awayTeamId": 6,
-      "homeScore": 5.3,
-      "awayScore": 23.9,
+      "homeScore": 9.2,
+      "awayScore": 48.5,
       "status": "live",
       "winnerTeamId": null,
       "bracket": "consolation",
@@ -22,7 +22,7 @@
       "week": 17,
       "homeTeamId": 2,
       "awayTeamId": 3,
-      "homeScore": 15.7,
+      "homeScore": 17.6,
       "awayScore": 0.0,
       "status": "live",
       "winnerTeamId": null,
@@ -36,8 +36,8 @@
       "week": 17,
       "homeTeamId": 4,
       "awayTeamId": 5,
-      "homeScore": 20.1,
-      "awayScore": 17.9,
+      "homeScore": 24.7,
+      "awayScore": 22.9,
       "status": "live",
       "winnerTeamId": null,
       "bracket": "placement",
@@ -79,7 +79,7 @@
       "homeTeamId": 12,
       "awayTeamId": 8,
       "homeScore": 0.0,
-      "awayScore": 17.2,
+      "awayScore": 32.6,
       "status": "live",
       "winnerTeamId": null,
       "bracket": "consolation",
@@ -284,7 +284,7 @@
           "position": "RB",
           "nflTeam": "CIN",
           "injuryStatus": "ACTIVE",
-          "points": 4.7
+          "points": 6.5
         },
         {
           "playerId": 3915416,
@@ -684,7 +684,7 @@
           "position": "K",
           "nflTeam": "BAL",
           "injuryStatus": "ACTIVE",
-          "points": 6.0
+          "points": 14.0
         },
         {
           "playerId": 4883647,
@@ -731,7 +731,7 @@
           "position": "RB",
           "nflTeam": "BAL",
           "injuryStatus": "ACTIVE",
-          "points": 20.1
+          "points": 24.7
         },
         {
           "playerId": 3916387,
@@ -904,7 +904,7 @@
           "position": "WR",
           "nflTeam": "BAL",
           "injuryStatus": "ACTIVE",
-          "points": 17.9
+          "points": 22.9
         },
         {
           "playerId": 4430027,
@@ -1059,7 +1059,7 @@
           "position": "RB",
           "nflTeam": "BAL",
           "injuryStatus": "ACTIVE",
-          "points": 7.6
+          "points": 15.0
         },
         {
           "playerId": 4047646,
@@ -1187,7 +1187,7 @@
           "position": "QB",
           "nflTeam": "CIN",
           "injuryStatus": "ACTIVE",
-          "points": 17.2
+          "points": 32.6
         },
         {
           "playerId": 4243331,
@@ -1237,7 +1237,7 @@
         {
           "playerId": 4575131,
           "name": "Jacory Croskey-Merritt",
-          "slot": "RB",
+          "slot": "BE",
           "position": "RB",
           "nflTeam": "WSH",
           "injuryStatus": "ACTIVE",
@@ -1255,7 +1255,7 @@
         {
           "playerId": 4696981,
           "name": "Cam Skattebo",
-          "slot": "FLEX",
+          "slot": "RB",
           "position": "RB",
           "nflTeam": "NYG",
           "injuryStatus": "ACTIVE",
@@ -1282,7 +1282,7 @@
         {
           "playerId": 5081397,
           "name": "Dylan Sampson",
-          "slot": "BE",
+          "slot": "FLEX",
           "position": "RB",
           "nflTeam": "CLE",
           "injuryStatus": "ACTIVE",
@@ -1360,7 +1360,7 @@
           "position": "RB",
           "nflTeam": "CIN",
           "injuryStatus": "ACTIVE",
-          "points": 5.3
+          "points": 9.2
         },
         {
           "playerId": 4372016,
@@ -1533,7 +1533,7 @@
           "position": "WR",
           "nflTeam": "CIN",
           "injuryStatus": "ACTIVE",
-          "points": 23.9
+          "points": 48.5
         },
         {
           "playerId": 4373626,
@@ -1679,7 +1679,7 @@
           "position": "WR",
           "nflTeam": "CIN",
           "injuryStatus": "ACTIVE",
-          "points": 15.7
+          "points": 17.6
         },
         {
           "playerId": 4258173,
@@ -1914,6 +1914,6 @@
     "williams-multiverse/2026/home.json": "48e3862074e9cb4020dd4dcae725222e1c3f67b74c8a4e0ab22bbd4d1e168595",
     "williams-multiverse/2026/teams.json": "f4b0ca03b26ba61f3a022a7120d5ac19a3b3df53c54ef7158ffe1be542e8473c"
   },
-  "snapshotId": "f9ded9faed20277235d840fd56e497061da07d886a6733a29dee4705da636fdf",
-  "fetchedAt": "2027-01-01T03:19:47.729061+00:00"
+  "snapshotId": "e3b8ce21cf275e9e3c173edd3ea8e14ad474126bf39fa7ce6ee2a33705a76c51",
+  "fetchedAt": "2027-01-01T11:28:13.745873+00:00"
 }
